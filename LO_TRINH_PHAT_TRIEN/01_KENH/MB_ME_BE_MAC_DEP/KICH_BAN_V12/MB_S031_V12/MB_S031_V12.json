@@ -1,0 +1,97 @@
+{
+  "episode_id": "MB_S031_V12",
+  "channel": "MB",
+  "format": "SHORT",
+  "version": "V12.2",
+  "edit_archetype": 5,
+  "edit_archetype_name": "3-Layer Escalation (Clean Real-Footage Montage -> Sunlit Kinfolk 3-Layer Cutaway -> Text-Behind-Subject Climax)",
+  "ending_type": "IDENTITY_SPLIT",
+  "title_vi": "Mùa lạnh mặc 4 lớp cho bé vẫn ốm: lỗi ở quy tắc 3 lớp!",
+  "hook_card_lines": [
+    "MẶC 4 LỚP ÁO",
+    "BÉ VẪN DỄ ỐM?"
+  ],
+  "bgm_track": "bgm_kinfolk_warm_acoustic.mp3",
+  "voice": {
+    "engine": "gemini-3.1-flash-tts-preview",
+    "gender": "female",
+    "voice_name": "Aoede",
+    "fallback_voice": "Ngọc Huyền",
+    "mode": "paragraph",
+    "target_wps": "4.20-4.50"
+  },
+  "lines": [
+    {
+      "id": "B01",
+      "paragraph": 1,
+      "beat_type": "HOOK_YELLOW_CARD",
+      "bgm_cut": false,
+      "text_display": "Trời trở rét, nhiều mẹ thương con mặc liền bốn năm lớp áo dày cộm — nhưng bé chạy chơi mười phút là ướt đẫm lưng, càng dễ nhiễm lạnh!",
+      "text_tts": "Trời trở rét, nhiều mẹ thương con mặc liền bốn năm lớp áo dày cộm — nhưng bé chạy chơi mười phút là ướt đẫm lưng, càng dễ nhiễm lạnh!",
+      "transition_out": "hard_cut"
+    },
+    {
+      "id": "B02",
+      "paragraph": 1,
+      "beat_type": "MYTH_BUST_HANDS",
+      "bgm_cut": true,
+      "text_display": "Khoan đã, có phải mẹ hay thấy tay chân bé lạnh liền vội tròng thêm áo? Sự thật là tuần hoàn bé còn non nên tay chân vốn mát hơn lõi người.",
+      "text_tts": "Khoan đã, có phải mẹ hay thấy tay chân bé lạnh liền vội tròng thêm áo? Sự thật là tuần hoàn bé còn non nên tay chân vốn mát hơn lõi người.",
+      "transition_out": "txTactileSlidePush('left')"
+    },
+    {
+      "id": "B03",
+      "paragraph": 2,
+      "beat_type": "NAPE_CHECK_3SEC",
+      "bgm_cut": false,
+      "text_display": "Chỗ chuẩn nhất để kiểm tra trong ba giây là sau gáy hoặc giữa ngực bé. Gáy ấm khô là vừa xinh, còn ẩm dính mồ hôi là bé đang quá nóng!",
+      "text_tts": "Chỗ chuẩn nhất để kiểm tra trong ba giây là sau gáy hoặc giữa ngực bé. Gáy ấm khô là vừa xinh, còn ẩm dính mồ hôi là bé đang quá nóng!",
+      "transition_out": "txZoomThrough"
+    },
+    {
+      "id": "B04",
+      "paragraph": 2,
+      "beat_type": "MODEL_01_LAYER_1_2",
+      "bgm_cut": false,
+      "text_display": "Vậy mặc sao cho ấm mà không bí? Mẹ chỉ cần nhớ quy tắc ba lớp mỏng: lớp sát da chọn cotton mềm thoáng hút ẩm để lưng luôn khô ráo.",
+      "text_tts": "Vậy mặc sao cho ấm mà không bí? Mẹ chỉ cần nhớ quy tắc ba lớp mỏng: lớp sát da chọn cốt-tông mềm thoáng hút ẩm để lưng luôn khô ráo.",
+      "transition_out": "txTactileSlidePush('up')"
+    },
+    {
+      "id": "B05",
+      "paragraph": 3,
+      "beat_type": "MODEL_01_LAYER_3",
+      "bgm_cut": false,
+      "text_display": "Lớp giữa mặc nỉ hoặc len mịn giữ nhiệt. Lớp ngoài là áo khoác chắn gió nhẹ, để vào nhà ấm mẹ cởi ra cái rụp trong hai giây.",
+      "text_tts": "Lớp giữa mặc nỉ hoặc len mịn giữ nhiệt. Lớp ngoài là áo khoác chắn gió nhẹ, để vào nhà ấm mẹ cởi ra cái rụp trong hai giây.",
+      "transition_out": "txWhipPanMotionBlur('left')"
+    },
+    {
+      "id": "B06",
+      "paragraph": 3,
+      "beat_type": "CAR_SEAT_SAFETY",
+      "bgm_cut": true,
+      "text_display": "Nhưng đây mới là lỗi nhiều nhà hay quên: lên ghế ô tô nhớ cởi bỏ áo phao dày! Phanh gấp là bông xẹp xuống, làm dây đai bị lỏng ngay.",
+      "text_tts": "Nhưng đây mới là lỗi nhiều nhà hay quên: lên ghế ô tô nhớ cởi bỏ áo phao dày! Phanh gấp là bông xẹp xuống, làm dây đai bị lỏng ngay.",
+      "transition_out": "hard_cut"
+    },
+    {
+      "id": "B07",
+      "paragraph": 4,
+      "beat_type": "SAFE_TIP_BLANKET",
+      "bgm_cut": false,
+      "text_display": "Cứ thắt dây ôm sát lớp áo mỏng bên trong, rồi đắp chăn nhẹ phủ ra ngoài dây đai — bé vừa ấm êm lại vừa an toàn trọn vẹn.",
+      "text_tts": "Cứ thắt dây ôm sát lớp áo mỏng bên trong, rồi đắp chăn nhẹ phủ ra ngoài dây đai — bé vừa ấm êm lại vừa an toàn trọn vẹn.",
+      "transition_out": "txZoomThrough"
+    },
+    {
+      "id": "B08",
+      "paragraph": 4,
+      "beat_type": "ENDING_IDENTITY_SPLIT",
+      "bgm_cut": false,
+      "text_display": "Mùa rét này, nhà mẹ đang quen sờ bàn tay hay sờ sau gáy để đo độ ấm cho bé?",
+      "text_tts": "Mùa rét này, nhà mẹ đang quen sờ bàn tay hay sờ sau gáy để đo độ ấm cho bé?",
+      "transition_out": "none"
+    }
+  ]
+}

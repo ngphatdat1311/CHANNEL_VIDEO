@@ -1,0 +1,16 @@
+{
+  "channel_code": "TC",
+  "name_vi": "Tiền Bạc Dễ Hiểu",
+  "my_channel_url": "",
+  "note_huong_dan": "Dán đường link kênh YouTube thật của kênh này vào 'my_channel_url' (VD: https://www.youtube.com/@tenkenh) để hệ thống tự cào view/comment & tự tối ưu chất lượng ở V3 Đợt 2!",
+  "competitor_urls": [
+    {
+      "name": "Tài Chính Kinh Doanh",
+      "url": "https://www.youtube.com/@TaiChinhKinhDoanhTV"
+    },
+    {
+      "name": "Ali Abdaal",
+      "url": "https://www.youtube.com/@aliabdaal"
+    }
+  ]
+}

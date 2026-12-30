@@ -1,0 +1,59 @@
+{
+  "version": "12.0-V3",
+  "channel_code": "LK",
+  "name_vi": "Linh Kiện Quanh Ta",
+  "name_en": "Components Around Us",
+  "monetization_track": "AFF",
+  "sdk_family": "SCIENCE_TECH",
+  "studio_identity": "Hands-On Hardware Teardown × CapCut Edit",
+  "voice_profile": {
+    "primary_engine": "gemini",
+    "gemini_voice": "Fenrir",
+    "gemini_acting_vi": "Giọng nam kỹ sư trẻ hoạt ngôn, thẳng tính và cực kỳ dễ hiểu (~3.8 từ/giây): giải thích mạch lạc có đầu có đuôi như đang ngồi kế bên bóc máy chỉ tận tay, nhấn sắc ở chi tiết bị cắt giảm, không đọc khô khan kiểu thông số.",
+    "vieneu_preset": "Quang Sơn",
+    "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/LK_ref.wav",
+    "vieneu_temp": 0.52,
+    "gender": "male",
+    "tts_mode": "paragraph",
+    "fallback_engine": "vieneu"
+  },
+  "audio_mix_v12": {
+    "family": "SCIENCE_TECH",
+    "mood": "Clean hardware teardown groove & tactile workshop clicks",
+    "bgm_db": -16.2,
+    "bgm_eq_cut_hz": 2500,
+    "bgm_eq_cut_db": -3.0,
+    "sc_threshold": 0.045,
+    "sc_ratio": 1.65,
+    "sc_attack_ms": 25,
+    "sc_release_ms": 360,
+    "subtitle_highlight_hex": "#38BDF8"
+  },
+  "color_system": {
+    "bg": "#181C22",
+    "coded_model_bg_daylight": "#F4F5F7",
+    "surface": "#252B33",
+    "ink": "#F1F5F9",
+    "primary": "#D9822B",
+    "accent": "#06B6D4"
+  },
+  "paths": {
+    "shared_engine_root": "../../02_HE_THONG",
+    "constitution": "../../02_HE_THONG/rules/V12_MASTER_CONSTITUTION.md",
+    "roadmap_master_json": "../../02_HE_THONG/roadmap/04_LK_500.json",
+    "cooldown_state_file": "../../02_HE_THONG/state_per_channel/cooldown_LK.json",
+    "dam_sqlite": "../../02_HE_THONG/state_per_channel/asset_dam_v12.sqlite",
+    "upload_delivery_dir": "SAN_PHAM_DANG",
+    "technical_vault_dir": "../../04_LUU_TRU/HO_SO_KY_THUAT/LK",
+    "learning_dir": "HOC_TAP"
+  },
+  "delivery_policy": {
+    "upload_dir_files": [
+      "video.mp4",
+      "thumbnail.png (or thumbnail_A/B/C.png for Long)",
+      "noi_dung_dang.txt"
+    ],
+    "safe_to_delete_after_upload": true,
+    "technical_vault_preserves_copyright_forever": true
+  }
+}

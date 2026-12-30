@@ -1,0 +1,16 @@
+{
+  "channel_code": "LK",
+  "name_vi": "Linh Kiện Quanh Ta",
+  "my_channel_url": "",
+  "note_huong_dan": "Dán đường link kênh YouTube thật của kênh này vào 'my_channel_url' (VD: https://www.youtube.com/@tenkenh) để hệ thống tự cào view/comment & tự tối ưu chất lượng ở V3 Đợt 2!",
+  "competitor_urls": [
+    {
+      "name": "Branch Education",
+      "url": "https://www.youtube.com/@BranchEducation"
+    },
+    {
+      "name": "Vật Vờ Studio",
+      "url": "https://www.youtube.com/@realvatvostudio"
+    }
+  ]
+}

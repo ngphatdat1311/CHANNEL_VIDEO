@@ -1,0 +1,58 @@
+{
+  "version": "12.0-V3",
+  "channel_code": "MB",
+  "name_vi": "Mẹ Bé Mặc Đẹp",
+  "name_en": "Style for Mum and Little Ones",
+  "monetization_track": "AFF",
+  "sdk_family": "SUNLIT_EDITORIAL",
+  "studio_identity": "Sunlit Kinfolk Lookbook × Warm CapCut Creator Edit",
+  "voice_profile": {
+    "primary_engine": "gemini",
+    "gemini_voice": "Leda",
+    "gemini_acting_vi": "Giọng nữ trẻ ấm áp, thân thiện và tươi tắn như người chị thân đang chia sẻ mẹo hay (~3.8 từ/giây): phát âm trong rõ, kể chuyện có đầu có đuôi, nhấn nhẹ tự nhiên ở mẹo kiểm tra an toàn 3 giây, tuyệt đối không hù dọa hay đọc đều đều.",
+    "vieneu_preset": "Thùy Dung",
+    "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/MB_ref.wav",
+    "vieneu_temp": 0.52,
+    "gender": "female",
+    "tts_mode": "paragraph",
+    "fallback_engine": "vieneu"
+  },
+  "audio_mix_v12": {
+    "family": "SUNLIT_EDITORIAL",
+    "mood": "Warm sunlit Kinfolk acoustic/lo-fi (NEVER harsh EDM or aggressive beat)",
+    "bgm_db": -18.5,
+    "bgm_eq_cut_hz": 2600,
+    "bgm_eq_cut_db": -3.5,
+    "sc_threshold": 0.04,
+    "sc_ratio": 1.5,
+    "sc_attack_ms": 35,
+    "sc_release_ms": 440,
+    "subtitle_highlight_hex": "#FDE68A"
+  },
+  "color_system": {
+    "bg": "#FAF6F0",
+    "surface": "#EFE6DA",
+    "ink": "#2D2420",
+    "primary": "#B56576",
+    "accent": "#5E7C68"
+  },
+  "paths": {
+    "shared_engine_root": "../../02_HE_THONG",
+    "constitution": "../../02_HE_THONG/rules/V12_MASTER_CONSTITUTION.md",
+    "roadmap_master_json": "../../02_HE_THONG/roadmap/10_MB_500.json",
+    "cooldown_state_file": "../../02_HE_THONG/state_per_channel/cooldown_MB.json",
+    "dam_sqlite": "../../02_HE_THONG/state_per_channel/asset_dam_v12.sqlite",
+    "upload_delivery_dir": "SAN_PHAM_DANG",
+    "technical_vault_dir": "../../04_LUU_TRU/HO_SO_KY_THUAT/MB",
+    "learning_dir": "HOC_TAP"
+  },
+  "delivery_policy": {
+    "upload_dir_files": [
+      "video.mp4",
+      "thumbnail.png (or thumbnail_A/B/C.png for Long)",
+      "noi_dung_dang.txt"
+    ],
+    "safe_to_delete_after_upload": true,
+    "technical_vault_preserves_copyright_forever": true
+  }
+}

@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>LK_NGAY_008 — V12.3 Kettle Steam Tube & Bimetallic Snap Disc PBR</title>
+  <style>
+    @font-face {
+      font-family: 'BeVietnamPro';
+      src: url('../../../../../02_HE_THONG/fonts/BeVietnamPro-SemiBold.ttf') format('truetype');
+      font-weight: 600;
+    }
+    @font-face {
+      font-family: 'BeVietnamPro';
+      src: url('../../../../../02_HE_THONG/fonts/Lato-Heavy.ttf') format('truetype');
+      font-weight: 800;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 1080px; height: 1920px; overflow: hidden; background: #F4F5F7; }
+    canvas { display: block; width: 1080px; height: 1920px; }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <script>
+  (() => {
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d', { alpha: false });
+    const W = 1080, H = 1920;
+
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, t) => a + (b - a) * clamp(t, 0, 1);
+    const easeOut = t => 1 - Math.pow(1 - clamp(t, 0, 1), 3);
+    const easeInOut = t => {
+      t = clamp(t, 0, 1);
+      return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    };
+
+    const ASSETS = {
+      kettle: '../real_media/photo_01_kettle_steam_warm.jpg',
+      tea: '../real_media/photo_07_asian_tea_steam.jpg',
+    };
+    const imgs = {};
+
+    function loadImg(src) {
+      return new Promise((resolve) => {
+        const im = new Image();
+        im.onload = () => resolve(im);
+        im.onerror = () => resolve(null);
+        im.src = src;
+      });
+    }
+
+    function drawCover(g, img, x, y, w, h, zoom = 1.0, panX = 0, panY = 0) {
+      if (!img || !img.naturalWidth) return;
+      g.save();
+      g.beginPath(); g.rect(x, y, w, h); g.clip();
+      g.imageSmoothingEnabled = true;
+      g.imageSmoothingQuality = 'high';
+      const ir = img.naturalWidth / img.naturalHeight;
+      const cr = w / h;
+      let dw, dh;
+      if (ir > cr) { dh = h * zoom; dw = dh * ir; }
+      else { dw = w * zoom; dh = dw / ir; }
+      g.drawImage(img, x + (w - dw) / 2 + panX, y + (h - dh) / 2 + panY, dw, dh);
+      g.restore();
+    }
+
+    // 2x supersampled offscreen daylight kitchen-lab matte (V12.3 Zero-Jitter)
+    let offLab = null;
+    function buildOffLab() {
+      const oc = document.createElement('canvas');
+      oc.width = W * 2; oc.height = H * 2;
+      const g = oc.getContext('2d');
+      g.scale(2, 2);
+      const grad = g.createRadialGradient(W * 0.45, H * 0.34, 60, W * 0.5, H * 0.52, H * 0.85);
+      grad.addColorStop(0, '#FFFFFF');
+      grad.addColorStop(0.55, '#F6F4EF');
+      grad.addColorStop(1, '#E5E0D5');
+      g.fillStyle = grad;
+      g.fillRect(0, 0, W, H);
+
+      if (imgs.kettle) {
+        g.save();
+        g.globalAlpha = 0.06;
+        g.filter = 'blur(16px) saturate(0.7) brightness(1.18)';
+        drawCover(g, imgs.kettle, 0, 0, W, H, 1.05);
+        g.restore();
+      }
+      offLab = oc;
+    }
+
+    function drawFixedTag(g, text, x, y, opts = {}) {
+      const {
+        bg = '#1E293B', fg = '#FFFFFF', fontSize = 34, padX = 26, padY = 13,
+        radius = 14, alpha = 1.0, border = null
+      } = opts;
+      g.save();
+      g.globalAlpha = alpha;
+      g.font = `800 ${fontSize}px BeVietnamPro, sans-serif`;
+      g.textBaseline = 'middle';
+      const tw = g.measureText(text).width;
+      const bw = tw + padX * 2, bh = fontSize + padY * 2;
+      const bx = x - bw / 2, by = y - bh / 2;
+
+      g.fillStyle = 'rgba(15, 23, 42, 0.16)';
+      g.beginPath(); g.roundRect(bx, by + 5, bw, bh, radius); g.fill();
+      g.fillStyle = bg;
+      g.beginPath(); g.roundRect(bx, by, bw, bh, radius); g.fill();
+      if (border) { g.strokeStyle = border; g.lineWidth = 3; g.stroke(); }
+
+      g.fillStyle = fg;
+      g.textAlign = 'center';
+      g.fillText(text, x, y + 1);
+      g.restore();
+    }
+
+    // =========================================================================
+    // SCENE A (0.00 -> 10.22s): PBR KETTLE STEAM-TUBE X-RAY CUTAWAY
+    // =========================================================================
+    function renderKettleSteamTube(t) {
+      ctx.imageSmoothingEnabled = true;
+      ctx.imageSmoothingQuality = 'high';
+      ctx.drawImage(offLab, 0, 0, W * 2, H * 2, 0, 0, W, H);
+
+      // Fixed-anchor editorial title (ZERO HUD pill!)
+      ctx.save();
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.font = '800 44px BeVietnamPro, sans-serif';
+      ctx.fillStyle = '#0F172A';
+      ctx.fillText('MẶT CẮT ỐNG DẪN HƠI ẤM SIÊU TỐC', W / 2, 195);
+      ctx.font = '600 26px BeVietnamPro, sans-serif';
+      ctx.fillStyle = '#475569';
+      ctx.fillText('Hơi nước sôi 100°C chui dọc ống rỗng trong tay cầm xuống đáy', W / 2, 245);
+      ctx.restore();
+
+      const kx = 175, ky = 355, kw = 470, kh = 760;
+
+      // Grounded table surface shadow
+      ctx.fillStyle = 'rgba(15, 23, 42, 0.14)';
+      ctx.beginPath(); ctx.ellipse(W * 0.48, ky + kh + 66, 360, 26, 0, 0, Math.PI * 2); ctx.fill();
+
+      // 1. Hollow Ergonomic Handle on Right Side (containing Steam Tube!)
+      const hx = kx + kw - 12, hy = ky + 100, hw = 205, hh = 560;
+      ctx.save();
+      // Outer matte-slate polymer handle shell
+      const hg = ctx.createLinearGradient(hx, hy, hx + hw, hy);
+      hg.addColorStop(0, '#334155');
+      hg.addColorStop(0.5, '#1E293B');
+      hg.addColorStop(1, '#0F172A');
+      ctx.fillStyle = hg;
+      ctx.beginPath();
+      ctx.roundRect(hx, hy, hw, hh, [0, 56, 56, 0]);
+      ctx.fill();
+      // Cutout grip hole inside handle
+      ctx.fillStyle = '#F2EFE8';
+      ctx.beginPath();
+      ctx.roundRect(hx + 86, hy + 88, 66, 384, 28);
+      ctx.fill();
+      ctx.strokeStyle = '#475569';
+      ctx.lineWidth = 3;
+      ctx.stroke();
+
+      // HOLLOW STEAM TUBE running vertically inside handle (Cutaway!)
+      const tx = hx + 22, tw = 44;
+      const tg = ctx.createLinearGradient(tx, hy, tx + tw, hy);
+      tg.addColorStop(0, '#CBD5E1');
+      tg.addColorStop(0.5, '#F8FAFC');
+      tg.addColorStop(1, '#94A3B8');
+      ctx.fillStyle = tg;
+      ctx.beginPath();
+      ctx.roundRect(tx, hy + 20, tw, hh - 10, 12);
+      ctx.fill();
+      ctx.strokeStyle = '#0284C7';
+      ctx.lineWidth = 3;
+      ctx.stroke();
+      ctx.restore();
+
+      // 2. Kettle Main Glass + Stainless Body Cutaway
+      ctx.save();
+      // Brushed stainless lid (CLOSED tight!)
+      const lidG = ctx.createLinearGradient(kx, ky - 24, kx + kw, ky - 24);
+      lidG.addColorStop(0, '#64748B');
+      lidG.addColorStop(0.35, '#F8FAFC');
+      lidG.addColorStop(0.7, '#94A3B8');
+      lidG.addColorStop(1, '#475569');
+      ctx.fillStyle = lidG;
+      ctx.beginPath(); ctx.roundRect(kx + 18, ky - 24, kw - 36, 46, [18, 18, 4, 4]); ctx.fill();
+      ctx.strokeStyle = '#334155'; ctx.lineWidth = 2.5; ctx.stroke();
+
+      // Translucent borosilicate glass chamber
+      ctx.fillStyle = '#F8FAFC';
+      ctx.beginPath(); ctx.roundRect(kx, ky + 18, kw, kh - 18, [18, 18, 28, 28]); ctx.fill();
+
+      // Translucent Boiling Water Body with Meniscus & Animated Ripples
+      const waterTop = ky + 235;
+      const waterH = ky + kh - 115 - waterTop;
+      ctx.save();
+      ctx.beginPath(); ctx.roundRect(kx + 10, ky + 24, kw - 20, kh - 134, 18); ctx.clip();
+      const wg = ctx.createLinearGradient(kx, waterTop, kx, waterTop + waterH);
+      wg.addColorStop(0, 'rgba(56, 189, 248, 0.42)');
+      wg.addColorStop(0.55, 'rgba(14, 165, 233, 0.58)');
+      wg.addColorStop(1, 'rgba(3, 105, 161, 0.72)');
+      ctx.fillStyle = wg;
+      ctx.beginPath();
+      ctx.moveTo(kx, waterTop + waterH + 20);
+      for (let x = kx; x <= kx + kw; x += 14) {
+        const wave = Math.sin(x * 0.032 + t * 5.2) * 7 + Math.cos(x * 0.06 - t * 3.8) * 4;
+        ctx.lineTo(x, waterTop + wave);
+      }
+      ctx.lineTo(kx + kw, waterTop + waterH + 20);
+      ctx.closePath();
+      ctx.fill();
+
+      // Rising boiling micro-bubbles (deterministic uncorrelated hash)
+      for (let i = 0; i < 26; i++) {
+        const seed = Math.sin(i * 91.7 + 13.3) * 43758.5453;
+        const h1 = seed - Math.floor(seed);
+        const h2 = ((i * 37.3) % 100) / 100;
+        const prog = (t * (0.55 + h1 * 0.65) + h2) % 1;
+        const bx = kx + 38 + h1 * (kw - 76) + Math.sin(prog * 10 + i) * 8;
+        const by = lerp(waterTop + waterH - 12, waterTop + 8, prog);
+        const br = 5 + (i % 4) * 3.5;
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.85)';
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.32)';
+        ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.arc(bx, by, br, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      }
+      ctx.restore();
+
+      // Glowing red heating element plate at bottom of water tank
+      const heatG = ctx.createLinearGradient(kx + 28, ky + kh - 118, kx + kw - 28, ky + kh - 118);
+      heatG.addColorStop(0, '#B91C1C');
+      heatG.addColorStop(0.5, '#FB923C');
+      heatG.addColorStop(1, '#B91C1C');
+      ctx.fillStyle = heatG;
+      ctx.beginPath(); ctx.roundRect(kx + 28, ky + kh - 118, kw - 56, 22, 10); ctx.fill();
+
+      // Outer borosilicate glass specular outline
+      ctx.strokeStyle = '#64748B'; ctx.lineWidth = 5;
+      ctx.beginPath(); ctx.roundRect(kx, ky + 18, kw, kh - 18, [18, 18, 28, 28]); ctx.stroke();
+      // Vertical glass highlight reflection
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.48)';
+      ctx.fillRect(kx + 24, ky + 44, 18, kh - 170);
+      ctx.restore();
+
+      // 3. Base Power Housing + Coin-Sized Bimetallic Disc right under Steam Tube!
+      const baseY = ky + kh - 84;
+      const bgGrad = ctx.createLinearGradient(kx - 10, baseY, kx + kw + 135, baseY);
+      bgGrad.addColorStop(0, '#334155');
+      bgGrad.addColorStop(0.5, '#1E293B');
+      bgGrad.addColorStop(1, '#0F172A');
+      ctx.fillStyle = bgGrad;
+      ctx.beginPath(); ctx.roundRect(kx - 10, baseY, kw + 135, 134, 22); ctx.fill();
+      ctx.strokeStyle = '#64748B'; ctx.lineWidth = 3; ctx.stroke();
+
+      // Coin-sized Bimetallic Disc sitting directly under steam tube exit!
+      const discX = hx + 44, discY = baseY + 56;
+      const dg = ctx.createLinearGradient(discX - 36, discY - 12, discX + 36, discY + 12);
+      dg.addColorStop(0, '#F59E0B');
+      dg.addColorStop(0.5, '#FDE68A');
+      dg.addColorStop(1, '#B45309');
+      ctx.fillStyle = dg;
+      ctx.beginPath(); ctx.ellipse(discX, discY, 44, 15, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 3; ctx.stroke();
+
+      // 4. Volumetric White Steam Plumes flowing UP from water -> INTO top hole -> DOWN hollow handle tube -> HITTING disc!
+      for (let i = 0; i < 14; i++) {
+        const u = (t * 0.55 + i / 14) % 1;
+        let sx, sy, sr;
+        if (u < 0.28) {
+          const p = u / 0.28;
+          sx = lerp(kx + kw * 0.62, hx + 44, p);
+          sy = lerp(waterTop - 16, hy + 38, p);
+          sr = lerp(22, 16, p);
+        } else {
+          const p = (u - 0.28) / 0.72;
+          sx = hx + 44 + Math.sin(p * 12 + i) * 6;
+          sy = lerp(hy + 38, discY - 18, p);
+          sr = lerp(15, 21, p);
+        }
+        const sg = ctx.createRadialGradient(sx, sy, 2, sx, sy, sr);
+        sg.addColorStop(0, 'rgba(255, 255, 255, 0.92)');
+        sg.addColorStop(0.6, 'rgba(224, 242, 254, 0.55)');
+        sg.addColorStop(1, 'rgba(224, 242, 254, 0)');
+        ctx.fillStyle = sg;
+        ctx.beginPath(); ctx.arc(sx, sy, sr, 0, Math.PI * 2); ctx.fill();
+      }
+
+      // Downward directional chevrons inside steam tube
+      ctx.strokeStyle = '#0284C7';
+      ctx.lineWidth = 4;
+      ctx.lineCap = 'round';
+      for (let k = 0; k < 4; k++) {
+        const cy = hy + 120 + k * 120 + ((t * 90) % 120);
+        if (cy < baseY - 10) {
+          ctx.beginPath();
+          ctx.moveTo(hx + 34, cy - 8); ctx.lineTo(hx + 44, cy + 4); ctx.lineTo(hx + 54, cy - 8);
+          ctx.stroke();
+        }
+      }
+
+      // Fixed-anchor clean labels (safe above subtitle zone y=1430!)
+      drawFixedTag(ctx, 'NƯỚC SÔI 100°C', kx + kw * 0.5, waterTop + 125, {
+        bg: '#0369A1', fg: '#FFFFFF', fontSize: 30, border: '#FFFFFF'
+      });
+      drawFixedTag(ctx, 'ỐNG RỖNG', hx + 44, hy - 34, {
+        bg: '#0284C7', fg: '#FFFFFF', fontSize: 26, padX: 18, padY: 9, border: '#FFFFFF'
+      });
+      drawFixedTag(ctx, 'ĐĨA LƯỠNG KIM · GIÁ 2 NGHÌN', W / 2, baseY + 195, {
+        bg: '#D97706', fg: '#FFFFFF', fontSize: 32, padX: 28, padY: 13, border: '#FFFFFF'
+      });
+    }
+
+    // =========================================================================
+    // SCENE B (10.22 -> 24.42s, dur 14.20s): MACRO SNAP-ACTION BIMETALLIC DISC
+    //   0.00 -> 10.60s: Heating up (curved UP, circuit CLOSED / 220V ON)
+    //   10.60 -> 10.85s: VIOLENT SNAP! Disc inverts DOWN, flicks copper switch OPEN!
+    //   10.85 -> 14.20s: Circuit OPEN ("ĐÃ NGẮT ĐIỆN!")
+    // =========================================================================
+    function renderBimetallicSnap(t) {
+      ctx.imageSmoothingEnabled = true;
+      ctx.imageSmoothingQuality = 'high';
+      ctx.drawImage(offLab, 0, 0, W * 2, H * 2, 0, 0, W, H);
+
+      const snapped = t >= 10.60;
+      const pSnap = easeOut(clamp((t - 10.60) / 0.16, 0, 1));
+      // Before snap: gentle upward thermal tension; at snap: snaps sharply downward!
+      const bendY = snapped ? lerp(-48, 72, pSnap) : lerp(-30, -52, clamp(t / 10.60, 0, 1));
+
+      ctx.save();
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.font = '800 44px BeVietnamPro, sans-serif';
+      ctx.fillStyle = snapped ? '#0F766E' : '#0F172A';
+      ctx.fillText(snapped ? 'BẬT TÁCH! — TỰ NGẮT ĐIỆN TỨC THÌ' : 'CƠ CHẾ ĐĨA LƯỠNG KIM 2 LỚP', W / 2, 195);
+      ctx.font = '600 26px BeVietnamPro, sans-serif';
+      ctx.fillStyle = '#475569';
+      ctx.fillText(snapped ? 'Đĩa bật cong ngược đẩy chốt gạt mở tiếp điểm đồng' : 'Đồng thau giãn nhanh hơn thép khi gặp hơi nóng 100°C', W / 2, 245);
+      ctx.restore();
+
+      // Main Technical Stage Card
+      const sx = 74, sy = 310, sw = W - 148, sh = 870;
+      ctx.fillStyle = '#FFFFFF';
+      ctx.beginPath(); ctx.roundRect(sx, sy, sw, sh, 26); ctx.fill();
+      ctx.strokeStyle = snapped ? '#0D9488' : '#CBD5E1';
+      ctx.lineWidth = 4; ctx.stroke();
+
+      // Steam hitting top of disc
+      for (let i = 0; i < 9; i++) {
+        const u = (t * 0.9 + i / 9) % 1;
+        const px = W / 2 + Math.sin(i * 2.3) * 160;
+        const py = lerp(sy + 40, sy + 270, u);
+        const pr = lerp(18, 34, u);
+        const sg = ctx.createRadialGradient(px, py, 2, px, py, pr);
+        sg.addColorStop(0, 'rgba(239, 68, 68, 0.24)');
+        sg.addColorStop(0.6, 'rgba(251, 146, 60, 0.14)');
+        sg.addColorStop(1, 'rgba(251, 146, 60, 0)');
+        ctx.fillStyle = sg;
+        ctx.beginPath(); ctx.arc(px, py, pr, 0, Math.PI * 2); ctx.fill();
+      }
+      drawFixedTag(ctx, 'LUỒNG HƠI NÓNG 100°C ↓', W / 2, sy + 64, {
+        bg: '#DC2626', fg: '#FFFFFF', fontSize: 28, padX: 24, padY: 10
+      });
+
+      // Fixed ceramic side clamps holding the bimetallic disc edges
+      const discY = sy + 365;
+      const leftX = W / 2 - 270, rightX = W / 2 + 270;
+      ctx.fillStyle = '#475569';
+      ctx.beginPath(); ctx.roundRect(leftX - 48, discY - 26, 56, 52, 8); ctx.fill();
+      ctx.beginPath(); ctx.roundRect(rightX - 8, discY - 26, 56, 52, 8); ctx.fill();
+
+      // 2-LAYER BONDED BIMETALLIC DISC (Top: Brushed Brass, Bottom: Brushed Steel)
+      // Top Layer: Brass (golden warm amber, expands MORE!)
+      ctx.save();
+      ctx.lineCap = 'round';
+      ctx.strokeStyle = '#D97706';
+      ctx.lineWidth = 26;
+      ctx.beginPath();
+      ctx.moveTo(leftX, discY - 12);
+      ctx.quadraticCurveTo(W / 2, discY - 12 + bendY, rightX, discY - 12);
+      ctx.stroke();
+
+      // Specular highlight along brass
+      ctx.strokeStyle = '#FDE68A';
+      ctx.lineWidth = 8;
+      ctx.beginPath();
+      ctx.moveTo(leftX + 16, discY - 18);
+      ctx.quadraticCurveTo(W / 2, discY - 18 + bendY, rightX - 16, discY - 18);
+      ctx.stroke();
+
+      // Bottom Layer: Steel / Invar (cool metallic silver, expands LESS!)
+      ctx.strokeStyle = '#64748B';
+      ctx.lineWidth = 24;
+      ctx.beginPath();
+      ctx.moveTo(leftX, discY + 13);
+      ctx.quadraticCurveTo(W / 2, discY + 13 + bendY, rightX, discY + 13);
+      ctx.stroke();
+
+      ctx.strokeStyle = '#E2E8F0';
+      ctx.lineWidth = 7;
+      ctx.beginPath();
+      ctx.moveTo(leftX + 16, discY + 11);
+      ctx.quadraticCurveTo(W / 2, discY + 11 + bendY, rightX - 16, discY + 11);
+      ctx.stroke();
+      ctx.restore();
+
+      // Inline layer legend labels (fixed coordinates, zero overlap!)
+      drawFixedTag(ctx, 'LỚP 1: ĐỒNG THAU (GIÃN NHANH)', W / 2, sy + 185, {
+        bg: '#FEF3C7', fg: '#92400E', fontSize: 25, padX: 20, padY: 9, border: '#D97706'
+      });
+      drawFixedTag(ctx, 'LỚP 2: THÉP (GIÃN CHẬM)', W / 2, sy + 245, {
+        bg: '#F1F5F9', fg: '#334155', fontSize: 25, padX: 20, padY: 9, border: '#64748B'
+      });
+
+      // Insulated Plunger Rod pushed down when disc snaps!
+      const plungerTop = discY + 26 + Math.max(0, bendY * 0.55);
+      const plungerH = 145;
+      ctx.fillStyle = '#334155';
+      ctx.beginPath(); ctx.roundRect(W / 2 - 14, plungerTop, 28, plungerH, 6); ctx.fill();
+
+      // Mechanical Copper Electrical Switch Contact at bottom of stage
+      const swY = sy + 685;
+      // Left fixed terminal (220V IN)
+      ctx.fillStyle = '#B45309';
+      ctx.fillRect(sx + 105, swY - 14, 195, 28);
+      ctx.fillStyle = '#F59E0B';
+      ctx.beginPath(); ctx.arc(sx + 300, swY, 18, 0, Math.PI * 2); ctx.fill();
+
+      // Right fixed terminal (TO HEATER)
+      ctx.fillStyle = '#B45309';
+      ctx.fillRect(sx + sw - 300, swY - 14, 195, 28);
+      ctx.fillStyle = '#F59E0B';
+      ctx.beginPath(); ctx.arc(sx + sw - 300, swY, 18, 0, Math.PI * 2); ctx.fill();
+
+      // Pivoting Copper Switch Lever (CLOSED when not snapped, PUSHED DOWNWARD OPEN when plunger strikes!)
+      const leverAngle = snapped ? lerp(0, -0.34, pSnap) : 0;
+      ctx.save();
+      ctx.translate(sx + sw - 300, swY);
+      ctx.rotate(leverAngle);
+      ctx.fillStyle = '#D97706';
+      ctx.beginPath(); ctx.roundRect(-336, -12, 344, 24, 10); ctx.fill();
+      ctx.strokeStyle = '#92400E'; ctx.lineWidth = 3; ctx.stroke();
+      ctx.restore();
+
+      // Snap shockwave ring right when "TÁCH!" happens
+      if (snapped && t < 11.4) {
+        const rp = clamp((t - 10.60) / 0.65, 0, 1);
+        ctx.save();
+        ctx.globalAlpha = 1 - rp;
+        ctx.strokeStyle = '#D97706';
+        ctx.lineWidth = 8;
+        ctx.beginPath(); ctx.arc(W / 2, discY + 30, lerp(40, 210, rp), 0, Math.PI * 2); ctx.stroke();
+        ctx.restore();
+      }
+
+      // Status Pill inside bottom of stage
+      drawFixedTag(
+        ctx,
+        snapped ? '✓ TÁCH! — MẠCH ĐIỆN ĐÃ NGẮT AN TOÀN' : '⚡ MẠCH ĐÓNG — ĐANG ĐUN SÔI 220V',
+        W / 2, sy + sh - 72,
+        {
+          bg: snapped ? '#CCFBF1' : '#FEF3C7',
+          fg: snapped ? '#115E59' : '#92400E',
+          fontSize: 28, padX: 28, padY: 13,
+          border: snapped ? '#14B8A6' : '#F59E0B'
+        }
+      );
+    }
+
+    // =========================================================================
+    // SCENE C (24.42 -> 28.897s, dur 4.477s): WARM SEAMLESS LOOP OUTRO (0 LOGO)
+    // =========================================================================
+    function renderSeamlessOutro(t) {
+      const p = clamp(t / 4.477, 0, 1);
+      drawCover(ctx, imgs.tea, 0, 0, W, H, lerp(1.02, 1.09, easeInOut(p)));
+      const sc = ctx.createLinearGradient(0, 0, 0, 320);
+      sc.addColorStop(0, 'rgba(15, 23, 42, 0.56)');
+      sc.addColorStop(1, 'rgba(15, 23, 42, 0)');
+      ctx.fillStyle = sc;
+      ctx.fillRect(0, 0, W, 320);
+
+      drawFixedTag(ctx, 'ĐẬY KÍN NẮP · BỀN CẢ CHỤC NĂM', W / 2, 230, {
+        bg: '#0F766E', fg: '#FFFFFF', fontSize: 34, border: '#FFFFFF'
+      });
+    }
+
+    window.renderFrame = function(tSec) {
+      ctx.clearRect(0, 0, W, H);
+      if (tSec < 10.22) {
+        renderKettleSteamTube(tSec);
+      } else if (tSec < 24.42) {
+        renderBimetallicSnap(tSec - 10.22);
+      } else {
+        renderSeamlessOutro(tSec - 24.42);
+      }
+    };
+
+    Promise.all(
+      Object.entries(ASSETS).map(async ([k, src]) => { imgs[k] = await loadImg(src); })
+    ).then(() => {
+      buildOffLab();
+      window.__V10_READY = true;
+      window.renderFrame(0);
+    });
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,223 @@
+1
+00:00:00,250 --> 00:00:12,100
+Mười phút mưa đầu trơn hơn cả đường ngập — bạn có biết vì sao phanh nhẹ mà bánh xe vẫn trượt ngang? Điểm mù xe công-ten-nơ còn nuốt gọn cả hai xe máy cùng lúc. Còn lốp non hơi chạy cao tốc lại tự nóng lên như lò nướng trước khi phát nổ.
+
+2
+00:00:12,100 --> 00:00:23,260
+Hầu hết chúng ta ra đường mỗi ngày đều tin vào tay lái và kinh nghiệm của bản thân. Nhưng sự thật phũ phàng là phản xạ con người rất dễ thua trắng trước các quy luật vật lý. Chỉ trong một tích tắc, mọi chuyện đã có thể vượt tầm kiểm soát.
+
+3
+00:00:23,260 --> 00:00:35,940
+Cuối năm là cao điểm đi lại khắp đường phố Hà Nội, Sài Gòn cho tới cao tốc và đèo dốc về quê. Chỉ một hiểu lầm nhỏ về ma sát, áp suất hay nhiệt độ cũng đủ gây họa. Hiểu đúng vật lý lúc này không phải để thi cử, mà để tự cứu mình.
+
+4
+00:00:36,260 --> 00:00:48,570
+Hôm nay, Khoa Học Giải Mã sẽ mở hồ sơ bảy cái bẫy vật lý vô hình trên đường phố Việt Nam. Bạn gặp chúng gần như mỗi ngày dù đi xe máy hay ô tô. Không lý thuyết sách vở khô khan, mà là những cơ chế thật ngay dưới bánh xe của bạn.
+
+5
+00:00:48,570 --> 00:01:00,090
+Khoan đã — nếu bạn nghĩ đường ngập mới trơn, hay rà phanh đều tay khi đổ đèo sẽ an toàn hơn, hãy xem hết video này! Có ít nhất ba thói quen mà nhiều tài xế lâu năm vẫn làm ngược hẳn với vật lý. Và chúng đều có thể sửa ngay hôm nay.
+
+6
+00:01:00,090 --> 00:01:07,463
+Chúng ta bắt đầu ngay từ khoảnh khắc quen thuộc nhất trên đường Việt. Đó là giây phút những hạt mưa đầu tiên rơi xuống mặt đường nhựa vừa phơi nắng.
+
+7
+00:01:07,783 --> 00:01:16,993
+Bẫy số một: mười phút mưa đầu tiên. Rất nhiều người đi xe máy lâu năm từng giật mình khi trời mới lất phất ướt mặt đường. Bạn bóp phanh rất nhẹ mà bánh trước vẫn rê trượt ngang như trượt băng.
+
+8
+00:01:16,993 --> 00:01:27,453
+Tại sao mưa rào to suốt nửa tiếng sau lại đỡ trơn hơn lúc mới rơi vài hạt? Câu trả lời giấu ngay trong bề mặt vi mô của lớp nhựa đường. Sau nhiều ngày nắng khô, mặt đường không hề sạch như mắt ta nhìn thấy.
+
+9
+00:01:27,453 --> 00:01:39,885
+Hàng triệu lượt xe chạy qua mỗi ngày để lại vô số bụi mịn và bột cao su mài mòn từ lốp. Xen lẫn trong đó là muội khói thải và từng giọt dầu nhớt rò rỉ li ti từ gầm động cơ cũ. Tất cả lắng chặt trong các khe nhám của mặt nhựa.
+
+10
+00:01:40,205 --> 00:01:52,115
+Lúc trời khô, lớp bụi dầu nằm yên dưới khe nhám nên lốp xe bám tốt với hệ số ma sát khoảng không phẩy bảy. Nhưng ngay khi vài hạt mưa đầu rơi xuống, điều bất ngờ lập tức xảy ra! Dầu nhẹ hơn nước nên nổi bật hết lên mặt đường.
+
+11
+00:01:52,115 --> 00:02:05,075
+Nước mưa hòa quyện với bụi mịn và váng dầu tạo thành lớp màng bùn trơn nhẫy như xà phòng. Ngay lập tức, hệ số ma sát giữa lốp cao su và mặt đường tụt dốc không phanh. Từ mức không phẩy bảy an toàn, nó rớt thẳng xuống chỉ còn quanh không phẩy hai đến không phẩy ba!
+
+12
+00:02:05,075 --> 00:02:17,839
+Phải đợi mưa to kéo dài qua mười lăm phút, dòng nước mới rửa trôi lớp dầu bẩn xuống cống. Bởi vậy, mười phút đầu cơn mưa khiến quãng đường phanh của xe bạn kéo dài gấp đôi. Thế nhưng mắt thường nhìn mặt đường mới hơi ẩm nên lại dễ chủ quan phóng nhanh.
+
+13
+00:02:18,159 --> 00:02:28,229
+Vậy đợi mưa to rửa sạch dầu rồi chạy nhanh trên cao tốc là yên tâm đúng không? Chưa đâu — bạn vừa bước thẳng vào bẫy số hai! Đó là hiện tượng trượt nước cực kỳ nguy hiểm mang tên Hai-đrô-plê-ninh.
+
+14
+00:02:28,229 --> 00:02:39,469
+Hãy soi mặt cắt tiếp xúc giữa lốp xe và vũng nước đọng trên đường cao tốc. Các rãnh hoa lốp sâu không phải để làm đẹp cho chiếc xe. Chúng chính là những con kênh thoát nước siêu tốc giúp mặt cao su chạm thẳng xuống nhựa đường.
+
+15
+00:02:39,469 --> 00:02:51,651
+Khi xe lao quá nhanh qua vũng nước đọng, rãnh lốp không kịp gạt nước sang hai bên. Một chiếc nêm nước áp suất cao liền chêm thẳng xuống dưới gầm bánh xe. Nó nhấc bổng cả chiếc ô tô nặng hơn một tấn tách hoàn toàn khỏi mặt đường!
+
+16
+00:02:51,971 --> 00:03:04,881
+Kỹ sư Na-xa Oan-tơ Hoóc từng đo ra công thức tốc độ trượt nước theo áp suất lốp. Với lốp ô tô bơm chuẩn ba mươi hai pê-ét-ai, ngưỡng nguy hiểm rơi quanh tám mươi lăm đến chín mươi ki-lô-mét mỗi giờ. Nếu lốp đã mòn nhẵn rãnh gai, xe có thể trượt nước ngay từ tốc độ bảy mươi ki-lô-mét mỗi giờ!
+
+17
+00:03:04,881 --> 00:03:16,461
+Lúc trượt nước, vô lăng bỗng nhẹ bẫng vì bánh xe đang lướt trên nước như ván trượt. Đánh lái gắt hay đạp phanh chết lúc này chỉ làm xe văng đuôi quay ngang. Cách cứu mạng duy nhất là giữ thẳng vô lăng, nhả nhẹ chân ga để bánh xe chìm xuống bám đường trở lại.
+
+18
+00:03:16,461 --> 00:03:27,418
+Đó mới chỉ là mặt đường dưới bánh xe của bạn. Khoan đã — còn hai cái bẫy khác không nằm ở nhựa đường, mà bao quanh những gã khổng lồ nặng vài chục tấn trên quốc lộ. Một cái đến từ hình học, còn cái kia đến từ chính không khí vô hình!
+
+19
+00:03:27,738 --> 00:03:39,888
+Bẫy số ba: điểm mù hình học của xe đầu kéo và xe công-ten-nơ. Nhiều người đi xe máy ở Việt Nam hay tạt sát đầu ca-bin hoặc chạy kẹp bên phải xe tải lúc chờ đèn đỏ. Ta thường nghĩ mình thấy rõ họ thì chắc chắn tài xế cũng đang thấy mình.
+
+20
+00:03:39,888 --> 00:03:52,268
+Thực tế lại hoàn toàn ngược lại! Ghế lái xe đầu kéo nằm cao cách mặt đường tới hơn hai mét rưỡi. Độ cao ca-bin cộng với phần mũi vuông tạo ra bốn vùng mù khổng lồ xung quanh thân xe. Gương chiếu hậu tiêu chuẩn hoàn toàn không thể quét hết bốn vùng này.
+
+21
+00:03:52,268 --> 00:04:05,404
+Vùng mù trước mũi xe kéo dài tới bốn đến sáu mét ngay sát cản trước. Khi bạn lách vào khoảng trống này chờ đèn xanh, cả người lẫn xe máy lập tức biến mất dưới chân kính lái. Tài xế nhấn ga đi thẳng mà hoàn toàn không hay biết có xe phía trước.
+
+22
+00:04:05,724 --> 00:04:18,914
+Đáng sợ nhất ở đường phố Việt Nam là toàn bộ hành lang bên hông phải xe công-ten-nơ. Vùng mù này chạy dọc suốt thân rơ-moóc dài mười lăm mét và rộng tới hai làn xe máy. Khi xe rẽ phải, bánh sau còn cắt chéo vào trong góc cua theo hiện tượng cúp góc đuôi xe.
+
+23
+00:04:18,914 --> 00:04:32,328
+Bên trái ngay dưới cửa tài xế cũng có góc khuất, còn phía sau thùng xe mù đặc từ ba mươi đến sáu mươi mét. Quy tắc sinh tồn cực gọn ai cũng nhớ nổi: nhìn vào gương xe tải mà không thấy mặt tài xế. Thì một trăm phần trăm họ cũng không hề nhìn thấy bạn!
+
+24
+00:04:32,648 --> 00:04:41,758
+Nhưng ngay cả khi tài xế thấy rõ bạn và đang đi thẳng trên quốc lộ, đừng vội chủ quan. Chạy xe máy áp sát hông xe tải lớn ở tốc độ cao sẽ kích hoạt bẫy số bốn. Đó là hiệu ứng hút gió Béc-nu-li!
+
+25
+00:04:41,758 --> 00:04:53,058
+Bạn đã bao giờ đi xe máy trên quốc lộ mà bị xe khách hay xe tải vọt ngang sát sạt chưa? Cảm giác cả tay lái lẫn thân người bỗng bị kéo hẫng mạnh về phía gầm xe lớn. Đó không hề là ảo giác — mà là lực khí động học có thật!
+
+26
+00:04:53,058 --> 00:05:05,032
+Hãy hình dung một khối thùng hàng cao bốn mét đang xé gió ở tốc độ bảy mươi ki-lô-mét mỗi giờ. Lúc mũi xe vừa ngang qua, sóng khí phía trước đẩy ngang làm xe bạn hơi dạt ra ngoài. Nhiều người giật mình liền cố bẻ lái ngược lại vào trong để giữ thăng bằng.
+
+27
+00:05:05,352 --> 00:05:17,162
+Đúng một phần mười giây sau, cả thân xe dài lao ngang sát bên cạnh xe máy của bạn. Luồng khí bị ép chui qua khe hẹp giữa hai xe phải tăng tốc đột ngột! Theo định luật Béc-nu-li, dòng khí chảy càng nhanh thì áp suất tĩnh tại khe hở càng tụt sâu.
+
+28
+00:05:17,162 --> 00:05:28,202
+Khe hở sát hông xe tải lập tức biến thành vùng áp suất thấp hút ngược vào trong. Trong khi phía ngoài bên kia người bạn vẫn chịu áp suất khí quyển bình thường. Chênh lệch áp suất liền đẩy chiếc xe máy nhẹ hều nghiêng bổ thẳng về phía bánh xe tải!
+
+29
+00:05:28,202 --> 00:05:41,591
+Nếu bạn còn mặc áo mưa cánh dơi rộng phập phồng, lực kéo gió càng tăng gấp ba lần. Cách thoát bẫy là giữ khoảng cách ngang ít nhất một mét rưỡi đến hai mét với xe lớn. Giảm nhẹ ga, ghì chắc hai tay lái và ưu tiên áo mưa bộ gọn gàng khi đi đường dài.
+
+30
+00:05:41,911 --> 00:05:53,865
+Từ mặt đường trơn cho tới xe tải bên cạnh, tất cả vẫn là hiểm họa từ bên ngoài. Thế còn những quả bom nổ chậm nằm ngay trong chính chiếc xe bạn đang lái thì sao? Hai cái bẫy tiếp theo chính là thủ phạm lớn nhất trên cao tốc và đường đèo Việt Nam!
+
+31
+00:05:54,185 --> 00:06:03,815
+Bẫy số năm: lốp non hơi chạy cao tốc. Rất nhiều tài xế vẫn nghĩ bơm lốp căng mới dễ nổ, còn non một chút thì êm và an toàn hơn. Nhưng vật lý thực tế lại chứng minh điều ngược lại hoàn toàn!
+
+32
+00:06:03,815 --> 00:06:15,275
+Hãy nhìn mặt cắt ngang một chiếc lốp ô tô thiếu khoảng hai mươi lăm đến ba mươi phần trăm hơi. Mỗi khi bánh xe quay, phần hông lốp chạm xuống mặt đường bị sức nặng xe ép bẹp dúm. Vừa nhấc khỏi mặt đường, đoạn cao su đó lại bật thẳng trở lại.
+
+33
+00:06:15,275 --> 00:06:26,950
+Khi chạy một trăm ki-lô-mét mỗi giờ trên cao tốc, mỗi điểm trên thành lốp bị bẻ gập gần một nghìn lần mỗi phút! Bạn cứ thử cầm sợi dây kẽm rồi bẻ đi bẻ lại liên tục bằng tay. Chỉ vài giây sau, chỗ gập đã nóng bỏng rát đúng không?
+
+34
+00:06:27,270 --> 00:06:38,860
+Vật lý gọi đó là hiện tượng trễ đàn hồi của cao su. Mỗi lần uốn gập biến trực tiếp năng lượng cơ học thành nhiệt lượng đốt nóng ruột lốp. Dưới nắng mặt đường cao tốc Việt Nam, nhiệt độ lõi lốp non hơi dễ dàng vọt quá một trăm hai mươi độ xê!
+
+35
+00:06:38,860 --> 00:06:52,838
+Ở ngưỡng nhiệt đó, lớp keo dán giữa cao su và bố thép bên trong thành lốp bị phá hủy. Các lớp vật liệu tách rời nhau khiến chiếc lốp phát nổ tức thì ở tốc độ cao. Chỉ tốn ba mươi giây kiểm tra áp suất lốp nguội theo tem khung cửa là bạn gỡ sạch quả bom nhiệt này.
+
+36
+00:06:53,158 --> 00:07:03,408
+Và nếu cuối năm bạn chạy qua đèo Bảo Lộc, đèo Hải Vân, đèo Pơ-ren hay Ô Quy Hồ, đừng bỏ qua bẫy số sáu! Đó là cơn ác mộng mất phanh do sôi dầu phanh khi đổ đèo, gọi là Vây-pơ Lốc.
+
+37
+00:07:03,408 --> 00:07:16,188
+Một chiếc ô tô nặng hai tấn lao xuống con dốc dài mười ki-lô-mét mang theo thế năng khổng lồ. Theo định luật bảo toàn năng lượng, khối năng lượng đó bắt buộc phải biến thành dạng khác. Nếu bạn giữ số cao rồi rà phanh liên tục, toàn bộ thế năng biến thẳng thành nhiệt tại đĩa phanh.
+
+38
+00:07:16,188 --> 00:07:28,537
+Chỉ sau vài phút rà phanh kéo dài, nhiệt độ đĩa phanh dễ dàng vọt lên bốn trăm đến năm trăm độ xê. Thậm chí ban đêm bạn có thể thấy đĩa thép nóng đỏ rực như than hồng. Nhiệt lượng đó truyền ngược ngay qua pít-tông kẹp phanh vào đường ống dầu thủy lực.
+
+39
+00:07:28,857 --> 00:07:44,207
+Cú lật chết người nằm ngay ở đây! Dầu phanh phổ thông loại Đốt Ba hay Đốt Bốn có tính hút ẩm rất mạnh. Trong khí hậu ẩm Việt Nam, sau hai năm không thay, nước ngấm vào làm điểm sôi của dầu tụt thảm hại. Từ hai trăm ba mươi độ xê ban đầu, nó rớt xuống chỉ còn một trăm bốn mươi đến một trăm năm mươi lăm độ xê!
+
+40
+00:07:44,207 --> 00:07:55,787
+Vừa chạm ngưỡng sôi đó, dầu phanh sinh ngay hàng loạt bọt khí bên trong ống phanh kín. Theo nguyên lý Pát-can, chất lỏng không nén được nên truyền trọn lực đạp xuống bánh xe. Nhưng bọt khí lại nén bẹp cực dễ chẳng khác nào một chiếc lò xo rỗng!
+
+41
+00:07:55,787 --> 00:08:09,318
+Giữa lưng chừng đèo dốc, bạn đạp chân phanh mà bàn đạp hụt thẳng xuống sàn xe mất sạch lực hãm! Với xe máy tay ga đổ đèo cũng tương tự vì không có hộp số ghì máy như xe số. Rà phanh tay quá lâu sẽ làm sôi dầu phanh đĩa trước hoặc cháy khét bố thắng sau.
+
+42
+00:08:09,638 --> 00:08:21,768
+Quy tắc sống còn khi đổ đèo: lên dốc số nào thì xuống dốc số đó! Hãy chuyển sang số thấp hoặc chế độ bán tự động để dùng lực phanh động cơ. Chính áp suất nén trong xi-lanh sẽ ghì xe chạy chậm đều mà đĩa phanh vẫn mát rượi.
+
+43
+00:08:21,768 --> 00:08:33,368
+Trước khúc cua gắt, hãy đạp phanh dứt khoát vài giây rồi nhả hoàn toàn cho gió làm mát đĩa. Tuyệt đối không rà chân phanh kéo lê suốt cả cây số đường đèo. Và nhớ thay dầu phanh mới định kỳ mỗi hai năm một lần nhé!
+
+44
+00:08:33,368 --> 00:08:45,596
+Khoan đã — bẫy số sáu chết người vì bọt khí trong ống phanh lại quá dễ bị nén. Nhưng bẫy cuối cùng số bảy lại phá nát khối động cơ trăm triệu vì điều ngược lại hoàn toàn. Đó là khi một chất lỏng không thể nén nổi lọt vào chỗ cấm!
+
+45
+00:08:45,916 --> 00:08:58,506
+Bẫy số bảy: thủy kích động cơ khi lội qua đường ngập nước. Đây là cơn ác mộng quen thuộc sau mỗi trận mưa lớn hay triều cường tại Hà Nội và Sài Gòn. Chỉ một lần liều lội nước sâu cũng có thể thổi bay vài chục triệu tiền sửa xe.
+
+46
+00:08:58,506 --> 00:09:09,766
+Hãy mở mặt cắt buồng đốt động cơ xe máy hoặc ô tô của bạn ra. Bình thường, kỳ nạp hút hỗn hợp không khí và xăng vào trong lòng xi-lanh. Sau đó, pít-tông lao vút lên ép gọn khối khí đó lại theo tỷ số nén khoảng mười trên một.
+
+47
+00:09:09,766 --> 00:09:20,847
+Không khí thì nén lại êm ru. Nhưng khi nước ngập vượt qua cổ hút gió đặt thấp trên xe tay ga hay xê-đan gầm thấp, thảm họa bắt đầu! Chỉ cần vài chục mi-li-lít nước bị hút lọt vào trong xi-lanh, mọi chuyện lập tức kết thúc.
+
+48
+00:09:21,167 --> 00:09:33,677
+Nước gần như không thể bị nén lại dù chịu áp suất khổng lồ. Pít-tông đang lao lên theo quán tính trục khuỷu đâm sầm vào khối nước lỏng đó như đâm vào khối thép đặc! Cả thanh tay biên thép dày cộp lập tức bị uốn cong chữ ét, thậm chí gãy đâm thủng lốc máy!
+
+49
+00:09:33,677 --> 00:09:47,917
+Sai lầm đắt giá nhất mà chín trên mười người mắc phải nằm ngay lúc xe chết máy giữa vũng ngập. Phản xạ tự nhiên của ta là bấm nút đề lại vài lần cho nổ máy đi tiếp. Chính cú đề máy đó mới là nhát búa kết liễu bẻ cong tay biên và biến ca sửa vài trăm nghìn thành vài chục triệu!
+
+50
+00:09:47,917 --> 00:09:59,909
+Thấy đường ngập quá nửa bánh xe, hãy kiên quyết quay đầu tìm đường vòng. Nếu lỡ tắt máy giữa dòng ngập, hãy tắt ngay chìa khóa và tuyệt đối không đề lại. Đẩy xe lên chỗ khô ráo rồi nhờ thợ tháo bu-gi xả sạch nước là cứu trọn khối động cơ.
+
+51
+00:10:00,229 --> 00:10:08,659
+Trước khi bạn dắt xe ra đường hôm nay, hãy khóa gọn bảng quy tắc ba giây sinh tồn. Cả bảy quy luật vật lý đều có cách hóa giải cực kỳ đơn giản mà ai cũng làm được ngay.
+
+52
+00:10:08,659 --> 00:10:21,359
+Một: mười phút mưa đầu giảm tốc gấp đôi để tránh màng bùn dầu. Hai: gặp vũng nước cao tốc thì nhả ga giữ thẳng lái, không phanh gấp. Ba và bốn: không thấy mặt tài xế trong gương xe tải là tránh xa, và giữ khoảng cách ngang ít nhất hai mét.
+
+53
+00:10:21,359 --> 00:10:31,599
+Năm: bơm đủ áp suất lốp trước khi lên cao tốc chống uốn gập nổ lốp. Sáu: đổ đèo về số thấp phanh động cơ và thay dầu phanh hai năm một lần. Và bảy: xe tắt máy trong đường ngập thì tuyệt đối không bấm đề lại!
+
+54
+00:10:31,599 --> 00:10:42,704
+Vật lý không hề thiên vị ai cả, bất kể bạn mới cầm lái hay đã đi xe hai mươi năm. Nhưng một khi hiểu đúng quy luật, chính bảy nguyên lý này sẽ thành tấm khiên bảo vệ cả gia đình bạn trên mọi cung đường Việt Nam.
+
+55
+00:10:43,024 --> 00:10:52,774
+Trong bảy cái bẫy vật lý vừa rồi, bạn đã từng thót tim thoát hiểm trước tình huống nào trên đường phố Việt Nam chưa? Hãy chia sẻ trải nghiệm thật của bạn bên dưới để mọi người cùng cảnh giác hơn dịp cuối năm nhé!
+
+56
+00:10:52,774 --> 00:11:03,546
+Còn nếu bạn muốn khám phá thêm những quy luật vật lý đang âm thầm diễn ra ngay trong ngôi nhà của mình — giúp giảm hẳn một nửa hóa đơn tiền điện mỗi tháng — hãy bấm ngay vào video tiếp theo đang hiện trên màn hình!

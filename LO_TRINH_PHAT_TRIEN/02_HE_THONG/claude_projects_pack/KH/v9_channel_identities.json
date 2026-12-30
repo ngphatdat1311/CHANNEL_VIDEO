@@ -1,0 +1,480 @@
+{
+  "version": "10.4",
+  "updated": "2026-12-15",
+  "philosophy": "V10.4 — Tri-Layer Hybrid Explainer Cinema (~55-60% Non-Repeating Curated Real HD Video/Photos + ~35-40% Natural Non-AI Video-Synced 24fps Sub-Pixel Coded Animated Explanatory Models + Zero-Jitter Clarity-First Pro Editing) × HARD BAN on dark-navy/neon AI themes & brightness clashes × Viral Competitor Benchmarking × Natural 1.00x Expressive Voice (gemini-3.1-flash-tts-preview primary, HARD BAN atempo < 0.95) × Free Rotating BGM/CC0 Foley × Bulletproof 3-Tier Copyright Shield × Rebalanced 5-Stage Equal Engine (20%/stage).",
+  "audio_defaults": {
+    "sample_rate_hz": 48000,
+    "target_lufs": -14.0,
+    "true_peak_dbtp": -1.5,
+    "default_tts_mode": "paragraph",
+    "short_silence_trim_s": 0.15,
+    "long_silence_trim_s": 0.21,
+    "short_inter_line_gap_s": 0.18,
+    "long_inter_line_gap_s": 0.34,
+    "emphasis_pause_s": 0.32,
+    "twist_pause_s": 0.42,
+    "bgm_cut_on_twist": true,
+    "short_target_wps": [
+      4.1,
+      4.75
+    ],
+    "long_target_wps": [
+      4.0,
+      4.65
+    ],
+    "atempo_range_allowed": [
+      0.97,
+      1.04
+    ],
+    "hard_ban_slow_atempo": "NEVER use atempo < 0.95 to pad runtime; write 2,650-3,000 words for 10-12 min Long at 1.00x natural speed!"
+  },
+  "subtitle_style_v95": {
+    "style": "YouTube-Clean Compact (NO boxes, NO borders, NO glow cards, NO stacked topic pill badges)",
+    "font_family": "BeVietnamPro-SemiBold",
+    "short_font_size_px": "36-40px (V10.1 Lock: STRICTLY 1 single line, 4-8 words, <= 34 chars)",
+    "rendering": "Crisp white #FFFFFF text with clean dark outline + soft drop shadow (0 box) OR minimal tight native-YouTube translucent strip rgba(0,0,0,0.52) with 0 border & 0 box-shadow glow",
+    "safe_zone_short": "y: 1410-1495, x < 940, scrollWidth <= 740"
+  },
+  "anti_ai_visual_ban_v95": [
+    "HARD BAN (V10.4): ZERO dark-navy/midnight glowing blueprint grids (#09101E / #0F1B30) or neon shadowBlur glow strokes in coded models",
+    "HARD BAN (V10.4): ZERO dark translucent rounded UI/dashboard cards (e.g. bordered 01/02/03 boxes) or SaaS dark-mode widgets",
+    "HARD BAN (V10.4): ZERO brightness/theme whiplash — bright real video MUST pair with warm/bright natural matte editorial paper (#F6F3EC / #F4F6F8) or real-photo-backed vector overlays + 0.22s xfade, NEVER dark AI screens",
+    "NO top-corner HUD status pills (e.g. 'LAB // KH-009', 'HỒ SƠ 2002', 'TRẠNG THÁI · ...')",
+    "NO React/Tailwind-style UI cards, toggle switches, floating-dot diagrams, or plain SVG flowchart boxes",
+    "NO plain matplotlib/flat charts replacing real editorial visual storytelling",
+    "NO heavy bordered subtitle cards or pill labels stacked above captions",
+    "NO thin outer rectangular border frames or CSS gauge overlays on thumbnails",
+    "NO AI-generated gibberish text inside art plates or thumbnails"
+  ],
+  "global_forbidden_cliches": [
+    "cơm nước gì chưa",
+    "thắng đời 1:0",
+    "vãi cả chưởng",
+    "tới công chuyện",
+    "ủa alo",
+    "ảo thật đấy",
+    "chấn động",
+    "bục giảng",
+    "cô năm",
+    "anh ba"
+  ],
+  "channels": {
+    "KH": {
+      "name_vi": "Khoa Học Giải Mã",
+      "name_en": "Science Decoded",
+      "track": "YPP",
+      "wave": 1,
+      "studio_identity": "Kinetic Lab Macro × CapCut Creator Edit",
+      "visual_grammar": "V9.6 Real-First (≥75% authentic HD photography & CC0/Wikimedia Vietnamese B-roll clips + ≥2 Match-Cuts + 2.5D Depth-Parallax): Real high-speed macro photography, tactile laboratory & everyday kitchen/street footage, and cinematic bespoke plates edited with Jenny Huỳnh CapCut punch-in zooms, pop-up real object cutouts, hand-drawn marker circles/arrows, and freeze-frame thermal highlights — ZERO flat UI cards, toggle switches, or HUD pills.",
+      "capcut_jenny_huynh_dna": "V9.6 Pro Edit (1.2–2.4s rhythm, ≥2 creative Match-Cuts/Short, 2.5D subject parallax, kinetic highlight text, real Foley): Rapid 1.5–2.8s visual cuts, 1.22x crash-zoom on myth-busting reveals ('sai hoàn toàn!'), bubble-pop real object stickers, brief BGM mute + record-stop on funny/shocking physics paradoxes, hand-drawn orange highlighter arrows pointing straight at real physical details, snappy whoosh & shutter transitions.",
+      "color_system": {
+        "bg": "#F4F6F8",
+        "surface": "#E6ECF2",
+        "ink": "#0F172A",
+        "primary": "#1D4ED8",
+        "accent": "#EA580C"
+      },
+      "art_prompt_lock": "ultra-realistic high-speed editorial macro photography on sunlit brushed-aluminum lab workbench or real everyday setting, crisp natural depth-of-field bokeh, dramatic studio rim lighting, tactile physical textures, thermal glow accents where relevant, ZERO UI boxes, ZERO text, NO anime, NO cartoon characters, NO classroom podium",
+      "art_negative_lock": "anime, manga, studio ghibli, cartoon character, chibi, human mascot, classroom podium, UI dashboard, HUD overlay, neon cyberpunk, text, letters, gibberish text, watermark, logo, blurry",
+      "narrator_persona": "Người bạn kỹ sư mê khám phá kể chuyện cực cuốn — giải thích khoa học bằng ví dụ đời thường nghe phát hiểu ngay, nhấn nhá tự nhiên, có đầu có đuôi, hài duyên đúng lúc.",
+      "voice_profile": {
+        "primary_engine": "gemini",
+        "gemini_voice": "Puck",
+        "gemini_acting_vi": "Giọng nam trẻ 26 tuổi kể chuyện khoa học cực cuốn, gần gũi như đang kể cho bạn thân nghe (~3.9 từ/giây): phát âm cực rõ từng chữ, có đầu có đuôi, hào hứng tự nhiên, nhấn giọng sắc nét ở cú lật và câu đùa, ngắt nghỉ đúng chỗ cho người nghe thấm — tuyệt đối không đọc gấp kiểu bản tin, không đều đều vô hồn.",
+        "vieneu_preset": "Minh Triết",
+        "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/KH_ref.wav",
+        "vieneu_temp": 0.52,
+        "gender": "male",
+        "tts_mode": "paragraph",
+        "fallback_engine": "vieneu",
+        "default_gender": "male"
+      },
+      "thumbnail_archetype": "Viral Macro Freeze-Frame CTR: 1 vật thể thật đang ở khoảnh khắc vật lý cực đoan đầy sáng & tương phản (nứt vỡ, bốc hơi, đóng băng) tách nền rõ với bokeh sâu + 1 nét khoanh/mũi tên vẽ tay tự nhiên chỉ vào điểm sốc + 1–3 chữ lớn gọn sắc nét. Cấm viền khung ngoài, cấm hộp đồng hồ CSS/UI giả, cấm chữ AI lỗi.",
+      "signature_visual_gimmick": "Freeze-frame + kính lúp soi cận chi tiết vật lý thật kết hợp mũi tên bút dạ & punch-in zoom chuẩn CapCut",
+      "content_positioning": "Khoa học giải mã đời sống, thời tiết cực đoan (nồm ẩm, gió Lào, siêu bão, triều cường), đại công trình (Landmark 81, Hầm Hải Vân, Thủy điện Sơn La), ẩm thực & an toàn giao thông Việt Nam 2026–2027 (≥75% ảnh/clip thật Việt Nam).",
+      "v10_eli5_analogy_rule": "Gắn mọi hiện tượng vật lý/kỹ thuật với 1 đồ vật quen trong bếp/nhà (nồi áp suất, tủ lạnh, chai nước, bóng đèn) trong 5 giây đầu trước khi gọi tên khoa học.",
+      "v10_3_coded_explainer_model": "Natural daylight editorial paper (#F6F3EC / #F4F6F8) & real-photo-backed matte-ink cutaway animations: architectural/mechanical cross-sections, airflow & vortex particle simulations, thermal gradients, force vectors (Vox × Veritasium Editorial Print — ZERO dark-navy neon AI grids!)"
+    },
+    "LS": {
+      "name_vi": "Bí Ẩn Bốn Phương",
+      "name_en": "World Mysteries Decoded",
+      "track": "YPP",
+      "wave": 1,
+      "studio_identity": "Cinematic Archival Investigation × CapCut Rhythm",
+      "visual_grammar": "V9.6 Real-First (≥75% authentic HD photography & CC0/Wikimedia Vietnamese B-roll clips + ≥2 Match-Cuts + 2.5D Depth-Parallax): Real archaeological photography, satellite LiDAR terrain, aged museum artifacts & chiaroscuro historical plates edited like a master CapCut investigative thriller: DSLR shutter freeze-frames, physical red-marker circles over real maps/photos, torn-paper evidence pop-ups, and smooth zoom-ins — ZERO top HUD bars or AI UI cards.",
+      "capcut_jenny_huynh_dna": "V9.6 Pro Edit (1.2–2.4s rhythm, ≥2 creative Match-Cuts/Short, 2.5D subject parallax, kinetic highlight text, real Foley): Tight 1.8–3.0s investigative cuts, crisp camera-shutter freeze-frames on clues, paper-rip sound on archival photo cutouts sliding in, BGM mute + subtle bass boom right on the plot twist ('sự thật đằng sau...'), hand-drawn crimson underline/circle highlighting real dates or map spots, concise witty-sharp creator side-notes.",
+      "color_system": {
+        "bg": "#1A1613",
+        "coded_model_bg_daylight": "#F5EFE4",
+        "surface": "#2A231E",
+        "ink": "#F3E9D8",
+        "primary": "#D4A359",
+        "accent": "#A62626"
+      },
+      "art_prompt_lock": "cinematic documentary photography and museum archival plate, tactile archaeological stone, aged parchment maps with zero readable text, warm directional spotlight chiaroscuro, 35mm film grain, realistic depth of field, NO anime, NO cartoon people, NO UI overlay, NO text",
+      "art_negative_lock": "anime, manga, studio ghibli, cartoon character, cute chibi, modern classroom, classroom podium, neon glow, plastic 3d, UI frame, gold border, text, letters, gibberish text, watermark, logo",
+      "narrator_persona": "Người kể chuyện trinh thám lịch sử cuốn hút — dẫn dắt từng manh mối rõ ràng có đầu có đuôi, tạo tò mò từng lớp, nhấn giọng sắc ở cú lật bằng chứng, tách bạch Truyền thuyết · Bằng chứng · Bí ẩn mở.",
+      "voice_profile": {
+        "primary_engine": "gemini",
+        "gemini_voice": "Puck",
+        "gemini_acting_vi": "Giọng nam trầm ấm kể chuyện trinh thám lịch sử cực kỳ lôi cuốn (~3.7 từ/giây): mạch lạc có đầu có đuôi, hạ giọng bí ẩn rồi nhấn bật đầy cảm xúc trước manh mối bất ngờ, nhả chữ tròn rõ dễ hiểu ngay lần nghe đầu — tuyệt đối không đọc đều đều hay vội vã.",
+        "vieneu_preset": "Minh Triết",
+        "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/LS_ref.wav",
+        "vieneu_temp": 0.52,
+        "gender": "male",
+        "tts_mode": "paragraph",
+        "fallback_engine": "vieneu",
+        "default_gender": "male"
+      },
+      "thumbnail_archetype": "Viral Mystery Spotlight CTR: 1 hiện vật/tàn tích/bản đồ thật siêu chân thực dưới ánh đèn rọi kịch tính, tách chủ thể sắc nét + 1 chi tiết bất thường được khoanh bằng nét bút đỏ tự nhiên + 1–3 chữ lớn gọn gàng. Cấm viền khung vàng quanh ảnh, cấm con dấu vector thô, cấm dòng chữ phụ nhỏ ở đáy.",
+      "signature_visual_gimmick": "Freeze-frame tiếng màn trập + bút đỏ khoanh manh mối thật & xác thực gọn ('ĐÃ GIẢI MÃ' / 'BÍ ẨN MỞ' / 'TRUYỀN THUYẾT')",
+      "content_positioning": "Bí ẩn khảo cổ, kho báu tàu đắm, di tích cổ (Óc Eo, Tháp Chăm, Thành Nhà Hồ, Cổ Loa, Sapa, Sơn Đoòng), kỳ tích xây dựng & chiến thuật quân sự thiên tài trong lịch sử Việt Nam (tôn trọng sử liệu, gắn nhãn Đã giải thích / Chưa có lời giải / Truyền thuyết, ≥75% tư liệu thật).",
+      "v10_eli5_analogy_rule": "Mỗi Short chỉ bám đúng 1 sự kiện · 1 địa điểm · 1 nhân vật chính, kể mạch lạc như phim trinh thám để người chưa biết sử vẫn hiểu ngay.",
+      "v10_3_coded_explainer_model": "Animated historical maps, route trajectories, stratigraphic excavation cross-sections & event timelines (Vox History × NatGeo)"
+    },
+    "SH": {
+      "name_vi": "Sinh Học Quanh Mình",
+      "name_en": "Life Around Us",
+      "track": "YPP",
+      "wave": 2,
+      "studio_identity": "Micro-Nature Cinema × Interactive Creator Edit",
+      "visual_grammar": "V9.6 Real-First (≥75% authentic HD photography & CC0/Wikimedia Vietnamese B-roll clips + ≥2 Match-Cuts + 2.5D Depth-Parallax): Real NIH/Wikimedia microscopy, tactile macro nature photography, and lush botanical/anatomical art plates edited with Jenny Huỳnh CapCut flair: playful pop-up photo cutouts, quick crash-zooms on astonishing body facts, interactive 2-second viewer self-tests, and organic spotlight reveals — ZERO crude tree diagrams, flat pill icons, or HUD headers.",
+      "capcut_jenny_huynh_dna": "V9.6 Pro Edit (1.2–2.4s rhythm, ≥2 creative Match-Cuts/Short, 2.5D subject parallax, kinetic highlight text, real Foley): Lively 1.5–2.6s visual rhythm, playful pop/double-pop stickers illustrating analogies (e.g. immune cells as security guards), cheeky short side-note reactions ('khoan đã, thật luôn?!'), BGM cut-out + record-stop right before the weirdest biological twist, zoom-in magnifier over real electron-microscope photos.",
+      "color_system": {
+        "bg": "#0F241D",
+        "coded_model_bg_daylight": "#F5F1E6",
+        "surface": "#F5F1E6",
+        "ink": "#182620",
+        "primary": "#2A9D8F",
+        "accent": "#E76F51"
+      },
+      "art_prompt_lock": "photorealistic macro nature and clean luminous micro-biology editorial art, Ernst Haeckel aesthetic fused with national geographic macro photography, translucent organic detail, shallow depth of field, NO anime, NO gore, NO cartoon mascot, NO diagrams, NO text",
+      "art_negative_lock": "anime, manga, cartoon, chibi, gory blood, gruesome surgery, doctor in labcoat anime, classroom podium, flat clipart, flowchart, diagram boxes, UI pills, text, watermark",
+      "narrator_persona": "Cô bạn kể chuyện sinh học duyên dáng, hoạt bát — biến bí mật cơ thể thành câu chuyện ai nghe cũng ồ lên hiểu liền, dẫn bài test tương tác siêu cuốn.",
+      "voice_profile": {
+        "primary_engine": "gemini",
+        "gemini_voice": "Aoede",
+        "gemini_acting_vi": "Giọng nữ trẻ sáng, duyên dáng, giàu năng lượng kiểu storyteller Gen-Z thông minh (~3.9 từ/giây): kể chuyện có đầu có đuôi cực kỳ dễ hiểu, nhấn giọng tự nhiên hài hước ở các cú lật bất ngờ về cơ thể, ngắt nhịp rõ ràng — tuyệt đối không đột ngột hét to hay đọc vội vàng mất chữ.",
+        "vieneu_preset": "Ngọc Huyền",
+        "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/SH_ref.wav",
+        "vieneu_temp": 0.52,
+        "gender": "female",
+        "tts_mode": "paragraph",
+        "fallback_engine": "vieneu",
+        "default_gender": "female"
+      },
+      "thumbnail_archetype": "Viral Biological Curiosity CTR: Cận cảnh cực nét 1 cấu trúc cơ thể/sinh vật gây tò mò tột độ (mắt, tế bào, phản xạ thật) sáng rõ tương phản mạnh + 1 mũi tên/vòng khoanh bút tự nhiên chỉ thẳng vào điểm lạ + 1–3 chữ đánh trúng tò mò người xem. Cấm poster tối mờ khó nhìn, cấm khung hộp AI.",
+      "signature_visual_gimmick": "Zoom kính hiển vi xuyên lớp ảnh thật + bài test phản xạ 2 giây trực tiếp cho người xem kết hợp pop-up reaction chuẩn CapCut",
+      "content_positioning": "Sức khỏe, thói quen ăn uống – sinh hoạt người Việt (nhậu, cà phê phin, ăn cay, ngủ điều hòa, thức khuya, thực phẩm Việt), sinh vật kỳ thú tại rừng biển Việt Nam & bí mật cơ thể người (giáo dục sinh học chuẩn khoa học, không thay tư vấn y khoa, ≥75% ảnh/clip thật).",
+      "v10_eli5_analogy_rule": "Nhân hóa tế bào/cơ chế thành công nhân, cảnh sát, nhà máy quen thuộc trong cơ thể; tối đa 1 tên khoa học mỗi Short.",
+      "v10_3_coded_explainer_model": "Animated anatomical cross-sections, bloodstream/nerve/cellular particle animations & organ cutaway flows (Kurzgesagt × Medical Cinema)"
+    },
+    "LK": {
+      "name_vi": "Linh Kiện Quanh Ta",
+      "name_en": "Components Around Us",
+      "track": "AFF",
+      "wave": 3,
+      "studio_identity": "Hands-On Hardware Teardown × CapCut Edit",
+      "visual_grammar": "V9.6 Real-First (≥75% authentic HD photography & CC0/Wikimedia Vietnamese B-roll clips + ≥2 Match-Cuts + 2.5D Depth-Parallax): Crisp overhead real hardware teardown macro photography on matte cutting mat, tactile component cutouts popping in side-by-side (cheap vs premium), punch-in zoom on hidden PCB flaws, and clean hand-drawn callout pointers — ZERO dashboard cards or generic HUD headers.",
+      "capcut_jenny_huynh_dna": "V9.6 Pro Edit (1.2–2.4s rhythm, ≥2 creative Match-Cuts/Short, 2.5D subject parallax, kinetic highlight text, real Foley): Snappy 1.5–2.5s teardown cuts, crisp pop-pop comparing cheap vs quality parts, playful wrong-buzz SFX on hidden cost-cutting tricks, camera shutter freeze on blown/missing safety parts, BGM cut-out right when revealing the actual cost difference, tactile click/typing Foley.",
+      "color_system": {
+        "bg": "#181C22",
+        "coded_model_bg_daylight": "#F4F5F7",
+        "surface": "#252B33",
+        "ink": "#F1F5F9",
+        "primary": "#D9822B",
+        "accent": "#06B6D4"
+      },
+      "art_prompt_lock": "ultra-sharp overhead macro hardware teardown photography on dark matte cutting mat, real gleaming copper PCB traces and precision electronic components, cinematic studio rim light, shallow depth of field, NO anime, NO human character, NO UI cards, NO text",
+      "art_negative_lock": "anime, cartoon, mascot, human face, classroom podium, cheap stock collage, UI widgets, dashboard bars, blurry, text, gibberish text, watermark, logo",
+      "narrator_persona": "Anh kỹ sư bóc máy thẳng tính, hài nhẹ và siêu dễ hiểu — cầm từng linh kiện giải thích bằng ví dụ ống nước/đời thường, vạch trần chiêu cắt giảm ngầm.",
+      "voice_profile": {
+        "primary_engine": "gemini",
+        "gemini_voice": "Puck",
+        "gemini_acting_vi": "Giọng nam kỹ sư trẻ hoạt ngôn, thẳng tính và cực kỳ dễ hiểu (~3.8 từ/giây): giải thích mạch lạc có đầu có đuôi như đang ngồi kế bên bóc máy chỉ tận tay, nhấn sắc ở chi tiết bị cắt giảm, không đọc khô khan kiểu thông số.",
+        "vieneu_preset": "Minh Triết",
+        "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/LK_ref.wav",
+        "vieneu_temp": 0.52,
+        "gender": "male",
+        "tts_mode": "paragraph",
+        "fallback_engine": "vieneu",
+        "default_gender": "male"
+      },
+      "thumbnail_archetype": "Viral Split Teardown CTR: Ảnh cận cảnh siêu nét 2 mạch thật đặt cạnh nhau (hàng rẻ vs hàng xịn) tách sáng rõ + 1 vòng khoanh đỏ/cam vẽ tay chỉ đúng linh kiện sống còn + 1–3 chữ gọn sắc. Cấm viền khung, cấm hộp chữ UI rối mắt.",
+      "signature_visual_gimmick": "So sánh tách đôi 2 linh kiện thật + zoom phóng đại chi tiết mạch lỗi kèm tiếng màn trập & bút khoanh đỏ",
+      "content_positioning": "Bóc trần linh kiện thật bên trong đồ điện gia dụng, thiết bị chống nóng/nồm, xe máy điện, củ sạc – pin dự phòng – đồ công nghệ người Việt mua nhiều nhất 2026–2027 (xây uy tín kỹ sư tuyệt đối giai đoạn BUILD_AUDIENCE, ≥80% ảnh/clip phần cứng thật).",
+      "v10_eli5_analogy_rule": "So sánh dòng điện và linh kiện như ống nước, van khóa, bồn chứa, đập thủy điện trước khi gọi tên kỹ thuật.",
+      "v10_3_coded_explainer_model": "Animated PCB current-flow schematics, exploded 2.5D hardware layers, thermal & voltage wave visualizers (Branch Education × iFixit)"
+    },
+    "TC": {
+      "name_vi": "Tiền Bạc Dễ Hiểu",
+      "name_en": "Money Made Clear",
+      "track": "YPP",
+      "wave": 1,
+      "studio_identity": "Editorial Paper Collage × CapCut Satire Edit",
+      "visual_grammar": "V9.6 Real-First (≥75% authentic HD photography & CC0/Wikimedia Vietnamese B-roll clips + ≥2 Match-Cuts + 2.5D Depth-Parallax): Real currency/receipt/everyday lifestyle photography blended with tactile torn-paper newspaper cutouts, red-pen circles, highlighter streaks, and kinetic punch-in cuts (Johnny Harris × Jenny Huỳnh rhythm) — ZERO flat matplotlib line charts, white ECG boxes, or top-bar HUD labels.",
+      "capcut_jenny_huynh_dna": "V9.6 Pro Edit (1.2–2.4s rhythm, ≥2 creative Match-Cuts/Short, 2.5D subject parallax, kinetic highlight text, real Foley): Punchy 1.5–2.6s storytelling cuts, crisp cash-ping & paper-rip SFX when money leaks out, deadpan record-stop + BGM mute when exposing a sneaky corporate fee ('ủa rồi tiền đi đâu?'), pop-up real everyday price comparisons (ly trà sữa / tháng lương), bold hand-drawn red X / circle accents.",
+      "color_system": {
+        "bg": "#EFE9DC",
+        "surface": "#161616",
+        "ink": "#141414",
+        "primary": "#C89B3C",
+        "accent": "#C81E1E"
+      },
+      "art_prompt_lock": "tactile editorial magazine photography and real paper collage still life, crisp banknotes coins and everyday objects on textured desk, warm natural sunlight with dramatic shadows, ZERO readable gibberish text, NO anime, NO cartoon characters, NO UI chart boxes",
+      "art_negative_lock": "anime, manga, studio ghibli, cartoon boy, businessman anime, classroom podium, neon crypto lamborghini, flat chart, matplotlib, UI box, gold outer frame, gibberish text, text, watermark",
+      "narrator_persona": "Ông anh rành tiền bạc kể chuyện cực duyên, châm biếm nhẹ và nói thẳng vào túi tiền — nghe 1 lần là thấy thấm liền, có đầu có đuôi, không bao giờ nói chữ nghĩa tài chính rườm rà.",
+      "voice_profile": {
+        "primary_engine": "gemini",
+        "gemini_voice": "Puck",
+        "gemini_acting_vi": "Giọng nam 29 tuổi sắc sảo, duyên dáng và gần gũi như người anh ngồi cà phê bật mí mánh tiền bạc (~3.9 từ/giây): nhấn mạnh sắc nét ở con số mất tiền và cú lật, có nhịp dừng hài hước sâu cay cho người nghe thấm, cực rõ chữ và có đầu có đuôi.",
+        "vieneu_preset": "Minh Triết",
+        "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/TC_ref.wav",
+        "vieneu_temp": 0.52,
+        "gender": "male",
+        "tts_mode": "paragraph",
+        "fallback_engine": "vieneu",
+        "default_gender": "male"
+      },
+      "thumbnail_archetype": "Viral Money Shock CTR: Ảnh cận cảnh vật thể tiền bạc/hóa đơn/thẻ thật sạch đẹp tương phản cực cao (0 chữ AI bịa!) + 1 hành động thị giác mạnh (cắt đôi, rò rỉ, so sánh) + 1 con số lớn cực gọn (1–3 chữ). Cấm viền khung vàng ngoài, cấm dán nhiều hộp/con dấu chồng chéo.",
+      "signature_visual_gimmick": "Cắt dán giấy báo stop-motion + tiếng tính tiền & bút đỏ khoanh thẳng chỗ ví bị rò rỉ",
+      "content_positioning": "Túi tiền người Việt 2026–2027: Giá vàng SJC/nhẫn, mua chung cư/thuê trọ Hà Nội–TP.HCM, thuế TNCN, thẻ tín dụng/ví trả sau, kinh tế vỉa hè–quán cà phê, xe điện vs xe xăng & bóc trần lừa đảo công nghệ cao tại VN (toán học kiểm chứng, không khuyên mua/bán, ≥75% ảnh/clip đời sống VN thật).",
+      "v10_eli5_analogy_rule": "Giải thích mọi cơ chế tài chính/thuế/ngân hàng bằng ví dụ mua đất, đi chợ, ly cà phê hoặc tiền xu đổi quà trước; tối đa 3 con số mỏ neo mỗi Short.",
+      "v10_3_coded_explainer_model": "Animated cashflow pipes, compound-interest curves, hidden-fee & inflation breakdown visualizers (Vox Money × Johnny Harris)"
+    },
+    "TT": {
+      "name_vi": "Thế Giới Thuật Toán",
+      "name_en": "World of Algorithms",
+      "track": "YPP",
+      "wave": 1,
+      "studio_identity": "Tactile Real-World Metaphor × CapCut Tech Edit",
+      "visual_grammar": "V9.6 Real-First (≥75% authentic HD photography & CC0/Wikimedia Vietnamese B-roll clips + ≥2 Match-Cuts + 2.5D Depth-Parallax): Real everyday objects (marbles, cards, supermarket queues, sunlit desks) + sleek minimal tactile props edited with Fireship × Jenny Huỳnh CapCut speed: instant punch-in zooms, pop-up visual analogies, snappy glitch-snap cuts, and tactile physical motion — ZERO boring React UI cards or green matrix clichés.",
+      "capcut_jenny_huynh_dna": "V9.6 Pro Edit (1.2–2.4s rhythm, ≥2 creative Match-Cuts/Short, 2.5D subject parallax, kinetic highlight text, real Foley): Razor-sharp 1.5–2.5s visual rhythm, crisp typing & glitch-snap SFX on algorithm reveals, playful pop-up real-world analogies (xếp hàng mua trà sữa / tìm sách), BGM drop-out + vine-boom on billion-dollar bug twists, funny concise deadpan side-notes.",
+      "color_system": {
+        "bg": "#F8F7F4",
+        "surface": "#EAE7DF",
+        "ink": "#111827",
+        "primary": "#2B4EFF",
+        "accent": "#FF5C35"
+      },
+      "art_prompt_lock": "minimalist architectural tactile still-life photography, frosted glass marbles brass tracks and matte cobalt physical objects on warm ivory sunlit desk, Dieter Rams industrial beauty, shallow depth of field, NO anime, NO cyberpunk neon hacker, NO UI dashboard, NO text",
+      "art_negative_lock": "anime, cartoon character, hoodie hacker in dark room, green matrix code cliché, classroom podium, messy neon purple, UI widget, flowchart card, text, watermark",
+      "narrator_persona": "Cậu bạn IT dí dỏm kể chuyện thuật toán cực kỳ đời thường — biến hộp đen AI thành ví dụ xếp hàng/chia bài ai không học công nghệ nghe cũng vỗ đùi hiểu liền.",
+      "voice_profile": {
+        "primary_engine": "gemini",
+        "gemini_voice": "Puck",
+        "gemini_acting_vi": "Giọng nam trẻ thông minh, hoạt ngôn và dí dỏm (~3.9 từ/giây): giải thích logic cực kỳ dễ hiểu có đầu có đuôi như đang bày ví dụ thực tế trước mặt bạn, nhấn vui và sắc ở cú lật công nghệ, tuyệt đối không nói giọng kỹ thuật khô cứng.",
+        "vieneu_preset": "Minh Triết",
+        "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/TT_ref.wav",
+        "vieneu_temp": 0.52,
+        "gender": "male",
+        "tts_mode": "paragraph",
+        "fallback_engine": "vieneu",
+        "default_gender": "male"
+      },
+      "thumbnail_archetype": "Viral Tech Paradox CTR: 1 hình ảnh vật lý/ẩn dụ siêu sắc trên nền sáng tương phản xanh-cam khiến người xem tò mò ngay trong 0.3s ('Nó lừa mình kiểu gì?') + 1–3 chữ cực mạnh. Cấm viền khung, cấm hộp code/UI rườm rà.",
+      "signature_visual_gimmick": "Ẩn dụ vật lý đời thường chạy mượt 24fps + punch-in zoom & glitch-snap chuẩn CapCut khi bóc hộp đen AI",
+      "content_positioning": "Thuật toán đằng sau các nền tảng & dịch vụ người Việt dùng mỗi ngày 2026–2027: TikTok Shop, Shopee, Grab/Xanh SM, Google Maps ngõ nhỏ VN, định danh VNeID/QR ngân hàng, Deepfake AI, camera phạt nguội & bẫy đặt vé máy bay/khách sạn tại VN (≥75% ảnh/clip thật).",
+      "v10_eli5_analogy_rule": "Giải thích mọi thuật toán bằng xếp hàng siêu thị, tìm sách thư viện, chia bài hoặc tìm đường đi làm — 0 dòng code khô trong Short.",
+      "v10_3_coded_explainer_model": "Animated live algorithm visualizers — trees, graphs, queues, packets & recommendation matrices mapped to real metaphors (3Blue1Brown × Fireship)"
+    },
+    "SA": {
+      "name_vi": "Đọc Sách Cùng Mình",
+      "name_en": "Read and Reflect",
+      "track": "AFF",
+      "wave": 3,
+      "studio_identity": "Warm Poetic Film Essay × Tactile Paper Edit",
+      "visual_grammar": "V9.6 Real-First (≥75% authentic HD photography & CC0/Wikimedia Vietnamese B-roll clips + ≥2 Match-Cuts + 2.5D Depth-Parallax): Sunlit real book pages, warm coffee-table & window-shadow photography blended with expressive charcoal/woodcut art plates, tactile page turns, handwritten highlighter underlines, and breathing editorial pacing — ZERO sterile AI boxes, UI pills, or flat slides.",
+      "capcut_jenny_huynh_dna": "V9.6 Pro Edit (1.2–2.4s rhythm, ≥2 creative Match-Cuts/Short, 2.5D subject parallax, kinetic highlight text, real Foley): Organic 2.0–3.2s emotional cuts, tactile paper-rip & marker-highlight Foley right as a profound realization lands, gentle BGM mute on the deepest psychological truth so the voice hits straight to the heart, clean hand-drawn underline & subtle punch-in zoom on key metaphors.",
+      "color_system": {
+        "bg": "#F3ECE1",
+        "surface": "#E5DAC8",
+        "ink": "#2C221E",
+        "primary": "#8C4A27",
+        "accent": "#3B5949"
+      },
+      "art_prompt_lock": "expressive charcoal and vintage woodcut art photography on warm handmade linen paper, sunlit window-blind afternoon shadows, tactile book textures, poetic cinematic stillness, NO anime, NO modern clipart, NO UI overlay, NO text",
+      "art_negative_lock": "anime, manga, cute cartoon, bright neon, classroom podium, smiling stock people, plastic 3d, UI cards, text, gibberish letters, watermark",
+      "narrator_persona": "Người bạn tri kỷ trò chuyện đêm khuya — ấm áp, sâu sắc mà nói chuyện cực kỳ dễ thấm, rút đúng 1 câu chuyện đắt giá trong sách chạm thẳng vào đời sống thật.",
+      "voice_profile": {
+        "primary_engine": "gemini",
+        "gemini_voice": "Aoede",
+        "gemini_acting_vi": "Giọng kể chuyện ấm áp, sâu lắng và chân thành như người bạn thân trò chuyện buổi tối (~3.6 từ/giây): có đầu có đuôi, nhấn nhẹ đầy cảm xúc ở câu chốt chạm tim, nhả chữ êm rõ và có khoảng nghỉ đắt giá.",
+        "vieneu_preset": "Ngọc Huyền",
+        "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/SA_ref.wav",
+        "vieneu_temp": 0.52,
+        "gender": "male",
+        "tts_mode": "paragraph",
+        "fallback_engine": "vieneu",
+        "default_gender": "female"
+      },
+      "thumbnail_archetype": "Viral Emotional Metaphor CTR: 1 hình ảnh ẩn dụ tâm lý đầy ám ảnh nghệ thuật trên nền giấy ấm sáng tương phản cao (bóng người, chiếc mặt nạ, cánh cửa) tách nền rõ + 2–3 chữ đánh thẳng vào tâm lý người xem. Cấm viền khung, cấm chữ trích dẫn dài.",
+      "signature_visual_gimmick": "Nét bút dạ gạch chân ẩn dụ trên giấy lanh + khoảng lặng cắt nhạc BGM đúng câu chốt chạm tim",
+      "content_positioning": "Nghịch lý tâm lý, áp lực đồng trang lứa, chữa lành & tư duy sống thực tế cho người trẻ Việt Nam qua những cuốn sách hay nhất + tác phẩm Việt kinh điển (rút 1 câu chuyện đắt giá chạm tim mỗi Short, chuẩn BUILD_AUDIENCE, ≥75% cảnh đời thực & sách thật).",
+      "v10_eli5_analogy_rule": "Mỗi Short chỉ rút đúng 1 câu chuyện đắt nhất trong sách và 1 bài học áp dụng ngay hôm nay — không tóm tắt cả cuốn.",
+      "v10_3_coded_explainer_model": "Animated mental-model frameworks, psychological habit loops & clean editorial paper mind-maps (Ali Abdaal × Vox)"
+    },
+    "TN": {
+      "name_vi": "Tin Rõ Mỗi Ngày",
+      "name_en": "News in Context",
+      "track": "YPP",
+      "wave": 2,
+      "studio_identity": "Documentary Map & Real-Footage CapCut Breakdown",
+      "visual_grammar": "V9.6 Real-First (≥75% authentic HD photography & CC0/Wikimedia Vietnamese B-roll clips + ≥2 Match-Cuts + 2.5D Depth-Parallax): Real satellite & port/factory/supply-chain photography, tactile 3D relief-map visuals, red-marker causal arrows connecting global choke points straight to Vietnamese daily life — ZERO cluttered news-ticker HUD bars or robotic dashboard cards.",
+      "capcut_jenny_huynh_dna": "V9.6 Pro Edit (1.2–2.4s rhythm, ≥2 creative Match-Cuts/Short, 2.5D subject parallax, kinetic highlight text, real Foley): Crisp 1.6–2.8s documentary cuts, punch-in zoom from satellite map straight down to real port/price impact, shutter & whoosh transitions, BGM drop-out + subtle boom on the 'tác động thẳng ví tiền bạn' reveal, tactile marker-draw arrows connecting 3 crystal-clear domino steps.",
+      "color_system": {
+        "bg": "#F5F4F0",
+        "coded_model_bg_daylight": "#F5F4F0",
+        "surface": "#E7E5DF",
+        "ink": "#111827",
+        "primary": "#B45309",
+        "accent": "#DC2626"
+      },
+      "art_prompt_lock": "tactile physical 3D topographic relief map photography and real documentary aerial photography of global shipping ports and infrastructure, dramatic angled sunlight, crisp shadows, ZERO HUD clutter, NO anime, NO cartoon, NO text",
+      "art_negative_lock": "anime, manga, cartoon character, classroom podium, cheesy globe clipart, UI dashboard, news ticker box, blurry, text, watermark",
+      "narrator_persona": "Người kể bối cảnh kinh tế – thế giới cực rõ ràng và lôi cuốn — nối dây nhân-quả gọn gàng từng bước từ chuyện thế giới về thẳng bữa cơm, hóa đơn của người Việt.",
+      "voice_profile": {
+        "primary_engine": "gemini",
+        "gemini_voice": "Puck",
+        "gemini_acting_vi": "Giọng nam chững chạc, rõ ràng và sắc gọn kiểu nhà báo điều tra kể chuyện (~4.1–4.5 từ/giây): dẫn dắt từng mắt xích nguyên nhân – hệ quả có đầu có đuôi cực kỳ dễ hiểu, nhấn mạnh đúng điểm chạm ví tiền, không đọc chậm hay khô như phát thanh viên.",
+        "vieneu_preset": "Minh Triết",
+        "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/TN_ref.wav",
+        "vieneu_temp": 0.52,
+        "gender": "male",
+        "tts_mode": "paragraph",
+        "fallback_engine": "vieneu",
+        "default_gender": "male"
+      },
+      "thumbnail_archetype": "Viral Geopolitics Map CTR: Ảnh bản đồ nổi hoặc ảnh vệ tinh thực tế phóng cận đúng 1 nút thắt bí mật với đường đỏ/vàng sắc nét + 1–3 chữ hoặc con số gây sốc. Cấm viền khung, cấm hộp thông số nhỏ rườm rà.",
+      "signature_visual_gimmick": "Zoom thẳng từ vệ tinh xuống hiện trường thật + 3 mũi tên bút đỏ nối domino về đời sống Việt Nam",
+      "content_positioning": "Địa kinh tế, hạ tầng & xu hướng nóng tác động thẳng đến ví tiền và tương lai Việt Nam 2026–2027: Cao tốc Bắc–Nam, sân bay Long Thành, đường sắt tốc độ cao, chip bán dẫn, xuất khẩu sầu riêng/gạo/cà phê, cảng biển & năng lượng VN (dữ liệu đối chiếu đa chiều, không tin đồn, ≥80% ảnh/clip thật).",
+      "v10_eli5_analogy_rule": "Quy thẳng mọi sự kiện địa chính trị/vĩ mô về câu hỏi \"Chuyện này chạm gì tới ví tiền và cuộc sống của bạn?\" ngay trong 10 giây đầu.",
+      "v10_3_coded_explainer_model": "Animated geopolitical/economic maps, supply-chain routes & clean data-journalism trend animations (Johnny Harris × Economist)"
+    },
+    "QL": {
+      "name_vi": "Quản Lý Dễ Hiểu",
+      "name_en": "Management Made Clear",
+      "track": "YPP",
+      "wave": 2,
+      "studio_identity": "Editorial Office Drama × CapCut Subtext Edit",
+      "visual_grammar": "V9.6 Real-First (≥75% authentic HD photography & CC0/Wikimedia Vietnamese B-roll clips + ≥2 Match-Cuts + 2.5D Depth-Parallax): Stylish New Yorker / cinematic editorial office scenes & real everyday workplace photography edited with witty Jenny Huỳnh CapCut comedic timing: freeze-frame record-stops revealing hidden subtext ('Miệng nói A → Bụng nghĩ B'), punch-in zooms, and crisp handwritten sticky-note reactions — ZERO boring MBA bullet slides or AI UI boxes.",
+      "capcut_jenny_huynh_dna": "V9.6 Pro Edit (1.2–2.4s rhythm, ≥2 creative Match-Cuts/Short, 2.5D subject parallax, kinetic highlight text, real Foley): Witty 1.5–2.6s comedic-sharp cuts, freeze-frame + record-stop SFX + BGM mute right when flipping corporate polite talk into real hidden meaning, playful pop-up sticky-note side reactions, crisp ding SFX on the smart counter-move.",
+      "color_system": {
+        "bg": "#EDEBE6",
+        "surface": "#D8D4CA",
+        "ink": "#182230",
+        "primary": "#1B365D",
+        "accent": "#D97706"
+      },
+      "art_prompt_lock": "stylish editorial cinematic office photography and New Yorker minimalist architectural illustration, dramatic window daylight, subtle chess metaphor props on warm wooden conference table, tactile film grain, NO anime, NO chibi, NO UI cards, NO text",
+      "art_negative_lock": "anime, manga, big anime eyes, studio ghibli, childish cartoon, cheesy stock handshake, classroom podium, UI boxes, flowchart, text, watermark",
+      "narrator_persona": "Chị cố vấn công sở sắc sảo, duyên dáng và cực kỳ thực chiến — bóc trần ẩn ý phòng họp bằng ví dụ ai đi làm cũng cười gật gù, chỉ đúng 1 nước đi xử lý gọn.",
+      "voice_profile": {
+        "primary_engine": "gemini",
+        "gemini_voice": "Aoede",
+        "gemini_acting_vi": "Giọng nữ sắc sảo, duyên dáng và gần gũi như chị mentor giỏi tâm lý đang bật mí mánh sinh tồn công sở (~3.8 từ/giây): nhấn nhá thông minh đầy ẩn ý ở câu nói hai nghĩa, nhịp kể có đầu có đuôi cực cuốn, không lên lớp khô khan.",
+        "vieneu_preset": "Ngọc Huyền",
+        "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/QL_ref.wav",
+        "vieneu_temp": 0.52,
+        "gender": "female",
+        "tts_mode": "paragraph",
+        "fallback_engine": "vieneu",
+        "default_gender": "female"
+      },
+      "thumbnail_archetype": "Viral Workplace Subtext CTR: Khung cảnh bàn họp/đối đầu công sở tương phản sắc nét với 1 đường cắt trực quan lột trần 2 mặt (Nói ngoài miệng vs Nghĩ trong bụng) + 1–3 chữ chạm đúng nỗi đau dân văn phòng. Cấm viền khung, cấm hộp chữ dày đặc.",
+      "signature_visual_gimmick": "Freeze-frame + tiếng phanh đĩa lột trần ẩn ý ('Miệng nói A → Thật ra là B') kiểu CapCut cực duyên",
+      "content_positioning": "Tâm lý công sở, lương thưởng, nhảy việc, đàm phán sếp Việt, văn hóa phòng họp & bài học kinh doanh thực chiến từ chuỗi quán ăn/thương hiệu/startup tại Việt Nam 2026–2027 (tình huống đời thực 100%, không khẩu hiệu MBA sáo rỗng, ≥75% ảnh/clip thật).",
+      "v10_eli5_analogy_rule": "Kể bằng đúng 1 tình huống công sở/cuộc họp cụ thể và 1 nước đi xử lý thực tế — không dùng khẩu hiệu MBA trừu tượng.",
+      "v10_3_coded_explainer_model": "Animated org-structure dynamics, workflow bottlenecks & communication/incentive feedback loops (HBR × Vox)"
+    },
+    "MB": {
+      "name_vi": "Mẹ Bé Mặc Đẹp",
+      "name_en": "Style for Mum and Little Ones",
+      "track": "AFF",
+      "wave": 3,
+      "studio_identity": "Sunlit Kinfolk Lookbook × Warm CapCut Creator Edit",
+      "visual_grammar": "V9.6 Real-First (≥75% authentic HD photography & CC0/Wikimedia Vietnamese B-roll clips + ≥2 Match-Cuts + 2.5D Depth-Parallax): Bright sunlit Kinfolk editorial textile & lifestyle macro photography, tactile fabric close-ups, playful side-by-side optical comparison cuts, pop-up real detail cutouts, and gentle hand-drawn proportion guides — ZERO sterile AI boxes, UI widgets, or cluttered shopping banners.",
+      "capcut_jenny_huynh_dna": "V9.6 Pro Edit (1.2–2.4s rhythm, ≥2 creative Match-Cuts/Short, 2.5D subject parallax, kinetic highlight text, real Foley): Bright, joyful 1.6–2.6s creator cuts, bubble-pop fabric/detail stickers, crisp ding SFX on 3-second eye/hand safety checks, gentle wrong-buzz + playful side-note on common fashion/fabric myths, smooth whip-pan before/after proportion reveals, upbeat warm BGM with clean drop-outs on key tips.",
+      "color_system": {
+        "bg": "#FAF6F0",
+        "surface": "#EFE6DA",
+        "ink": "#2D2420",
+        "primary": "#B56576",
+        "accent": "#5E7C68"
+      },
+      "art_prompt_lock": "bright sunlit Kinfolk magazine editorial fashion and macro linen-cotton fabric photography, soft warm morning window light, tactile natural weaves, refined minimalist lifestyle aesthetic, NO anime, NO chibi, NO cartoon face, NO UI box, NO text",
+      "art_negative_lock": "anime, manga, big anime eyes, cartoon mascot, classroom podium, cheap pink clipart, cluttered shopping banner, UI frame, text, watermark",
+      "narrator_persona": "Chị bạn tinh tế, ấm áp và siêu thực tế — chia sẻ mẹo chọn đồ an toàn cho bé và phối dáng đẹp cho mẹ bằng cách kiểm tra 3 giây nghe là làm được liền.",
+      "voice_profile": {
+        "primary_engine": "gemini",
+        "gemini_voice": "Aoede",
+        "gemini_acting_vi": "Giọng nữ trẻ ấm áp, thân thiện và tươi tắn như người chị thân đang chia sẻ mẹo hay (~3.8 từ/giây): phát âm trong rõ, kể chuyện có đầu có đuôi, nhấn nhẹ tự nhiên ở mẹo kiểm tra an toàn 3 giây, tuyệt đối không hù dọa hay đọc đều đều.",
+        "vieneu_preset": "Ngọc Huyền",
+        "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/MB_ref.wav",
+        "vieneu_temp": 0.52,
+        "gender": "female",
+        "tts_mode": "paragraph",
+        "fallback_engine": "vieneu",
+        "default_gender": "female"
+      },
+      "thumbnail_archetype": "Viral Sunlit Proof CTR: Ảnh cận cảnh thực tế cực sáng & sang (thí nghiệm màu đồ bơi dưới nước / độ co giãn sợi vải / so sánh phom dáng) tương phản sạch đẹp + 1 vòng khoanh/mũi tên tự nhiên + 1–3 chữ gọn tinh tế. Cấm viền khung, cấm hộp quảng cáo rối.",
+      "signature_visual_gimmick": "So sánh trực quan kéo gạt tức thì + kính lúp soi sợi vải thật kết hợp bubble-pop & âm thanh ding chuẩn CapCut",
+      "content_positioning": "Khoa học chọn đồ an toàn cho bé & mặc đẹp tôn dáng cho mẹ Việt theo khí hậu nóng ẩm/nồm ẩm 4 mùa Việt Nam, đồ bơi/chống nắng, giày tập đi, đồ đi học & bóc trần chiêu quảng cáo vải trên livestream/chợ mạng VN (BUILD_AUDIENCE không link, ≥80% ảnh/clip vải & thực tế thật).",
+      "v10_eli5_analogy_rule": "Mỗi Short giải quyết đúng 1 nỗi lo cụ thể của mẹ bằng quy tắc kiểm tra bằng mắt/tay trong 3 giây.",
+      "v10_3_coded_explainer_model": "Animated fabric weave/breathability cross-sections, thermal layering diagrams & fit-proportion visual guides (Editorial Textile Lab)"
+    }
+  },
+  "real_media_and_edit_v96": {
+    "real_media_ratio_target": "70-85% of total video runtime MUST be real HD photography or real CC0/Wikimedia/public-domain video clips (prioritizing authentic Vietnamese streets, landmarks, food, products, people, archival photos)",
+    "min_real_assets_short": "6-10 distinct verified real photos/video clips per Short (30-50+ per Long)",
+    "ai_plate_usage": "Use AI editorial plates ONLY for microscopic, cutaway physics, or ancient reconstructions impossible to photograph",
+    "pro_capcut_edit_upgrades": [
+      "At least 2 creative Match-Cuts per Short seamlessly bridging real photos/clips (shape, motion, tear, lens wipe)",
+      "2.5D Depth-Parallax cutouts separating real foreground subject from softly defocused real background",
+      "Kinetic Highlight Typography (1-3 punchy words timed to vocal emphasis, zero AI cards/boxes)",
+      "Active 1.2-2.4s visual rhythm with speed-ramps, whip-zooms, camera-shutter freeze-frames, and hand-drawn marker cues",
+      "Real CC0/PD Foley SFX layered naturally with capcut_sfx_studio.py and Jenny Huỳnh BGM Drop-Outs (bgm_cuts)"
+    ]
+  },
+  "competitor_benchmark_rule": "MANDATORY Đợt 1/5 (ALL 10 channels · BOTH Shorts & Long): Before locking script, voice speed, or edit plan, research & benchmark 2-3 viral Vietnamese YouTube videos in the exact topic/niche — learn their strengths (hook, vocal energy/speed, pacing) and outperform their weaknesses; record table in nguon_claim.md.",
+  "v10_3_hybrid_standard": {
+    "ratio": "55-60% Real HD Video/Photos + 35-40% Bespoke Coded Animated Models",
+    "anti_jitter_law": "HARD BAN on raw FFmpeg zoompan integer pixel stepping & sinusoidal integer overlay wobble! Use sub-pixel HTML5 Canvas 2D (render_chrome_24fps.mjs) or steady native 24fps real clips.",
+    "clean_editing_law": "HARD BAN on crooked rotate frames, messy cutouts over busy unrelated clips, blinding flashes, giant diagonal stamps obscuring subjects, and ugly AI web-UI cards/HUD pills.",
+    "anti_repetition_budget": {
+      "short": {
+        "min_video_clips": 6,
+        "min_photos": 3,
+        "min_coded_models": 2,
+        "max_uses_per_asset": 2
+      },
+      "long": {
+        "min_video_clips": 40,
+        "min_photos": 15,
+        "min_coded_models": 8,
+        "max_uses_per_asset": 2,
+        "non_overlapping_clip_timestamps": true
+      }
+    }
+  },
+  "unified_voices_v12_2": {
+    "locked_date": "2026-12-20",
+    "policy": "Owner-locked 2-voice system across all 10 channels (1 Female: Aoede + 1 Male: Puck). Choose per episode via --gender male|female (or channel default).",
+    "voices": {
+      "female": {
+        "label_vi": "Nữ 1 — Aoede (Ấm áp, kể chuyện gần gũi)",
+        "primary_engine": "gemini",
+        "gemini_voice": "Aoede",
+        "vieneu_preset": "Ngọc Huyền",
+        "acting_style": "Giọng nữ Việt Nam ấm áp, gần gũi, đời thường như đang trò chuyện tâm sự tự nhiên; ngắt nghỉ theo dấu câu, không gồng MC, tốc độ vừa phải dễ nghe."
+      },
+      "male": {
+        "label_vi": "Nam 2 — Puck (Trẻ trung, linh hoạt, gần gũi kiểu creator)",
+        "primary_engine": "gemini",
+        "gemini_voice": "Puck",
+        "vieneu_preset": "Minh Triết",
+        "acting_style": "Giọng nam Việt Nam trẻ trung, ấm áp, linh hoạt và gần gũi như người bạn am hiểu đang kể chuyện thú vị; rõ từng chữ, không gồng phát thanh viên."
+      }
+    }
+  }
+}

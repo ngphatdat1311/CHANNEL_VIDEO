@@ -1,0 +1,90 @@
+{
+  "episode": "TC_S007",
+  "channel": "TC",
+  "format": "short",
+  "version": "12.2",
+  "voice_gender": "male",
+  "voice_name": "Puck",
+  "style_preset": "CLEAN_REAL_FOOTAGE_V12_2",
+  "yellow_hook_card": [
+    "THƯỞNG TẾT",
+    "BỊ TRỪ THUẾ?"
+  ],
+  "title_options": [
+    "Nhận thưởng Tết bị trừ thuế sốc: Tháng 3 lấy lại được!",
+    "Thưởng Tết bị trừ gần 5 triệu thuế: Đừng tưởng mất trắng!",
+    "Sự thật thuế thưởng Tết 2026: Tháng 3 hoàn về vài triệu!"
+  ],
+  "title_selected": "Nhận thưởng Tết bị trừ thuế sốc: Tháng 3 lấy lại được!",
+  "ending_type": "Identity Split Debate",
+  "edit_archetype": 2,
+  "bgm_tone": "neutral",
+  "lead_in_s": 0.14,
+  "lines": [
+    {
+      "scene_id": "B01",
+      "paragraph": 1,
+      "beat_type": "HOOK",
+      "text_display": "Nhận thưởng Tết mà thấy phiếu lương trừ thẳng gần 5 triệu tiền thuế, chắc ai cũng xót ruột đúng không?",
+      "text_tts": "Nhận thưởng Tết mà thấy phiếu lương trừ thẳng gần năm triệu tiền thuế, chắc ai cũng xót ruột đúng không?"
+    },
+    {
+      "scene_id": "B02",
+      "paragraph": 1,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "Nhưng khoan buồn vội — phần lớn số tiền đó thực ra không hề mất trắng đâu!",
+      "text_tts": "Nhưng khoan buồn vội, phần lớn số tiền đó thực ra không hề mất trắng đâu!"
+    },
+    {
+      "scene_id": "B03",
+      "paragraph": 1,
+      "beat_type": "SETUP",
+      "text_display": "Ví dụ lương 20 triệu, theo mức giảm trừ bản thân mới 15,5 triệu năm 2026, bình thường bạn chỉ đóng hơn 100 nghìn tiền thuế mỗi tháng.",
+      "text_tts": "Ví dụ lương hai mươi triệu, theo mức giảm trừ bản thân mới mười lăm phẩy năm triệu năm hai nghìn không trăm hai mươi sáu, bình thường bạn chỉ đóng hơn một trăm nghìn tiền thuế mỗi tháng."
+    },
+    {
+      "scene_id": "B04",
+      "paragraph": 2,
+      "beat_type": "EXPLAIN",
+      "text_display": "Thế nhưng tới tháng nhận thêm 40 triệu thưởng Tết, kế toán cộng dồn lên 60 triệu nên hệ thống đẩy tạm phần thưởng lên bậc thuế 20%.",
+      "text_tts": "Thế nhưng tới tháng nhận thêm bốn mươi triệu thưởng Tết, kế toán cộng dồn lên sáu mươi triệu nên hệ thống đẩy tạm phần thưởng lên bậc thuế hai mươi phần trăm."
+    },
+    {
+      "scene_id": "B05",
+      "paragraph": 2,
+      "beat_type": "DATA_BOMB",
+      "text_display": "Kết quả là tháng đó bạn bị tạm trừ gần 5 triệu đồng — nhìn phiếu lương mà giật mình luôn!",
+      "text_tts": "Kết quả là tháng đó bạn bị tạm trừ gần năm triệu đồng, nhìn phiếu lương mà giật mình luôn!"
+    },
+    {
+      "scene_id": "B06",
+      "paragraph": 2,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "Mấu chốt nằm ở chữ tạm khấu trừ: đến tháng 3 quyết toán, toàn bộ thu nhập cả năm được chia đều lại cho 12 tháng.",
+      "text_tts": "Mấu chốt nằm ở chữ tạm khấu trừ: đến tháng ba quyết toán, toàn bộ thu nhập cả năm được chia đều lại cho mười hai tháng."
+    },
+    {
+      "scene_id": "B07",
+      "paragraph": 3,
+      "beat_type": "PAYOFF",
+      "text_display": "Tính lại theo khung năm, tiền thuế thực chỉ khoảng 3,4 triệu — tức là bạn được hoàn thẳng về tài khoản hơn 2,8 triệu!",
+      "text_tts": "Tính lại theo khung năm, tiền thuế thực chỉ khoảng ba triệu tư, tức là bạn được hoàn thẳng về tài khoản hơn hai triệu tám!"
+    },
+    {
+      "scene_id": "B08",
+      "paragraph": 3,
+      "beat_type": "ACTION",
+      "text_display": "Nên nhớ giữ chứng từ khấu trừ và mở ứng dụng eTax Mobile nộp tờ khai gợi ý vào tháng 3 nhé.",
+      "text_tts": "Nên nhớ giữ chứng từ khấu trừ và mở ứng dụng i tắc mô bai nộp tờ khai gợi ý vào tháng ba nhé."
+    },
+    {
+      "scene_id": "B09",
+      "paragraph": 3,
+      "beat_type": "ENDING",
+      "text_display": "Năm ngoái bạn có tự làm hoàn thuế lấy lại tiền không, hay để quên luôn rồi?",
+      "text_tts": "Năm ngoái bạn có tự làm hoàn thuế lấy lại tiền không, hay để quên luôn rồi?"
+    }
+  ]
+}

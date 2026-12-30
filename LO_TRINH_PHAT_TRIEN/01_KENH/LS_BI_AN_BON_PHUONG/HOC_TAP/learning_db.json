@@ -1,0 +1,643 @@
+{
+  "version": "12.0-V3",
+  "channel": "LS",
+  "name_vi": "Bí Ẩn Bốn Phương",
+  "updated_at": "2026-12-20T23:32:58",
+  "episodes_logged": [
+    {
+      "episode": "LS_NGAY_007_V11",
+      "date": "2026-12-16",
+      "score_legacy": 9.8,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "LS_NGAY_006_V105",
+      "date": "2026-12-15",
+      "score_legacy": 9.8,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "LS_NGAY_005_V96",
+      "date": "2026-12-14",
+      "score_legacy": 9.8,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "LS_NGAY_004_V96",
+      "date": "2026-12-14",
+      "score_legacy": 9.7,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "LS_NGAY_003_V96",
+      "date": "2026-12-14",
+      "score_legacy": 9.5,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "LS_NGAY_002_V95",
+      "date": "2026-12-13",
+      "score_legacy": 9.2,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "LS_NGAY_009_V12",
+      "date": "2026-12-20",
+      "score": 8.4,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "LS-06C162",
+        "LS-39C07A",
+        "LS-9622C5"
+      ],
+      "graduated_fixed": [],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "LS_NGAY_010_V12",
+      "date": "2026-12-20",
+      "score": 8.6,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "LS-33F8DB",
+        "LS-6E20EF",
+        "LS-9410E4"
+      ],
+      "graduated_fixed": [],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "LS_V123_ZERO_JITTER_LOCK",
+      "date": "2026-12-20",
+      "score": 8.8,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "LS-D1EFB4",
+        "LS-E6AAD0",
+        "LS-FBF5FE"
+      ],
+      "graduated_fixed": [
+        "LS-MD_5658CC",
+        "LS-MD_C2BE6A",
+        "LS-MD_0F7B7E",
+        "LS-MD_40FBB6",
+        "LS-MD_99D966",
+        "LS-MD_DE7EE9",
+        "LS-MD_555ECD",
+        "LS-MD_044FF1",
+        "LS-MD_62C0A7",
+        "LS-MD_70C3EF"
+      ],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "LS_NGAY_011",
+      "date": "2026-12-20",
+      "score": 9.7,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "LS-2BFDDB",
+        "LS-40037C",
+        "LS-BC1F12"
+      ],
+      "graduated_fixed": [
+        "LS-39C07A",
+        "LS-9622C5",
+        "LS-06C162"
+      ],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "LS_NGAY_008",
+      "date": "2026-12-20",
+      "score": 8.9,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "LS-0C77BC",
+        "LS-6F0BB9",
+        "LS-90458B"
+      ],
+      "graduated_fixed": [
+        "LS-6E20EF",
+        "LS-9410E4",
+        "LS-33F8DB"
+      ],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "LS_LONG_02_V12",
+      "date": "2026-12-20",
+      "score": 8.8,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "LS-58E918",
+        "LS-BA86E0",
+        "LS-D814DE"
+      ],
+      "graduated_fixed": [
+        "LS-FBF5FE",
+        "LS-D1EFB4",
+        "LS-E6AAD0"
+      ],
+      "source": "v12_record_episode"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "LS-MD_5658CC",
+      "key": "MD_5658CC",
+      "category": "visual",
+      "title": "BẢN ĐỒ & MẶT CẮT CODE PHẢI DÙNG ĐƯỜNG CONG HỮU CƠ & VẬT LIỆU THẬT (Chứng thực từ `LS_NGAY_007_V11`)",
+      "rule": "Khi code bản đồ lịch sử (như Con đường Tơ lụa trên biển) tuyệt đối CẤM vẽ lục địa bằng đa giác thẳng 5–6 cạnh thô kiểu sơ đồ trường học — PHẢI vẽ bằng đường cong Bezier mượt mà nhiều nút (`drawOrganicContinent`) có bóng đổ địa hình; với mặt cắt X-Ray khoang kín (thân tàu gỗ, hầm cổ), dùng nền khoang gỗ tối thay vì nền trắng phẳng để cổ vật sáng màu bật nổi như *Animagraffs*…",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-MD_C2BE6A",
+      "key": "MD_C2BE6A",
+      "category": "audio",
+      "title": "V10.5 TIER B DRY-WIT × MÔ HÌNH KHẢO CỔ GIẤY CỔ SÁNG `#F5EFE4` (Chứng thực từ `LS_NGAY_006_V105`)",
+      "rule": "Kết hợp nhịp điều tra trinh thám lịch sử với **chất duyên ngầm Tier B** (`fxStepZoomPunch` mở Hook, 1–2 Meme Cut-In `≥ 1080p` từ `meme_library/` như `meme_cat_shocked` `2.5K` / `meme_clock_waiting` `2.7K` gắn đúng `BGM_CUT`, side-note viết tay `PatrickHand`, nét bút đỏ tự vẽ — tuyệt đối KHÔNG đùa cợt trên bi kịch lịch sử!) cùng **3 mô hình khảo cổ 24fps trên giấy cổ biên tập…",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-MD_0F7B7E",
+      "key": "MD_0F7B7E",
+      "category": "visual",
+      "title": "Khớp hình học khảo cổ thật trên bản in minh họa",
+      "rule": "Khi tạo bản in phục dựng kiến trúc cổ (gò nền đất, tàn tích, hiện vật), khóa sát mô tả hình học thực tế (vd gò nền đất phẳng thay vì thiên kiến kim tự tháp bậc thang) để không gây lệch kỳ vọng khảo cổ giữa cảnh mở và cảnh phục dựng.",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-MD_40FBB6",
+      "key": "MD_40FBB6",
+      "category": "tech",
+      "title": "Sạch vật thể hiện đại trong ảnh tư liệu lịch sử",
+      "rule": "Khi chọn hoặc crop ảnh di tích lịch sử (như tường đá cổ, phế tích), loại sạch ghế công viên, mái tôn, cửa kính hiện đại ra khỏi khung nhìn và tuyệt đối không đặt chữ tiêu đề đè lên vật thể gây nhiễu.",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-MD_99D966",
+      "key": "MD_99D966",
+      "category": "pacing",
+      "title": "Nhịp thị giác sống động & Match-Cut đặc trưng `LS`",
+      "rule": "Mọi câu > 3,5 giây (Short) hoặc > 5 giây (Long) bắt buộc chia ≥2 góc cắt chủ động hoặc kết hợp clip thực tế CC0 chuyển động (sương rừng, mây trôi, lửa/nước) + tối thiểu **1–2 cú Match-Cut** gắn manh mối thật (bóc tán rừng LiDAR, lõi trầm tích hóa cảnh quan).",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-MD_DE7EE9",
+      "key": "MD_DE7EE9",
+      "category": "audio",
+      "title": "Thu giọng 1-shot liền mạch + 2 cú `BGM_CUT` trinh thám",
+      "rule": "Giữ nguyên 1 giọng kể trầm ấm (`Charon`, `3,70–4,05 từ/giây`, 0 `aecho`) và đặt 2 điểm ngắt nhạc BGM về 0% (`vine_boom` ở cú lật hồ sơ + `record_stop` ở bằng chứng lật kèo) kèm Foley đời thật CC0 để tăng độ chân thực hồ sơ điều tra.",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-MD_555ECD",
+      "key": "MD_555ECD",
+      "category": "pacing",
+      "title": "Mở Hook 0–2s bằng thị giác tương phản cao",
+      "rule": "Nếu dùng clip quay thật trời mù sương ở giây mở đầu, chỉ giữ 1,2–1,5s rồi cắt crash-zoom ngay vào chủ thể rực sáng/tương phản cao để khóa mắt người xem lướt Shorts trong 1,5 giây đầu tiên.",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-MD_044FF1",
+      "key": "MD_044FF1",
+      "category": "tech",
+      "title": "Lọc tuyệt đối xe cộ & mái tôn hiện đại ở cảnh bản làng/di tích cổ",
+      "rule": "Dù đã crop sạch sàn du lịch, vẫn kiểm kỹ góc khung để không lọt xe hơi trắng hay bạt xanh hiện đại trong các cảnh gợi không khí cổ xưa; neo ghi chú nghiêng (`side-note`) sát vùng manh mối kèm mũi tên nhỏ thay vì đặt trôi góc trên.",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-MD_62C0A7",
+      "key": "MD_62C0A7",
+      "category": "audio",
+      "title": "Khóa 1 model TTS duy nhất xuyên suốt tập (`V12.0`)",
+      "rule": "Tuyệt đối không để cơ chế fallback nhảy qua nhiều model TTS trong cùng 1 tập (gây đổi màu giọng/vùng miền đột ngột); ưu tiên thu 100% bài bằng `gemini-3.1-flash-tts-preview` (`Charon`), nếu API quá tải thì xoay key/retry hoặc chuyển toàn bộ 100% bài sang `VieNeu-TTS v3 Turbo` (`Thiện Minh`, `1.00×`).",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-MD_70C3EF",
+      "key": "MD_70C3EF",
+      "category": "pacing",
+      "title": "So sánh trực diện bằng Split-Screen & giữ chuẩn vàng `~60–63s` cho Shorts",
+      "rule": "Với các phép so sánh quy mô cổ đại vs hiện đại (vd khối đá 26 tấn = 15 ô tô), dựng Split-Screen chia đôi 1 khung hình thật sắc nét kết hợp clip quay thật CC0 (mây/nước/rừng) và gọt kịch bản `~225–235 từ` để khóa thời lượng vàng `60–63s`.",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-39C07A",
+      "key": null,
+      "category": "pacing",
+      "title": "Thời lượng Short 60.7s hơi sát trần 60s",
+      "rule": "Giữ kịch bản Short LS gọn trong 195–215 từ để tổng thời lượng đạt 50–56s, tăng tỷ lệ xem lại Seamless Loop",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_NGAY_009_V12"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-9622C5",
+      "key": null,
+      "category": "visual",
+      "title": "Chênh sáng gắt khi cắt từ clip đêm (Big Ben/đồng hồ tối) sang giấy cổ sáng #F5EFE4",
+      "rule": "Ưu tiên clip ban ngày/hoàng hôn sáng ấm ngay trước mô hình giấy cổ #F5EFE4 hoặc nâng luma clip chuyển tiếp lên >=80 để giảm sốc sáng mắt trên điện thoại",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_NGAY_009_V12"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-06C162",
+      "key": null,
+      "category": "visual",
+      "title": "Cảnh cận điện thoại cuối video (52–59s) có tông xanh lạnh gốc cần chỉnh ấm",
+      "rule": "Khi săn clip cảnh hiện đại cuối Short LS, ưu tiên clip ánh sáng ấm tự nhiên (golden/indoor warm) để đồng bộ hoàn toàn với bảng màu hồ sơ cổ điển",
+      "status": "VERIFIED_FIXED",
+      "severity": "LOW",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_NGAY_009_V12"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-6E20EF",
+      "key": null,
+      "category": "audio",
+      "title": "Beat ngắn B08 đạt 5.65 từ/giây vượt nhẹ ngưỡng cảnh báo 5.45",
+      "rule": "Khi viết câu twist ngắn (<15 từ) trong đoạn paragraph, thêm 1 dấu phẩy hoặc ngắt nhịp ngắn để TTS không dồn tốc độ quá 5.3 từ/giây",
+      "status": "VERIFIED_FIXED",
+      "severity": "LOW",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_NGAY_010_V12"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-9410E4",
+      "key": null,
+      "category": "visual",
+      "title": "Cảnh xuồng nhỏ màu xanh sáng (17.9–20.8s) trông hơi hiện đại so với năm 1872",
+      "rule": "Ưu tiên săn clip xuồng gỗ mộc màu tự nhiên (không sơn xanh nhựa/can đỏ) khi làm chủ đề hàng hải thế kỷ 19",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_NGAY_010_V12"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-33F8DB",
+      "key": null,
+      "category": "visual",
+      "title": "Ma trận 45 thùng cồn trong mô hình Gibraltar có thể thêm bóng trụ 3D nhẹ để tăng chiều sâu vật liệu gỗ",
+      "rule": "Với các sơ đồ hiện vật dạng lưới (thùng gỗ, cổ vật), bổ sung gradient hình trụ và vân gỗ mềm để đạt cảm giác cận photoreal hơn",
+      "status": "VERIFIED_FIXED",
+      "severity": "LOW",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_NGAY_010_V12"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-FBF5FE",
+      "key": null,
+      "category": "tech",
+      "title": "V12.3 Zero-Jitter: Render đồng bộ canvas.toDataURL + intra-only (-g 1 -bf 0)",
+      "rule": "BẮT BUỘC render mọi cảnh <canvas> bằng render_parallel_v12.mjs V12.3 (đọc đồng bộ canvas.toDataURL, cấm Page.captureScreenshot bất đồng bộ & cấm -c:v copy nối chunk B-frame)",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_V123_ZERO_JITTER_LOCK"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-D1EFB4",
+      "key": null,
+      "category": "visual",
+      "title": "V12.3 Zero-Jitter: Bản đồ/giấy nền 2x supersampled offscreen & Fixed-Anchor Typography",
+      "rule": "Pre-render bản đồ/nền giấy lên offscreen canvas 2x (imageSmoothingQuality='high') để zoom/pan mượt 0 rung nét, và khóa tọa độ cố định cho số liệu (cấm số chạy giật đơn vị sang trái/phải)",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_V123_ZERO_JITTER_LOCK"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-E6AAD0",
+      "key": null,
+      "category": "tech",
+      "title": "V12.3 Pre-Delivery Smoothness Audit bắt buộc qua qa_check.py --video",
+      "rule": "Trước khi đóng gói Đợt 5/5 trên cả 10 kênh, bắt buộc vượt cổng V12.3 Zero-Jitter trong qa_check.py --video xác nhận 0 khung hình đứng lặp (frozen duplicate frames) trong các cảnh chuyển động",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_V123_ZERO_JITTER_LOCK"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "LS-BC1F12",
+      "key": null,
+      "category": "tech",
+      "title": "VIDEO_MOTION: Clip Pixabay 24fps/23.98fps khi ep fps=30 gay 3:2 pulldo",
+      "rule": "VIDEO_MOTION: Clip Pixabay 24fps/23.98fps khi ep fps=30 gay 3:2 pulldown lap 2/9 khung -> Fix: setpts=0.8*(PTS-STARTPTS) (0.7992 cho 23.976fps) + -t dai hon 1.25x de quy doi 1:1 thanh 30.00fps muot 0 khung dung",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_NGAY_011"
+      ]
+    },
+    {
+      "id": "LS-2BFDDB",
+      "key": null,
+      "category": "visual",
+      "title": "TYPOGRAPHY: Font DejaVu Sans Mono tren giay luu tru #F5EFE4 bi lech da",
+      "rule": "TYPOGRAPHY: Font DejaVu Sans Mono tren giay luu tru #F5EFE4 bi lech dau tieng Viet o chu in hoa -> Fix: khoa cung Be Vietnam Pro / Inter / DejaVu Sans cho toan bo nhan tieng Viet trong Canvas",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_NGAY_011"
+      ]
+    },
+    {
+      "id": "LS-40037C",
+      "key": null,
+      "category": "visual",
+      "title": "MEDIA_QA: Pixabay tra ve clip 3D CGI lac de (C-130 quan su, heo dat va",
+      "rule": "MEDIA_QA: Pixabay tra ve clip 3D CGI lac de (C-130 quan su, heo dat vang) va anh FBI 1972 309x392px -> Fix: kiem contact sheet bang mat that loai CGI va tach anh tu lieu nho ra khoi real_media de nhung 1:1 vao Canvas",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_NGAY_011"
+      ]
+    },
+    {
+      "id": "LS-0C77BC",
+      "key": null,
+      "category": "script",
+      "title": "COLOR_KEY: Bo loc despill=green sau colorkey lam the Hook vang #FFD60A",
+      "rule": "COLOR_KEY: Bo loc despill=green sau colorkey lam the Hook vang #FFD60A bi nga cam vi vang = do + xanh luc -> Fix: chi dung colorkey=0x00FF00:0.20:0.06 giu nguyen vang #FFD60A chuan",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_NGAY_008"
+      ]
+    },
+    {
+      "id": "LS-90458B",
+      "key": null,
+      "category": "visual",
+      "title": "COLOR_GRADE: Clip ban xoay gom kim loai toi xanh lanh bi Anti-AI-Theme",
+      "rule": "COLOR_GRADE: Clip ban xoay gom kim loai toi xanh lanh bi Anti-AI-Theme gan co 37% dark-navy -> Fix: tang am eq=brightness=0.06:gamma_r=1.15:gamma_b=0.84 dong bo anh sang ban ngay",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_NGAY_008"
+      ]
+    },
+    {
+      "id": "LS-6F0BB9",
+      "key": null,
+      "category": "tech",
+      "title": "MEDIA_QA: Pixabay tra ve clip 3D CGI phe tich duoi bien (318890.mp4) -",
+      "rule": "MEDIA_QA: Pixabay tra ve clip 3D CGI phe tich duoi bien (318890.mp4) -> Fix: loai thang qua contact sheet va thay bang anh bao tang gom Chu Dau the ky 15 that CC0 tu Wikimedia Commons",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_NGAY_008"
+      ]
+    },
+    {
+      "id": "LS-58E918",
+      "key": null,
+      "category": "visual",
+      "title": "Kho footage video Long 24 tai san / 9 clip chua dat nguong 40+ clip",
+      "rule": "San toi thieu 35-45+ clip/anh khong lap cho video Long de giam moi cu anh tinh xuong 6-10s",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_LONG_02_V12"
+      ]
+    },
+    {
+      "id": "LS-BA86E0",
+      "key": null,
+      "category": "audio",
+      "title": "Hoi ket Segment 09 RMS -22.3 dBFS diu hon trung vi -16.8 dBFS",
+      "rule": "Chuan hoa do lon tung hoi (per-act loudness match) truoc khi ghep master Long de giu luc cuon doan Binge Bridge",
+      "status": "ACTIVE",
+      "severity": "LOW",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_LONG_02_V12"
+      ]
+    },
+    {
+      "id": "LS-D814DE",
+      "key": null,
+      "category": "visual",
+      "title": "Zoompan cham tren anh tinh dai gay lap khung & alimiter thieu level=disabled gay vo dinh AAC",
+      "rule": "Scale anh tinh 4800px + dich >=1.30px/khung (0 khung dung) va khoa alimiter=limit=0.76:level=disabled khi xuat AAC",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LS_LONG_02_V12"
+      ]
+    }
+  ],
+  "youtube_signals": {}
+}

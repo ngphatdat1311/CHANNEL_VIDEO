@@ -1,0 +1,53 @@
+======================================================================
+1. TIÊU ĐỀ ĐỀ XUẤT TỐT NHẤT (AI CHỌN SẴN)
+======================================================================
+7 Bẫy Vật Lý Vô Hình Trên Đường Phố Việt Nam Ai Cũng Gặp
+
+--- Phương án tiêu đề tham khảo A/B ---
+Option 2: 7 Cái Bẫy Vật Lý Chết Người Trên Đường Việt Bạn Gặp Mỗi Ngày
+Option 3: Vì Sao Mưa Đầu Trơn Hơn Đường Ngập? 7 Bẫy Vật Lý Giao Thông
+Option 4: Đổ Đèo Mất Phanh & Điểm Mù 15m: 7 Bẫy Vật Lý Cần Biết Ngay
+Option 5: 3 Thói Quen Lái Xe Làm Ngược Vật Lý Khiến Nhiều Người Trả Giá
+
+======================================================================
+2. MÔ TẢ VIDEO (COPY DÁN 1 LẦN — ĐÃ TÍCH HỢP CHAPTERS, NGUỒN & HASHTAG)
+======================================================================
+10 phút mưa đầu trơn hơn cả đường ngập, điểm mù xe đầu kéo nuốt gọn cả 2 chiếc xe máy, lốp non hơi chạy cao tốc nóng vượt 120°C trước khi phát nổ — hầu hết tai nạn bất ngờ trên đường phố Việt Nam đều bắt nguồn từ những quy luật vật lý vô hình diễn ra ngay dưới bánh xe của bạn.
+
+Trong hồ sơ giải mã dài 11 phút này, Khoa Học Giải Mã mở mặt cắt từng cơ chế thật đằng sau 7 cái bẫy vật lý quen thuộc nhất từ nội đô Hà Nội – Sài Gòn, cao tốc cho tới đường đèo dốc cuối năm, kèm bảng 7 Quy Tắc 3 Giây Sinh Tồn ai cũng áp dụng được ngay.
+
+📌 MỤC LỤC (CHAPTERS):
+00:00 Mở hồ sơ: 7 bẫy vật lý vô hình & 3 thói quen hay làm ngược
+01:08 Bẫy 1 & 2: 10 phút mưa đầu tiên & Nêm nước trượt bánh Hydroplaning (NASA)
+03:28 Bẫy 3 & 4: 4 vùng điểm mù xe container 16m & Lực hút gió Bernoulli
+05:54 Bẫy 5 & 6: Lốp non hơi uốn gập nổ lốp >120°C & Sôi dầu phanh đổ đèo Vapor Lock
+08:46 Bẫy 7 & Tổng kết: Thủy kích cong tay biên chữ S & 7 Quy Tắc 3 Giây Sinh Tồn
+10:43 Chia sẻ trải nghiệm thực tế & Gợi ý khám phá tiếp theo
+
+📚 NGUỒN KHOA HỌC THAM KHẢO:
+- NASA Technical Note — Walter B. Horne (Aquaplaning / Hydroplaning speed formula): https://en.wikipedia.org/wiki/Aquaplaning
+- Vehicle Blind Spot Geometry (FMCSA / Heavy Truck Sightlines): https://en.wikipedia.org/wiki/Vehicle_blind_spot
+- Bernoulli's Principle (Aerodynamic Static Pressure Drop): https://en.wikipedia.org/wiki/Bernoulli%27s_principle
+- Brake Fluid DOT 3/4 Hygroscopic Wet Boiling Point & Vapor Lock: https://en.wikipedia.org/wiki/Brake_fluid
+- Engine Hydrolock (Incompressibility of Water in Cylinder): https://en.wikipedia.org/wiki/Hydrolock
+
+🎵 BẢN QUYỀN ÂM NHẠC (CC BY 4.0):
+"Deep Noise", "Cipher", "Newer Wave", "Spy Glass" — Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+#KhoaHocGiaiMa #VatLyDoiSong #AnToanGiaoThong #KienThucThuVi #GiaiMaKhoaHoc
+
+======================================================================
+3. BÌNH LUẬN GHIM (PINNED COMMENT)
+======================================================================
+Trong 7 cái bẫy vật lý trên đường phố Việt Nam vừa rồi (10 phút mưa đầu, trượt nước cao tốc, điểm mù container, hút gió xe tải, lốp non nổ nhiệt, sôi dầu phanh đổ đèo hay thủy kích đường ngập), bạn đã từng thót tim thoát hiểm trước tình huống nào chưa? Hãy kể lại trải nghiệm thật của bạn bên dưới để mọi người cùng cảnh giác hơn dịp cuối năm nhé!
+
+======================================================================
+4. GỢI Ý TEST A/B THUMBNAIL & MÀN HÌNH KẾT THÚC (YOUTUBE STUDIO)
+======================================================================
+- Thumbnail A (`thumbnail_A.png`): Giao thông xe máy Việt Nam thực tế + "7 BẪY ĐƯỜNG PHỐ VÔ HÌNH!" (ưu tiên chạy chính).
+- Thumbnail B (`thumbnail_B.png`): Xe container cao tốc + vùng đỏ điểm mù 15m + "ĐIỂM MÙ CHẾT NGƯỜI" (A/B test tỷ lệ nhấp).
+- Thumbnail C (`thumbnail_C.png`): Đường đèo sương mù trơn ướt + "ĐỔ ĐÈO MẤT PHANH? VÌ 1 THÓI QUEN!" (A/B test nhóm tài xế đi đèo).
+- Phụ đề mềm (`phu_de_vi.srt`): Đã nhúng track Soft CC tiếng Việt vào file MP4, đồng thời upload kèm tệp `.srt` rời trong YouTube Studio để tối ưu tìm kiếm & bật/tắt CC.
+- End-Screen (`10:12 – 10:22`): Đặt 2 thẻ Video đề xuất & Danh sách phát khớp đúng 2 khung viền đứt trên màn hình kết thúc.

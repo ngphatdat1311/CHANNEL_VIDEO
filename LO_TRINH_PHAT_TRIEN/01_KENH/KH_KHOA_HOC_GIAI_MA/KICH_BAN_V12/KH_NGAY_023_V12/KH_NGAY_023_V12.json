@@ -1,0 +1,106 @@
+{
+  "episode_id": "KH_NGAY_023_V12",
+  "channel": "KH",
+  "format": "SHORT",
+  "version": "V12.3",
+  "edit_archetype": 2,
+  "edit_archetype_name": "Split-Screen Battle (Split Contrast -> Before/After Slider -> Proof)",
+  "ending_type": "MIC_DROP",
+  "title_vi": "Đóng kín cửa bật máy sưởi qua đêm: cái bẫy không mùi!",
+  "hook_card_yellow": {
+    "line1": "BẬT MÁY SƯỞI PHÒNG KÍN",
+    "line2": "CÁI BẪY KHÔNG MÙI!",
+    "duration_sec": 3.1
+  },
+  "bgm_track": "bgm_doc_deep_noise.mp3",
+  "voice": {
+    "engine": "gemini-3.1-flash-tts-preview",
+    "voice_name": "Puck",
+    "gender": "male",
+    "mode": "paragraph",
+    "target_wps": "4.20-4.60"
+  },
+  "lines": [
+    {
+      "id": "B01",
+      "paragraph": 1,
+      "beat_type": "HOOK_YELLOW_CARD",
+      "bgm_cut": false,
+      "text_display": "Trời rét căm căm, đóng kín cửa bật máy sưởi cả đêm — sáng dậy đầu nặng trĩu, có phải phòng bạn hết sạch oxy?",
+      "text_tts": "Trời rét căm căm, đóng kín cửa bật máy sưởi cả đêm — sáng dậy đầu nặng trĩu, có phải phòng bạn hết sạch ô-xy?",
+      "transition_out": "hard_cut"
+    },
+    {
+      "id": "B02",
+      "paragraph": 1,
+      "beat_type": "MYTH_BUST_ELECTRIC",
+      "bgm_cut": true,
+      "text_display": "Thực ra máy sưởi điện gốm hay dầu KHÔNG hề đốt oxy — vì chúng chỉ làm nóng dây điện trở, không có phản ứng cháy!",
+      "text_tts": "Thực ra máy sưởi điện gốm hay dầu không hề đốt ô-xy — vì chúng chỉ làm nóng dây điện trở, không có phản ứng cháy!",
+      "transition_out": "hard_cut"
+    },
+    {
+      "id": "B03",
+      "paragraph": 2,
+      "beat_type": "MODEL_1_CO2_HUMIDITY",
+      "bgm_cut": false,
+      "text_display": "Thứ làm bạn mệt rũ là không khí bị hút khô độ ẩm, cộng với khí CO2 từ hơi thở tích tụ vượt 2.000 ppm!",
+      "text_tts": "Thứ làm bạn mệt rũ là không khí bị hút khô độ ẩm, cộng với khí xê-ô-hai từ hơi thở tích tụ vượt hai nghìn pi-pi-em!",
+      "transition_out": "txTactileSlidePush('left')"
+    },
+    {
+      "id": "B04",
+      "paragraph": 2,
+      "beat_type": "DEADLY_CONTRAST_COAL",
+      "bgm_cut": true,
+      "text_display": "Nhưng cái bẫy chết người thật sự là đốt than tổ ong hay than củi trong phòng kín để sưởi ấm qua đêm!",
+      "text_tts": "Nhưng cái bẫy chết người thật sự là đốt than tổ ong hay than củi trong phòng kín để sưởi ấm qua đêm!",
+      "transition_out": "hard_cut"
+    },
+    {
+      "id": "B05",
+      "paragraph": 3,
+      "beat_type": "CO_SILENT_KILLER",
+      "bgm_cut": false,
+      "text_display": "Than cháy thiếu gió sẽ sinh khí CO — hoàn toàn không màu, không mùi, người đang ngủ không thể nào nhận ra!",
+      "text_tts": "Than cháy thiếu gió sẽ sinh khí xê-ô — hoàn toàn không màu, không mùi, người đang ngủ không thể nào nhận ra!",
+      "transition_out": "txZoomThrough"
+    },
+    {
+      "id": "B06",
+      "paragraph": 3,
+      "beat_type": "MODEL_2_CO_HEMOGLOBIN",
+      "bgm_cut": true,
+      "text_display": "Khi hít vào, khí CO bám chặt vào hồng cầu mạnh gấp 200 lần oxy, cắt đứt nguồn dưỡng khí lên não tức thì!",
+      "text_tts": "Khi hít vào, khí xê-ô bám chặt vào hồng cầu mạnh gấp hai trăm lần ô-xy, cắt đứt nguồn dưỡng khí lên não tức thì!",
+      "transition_out": "hard_cut"
+    },
+    {
+      "id": "B07",
+      "paragraph": 4,
+      "beat_type": "SAFE_FIX_WINDOW",
+      "bgm_cut": false,
+      "text_display": "Để ngủ ngon và an toàn: luôn hé cửa sổ 2 đến 3 phân cho khí tươi lưu thông và đặt thêm chậu nước giữ ẩm!",
+      "text_tts": "Để ngủ ngon và an toàn: luôn hé cửa sổ hai đến ba phân cho khí tươi lưu thông và đặt thêm chậu nước giữ ẩm!",
+      "transition_out": "hard_cut"
+    },
+    {
+      "id": "B08",
+      "paragraph": 4,
+      "beat_type": "SAFE_FIX_NO_COAL",
+      "bgm_cut": false,
+      "text_display": "Giữ độ ẩm quanh 45–55%, và tuyệt đối không bao giờ mang bếp than vào phòng đóng kín cửa!",
+      "text_tts": "Giữ độ ẩm quanh bốn mươi lăm đến năm mươi lăm phần trăm, và tuyệt đối không bao giờ mang bếp than vào phòng đóng kín cửa!",
+      "transition_out": "hard_cut"
+    },
+    {
+      "id": "B09",
+      "paragraph": 4,
+      "beat_type": "ENDING_MIC_DROP",
+      "bgm_cut": false,
+      "text_display": "Nhiệt độ ngủ sâu tốt nhất chỉ 20–22°C — phòng càng nóng kín càng dễ đánh đổi bằng sức khỏe!",
+      "text_tts": "Nhiệt độ ngủ sâu tốt nhất chỉ hai mươi đến hai mươi hai độ xê — phòng càng nóng kín càng dễ đánh đổi bằng sức khỏe!",
+      "transition_out": "clean_end"
+    }
+  ]
+}

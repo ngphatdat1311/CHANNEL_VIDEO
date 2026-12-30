@@ -1,0 +1,119 @@
+{
+  "version": "11.0",
+  "updated": "2026-12-15",
+  "policy": "ZERO Content-ID Strikes · 100% Instrumental (Nhạc Không Lời) Modern TikTok/CapCut-Vibe Beats + Real Foley First (NO synthetic sine-wave BGM, NO vocal tracks!). Normalize BGM to -14 LUFS first, mix at audible -12.5 dB + gentle 2.2:1 sidechain ducking so rhythm is clearly audible on phone speakers from second 0.0!",
+  "approved_free_sources": {
+    "bgm": [
+      {
+        "name": "YouTube Audio Library (No Attribution Required)",
+        "url": "https://studio.youtube.com/channel/UC/music",
+        "license_tier": "TIER_1_SAFE",
+        "attribution_required": false,
+        "notes": "Gold standard for YouTube YPP & AFF — 0% Content-ID risk."
+      },
+      {
+        "name": "Incompetech / Kevin MacLeod (CC BY 4.0)",
+        "url": "https://incompetech.com/music/royalty-free/music.html",
+        "license_tier": "TIER_2_CC_BY",
+        "attribution_required": true,
+        "notes": "Huge cinematic/quirky/mystery library. Must paste exact CC BY 4.0 credit line into noi_dung_dang_vi.txt."
+      },
+      {
+        "name": "Wikimedia Commons Audio (CC0 / Public Domain / CC BY)",
+        "url": "https://commons.wikimedia.org/wiki/Category:Audio_files",
+        "license_tier": "TIER_1_OR_2",
+        "attribution_required": "check_license",
+        "notes": "Verify exact license per file; never use NC or ND."
+      },
+      {
+        "name": "Pixabay Music (Non-ContentID Verified Only)",
+        "url": "https://pixabay.com/music/",
+        "license_tier": "TIER_1_SAFE",
+        "attribution_required": false,
+        "notes": "Check the Pixabay license badge; avoid tracks marked 'Content ID registered'."
+      }
+    ],
+    "foley_sfx": [
+      {
+        "name": "Wikimedia Commons Sound Effects (CC0 / PD / CC BY)",
+        "url": "https://commons.wikimedia.org/wiki/Category:Sound_effects",
+        "license_tier": "TIER_1_OR_2"
+      },
+      {
+        "name": "Freesound.org (Filter: Creative Commons 0 ONLY)",
+        "url": "https://freesound.org/search/?f=license:%22Creative+Commons+0%22",
+        "license_tier": "TIER_1_SAFE"
+      },
+      {
+        "name": "CapCut SFX Studio (capcut_sfx_studio.py — 18 transitions/accents)",
+        "url": "local://02_HE_THONG/tools/capcut_sfx_studio.py",
+        "license_tier": "TIER_1_SAFE",
+        "notes": "Use for crisp transitions/pops/whooshes/vine_boom/record_stop, ALWAYS layered with real CC0 Foley."
+      }
+    ]
+  },
+  "mood_profiles": {
+    "curious_upbeat": {
+      "label_vi": "Khám phá năng động · Tò mò · Sáng tạo",
+      "bpm_range": [108, 126],
+      "ducking_db": -17.5,
+      "channels": ["KH", "SH", "LK", "TT"],
+      "yt_audio_library_keywords": ["pizzicato", "upbeat", "curious", "marimba", "quirky", "bright"],
+      "kevin_macleod_picks": ["Investigations", "Scheming Weasel (faster version)", "Sneaky Snitch", "Monkeys Spinning Monkeys", "Pixelland"]
+    },
+    "mystery_suspense": {
+      "label_vi": "Trinh thám · Lịch sử · Bí ẩn hồi hộp",
+      "bpm_range": [78, 102],
+      "ducking_db": -16.5,
+      "channels": ["LS", "TN"],
+      "yt_audio_library_keywords": ["cinematic suspense", "dark tension", "mystery pulse", "investigative"],
+      "kevin_macleod_picks": ["Controlled Chaos", "Darkest Child", "Spacial Harvest", "Danse Macabre", "Floating Cities"]
+    },
+    "satire_quirky": {
+      "label_vi": "Hài duyên · Châm biếm · Đời sống công sở & tiền bạc",
+      "bpm_range": [105, 122],
+      "ducking_db": -18.0,
+      "channels": ["TC", "QL"],
+      "yt_audio_library_keywords": ["funky bass", "quirky jazz", "playful groove", "cheeky"],
+      "kevin_macleod_picks": ["Funkorama", "Local Forecast - Elevator", "Marty Gots a Plan", "Cool Vibes"]
+    },
+    "warm_storytelling": {
+      "label_vi": "Ấm áp · Đời thường · Tinh tế · Cảm xúc",
+      "bpm_range": [82, 104],
+      "ducking_db": -18.5,
+      "channels": ["MB", "SA"],
+      "yt_audio_library_keywords": ["acoustic guitar warm", "soft piano", "lo-fi chill", "sunlit morning"],
+      "kevin_macleod_picks": ["Carefree", "Acoustic Breeze", "Touching Moments Two", "Almost in F - Tranquillity"]
+    },
+    "tech_modern_pulse": {
+      "label_vi": "Công nghệ hiện đại · Nhịp điện tử gọn sắc",
+      "bpm_range": [112, 128],
+      "ducking_db": -18.0,
+      "channels": ["TT", "LK", "KH"],
+      "yt_audio_library_keywords": ["minimal tech", "modern synth pulse", "clean electronic"],
+      "kevin_macleod_picks": ["Cipher", "Voxel Revolution", "Digital Lemonade", "Future Gladiator"]
+    },
+    "documentary_tension": {
+      "label_vi": "Phim tài liệu thời sự · Kinh tế · Địa chính trị",
+      "bpm_range": [90, 114],
+      "ducking_db": -17.0,
+      "channels": ["TN", "TC", "QL"],
+      "yt_audio_library_keywords": ["news pulse", "documentary underscore", "minimal cello tension"],
+      "kevin_macleod_picks": ["NewsSting", "Corruption", "Unseen Horrors", "Deep Noise"]
+    }
+  },
+  "core_foley_categories": [
+    "camera_shutter",
+    "paper_rip_turn",
+    "water_pour_boil",
+    "wind_rain_ambience",
+    "street_traffic_vn",
+    "door_click_slam",
+    "keyboard_mouse",
+    "coin_cash_paper",
+    "wood_stone_impact",
+    "clock_ticking",
+    "fabric_rustle",
+    "metal_tool_click"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "version": "12.0-V3",
+  "channel_code": "QL",
+  "name_vi": "Quản Lý Dễ Hiểu",
+  "name_en": "Management Made Clear",
+  "monetization_track": "YPP",
+  "sdk_family": "EXPLAINER_SATIRE",
+  "studio_identity": "Editorial Office Drama × CapCut Subtext Edit",
+  "voice_profile": {
+    "primary_engine": "gemini",
+    "gemini_voice": "Kore",
+    "gemini_acting_vi": "Giọng nữ sắc sảo, duyên dáng và gần gũi như chị mentor giỏi tâm lý đang bật mí mánh sinh tồn công sở (~3.8 từ/giây): nhấn nhá thông minh đầy ẩn ý ở câu nói hai nghĩa, nhịp kể có đầu có đuôi cực cuốn, không lên lớp khô khan.",
+    "vieneu_preset": "Mai Anh",
+    "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/QL_ref.wav",
+    "vieneu_temp": 0.52,
+    "gender": "female",
+    "tts_mode": "paragraph",
+    "fallback_engine": "vieneu"
+  },
+  "audio_mix_v12": {
+    "family": "EXPLAINER_SATIRE",
+    "mood": "Witty modern office lo-fi / subtle marimba satire",
+    "bgm_db": -16.2,
+    "bgm_eq_cut_hz": 2400,
+    "bgm_eq_cut_db": -3.0,
+    "sc_threshold": 0.045,
+    "sc_ratio": 1.6,
+    "sc_attack_ms": 28,
+    "sc_release_ms": 370,
+    "subtitle_highlight_hex": "#FDBA74"
+  },
+  "color_system": {
+    "bg": "#EDEBE6",
+    "surface": "#D8D4CA",
+    "ink": "#182230",
+    "primary": "#1B365D",
+    "accent": "#D97706"
+  },
+  "paths": {
+    "shared_engine_root": "../../02_HE_THONG",
+    "constitution": "../../02_HE_THONG/rules/V12_MASTER_CONSTITUTION.md",
+    "roadmap_master_json": "../../02_HE_THONG/roadmap/09_QL_500.json",
+    "cooldown_state_file": "../../02_HE_THONG/state_per_channel/cooldown_QL.json",
+    "dam_sqlite": "../../02_HE_THONG/state_per_channel/asset_dam_v12.sqlite",
+    "upload_delivery_dir": "SAN_PHAM_DANG",
+    "technical_vault_dir": "../../04_LUU_TRU/HO_SO_KY_THUAT/QL",
+    "learning_dir": "HOC_TAP"
+  },
+  "delivery_policy": {
+    "upload_dir_files": [
+      "video.mp4",
+      "thumbnail.png (or thumbnail_A/B/C.png for Long)",
+      "noi_dung_dang.txt"
+    ],
+    "safe_to_delete_after_upload": true,
+    "technical_vault_preserves_copyright_forever": true
+  }
+}

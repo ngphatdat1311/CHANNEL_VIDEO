@@ -1,0 +1,90 @@
+{
+  "episode": "SH_S038",
+  "channel": "SH",
+  "format": "short",
+  "version": "12.2",
+  "voice_gender": "female",
+  "voice_name": "Aoede",
+  "style_preset": "CLEAN_REAL_FOOTAGE_V12_2",
+  "yellow_hook_card": [
+    "UỐNG 1 NGỤM ĐỎ MẶT",
+    "KHÔNG PHẢI MÁU TỐT!"
+  ],
+  "title_options": [
+    "Uống 1 ngụm bia đã đỏ bừng mặt: đô yếu hay cảnh báo gan?",
+    "Đi tiệc cuối năm uống bia đỏ mặt: Đừng tin lời đồn 'nhóm máu tốt'!",
+    "Sự thật sinh học sau khuôn mặt đỏ như tôm luộc khi uống nửa ly bia"
+  ],
+  "title_selected": "Uống 1 ngụm bia đã đỏ bừng mặt: đô yếu hay cảnh báo gan?",
+  "ending_type": "Mic-Drop Punchline",
+  "edit_archetype": 4,
+  "bgm_tone": "serious",
+  "lead_in_s": 0.14,
+  "lines": [
+    {
+      "scene_id": "B01",
+      "paragraph": 1,
+      "beat_type": "HOOK",
+      "text_display": "Đi tiệc tất niên, có người nhấp nửa ly bia mặt đã đỏ như tôm luộc — ai cũng trêu nhóm máu tốt, nhưng sự thật hoàn toàn ngược lại!",
+      "text_tts": "Đi tiệc tất niên, có người nhấp nửa ly bia mặt đã đỏ như tôm luộc, ai cũng trêu nhóm máu tốt, nhưng sự thật hoàn toàn ngược lại!"
+    },
+    {
+      "scene_id": "B02",
+      "paragraph": 1,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "Đỏ mặt không phải máu tốt, mà là dấu hiệu gan bạn đang ứ đọng một chất độc cực mạnh!",
+      "text_tts": "Đỏ mặt không phải máu tốt, mà là dấu hiệu gan bạn đang ứ đọng một chất độc cực mạnh!"
+    },
+    {
+      "scene_id": "B03",
+      "paragraph": 1,
+      "beat_type": "MECHANISM_1",
+      "text_display": "Khi cồn vào cơ thể, gan chia hai bước: bước một biến cồn thành chất độc gây nóng mặt, tim đập nhanh.",
+      "text_tts": "Khi cồn vào cơ thể, gan chia hai bước: bước một biến cồn thành chất độc gây nóng mặt, tim đập nhanh."
+    },
+    {
+      "scene_id": "B04",
+      "paragraph": 2,
+      "beat_type": "MECHANISM_2",
+      "text_display": "Bước hai cần enzyme ALDH2 dọn sạch chất độc đó thành dạng vô hại.",
+      "text_tts": "Bước hai cần en dim a lờ đê hát hai dọn sạch chất độc đó thành dạng vô hại."
+    },
+    {
+      "scene_id": "B05",
+      "paragraph": 2,
+      "beat_type": "DATA_BOMB",
+      "text_display": "Nhưng theo Viện Y tế Quốc gia Mỹ, khoảng 36% người Đông Á mang biến thể gen khiến ALDH2 hoạt động cực chậm.",
+      "text_tts": "Nhưng theo Viện Y tế Quốc gia Mỹ, khoảng ba mươi sáu phần trăm người Đông Á mang biến thể gen khiến a lờ đê hát hai hoạt động cực chậm."
+    },
+    {
+      "scene_id": "B06",
+      "paragraph": 2,
+      "beat_type": "VISUAL_CLIMAX",
+      "text_display": "Chất độc ứ lại trong máu làm mạch máu dưới da giãn rộng, khiến mặt bạn đỏ bừng, nóng ran và choáng váng.",
+      "text_tts": "Chất độc ứ lại trong máu làm mạch máu dưới da giãn rộng, khiến mặt bạn đỏ bừng, nóng ran và choáng váng."
+    },
+    {
+      "scene_id": "B07",
+      "paragraph": 3,
+      "beat_type": "WARNING",
+      "bgm_cut": true,
+      "text_display": "Đáng lo nhất: chất độc này gây hại tế bào, khiến người đỏ mặt nếu cố uống thường xuyên có nguy cơ ung thư thực quản cao hơn hẳn.",
+      "text_tts": "Đáng lo nhất: chất độc này gây hại tế bào, khiến người đỏ mặt nếu cố uống thường xuyên có nguy cơ ung thư thực quản cao hơn hẳn."
+    },
+    {
+      "scene_id": "B08",
+      "paragraph": 3,
+      "beat_type": "MYTH_BUST",
+      "text_display": "Vì do gen nên không thể tập uống cho quen hay dùng mẹo che đỏ mặt được đâu.",
+      "text_tts": "Vì do gen nên không thể tập uống cho quen hay dùng mẹo che đỏ mặt được đâu."
+    },
+    {
+      "scene_id": "B09",
+      "paragraph": 3,
+      "beat_type": "ENDING",
+      "text_display": "Tiệc cuối năm nay, thấy bạn mình vừa uống đã đỏ mặt, đừng ép thêm ly nữa — đó là còi báo động đang cứu họ!",
+      "text_tts": "Tiệc cuối năm nay, thấy bạn mình vừa uống đã đỏ mặt, đừng ép thêm ly nữa, đó là còi báo động đang cứu họ!"
+    }
+  ]
+}

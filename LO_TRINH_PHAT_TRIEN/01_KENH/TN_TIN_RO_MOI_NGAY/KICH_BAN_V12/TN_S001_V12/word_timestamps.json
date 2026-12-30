@@ -1,0 +1,2813 @@
+{
+  "version": "12.0",
+  "engine": "faster-whisper-large-v3-turbo-int8-cpu",
+  "channel": "TN",
+  "highlight_color": "#FDE047",
+  "audio_file": "dialogue_master_vi.wav",
+  "audio_duration_s": 55.21,
+  "align_elapsed_s": 43.56,
+  "stats": {
+    "exact_matched": 221,
+    "total_words": 230,
+    "exact_match_rate": 0.961,
+    "whisper_raw_words": 233
+  },
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 1.83,
+      "text": "Trước đây chạy xe từ Hà Nội về",
+      "words": [
+        {
+          "w": "Trước",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "w": "đây",
+          "start": 0.3,
+          "end": 0.48
+        },
+        {
+          "w": "chạy",
+          "start": 0.48,
+          "end": 0.72
+        },
+        {
+          "w": "xe",
+          "start": 0.72,
+          "end": 0.94
+        },
+        {
+          "w": "từ",
+          "start": 0.94,
+          "end": 1.12
+        },
+        {
+          "w": "Hà",
+          "start": 1.12,
+          "end": 1.4
+        },
+        {
+          "w": "Nội",
+          "start": 1.4,
+          "end": 1.6
+        },
+        {
+          "w": "về",
+          "start": 1.6,
+          "end": 1.84
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 1.84,
+      "end": 3.59,
+      "text": "Nghệ An hay Sài Gòn ra Nha Trang",
+      "words": [
+        {
+          "w": "Nghệ",
+          "start": 1.84,
+          "end": 2.1
+        },
+        {
+          "w": "An",
+          "start": 2.1,
+          "end": 2.3
+        },
+        {
+          "w": "hay",
+          "start": 2.3,
+          "end": 2.52
+        },
+        {
+          "w": "Sài",
+          "start": 2.52,
+          "end": 2.8
+        },
+        {
+          "w": "Gòn",
+          "start": 2.8,
+          "end": 3.0
+        },
+        {
+          "w": "ra",
+          "start": 3.0,
+          "end": 3.2
+        },
+        {
+          "w": "Nha",
+          "start": 3.2,
+          "end": 3.36
+        },
+        {
+          "w": "Trang",
+          "start": 3.36,
+          "end": 3.6
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 3.6,
+      "end": 5.47,
+      "text": "mất tới 7 tiếng vật vã — Tết này",
+      "words": [
+        {
+          "w": "mất",
+          "start": 3.6,
+          "end": 3.86
+        },
+        {
+          "w": "tới",
+          "start": 3.86,
+          "end": 4.06
+        },
+        {
+          "w": "7",
+          "start": 4.06,
+          "end": 4.32
+        },
+        {
+          "w": "tiếng",
+          "start": 4.32,
+          "end": 4.64
+        },
+        {
+          "w": "vật",
+          "start": 4.64,
+          "end": 4.84
+        },
+        {
+          "w": "vã",
+          "start": 4.84,
+          "end": 5.06
+        },
+        {
+          "w": "—",
+          "start": 5.06,
+          "end": 5.2
+        },
+        {
+          "w": "Tết",
+          "start": 5.2,
+          "end": 5.28
+        },
+        {
+          "w": "này",
+          "start": 5.28,
+          "end": 5.48
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "start": 5.48,
+      "end": 6.64,
+      "text": "sao lại rút còn một nửa?",
+      "words": [
+        {
+          "w": "sao",
+          "start": 5.48,
+          "end": 5.68
+        },
+        {
+          "w": "lại",
+          "start": 5.68,
+          "end": 5.82
+        },
+        {
+          "w": "rút",
+          "start": 5.82,
+          "end": 5.98
+        },
+        {
+          "w": "còn",
+          "start": 5.98,
+          "end": 6.2
+        },
+        {
+          "w": "một",
+          "start": 6.2,
+          "end": 6.38
+        },
+        {
+          "w": "nửa?",
+          "start": 6.38,
+          "end": 6.64
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "start": 6.68,
+      "end": 8.97,
+      "text": "Tính đến cuối năm 2026, Việt Nam",
+      "words": [
+        {
+          "w": "Tính",
+          "start": 6.68,
+          "end": 6.8
+        },
+        {
+          "w": "đến",
+          "start": 6.8,
+          "end": 6.96
+        },
+        {
+          "w": "cuối",
+          "start": 6.96,
+          "end": 7.2
+        },
+        {
+          "w": "năm",
+          "start": 7.2,
+          "end": 7.38
+        },
+        {
+          "w": "2026,",
+          "start": 7.38,
+          "end": 8.42
+        },
+        {
+          "w": "Việt",
+          "start": 8.62,
+          "end": 8.76
+        },
+        {
+          "w": "Nam",
+          "start": 8.76,
+          "end": 8.98
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "start": 8.98,
+      "end": 12.17,
+      "text": "đã vượt mốc 3.345 km cao tốc, nối",
+      "words": [
+        {
+          "w": "đã",
+          "start": 8.98,
+          "end": 9.12
+        },
+        {
+          "w": "vượt",
+          "start": 9.12,
+          "end": 9.38
+        },
+        {
+          "w": "mốc",
+          "start": 9.38,
+          "end": 9.58
+        },
+        {
+          "w": "3.345",
+          "start": 9.58,
+          "end": 11.2
+        },
+        {
+          "w": "km",
+          "start": 11.2,
+          "end": 11.46
+        },
+        {
+          "w": "cao",
+          "start": 11.46,
+          "end": 11.8
+        },
+        {
+          "w": "tốc,",
+          "start": 11.8,
+          "end": 11.92
+        },
+        {
+          "w": "nối",
+          "start": 12.02,
+          "end": 12.18
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "start": 12.18,
+      "end": 13.7,
+      "text": "gần như liền mạch từ Lạng Sơn tới",
+      "words": [
+        {
+          "w": "gần",
+          "start": 12.18,
+          "end": 12.44
+        },
+        {
+          "w": "như",
+          "start": 12.44,
+          "end": 12.64
+        },
+        {
+          "w": "liền",
+          "start": 12.64,
+          "end": 12.9
+        },
+        {
+          "w": "mạch",
+          "start": 12.9,
+          "end": 13.1
+        },
+        {
+          "w": "từ",
+          "start": 13.1,
+          "end": 13.22
+        },
+        {
+          "w": "Lạng",
+          "start": 13.22,
+          "end": 13.56
+        },
+        {
+          "w": "Sơn",
+          "start": 13.56,
+          "end": 13.78
+        },
+        {
+          "w": "tới",
+          "start": 13.78,
+          "end": 14.02
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "start": 13.71,
+      "end": 14.43,
+      "text": "Cà Mau.",
+      "words": [
+        {
+          "w": "Cà",
+          "start": 14.02,
+          "end": 14.18
+        },
+        {
+          "w": "Mau.",
+          "start": 14.18,
+          "end": 14.34
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "start": 14.44,
+      "end": 15.85,
+      "text": "Riêng trục Bắc – Nam phía Đông hơn",
+      "words": [
+        {
+          "w": "Riêng",
+          "start": 14.44,
+          "end": 14.66
+        },
+        {
+          "w": "trục",
+          "start": 14.66,
+          "end": 14.86
+        },
+        {
+          "w": "Bắc",
+          "start": 14.86,
+          "end": 15.06
+        },
+        {
+          "w": "–",
+          "start": 15.06,
+          "end": 15.28
+        },
+        {
+          "w": "Nam",
+          "start": 15.28,
+          "end": 15.32
+        },
+        {
+          "w": "phía",
+          "start": 15.32,
+          "end": 15.42
+        },
+        {
+          "w": "Đông",
+          "start": 15.42,
+          "end": 15.6
+        },
+        {
+          "w": "hơn",
+          "start": 15.6,
+          "end": 15.86
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "start": 15.86,
+      "end": 17.85,
+      "text": "2.000 km giúp chặng Hà Nội – Nghệ",
+      "words": [
+        {
+          "w": "2.000",
+          "start": 15.86,
+          "end": 16.32
+        },
+        {
+          "w": "km",
+          "start": 16.32,
+          "end": 16.62
+        },
+        {
+          "w": "giúp",
+          "start": 16.82,
+          "end": 16.98
+        },
+        {
+          "w": "chặng",
+          "start": 16.98,
+          "end": 17.18
+        },
+        {
+          "w": "Hà",
+          "start": 17.18,
+          "end": 17.46
+        },
+        {
+          "w": "Nội",
+          "start": 17.46,
+          "end": 17.64
+        },
+        {
+          "w": "–",
+          "start": 17.64,
+          "end": 17.74
+        },
+        {
+          "w": "Nghệ",
+          "start": 17.74,
+          "end": 17.86
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "start": 17.86,
+      "end": 19.12,
+      "text": "An nay chỉ còn hơn 3 tiếng chạy",
+      "words": [
+        {
+          "w": "An",
+          "start": 17.86,
+          "end": 18.06
+        },
+        {
+          "w": "nay",
+          "start": 18.06,
+          "end": 18.24
+        },
+        {
+          "w": "chỉ",
+          "start": 18.24,
+          "end": 18.42
+        },
+        {
+          "w": "còn",
+          "start": 18.42,
+          "end": 18.64
+        },
+        {
+          "w": "hơn",
+          "start": 18.64,
+          "end": 18.86
+        },
+        {
+          "w": "3",
+          "start": 18.86,
+          "end": 19.16
+        },
+        {
+          "w": "tiếng",
+          "start": 19.16,
+          "end": 19.44
+        },
+        {
+          "w": "chạy",
+          "start": 19.44,
+          "end": 19.64
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "start": 19.13,
+      "end": 19.85,
+      "text": "êm.",
+      "words": [
+        {
+          "w": "êm.",
+          "start": 19.64,
+          "end": 19.86
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "start": 19.86,
+      "end": 21.87,
+      "text": "Nhưng câu chuyện thật sự chạm tới",
+      "words": [
+        {
+          "w": "Nhưng",
+          "start": 19.86,
+          "end": 20.48
+        },
+        {
+          "w": "câu",
+          "start": 20.48,
+          "end": 20.7
+        },
+        {
+          "w": "chuyện",
+          "start": 20.7,
+          "end": 20.88
+        },
+        {
+          "w": "thật",
+          "start": 20.88,
+          "end": 21.16
+        },
+        {
+          "w": "sự",
+          "start": 21.16,
+          "end": 21.4
+        },
+        {
+          "w": "chạm",
+          "start": 21.4,
+          "end": 21.74
+        },
+        {
+          "w": "tới",
+          "start": 21.74,
+          "end": 21.88
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "start": 21.88,
+      "end": 23.35,
+      "text": "ví tiền của bạn lại nằm ở hàng",
+      "words": [
+        {
+          "w": "ví",
+          "start": 21.88,
+          "end": 22.02
+        },
+        {
+          "w": "tiền",
+          "start": 22.02,
+          "end": 22.3
+        },
+        {
+          "w": "của",
+          "start": 22.3,
+          "end": 22.44
+        },
+        {
+          "w": "bạn",
+          "start": 22.44,
+          "end": 22.62
+        },
+        {
+          "w": "lại",
+          "start": 22.62,
+          "end": 22.8
+        },
+        {
+          "w": "nằm",
+          "start": 22.8,
+          "end": 22.98
+        },
+        {
+          "w": "ở",
+          "start": 22.98,
+          "end": 23.14
+        },
+        {
+          "w": "hàng",
+          "start": 23.14,
+          "end": 23.36
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "start": 23.36,
+      "end": 24.92,
+      "text": "hóa, chứ đâu riêng chuyện về quê!",
+      "words": [
+        {
+          "w": "hóa,",
+          "start": 23.36,
+          "end": 23.72
+        },
+        {
+          "w": "chứ",
+          "start": 23.8,
+          "end": 23.94
+        },
+        {
+          "w": "đâu",
+          "start": 23.94,
+          "end": 24.1
+        },
+        {
+          "w": "riêng",
+          "start": 24.1,
+          "end": 24.36
+        },
+        {
+          "w": "chuyện",
+          "start": 24.36,
+          "end": 24.56
+        },
+        {
+          "w": "về",
+          "start": 24.56,
+          "end": 24.72
+        },
+        {
+          "w": "quê!",
+          "start": 24.72,
+          "end": 24.92
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "start": 25.02,
+      "end": 26.27,
+      "text": "Trước kia chi phí vận chuyển ở",
+      "words": [
+        {
+          "w": "Trước",
+          "start": 25.02,
+          "end": 25.2
+        },
+        {
+          "w": "kia",
+          "start": 25.2,
+          "end": 25.44
+        },
+        {
+          "w": "chi",
+          "start": 25.54,
+          "end": 25.62
+        },
+        {
+          "w": "phí",
+          "start": 25.62,
+          "end": 25.78
+        },
+        {
+          "w": "vận",
+          "start": 25.78,
+          "end": 25.96
+        },
+        {
+          "w": "chuyển",
+          "start": 25.96,
+          "end": 26.16
+        },
+        {
+          "w": "ở",
+          "start": 26.16,
+          "end": 26.28
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "start": 26.28,
+      "end": 29.98,
+      "text": "Việt Nam ngốn tới 16 đến 17% GDP,",
+      "words": [
+        {
+          "w": "Việt",
+          "start": 26.28,
+          "end": 26.46
+        },
+        {
+          "w": "Nam",
+          "start": 26.46,
+          "end": 26.7
+        },
+        {
+          "w": "ngốn",
+          "start": 26.7,
+          "end": 27.0
+        },
+        {
+          "w": "tới",
+          "start": 27.0,
+          "end": 27.22
+        },
+        {
+          "w": "16",
+          "start": 27.22,
+          "end": 27.74
+        },
+        {
+          "w": "đến",
+          "start": 27.74,
+          "end": 27.96
+        },
+        {
+          "w": "17%",
+          "start": 27.96,
+          "end": 28.54
+        },
+        {
+          "w": "GDP,",
+          "start": 28.54,
+          "end": 29.98
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "start": 30.06,
+      "end": 31.81,
+      "text": "phần lớn vì xe tải phải bò qua",
+      "words": [
+        {
+          "w": "phần",
+          "start": 30.06,
+          "end": 30.16
+        },
+        {
+          "w": "lớn",
+          "start": 30.16,
+          "end": 30.38
+        },
+        {
+          "w": "vì",
+          "start": 30.38,
+          "end": 30.56
+        },
+        {
+          "w": "xe",
+          "start": 30.56,
+          "end": 30.78
+        },
+        {
+          "w": "tải",
+          "start": 30.78,
+          "end": 31.0
+        },
+        {
+          "w": "phải",
+          "start": 31.0,
+          "end": 31.22
+        },
+        {
+          "w": "bò",
+          "start": 31.22,
+          "end": 31.58
+        },
+        {
+          "w": "qua",
+          "start": 31.58,
+          "end": 31.82
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "start": 31.82,
+      "end": 33.06,
+      "text": "quốc lộ đông dân và đèn đỏ.",
+      "words": [
+        {
+          "w": "quốc",
+          "start": 31.82,
+          "end": 32.0
+        },
+        {
+          "w": "lộ",
+          "start": 32.0,
+          "end": 32.14
+        },
+        {
+          "w": "đông",
+          "start": 32.14,
+          "end": 32.4
+        },
+        {
+          "w": "dân",
+          "start": 32.4,
+          "end": 32.6
+        },
+        {
+          "w": "và",
+          "start": 32.6,
+          "end": 32.72
+        },
+        {
+          "w": "đèn",
+          "start": 32.72,
+          "end": 32.88
+        },
+        {
+          "w": "đỏ.",
+          "start": 32.88,
+          "end": 33.06
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "start": 33.12,
+      "end": 34.63,
+      "text": "Khi xe container chạy thẳng trên",
+      "words": [
+        {
+          "w": "Khi",
+          "start": 33.12,
+          "end": 33.24
+        },
+        {
+          "w": "xe",
+          "start": 33.24,
+          "end": 33.42
+        },
+        {
+          "w": "container",
+          "start": 33.42,
+          "end": 33.72
+        },
+        {
+          "w": "chạy",
+          "start": 33.72,
+          "end": 34.22
+        },
+        {
+          "w": "thẳng",
+          "start": 34.22,
+          "end": 34.46
+        },
+        {
+          "w": "trên",
+          "start": 34.46,
+          "end": 34.64
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "start": 34.64,
+      "end": 36.11,
+      "text": "cao tốc, thời gian giảm nửa, xăng",
+      "words": [
+        {
+          "w": "cao",
+          "start": 34.64,
+          "end": 34.84
+        },
+        {
+          "w": "tốc,",
+          "start": 34.84,
+          "end": 34.92
+        },
+        {
+          "w": "thời",
+          "start": 35.02,
+          "end": 35.16
+        },
+        {
+          "w": "gian",
+          "start": 35.16,
+          "end": 35.36
+        },
+        {
+          "w": "giảm",
+          "start": 35.36,
+          "end": 35.66
+        },
+        {
+          "w": "nửa,",
+          "start": 35.66,
+          "end": 35.9
+        },
+        {
+          "w": "xăng",
+          "start": 36.0,
+          "end": 36.12
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "start": 36.12,
+      "end": 37.87,
+      "text": "dầu tiết kiệm hơn và nông sản ra",
+      "words": [
+        {
+          "w": "dầu",
+          "start": 36.12,
+          "end": 36.32
+        },
+        {
+          "w": "tiết",
+          "start": 36.32,
+          "end": 36.58
+        },
+        {
+          "w": "kiệm",
+          "start": 36.58,
+          "end": 36.78
+        },
+        {
+          "w": "hơn",
+          "start": 36.78,
+          "end": 36.96
+        },
+        {
+          "w": "và",
+          "start": 36.96,
+          "end": 37.18
+        },
+        {
+          "w": "nông",
+          "start": 37.18,
+          "end": 37.42
+        },
+        {
+          "w": "sản",
+          "start": 37.42,
+          "end": 37.68
+        },
+        {
+          "w": "ra",
+          "start": 37.68,
+          "end": 37.88
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "start": 37.88,
+      "end": 39.15,
+      "text": "tới chợ tươi lâu hơn hẳn.",
+      "words": [
+        {
+          "w": "tới",
+          "start": 37.88,
+          "end": 38.06
+        },
+        {
+          "w": "chợ",
+          "start": 38.06,
+          "end": 38.32
+        },
+        {
+          "w": "tươi",
+          "start": 38.32,
+          "end": 38.52
+        },
+        {
+          "w": "lâu",
+          "start": 38.52,
+          "end": 38.72
+        },
+        {
+          "w": "hơn",
+          "start": 38.72,
+          "end": 38.96
+        },
+        {
+          "w": "hẳn.",
+          "start": 38.96,
+          "end": 39.16
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "start": 39.16,
+      "end": 41.13,
+      "text": "Khoan đã — tốc độ tăng nhanh cũng",
+      "words": [
+        {
+          "w": "Khoan",
+          "start": 39.16,
+          "end": 39.76
+        },
+        {
+          "w": "đã",
+          "start": 39.76,
+          "end": 39.94
+        },
+        {
+          "w": "—",
+          "start": 39.94,
+          "end": 40.14
+        },
+        {
+          "w": "tốc",
+          "start": 40.14,
+          "end": 40.26
+        },
+        {
+          "w": "độ",
+          "start": 40.26,
+          "end": 40.44
+        },
+        {
+          "w": "tăng",
+          "start": 40.44,
+          "end": 40.68
+        },
+        {
+          "w": "nhanh",
+          "start": 40.68,
+          "end": 40.96
+        },
+        {
+          "w": "cũng",
+          "start": 40.96,
+          "end": 41.14
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "start": 41.14,
+      "end": 42.69,
+      "text": "kéo theo bài toán thật: nhiều đoạn",
+      "words": [
+        {
+          "w": "kéo",
+          "start": 41.14,
+          "end": 41.52
+        },
+        {
+          "w": "theo",
+          "start": 41.52,
+          "end": 41.7
+        },
+        {
+          "w": "bài",
+          "start": 41.7,
+          "end": 41.88
+        },
+        {
+          "w": "toán",
+          "start": 41.88,
+          "end": 42.06
+        },
+        {
+          "w": "thật:",
+          "start": 42.06,
+          "end": 42.22
+        },
+        {
+          "w": "nhiều",
+          "start": 42.32,
+          "end": 42.5
+        },
+        {
+          "w": "đoạn",
+          "start": 42.5,
+          "end": 42.7
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "start": 42.7,
+      "end": 44.78,
+      "text": "mới có 2 đến 4 làn hạn chế, đang",
+      "words": [
+        {
+          "w": "mới",
+          "start": 42.7,
+          "end": 42.9
+        },
+        {
+          "w": "có",
+          "start": 42.9,
+          "end": 43.16
+        },
+        {
+          "w": "2",
+          "start": 43.16,
+          "end": 43.5
+        },
+        {
+          "w": "đến",
+          "start": 43.5,
+          "end": 43.72
+        },
+        {
+          "w": "4",
+          "start": 43.72,
+          "end": 44.1
+        },
+        {
+          "w": "làn",
+          "start": 44.1,
+          "end": 44.32
+        },
+        {
+          "w": "hạn",
+          "start": 44.32,
+          "end": 44.5
+        },
+        {
+          "w": "chế,",
+          "start": 44.5,
+          "end": 44.76
+        },
+        {
+          "w": "đang",
+          "start": 44.76,
+          "end": 44.94
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "start": 44.79,
+      "end": 45.51,
+      "text": "chờ mở rộng.",
+      "words": [
+        {
+          "w": "chờ",
+          "start": 44.94,
+          "end": 45.16
+        },
+        {
+          "w": "mở",
+          "start": 45.16,
+          "end": 45.34
+        },
+        {
+          "w": "rộng.",
+          "start": 45.34,
+          "end": 45.52
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "start": 45.52,
+      "end": 47.21,
+      "text": "Đi cao tốc dịp Tết, nhớ kiểm tra",
+      "words": [
+        {
+          "w": "Đi",
+          "start": 45.52,
+          "end": 45.64
+        },
+        {
+          "w": "cao",
+          "start": 45.64,
+          "end": 45.88
+        },
+        {
+          "w": "tốc",
+          "start": 45.88,
+          "end": 46.0
+        },
+        {
+          "w": "dịp",
+          "start": 46.0,
+          "end": 46.26
+        },
+        {
+          "w": "Tết,",
+          "start": 46.26,
+          "end": 46.38
+        },
+        {
+          "w": "nhớ",
+          "start": 46.46,
+          "end": 46.68
+        },
+        {
+          "w": "kiểm",
+          "start": 46.68,
+          "end": 47.0
+        },
+        {
+          "w": "tra",
+          "start": 47.0,
+          "end": 47.22
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "start": 47.22,
+      "end": 49.01,
+      "text": "trước trạm dừng nghỉ và giữ chặt",
+      "words": [
+        {
+          "w": "trước",
+          "start": 47.22,
+          "end": 47.52
+        },
+        {
+          "w": "trạm",
+          "start": 47.52,
+          "end": 47.8
+        },
+        {
+          "w": "dừng",
+          "start": 47.8,
+          "end": 47.96
+        },
+        {
+          "w": "nghỉ",
+          "start": 47.96,
+          "end": 48.16
+        },
+        {
+          "w": "và",
+          "start": 48.16,
+          "end": 48.36
+        },
+        {
+          "w": "giữ",
+          "start": 48.36,
+          "end": 48.7
+        },
+        {
+          "w": "chặt",
+          "start": 48.7,
+          "end": 49.02
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "start": 49.02,
+      "end": 49.74,
+      "text": "khoảng cách an toàn.",
+      "words": [
+        {
+          "w": "khoảng",
+          "start": 49.02,
+          "end": 49.24
+        },
+        {
+          "w": "cách",
+          "start": 49.24,
+          "end": 49.4
+        },
+        {
+          "w": "an",
+          "start": 49.4,
+          "end": 49.56
+        },
+        {
+          "w": "toàn.",
+          "start": 49.56,
+          "end": 49.74
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "start": 49.82,
+      "end": 51.25,
+      "text": "Còn tuyến đường về quê năm nay của",
+      "words": [
+        {
+          "w": "Còn",
+          "start": 49.82,
+          "end": 50.0
+        },
+        {
+          "w": "tuyến",
+          "start": 50.0,
+          "end": 50.24
+        },
+        {
+          "w": "đường",
+          "start": 50.24,
+          "end": 50.38
+        },
+        {
+          "w": "về",
+          "start": 50.38,
+          "end": 50.52
+        },
+        {
+          "w": "quê",
+          "start": 50.52,
+          "end": 50.78
+        },
+        {
+          "w": "năm",
+          "start": 50.78,
+          "end": 50.96
+        },
+        {
+          "w": "nay",
+          "start": 50.96,
+          "end": 51.12
+        },
+        {
+          "w": "của",
+          "start": 51.12,
+          "end": 51.26
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "start": 51.26,
+      "end": 52.75,
+      "text": "bạn: đã có cao tốc mới thông xe,",
+      "words": [
+        {
+          "w": "bạn:",
+          "start": 51.26,
+          "end": 51.42
+        },
+        {
+          "w": "đã",
+          "start": 51.42,
+          "end": 51.58
+        },
+        {
+          "w": "có",
+          "start": 51.58,
+          "end": 51.78
+        },
+        {
+          "w": "cao",
+          "start": 51.78,
+          "end": 51.98
+        },
+        {
+          "w": "tốc",
+          "start": 51.98,
+          "end": 52.12
+        },
+        {
+          "w": "mới",
+          "start": 52.12,
+          "end": 52.32
+        },
+        {
+          "w": "thông",
+          "start": 52.32,
+          "end": 52.52
+        },
+        {
+          "w": "xe,",
+          "start": 52.52,
+          "end": 52.76
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "start": 52.76,
+      "end": 54.36,
+      "text": "hay vẫn phải bám Quốc lộ 1 cũ?",
+      "words": [
+        {
+          "w": "hay",
+          "start": 52.76,
+          "end": 52.94
+        },
+        {
+          "w": "vẫn",
+          "start": 52.94,
+          "end": 53.22
+        },
+        {
+          "w": "phải",
+          "start": 53.22,
+          "end": 53.42
+        },
+        {
+          "w": "bám",
+          "start": 53.42,
+          "end": 53.64
+        },
+        {
+          "w": "Quốc",
+          "start": 53.64,
+          "end": 53.84
+        },
+        {
+          "w": "lộ",
+          "start": 53.84,
+          "end": 53.98
+        },
+        {
+          "w": "1",
+          "start": 53.98,
+          "end": 54.12
+        },
+        {
+          "w": "cũ?",
+          "start": 54.12,
+          "end": 54.36
+        }
+      ]
+    }
+  ],
+  "flat_words": [
+    {
+      "cue_index": 1,
+      "w": "Trước",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "cue_index": 1,
+      "w": "đây",
+      "start": 0.3,
+      "end": 0.48
+    },
+    {
+      "cue_index": 1,
+      "w": "chạy",
+      "start": 0.48,
+      "end": 0.72
+    },
+    {
+      "cue_index": 1,
+      "w": "xe",
+      "start": 0.72,
+      "end": 0.94
+    },
+    {
+      "cue_index": 1,
+      "w": "từ",
+      "start": 0.94,
+      "end": 1.12
+    },
+    {
+      "cue_index": 1,
+      "w": "Hà",
+      "start": 1.12,
+      "end": 1.4
+    },
+    {
+      "cue_index": 1,
+      "w": "Nội",
+      "start": 1.4,
+      "end": 1.6
+    },
+    {
+      "cue_index": 1,
+      "w": "về",
+      "start": 1.6,
+      "end": 1.84
+    },
+    {
+      "cue_index": 2,
+      "w": "Nghệ",
+      "start": 1.84,
+      "end": 2.1
+    },
+    {
+      "cue_index": 2,
+      "w": "An",
+      "start": 2.1,
+      "end": 2.3
+    },
+    {
+      "cue_index": 2,
+      "w": "hay",
+      "start": 2.3,
+      "end": 2.52
+    },
+    {
+      "cue_index": 2,
+      "w": "Sài",
+      "start": 2.52,
+      "end": 2.8
+    },
+    {
+      "cue_index": 2,
+      "w": "Gòn",
+      "start": 2.8,
+      "end": 3.0
+    },
+    {
+      "cue_index": 2,
+      "w": "ra",
+      "start": 3.0,
+      "end": 3.2
+    },
+    {
+      "cue_index": 2,
+      "w": "Nha",
+      "start": 3.2,
+      "end": 3.36
+    },
+    {
+      "cue_index": 2,
+      "w": "Trang",
+      "start": 3.36,
+      "end": 3.6
+    },
+    {
+      "cue_index": 3,
+      "w": "mất",
+      "start": 3.6,
+      "end": 3.86
+    },
+    {
+      "cue_index": 3,
+      "w": "tới",
+      "start": 3.86,
+      "end": 4.06
+    },
+    {
+      "cue_index": 3,
+      "w": "7",
+      "start": 4.06,
+      "end": 4.32
+    },
+    {
+      "cue_index": 3,
+      "w": "tiếng",
+      "start": 4.32,
+      "end": 4.64
+    },
+    {
+      "cue_index": 3,
+      "w": "vật",
+      "start": 4.64,
+      "end": 4.84
+    },
+    {
+      "cue_index": 3,
+      "w": "vã",
+      "start": 4.84,
+      "end": 5.06
+    },
+    {
+      "cue_index": 3,
+      "w": "—",
+      "start": 5.06,
+      "end": 5.2
+    },
+    {
+      "cue_index": 3,
+      "w": "Tết",
+      "start": 5.2,
+      "end": 5.28
+    },
+    {
+      "cue_index": 3,
+      "w": "này",
+      "start": 5.28,
+      "end": 5.48
+    },
+    {
+      "cue_index": 4,
+      "w": "sao",
+      "start": 5.48,
+      "end": 5.68
+    },
+    {
+      "cue_index": 4,
+      "w": "lại",
+      "start": 5.68,
+      "end": 5.82
+    },
+    {
+      "cue_index": 4,
+      "w": "rút",
+      "start": 5.82,
+      "end": 5.98
+    },
+    {
+      "cue_index": 4,
+      "w": "còn",
+      "start": 5.98,
+      "end": 6.2
+    },
+    {
+      "cue_index": 4,
+      "w": "một",
+      "start": 6.2,
+      "end": 6.38
+    },
+    {
+      "cue_index": 4,
+      "w": "nửa?",
+      "start": 6.38,
+      "end": 6.64
+    },
+    {
+      "cue_index": 5,
+      "w": "Tính",
+      "start": 6.68,
+      "end": 6.8
+    },
+    {
+      "cue_index": 5,
+      "w": "đến",
+      "start": 6.8,
+      "end": 6.96
+    },
+    {
+      "cue_index": 5,
+      "w": "cuối",
+      "start": 6.96,
+      "end": 7.2
+    },
+    {
+      "cue_index": 5,
+      "w": "năm",
+      "start": 7.2,
+      "end": 7.38
+    },
+    {
+      "cue_index": 5,
+      "w": "2026,",
+      "start": 7.38,
+      "end": 8.42
+    },
+    {
+      "cue_index": 5,
+      "w": "Việt",
+      "start": 8.62,
+      "end": 8.76
+    },
+    {
+      "cue_index": 5,
+      "w": "Nam",
+      "start": 8.76,
+      "end": 8.98
+    },
+    {
+      "cue_index": 6,
+      "w": "đã",
+      "start": 8.98,
+      "end": 9.12
+    },
+    {
+      "cue_index": 6,
+      "w": "vượt",
+      "start": 9.12,
+      "end": 9.38
+    },
+    {
+      "cue_index": 6,
+      "w": "mốc",
+      "start": 9.38,
+      "end": 9.58
+    },
+    {
+      "cue_index": 6,
+      "w": "3.345",
+      "start": 9.58,
+      "end": 11.2
+    },
+    {
+      "cue_index": 6,
+      "w": "km",
+      "start": 11.2,
+      "end": 11.46
+    },
+    {
+      "cue_index": 6,
+      "w": "cao",
+      "start": 11.46,
+      "end": 11.8
+    },
+    {
+      "cue_index": 6,
+      "w": "tốc,",
+      "start": 11.8,
+      "end": 11.92
+    },
+    {
+      "cue_index": 6,
+      "w": "nối",
+      "start": 12.02,
+      "end": 12.18
+    },
+    {
+      "cue_index": 7,
+      "w": "gần",
+      "start": 12.18,
+      "end": 12.44
+    },
+    {
+      "cue_index": 7,
+      "w": "như",
+      "start": 12.44,
+      "end": 12.64
+    },
+    {
+      "cue_index": 7,
+      "w": "liền",
+      "start": 12.64,
+      "end": 12.9
+    },
+    {
+      "cue_index": 7,
+      "w": "mạch",
+      "start": 12.9,
+      "end": 13.1
+    },
+    {
+      "cue_index": 7,
+      "w": "từ",
+      "start": 13.1,
+      "end": 13.22
+    },
+    {
+      "cue_index": 7,
+      "w": "Lạng",
+      "start": 13.22,
+      "end": 13.56
+    },
+    {
+      "cue_index": 7,
+      "w": "Sơn",
+      "start": 13.56,
+      "end": 13.78
+    },
+    {
+      "cue_index": 7,
+      "w": "tới",
+      "start": 13.78,
+      "end": 14.02
+    },
+    {
+      "cue_index": 8,
+      "w": "Cà",
+      "start": 14.02,
+      "end": 14.18
+    },
+    {
+      "cue_index": 8,
+      "w": "Mau.",
+      "start": 14.18,
+      "end": 14.34
+    },
+    {
+      "cue_index": 9,
+      "w": "Riêng",
+      "start": 14.44,
+      "end": 14.66
+    },
+    {
+      "cue_index": 9,
+      "w": "trục",
+      "start": 14.66,
+      "end": 14.86
+    },
+    {
+      "cue_index": 9,
+      "w": "Bắc",
+      "start": 14.86,
+      "end": 15.06
+    },
+    {
+      "cue_index": 9,
+      "w": "–",
+      "start": 15.06,
+      "end": 15.28
+    },
+    {
+      "cue_index": 9,
+      "w": "Nam",
+      "start": 15.28,
+      "end": 15.32
+    },
+    {
+      "cue_index": 9,
+      "w": "phía",
+      "start": 15.32,
+      "end": 15.42
+    },
+    {
+      "cue_index": 9,
+      "w": "Đông",
+      "start": 15.42,
+      "end": 15.6
+    },
+    {
+      "cue_index": 9,
+      "w": "hơn",
+      "start": 15.6,
+      "end": 15.86
+    },
+    {
+      "cue_index": 10,
+      "w": "2.000",
+      "start": 15.86,
+      "end": 16.32
+    },
+    {
+      "cue_index": 10,
+      "w": "km",
+      "start": 16.32,
+      "end": 16.62
+    },
+    {
+      "cue_index": 10,
+      "w": "giúp",
+      "start": 16.82,
+      "end": 16.98
+    },
+    {
+      "cue_index": 10,
+      "w": "chặng",
+      "start": 16.98,
+      "end": 17.18
+    },
+    {
+      "cue_index": 10,
+      "w": "Hà",
+      "start": 17.18,
+      "end": 17.46
+    },
+    {
+      "cue_index": 10,
+      "w": "Nội",
+      "start": 17.46,
+      "end": 17.64
+    },
+    {
+      "cue_index": 10,
+      "w": "–",
+      "start": 17.64,
+      "end": 17.74
+    },
+    {
+      "cue_index": 10,
+      "w": "Nghệ",
+      "start": 17.74,
+      "end": 17.86
+    },
+    {
+      "cue_index": 11,
+      "w": "An",
+      "start": 17.86,
+      "end": 18.06
+    },
+    {
+      "cue_index": 11,
+      "w": "nay",
+      "start": 18.06,
+      "end": 18.24
+    },
+    {
+      "cue_index": 11,
+      "w": "chỉ",
+      "start": 18.24,
+      "end": 18.42
+    },
+    {
+      "cue_index": 11,
+      "w": "còn",
+      "start": 18.42,
+      "end": 18.64
+    },
+    {
+      "cue_index": 11,
+      "w": "hơn",
+      "start": 18.64,
+      "end": 18.86
+    },
+    {
+      "cue_index": 11,
+      "w": "3",
+      "start": 18.86,
+      "end": 19.16
+    },
+    {
+      "cue_index": 11,
+      "w": "tiếng",
+      "start": 19.16,
+      "end": 19.44
+    },
+    {
+      "cue_index": 11,
+      "w": "chạy",
+      "start": 19.44,
+      "end": 19.64
+    },
+    {
+      "cue_index": 12,
+      "w": "êm.",
+      "start": 19.64,
+      "end": 19.86
+    },
+    {
+      "cue_index": 13,
+      "w": "Nhưng",
+      "start": 19.86,
+      "end": 20.48
+    },
+    {
+      "cue_index": 13,
+      "w": "câu",
+      "start": 20.48,
+      "end": 20.7
+    },
+    {
+      "cue_index": 13,
+      "w": "chuyện",
+      "start": 20.7,
+      "end": 20.88
+    },
+    {
+      "cue_index": 13,
+      "w": "thật",
+      "start": 20.88,
+      "end": 21.16
+    },
+    {
+      "cue_index": 13,
+      "w": "sự",
+      "start": 21.16,
+      "end": 21.4
+    },
+    {
+      "cue_index": 13,
+      "w": "chạm",
+      "start": 21.4,
+      "end": 21.74
+    },
+    {
+      "cue_index": 13,
+      "w": "tới",
+      "start": 21.74,
+      "end": 21.88
+    },
+    {
+      "cue_index": 14,
+      "w": "ví",
+      "start": 21.88,
+      "end": 22.02
+    },
+    {
+      "cue_index": 14,
+      "w": "tiền",
+      "start": 22.02,
+      "end": 22.3
+    },
+    {
+      "cue_index": 14,
+      "w": "của",
+      "start": 22.3,
+      "end": 22.44
+    },
+    {
+      "cue_index": 14,
+      "w": "bạn",
+      "start": 22.44,
+      "end": 22.62
+    },
+    {
+      "cue_index": 14,
+      "w": "lại",
+      "start": 22.62,
+      "end": 22.8
+    },
+    {
+      "cue_index": 14,
+      "w": "nằm",
+      "start": 22.8,
+      "end": 22.98
+    },
+    {
+      "cue_index": 14,
+      "w": "ở",
+      "start": 22.98,
+      "end": 23.14
+    },
+    {
+      "cue_index": 14,
+      "w": "hàng",
+      "start": 23.14,
+      "end": 23.36
+    },
+    {
+      "cue_index": 15,
+      "w": "hóa,",
+      "start": 23.36,
+      "end": 23.72
+    },
+    {
+      "cue_index": 15,
+      "w": "chứ",
+      "start": 23.8,
+      "end": 23.94
+    },
+    {
+      "cue_index": 15,
+      "w": "đâu",
+      "start": 23.94,
+      "end": 24.1
+    },
+    {
+      "cue_index": 15,
+      "w": "riêng",
+      "start": 24.1,
+      "end": 24.36
+    },
+    {
+      "cue_index": 15,
+      "w": "chuyện",
+      "start": 24.36,
+      "end": 24.56
+    },
+    {
+      "cue_index": 15,
+      "w": "về",
+      "start": 24.56,
+      "end": 24.72
+    },
+    {
+      "cue_index": 15,
+      "w": "quê!",
+      "start": 24.72,
+      "end": 24.92
+    },
+    {
+      "cue_index": 16,
+      "w": "Trước",
+      "start": 25.02,
+      "end": 25.2
+    },
+    {
+      "cue_index": 16,
+      "w": "kia",
+      "start": 25.2,
+      "end": 25.44
+    },
+    {
+      "cue_index": 16,
+      "w": "chi",
+      "start": 25.54,
+      "end": 25.62
+    },
+    {
+      "cue_index": 16,
+      "w": "phí",
+      "start": 25.62,
+      "end": 25.78
+    },
+    {
+      "cue_index": 16,
+      "w": "vận",
+      "start": 25.78,
+      "end": 25.96
+    },
+    {
+      "cue_index": 16,
+      "w": "chuyển",
+      "start": 25.96,
+      "end": 26.16
+    },
+    {
+      "cue_index": 16,
+      "w": "ở",
+      "start": 26.16,
+      "end": 26.28
+    },
+    {
+      "cue_index": 17,
+      "w": "Việt",
+      "start": 26.28,
+      "end": 26.46
+    },
+    {
+      "cue_index": 17,
+      "w": "Nam",
+      "start": 26.46,
+      "end": 26.7
+    },
+    {
+      "cue_index": 17,
+      "w": "ngốn",
+      "start": 26.7,
+      "end": 27.0
+    },
+    {
+      "cue_index": 17,
+      "w": "tới",
+      "start": 27.0,
+      "end": 27.22
+    },
+    {
+      "cue_index": 17,
+      "w": "16",
+      "start": 27.22,
+      "end": 27.74
+    },
+    {
+      "cue_index": 17,
+      "w": "đến",
+      "start": 27.74,
+      "end": 27.96
+    },
+    {
+      "cue_index": 17,
+      "w": "17%",
+      "start": 27.96,
+      "end": 28.54
+    },
+    {
+      "cue_index": 17,
+      "w": "GDP,",
+      "start": 28.54,
+      "end": 29.98
+    },
+    {
+      "cue_index": 18,
+      "w": "phần",
+      "start": 30.06,
+      "end": 30.16
+    },
+    {
+      "cue_index": 18,
+      "w": "lớn",
+      "start": 30.16,
+      "end": 30.38
+    },
+    {
+      "cue_index": 18,
+      "w": "vì",
+      "start": 30.38,
+      "end": 30.56
+    },
+    {
+      "cue_index": 18,
+      "w": "xe",
+      "start": 30.56,
+      "end": 30.78
+    },
+    {
+      "cue_index": 18,
+      "w": "tải",
+      "start": 30.78,
+      "end": 31.0
+    },
+    {
+      "cue_index": 18,
+      "w": "phải",
+      "start": 31.0,
+      "end": 31.22
+    },
+    {
+      "cue_index": 18,
+      "w": "bò",
+      "start": 31.22,
+      "end": 31.58
+    },
+    {
+      "cue_index": 18,
+      "w": "qua",
+      "start": 31.58,
+      "end": 31.82
+    },
+    {
+      "cue_index": 19,
+      "w": "quốc",
+      "start": 31.82,
+      "end": 32.0
+    },
+    {
+      "cue_index": 19,
+      "w": "lộ",
+      "start": 32.0,
+      "end": 32.14
+    },
+    {
+      "cue_index": 19,
+      "w": "đông",
+      "start": 32.14,
+      "end": 32.4
+    },
+    {
+      "cue_index": 19,
+      "w": "dân",
+      "start": 32.4,
+      "end": 32.6
+    },
+    {
+      "cue_index": 19,
+      "w": "và",
+      "start": 32.6,
+      "end": 32.72
+    },
+    {
+      "cue_index": 19,
+      "w": "đèn",
+      "start": 32.72,
+      "end": 32.88
+    },
+    {
+      "cue_index": 19,
+      "w": "đỏ.",
+      "start": 32.88,
+      "end": 33.06
+    },
+    {
+      "cue_index": 20,
+      "w": "Khi",
+      "start": 33.12,
+      "end": 33.24
+    },
+    {
+      "cue_index": 20,
+      "w": "xe",
+      "start": 33.24,
+      "end": 33.42
+    },
+    {
+      "cue_index": 20,
+      "w": "container",
+      "start": 33.42,
+      "end": 33.72
+    },
+    {
+      "cue_index": 20,
+      "w": "chạy",
+      "start": 33.72,
+      "end": 34.22
+    },
+    {
+      "cue_index": 20,
+      "w": "thẳng",
+      "start": 34.22,
+      "end": 34.46
+    },
+    {
+      "cue_index": 20,
+      "w": "trên",
+      "start": 34.46,
+      "end": 34.64
+    },
+    {
+      "cue_index": 21,
+      "w": "cao",
+      "start": 34.64,
+      "end": 34.84
+    },
+    {
+      "cue_index": 21,
+      "w": "tốc,",
+      "start": 34.84,
+      "end": 34.92
+    },
+    {
+      "cue_index": 21,
+      "w": "thời",
+      "start": 35.02,
+      "end": 35.16
+    },
+    {
+      "cue_index": 21,
+      "w": "gian",
+      "start": 35.16,
+      "end": 35.36
+    },
+    {
+      "cue_index": 21,
+      "w": "giảm",
+      "start": 35.36,
+      "end": 35.66
+    },
+    {
+      "cue_index": 21,
+      "w": "nửa,",
+      "start": 35.66,
+      "end": 35.9
+    },
+    {
+      "cue_index": 21,
+      "w": "xăng",
+      "start": 36.0,
+      "end": 36.12
+    },
+    {
+      "cue_index": 22,
+      "w": "dầu",
+      "start": 36.12,
+      "end": 36.32
+    },
+    {
+      "cue_index": 22,
+      "w": "tiết",
+      "start": 36.32,
+      "end": 36.58
+    },
+    {
+      "cue_index": 22,
+      "w": "kiệm",
+      "start": 36.58,
+      "end": 36.78
+    },
+    {
+      "cue_index": 22,
+      "w": "hơn",
+      "start": 36.78,
+      "end": 36.96
+    },
+    {
+      "cue_index": 22,
+      "w": "và",
+      "start": 36.96,
+      "end": 37.18
+    },
+    {
+      "cue_index": 22,
+      "w": "nông",
+      "start": 37.18,
+      "end": 37.42
+    },
+    {
+      "cue_index": 22,
+      "w": "sản",
+      "start": 37.42,
+      "end": 37.68
+    },
+    {
+      "cue_index": 22,
+      "w": "ra",
+      "start": 37.68,
+      "end": 37.88
+    },
+    {
+      "cue_index": 23,
+      "w": "tới",
+      "start": 37.88,
+      "end": 38.06
+    },
+    {
+      "cue_index": 23,
+      "w": "chợ",
+      "start": 38.06,
+      "end": 38.32
+    },
+    {
+      "cue_index": 23,
+      "w": "tươi",
+      "start": 38.32,
+      "end": 38.52
+    },
+    {
+      "cue_index": 23,
+      "w": "lâu",
+      "start": 38.52,
+      "end": 38.72
+    },
+    {
+      "cue_index": 23,
+      "w": "hơn",
+      "start": 38.72,
+      "end": 38.96
+    },
+    {
+      "cue_index": 23,
+      "w": "hẳn.",
+      "start": 38.96,
+      "end": 39.16
+    },
+    {
+      "cue_index": 24,
+      "w": "Khoan",
+      "start": 39.16,
+      "end": 39.76
+    },
+    {
+      "cue_index": 24,
+      "w": "đã",
+      "start": 39.76,
+      "end": 39.94
+    },
+    {
+      "cue_index": 24,
+      "w": "—",
+      "start": 39.94,
+      "end": 40.14
+    },
+    {
+      "cue_index": 24,
+      "w": "tốc",
+      "start": 40.14,
+      "end": 40.26
+    },
+    {
+      "cue_index": 24,
+      "w": "độ",
+      "start": 40.26,
+      "end": 40.44
+    },
+    {
+      "cue_index": 24,
+      "w": "tăng",
+      "start": 40.44,
+      "end": 40.68
+    },
+    {
+      "cue_index": 24,
+      "w": "nhanh",
+      "start": 40.68,
+      "end": 40.96
+    },
+    {
+      "cue_index": 24,
+      "w": "cũng",
+      "start": 40.96,
+      "end": 41.14
+    },
+    {
+      "cue_index": 25,
+      "w": "kéo",
+      "start": 41.14,
+      "end": 41.52
+    },
+    {
+      "cue_index": 25,
+      "w": "theo",
+      "start": 41.52,
+      "end": 41.7
+    },
+    {
+      "cue_index": 25,
+      "w": "bài",
+      "start": 41.7,
+      "end": 41.88
+    },
+    {
+      "cue_index": 25,
+      "w": "toán",
+      "start": 41.88,
+      "end": 42.06
+    },
+    {
+      "cue_index": 25,
+      "w": "thật:",
+      "start": 42.06,
+      "end": 42.22
+    },
+    {
+      "cue_index": 25,
+      "w": "nhiều",
+      "start": 42.32,
+      "end": 42.5
+    },
+    {
+      "cue_index": 25,
+      "w": "đoạn",
+      "start": 42.5,
+      "end": 42.7
+    },
+    {
+      "cue_index": 26,
+      "w": "mới",
+      "start": 42.7,
+      "end": 42.9
+    },
+    {
+      "cue_index": 26,
+      "w": "có",
+      "start": 42.9,
+      "end": 43.16
+    },
+    {
+      "cue_index": 26,
+      "w": "2",
+      "start": 43.16,
+      "end": 43.5
+    },
+    {
+      "cue_index": 26,
+      "w": "đến",
+      "start": 43.5,
+      "end": 43.72
+    },
+    {
+      "cue_index": 26,
+      "w": "4",
+      "start": 43.72,
+      "end": 44.1
+    },
+    {
+      "cue_index": 26,
+      "w": "làn",
+      "start": 44.1,
+      "end": 44.32
+    },
+    {
+      "cue_index": 26,
+      "w": "hạn",
+      "start": 44.32,
+      "end": 44.5
+    },
+    {
+      "cue_index": 26,
+      "w": "chế,",
+      "start": 44.5,
+      "end": 44.76
+    },
+    {
+      "cue_index": 26,
+      "w": "đang",
+      "start": 44.76,
+      "end": 44.94
+    },
+    {
+      "cue_index": 27,
+      "w": "chờ",
+      "start": 44.94,
+      "end": 45.16
+    },
+    {
+      "cue_index": 27,
+      "w": "mở",
+      "start": 45.16,
+      "end": 45.34
+    },
+    {
+      "cue_index": 27,
+      "w": "rộng.",
+      "start": 45.34,
+      "end": 45.52
+    },
+    {
+      "cue_index": 28,
+      "w": "Đi",
+      "start": 45.52,
+      "end": 45.64
+    },
+    {
+      "cue_index": 28,
+      "w": "cao",
+      "start": 45.64,
+      "end": 45.88
+    },
+    {
+      "cue_index": 28,
+      "w": "tốc",
+      "start": 45.88,
+      "end": 46.0
+    },
+    {
+      "cue_index": 28,
+      "w": "dịp",
+      "start": 46.0,
+      "end": 46.26
+    },
+    {
+      "cue_index": 28,
+      "w": "Tết,",
+      "start": 46.26,
+      "end": 46.38
+    },
+    {
+      "cue_index": 28,
+      "w": "nhớ",
+      "start": 46.46,
+      "end": 46.68
+    },
+    {
+      "cue_index": 28,
+      "w": "kiểm",
+      "start": 46.68,
+      "end": 47.0
+    },
+    {
+      "cue_index": 28,
+      "w": "tra",
+      "start": 47.0,
+      "end": 47.22
+    },
+    {
+      "cue_index": 29,
+      "w": "trước",
+      "start": 47.22,
+      "end": 47.52
+    },
+    {
+      "cue_index": 29,
+      "w": "trạm",
+      "start": 47.52,
+      "end": 47.8
+    },
+    {
+      "cue_index": 29,
+      "w": "dừng",
+      "start": 47.8,
+      "end": 47.96
+    },
+    {
+      "cue_index": 29,
+      "w": "nghỉ",
+      "start": 47.96,
+      "end": 48.16
+    },
+    {
+      "cue_index": 29,
+      "w": "và",
+      "start": 48.16,
+      "end": 48.36
+    },
+    {
+      "cue_index": 29,
+      "w": "giữ",
+      "start": 48.36,
+      "end": 48.7
+    },
+    {
+      "cue_index": 29,
+      "w": "chặt",
+      "start": 48.7,
+      "end": 49.02
+    },
+    {
+      "cue_index": 30,
+      "w": "khoảng",
+      "start": 49.02,
+      "end": 49.24
+    },
+    {
+      "cue_index": 30,
+      "w": "cách",
+      "start": 49.24,
+      "end": 49.4
+    },
+    {
+      "cue_index": 30,
+      "w": "an",
+      "start": 49.4,
+      "end": 49.56
+    },
+    {
+      "cue_index": 30,
+      "w": "toàn.",
+      "start": 49.56,
+      "end": 49.74
+    },
+    {
+      "cue_index": 31,
+      "w": "Còn",
+      "start": 49.82,
+      "end": 50.0
+    },
+    {
+      "cue_index": 31,
+      "w": "tuyến",
+      "start": 50.0,
+      "end": 50.24
+    },
+    {
+      "cue_index": 31,
+      "w": "đường",
+      "start": 50.24,
+      "end": 50.38
+    },
+    {
+      "cue_index": 31,
+      "w": "về",
+      "start": 50.38,
+      "end": 50.52
+    },
+    {
+      "cue_index": 31,
+      "w": "quê",
+      "start": 50.52,
+      "end": 50.78
+    },
+    {
+      "cue_index": 31,
+      "w": "năm",
+      "start": 50.78,
+      "end": 50.96
+    },
+    {
+      "cue_index": 31,
+      "w": "nay",
+      "start": 50.96,
+      "end": 51.12
+    },
+    {
+      "cue_index": 31,
+      "w": "của",
+      "start": 51.12,
+      "end": 51.26
+    },
+    {
+      "cue_index": 32,
+      "w": "bạn:",
+      "start": 51.26,
+      "end": 51.42
+    },
+    {
+      "cue_index": 32,
+      "w": "đã",
+      "start": 51.42,
+      "end": 51.58
+    },
+    {
+      "cue_index": 32,
+      "w": "có",
+      "start": 51.58,
+      "end": 51.78
+    },
+    {
+      "cue_index": 32,
+      "w": "cao",
+      "start": 51.78,
+      "end": 51.98
+    },
+    {
+      "cue_index": 32,
+      "w": "tốc",
+      "start": 51.98,
+      "end": 52.12
+    },
+    {
+      "cue_index": 32,
+      "w": "mới",
+      "start": 52.12,
+      "end": 52.32
+    },
+    {
+      "cue_index": 32,
+      "w": "thông",
+      "start": 52.32,
+      "end": 52.52
+    },
+    {
+      "cue_index": 32,
+      "w": "xe,",
+      "start": 52.52,
+      "end": 52.76
+    },
+    {
+      "cue_index": 33,
+      "w": "hay",
+      "start": 52.76,
+      "end": 52.94
+    },
+    {
+      "cue_index": 33,
+      "w": "vẫn",
+      "start": 52.94,
+      "end": 53.22
+    },
+    {
+      "cue_index": 33,
+      "w": "phải",
+      "start": 53.22,
+      "end": 53.42
+    },
+    {
+      "cue_index": 33,
+      "w": "bám",
+      "start": 53.42,
+      "end": 53.64
+    },
+    {
+      "cue_index": 33,
+      "w": "Quốc",
+      "start": 53.64,
+      "end": 53.84
+    },
+    {
+      "cue_index": 33,
+      "w": "lộ",
+      "start": 53.84,
+      "end": 53.98
+    },
+    {
+      "cue_index": 33,
+      "w": "1",
+      "start": 53.98,
+      "end": 54.12
+    },
+    {
+      "cue_index": 33,
+      "w": "cũ?",
+      "start": 54.12,
+      "end": 54.36
+    }
+  ]
+}

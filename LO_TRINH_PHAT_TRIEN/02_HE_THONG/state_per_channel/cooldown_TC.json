@@ -1,0 +1,43 @@
+{
+  "version": "12.0",
+  "channel": "TC",
+  "episodes": [
+    {
+      "episode": "TC_S006",
+      "archetype": 3,
+      "assets": [
+        "tc_hidden_fee",
+        "tc_money_gone",
+        "e3d_sweat_smile",
+        "e3d_exploding_head",
+        "e3d_melting_face",
+        "meme_photo_empty_pocket",
+        "meme_photo_stressed_work"
+      ]
+    },
+    {
+      "episode": "TC_S007",
+      "archetype": 2,
+      "assets": [
+        "bgm_editorial_george_street"
+      ],
+      "recorded_at": "2026-12-20T16:27:45"
+    },
+    {
+      "episode": "TC_S008",
+      "archetype": 1,
+      "assets": [
+        "bgm_editorial_covert_affair"
+      ],
+      "recorded_at": "2026-12-20T16:47:28"
+    },
+    {
+      "episode": "TC_S009",
+      "archetype": 4,
+      "assets": [
+        "bgm_doc_deep_noise"
+      ],
+      "recorded_at": "2026-12-21T00:10:59"
+    }
+  ]
+}

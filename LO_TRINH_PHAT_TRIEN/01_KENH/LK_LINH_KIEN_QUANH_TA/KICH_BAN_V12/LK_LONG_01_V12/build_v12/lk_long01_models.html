@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>LK_LONG_01 — 10 Studio PBR 2.5D Electrical Safety Models (1920x1080)</title>
+  <style>
+    @font-face {
+      font-family: 'LatoHeavy';
+      src: url('../../../../../02_HE_THONG/fonts/Lato-Heavy.ttf') format('truetype');
+      font-weight: 800;
+    }
+    @font-face {
+      font-family: 'BeVietnamPro';
+      src: url('../../../../../02_HE_THONG/fonts/BeVietnamPro-SemiBold.ttf') format('truetype');
+      font-weight: 600;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 1920px; height: 1080px; overflow: hidden; background: #F4F5F7; }
+    canvas { display: block; width: 1920px; height: 1080px; }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <script>
+  (() => {
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d');
+    const W = 1920, H = 1080;
+
+    // Preload real hardware photos & cutouts for Hybrid Photoreal Magnifying-Glass Cutaways!
+    const ASSETS = {
+      rccbCutout: '../real_media/cutout_rccb_test.png',
+      stripCutout: '../real_media/cutout_power_strip.png',
+      rccbInside: '../real_media/wm_02_rccb_inside_toroid.jpg',
+      tcoReal: '../real_media/wm_07_thermal_fuse_tco.jpg',
+      arcReal: '../real_media/wm_06_mcb_arc_chute_open.jpg',
+      mcbPanel: '../real_media/photo_02_mcb_row_busbar.jpg',
+    };
+    const IMG = {};
+    let loaded = 0;
+    const keys = Object.keys(ASSETS);
+
+    // 2x supersampled daylight architectural drafting grid offscreen plate (zero shimmer!)
+    const bgPlate = document.createElement('canvas');
+    bgPlate.width = W; bgPlate.height = H;
+    {
+      const b = bgPlate.getContext('2d');
+      const g = b.createLinearGradient(0, 0, 0, H);
+      g.addColorStop(0, '#F7F8FA');
+      g.addColorStop(1, '#ECEFF3');
+      b.fillStyle = g;
+      b.fillRect(0, 0, W, H);
+      b.strokeStyle = 'rgba(15, 23, 42, 0.045)';
+      b.lineWidth = 1;
+      for (let x = 0; x <= W; x += 48) { b.beginPath(); b.moveTo(x, 0); b.lineTo(x, H); b.stroke(); }
+      for (let y = 0; y <= H; y += 48) { b.beginPath(); b.moveTo(0, y); b.lineTo(W, y); b.stroke(); }
+      // Subtle top copper accent line (LK Studio Identity — ZERO HUD pill!)
+      const cg = b.createLinearGradient(0, 0, W, 0);
+      cg.addColorStop(0, '#B45309'); cg.addColorStop(0.5, '#D9822B'); cg.addColorStop(1, '#0F766E');
+      b.fillStyle = cg;
+      b.fillRect(0, 0, W, 8);
+    }
+
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const easeOut = t => 1 - Math.pow(1 - clamp(t, 0, 1), 3);
+    const easeInOut = t => { t = clamp(t, 0, 1); return t < 0.5 ? 2*t*t : 1 - Math.pow(-2*t+2, 2)/2; };
+
+    function rr(x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.roundRect(x, y, w, h, r);
+    }
+
+    function drawHeader(title, subtitle, accent = '#B45309') {
+      ctx.save();
+      ctx.fillStyle = accent;
+      rr(72, 46, 10, 82, 5); ctx.fill();
+      ctx.font = '800 44px LatoHeavy, BeVietnamPro, sans-serif';
+      ctx.fillStyle = '#0F172A';
+      ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+      ctx.fillText(title, 102, 44);
+      ctx.font = '600 25px BeVietnamPro, sans-serif';
+      ctx.fillStyle = '#475569';
+      ctx.fillText(subtitle, 102, 100);
+      ctx.restore();
+    }
+
+    function drawCard(x, y, w, h, r = 18, bg = '#FFFFFF', border = '#CBD5E1') {
+      ctx.save();
+      ctx.shadowColor = 'rgba(15, 23, 42, 0.08)';
+      ctx.shadowBlur = 24; ctx.shadowOffsetY = 8;
+      ctx.fillStyle = bg;
+      rr(x, y, w, h, r); ctx.fill();
+      ctx.shadowColor = 'transparent';
+      ctx.strokeStyle = border; ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function drawBadge(x, y, text, bg, fg = '#FFFFFF', fs = 22) {
+      ctx.save();
+      ctx.font = `800 ${fs}px BeVietnamPro, sans-serif`;
+      const tw = ctx.measureText(text).width;
+      const bw = tw + 36, bh = fs + 24;
+      ctx.fillStyle = bg;
+      rr(x - bw/2, y - bh/2, bw, bh, 10); ctx.fill();
+      ctx.fillStyle = fg;
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText(text, x, y + 1);
+      ctx.restore();
+    }
+
+    function drawCopperGrad(x1, y1, x2, y2) {
+      const g = ctx.createLinearGradient(x1, y1, x2, y2);
+      g.addColorStop(0, '#92400E');
+      g.addColorStop(0.35, '#EA8C38');
+      g.addColorStop(0.55, '#FDE68A');
+      g.addColorStop(0.8, '#B45309');
+      g.addColorStop(1, '#78350F');
+      return g;
+    }
+
+    function drawSteelGrad(x1, y1, x2, y2) {
+      const g = ctx.createLinearGradient(x1, y1, x2, y2);
+      g.addColorStop(0, '#475569');
+      g.addColorStop(0.4, '#CBD5E1');
+      g.addColorStop(0.6, '#F8FAFC');
+      g.addColorStop(1, '#334155');
+      return g;
+    }
+
+    function drawBolt(cx, cy, r = 9) {
+      ctx.save();
+      const g = ctx.createRadialGradient(cx - r*0.3, cy - r*0.3, 1, cx, cy, r);
+      g.addColorStop(0, '#F1F5F9'); g.addColorStop(1, '#64748B');
+      ctx.fillStyle = g;
+      ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI*2); ctx.fill();
+      ctx.strokeStyle = '#334155'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(cx - r*0.55, cy); ctx.lineTo(cx + r*0.55, cy); ctx.stroke();
+      ctx.restore();
+    }
+
+    function drawFlowDots(pts, t, speed, color, count = 10, rad = 6) {
+      // Computes polyline length and draws smooth moving electrons/current pulses
+      let segs = [], total = 0;
+      for (let i = 0; i < pts.length - 1; i++) {
+        const dx = pts[i+1][0] - pts[i][0], dy = pts[i+1][1] - pts[i][1];
+        const len = Math.hypot(dx, dy);
+        segs.push({ x1: pts[i][0], y1: pts[i][1], dx, dy, len, acc: total });
+        total += len;
+      }
+      ctx.save();
+      for (let k = 0; k < count; k++) {
+        const d = ((t * speed + (k / count) * total) % total + total) % total;
+        for (const s of segs) {
+          if (d >= s.acc && d <= s.acc + s.len) {
+            const u = (d - s.acc) / Math.max(1, s.len);
+            const x = s.x1 + s.dx * u, y = s.y1 + s.dy * u;
+            ctx.fillStyle = color;
+            ctx.beginPath(); ctx.arc(x, y, rad, 0, Math.PI*2); ctx.fill();
+            ctx.fillStyle = '#FFFFFF';
+            ctx.beginPath(); ctx.arc(x - rad*0.25, y - rad*0.25, rad*0.35, 0, Math.PI*2); ctx.fill();
+            break;
+          }
+        }
+      }
+      ctx.restore();
+    }
+
+    function drawMagnifier(img, ix, iy, iw, ih, lensX, lensY, radius, zoom = 2.2) {
+      if (!img || !img.complete || !img.naturalWidth) return;
+      ctx.save();
+      // Draw base image cover-fit in (ix, iy, iw, ih)
+      const ar = img.naturalWidth / img.naturalHeight;
+      const tr = iw / ih;
+      let sx = 0, sy = 0, sw = img.naturalWidth, sh = img.naturalHeight;
+      if (ar > tr) { sw = sh * tr; sx = (img.naturalWidth - sw) / 2; }
+      else { sh = sw / tr; sy = (img.naturalHeight - sh) / 2; }
+
+      // Clip inside card
+      rr(ix, iy, iw, ih, 14); ctx.clip();
+      ctx.drawImage(img, sx, sy, sw, sh, ix, iy, iw, ih);
+
+      // Magnifying glass optical lens
+      ctx.save();
+      ctx.shadowColor = 'rgba(15, 23, 42, 0.35)';
+      ctx.shadowBlur = 26; ctx.shadowOffsetY = 10;
+      ctx.beginPath(); ctx.arc(lensX, lensY, radius, 0, Math.PI*2); ctx.fillStyle = '#FFF'; ctx.fill();
+      ctx.restore();
+
+      ctx.save();
+      ctx.beginPath(); ctx.arc(lensX, lensY, radius - 4, 0, Math.PI*2); ctx.clip();
+      // Map lens center back to source image coords
+      const rx = (lensX - ix) / iw, ry = (lensY - iy) / ih;
+      const srcCx = sx + rx * sw, srcCy = sy + ry * sh;
+      const srcW = (radius * 2 / zoom) * (sw / iw);
+      const srcH = (radius * 2 / zoom) * (sh / ih);
+      ctx.imageSmoothingQuality = 'high';
+      ctx.drawImage(img, srcCx - srcW/2, srcCy - srcH/2, srcW, srcH, lensX - radius, lensY - radius, radius*2, radius*2);
+      // Optical specular glint
+      const gg = ctx.createLinearGradient(lensX - radius, lensY - radius, lensX + radius, lensY + radius);
+      gg.addColorStop(0, 'rgba(255,255,255,0.28)'); gg.addColorStop(0.45, 'rgba(255,255,255,0)'); gg.addColorStop(1, 'rgba(15,23,42,0.12)');
+      ctx.fillStyle = gg; ctx.fillRect(lensX - radius, lensY - radius, radius*2, radius*2);
+      ctx.restore();
+
+      // Machined brass/steel bezel ring
+      ctx.strokeStyle = '#0F172A'; ctx.lineWidth = 10;
+      ctx.beginPath(); ctx.arc(lensX, lensY, radius, 0, Math.PI*2); ctx.stroke();
+      ctx.strokeStyle = '#F59E0B'; ctx.lineWidth = 4;
+      ctx.beginPath(); ctx.arc(lensX, lensY, radius - 3, 0, Math.PI*2); ctx.stroke();
+      // Handle
+      ctx.strokeStyle = '#1E293B'; ctx.lineWidth = 18; ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(lensX + radius*0.72, lensY + radius*0.72);
+      ctx.lineTo(lensX + radius*1.32, lensY + radius*1.32);
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    // =========================================================================
+    // SCENE 1 (0..22s): PHAO DAI PHONG THU 5 LOP BAO VE
+    // =========================================================================
+    function renderScene1(lt) {
+      drawHeader('PHÁO ĐÀI PHÒNG THỦ 5 LỚP TRONG NHÀ BẠN', 'Mỗi linh kiện đứng gác một nguy cơ riêng biệt — không thể thay thế lẫn nhau');
+      const items = [
+        { num: '01', name: 'MCB (Aptomat thường)', l1: 'Chống quá tải & chập', l2: 'cháy sợi dây đồng', spec: 'IEC 60898-1 · < 0,01s', color: '#B45309', delay: 0.4 },
+        { num: '02', name: 'RCCB / RCBO 30 mA', l1: 'Cứu mạng người khi', l2: 'có sự cố rò điện', spec: 'IEC 61008-1 · < 0,04s', color: '#0F766E', delay: 2.2 },
+        { num: '03', name: 'Dây Nối Đất (PE)', l1: 'Xả dòng rò TRƯỚC KHI', l2: 'tay bạn kịp chạm vào', spec: 'Chân thứ 3 · Vài Ôm', color: '#15803D', delay: 4.0 },
+        { num: '04', name: 'Cầu Chì Nhiệt (TCO)', l1: 'Hy sinh cắt vĩnh viễn', l2: 'khi rơ-le chính bị kẹt', spec: '130–185°C · Cảm tử', color: '#C2410C', delay: 5.8 },
+        { num: '05', name: 'Thanh Đồng Ổ Cắm', l1: 'Triệt tia lửa & tỏa nhiệt', l2: 'ngay tại khe cắm', spec: 'Đồng phốt-pho · Q = I²Rt', color: '#0369A1', delay: 7.6 },
+      ];
+
+      // Horizontal copper busbar connecting all 5 shields
+      ctx.save();
+      ctx.fillStyle = drawCopperGrad(120, 490, 1800, 506);
+      rr(120, 490, 1680, 16, 8); ctx.fill();
+      drawFlowDots([[120, 498], [1800, 498]], lt, 210, '#FDE047', 16, 5);
+      ctx.restore();
+
+      const cardW = 320, gap = 32, startX = 96;
+      items.forEach((it, idx) => {
+        const p = easeOut((lt - it.delay) / 0.65);
+        const x = startX + idx * (cardW + gap);
+        const y = 210 + (1 - p) * 40;
+        ctx.save();
+        ctx.globalAlpha = p;
+        drawCard(x, y, cardW, 560, 20, '#FFFFFF', it.color);
+        // Top header strip
+        ctx.fillStyle = it.color;
+        rr(x, y, cardW, 92, [20, 20, 0, 0]); ctx.fill();
+        ctx.font = '800 42px LatoHeavy, sans-serif';
+        ctx.fillStyle = 'rgba(255,255,255,0.28)';
+        ctx.textAlign = 'left'; ctx.fillText(it.num, x + 22, y + 22);
+        ctx.font = '800 25px BeVietnamPro, sans-serif';
+        ctx.fillStyle = '#FFFFFF';
+        ctx.textAlign = 'center';
+        ctx.fillText(it.name, x + cardW/2, y + 60);
+
+        // Clean technical vector icon inside each shield
+        const icx = x + cardW/2, icy = y + 215;
+        ctx.fillStyle = '#F8FAFC';
+        ctx.beginPath(); ctx.arc(icx, icy, 66, 0, Math.PI*2); ctx.fill();
+        ctx.strokeStyle = it.color; ctx.lineWidth = 4; ctx.stroke();
+        ctx.fillStyle = it.color;
+        ctx.font = '800 32px LatoHeavy, sans-serif';
+        ctx.textBaseline = 'middle';
+        const sym = ['C16', '30mA', '⏚ PE', 'TCO', 'Cu U'][idx];
+        ctx.fillText(sym, icx, icy + 2);
+
+        // Role text crisp 2 lines
+        ctx.font = '600 24px BeVietnamPro, sans-serif';
+        ctx.fillStyle = '#1E293B'; ctx.textBaseline = 'top';
+        ctx.fillText(it.l1, icx, y + 322);
+        ctx.fillText(it.l2, icx, y + 358);
+
+        drawBadge(icx, y + 480, it.spec, '#F1F5F9', it.color, 20);
+        ctx.restore();
+      });
+
+      // Bottom safety banner (fixed-anchor, clean architectural warning)
+      const pWarn = easeOut((lt - 10.0) / 0.6);
+      ctx.save();
+      ctx.globalAlpha = pWarn;
+      drawCard(96, 830, 1728, 170, 18, '#FEF2F2', '#DC2626');
+      drawBadge(310, 915, 'LƯU Ý AN TOÀN 220V', '#DC2626', '#FFFFFF', 24);
+      ctx.font = '800 30px BeVietnamPro, sans-serif';
+      ctx.fillStyle = '#7F1D1D'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+      ctx.fillText('MCB thường CHỈ bảo vệ sợi dây đồng — KHÔNG có nhiệm vụ cứu người khi điện giật!', 535, 892);
+      ctx.font = '600 24px BeVietnamPro, sans-serif';
+      ctx.fillStyle = '#991B1B';
+      ctx.fillText('Tuyệt đối KHÔNG tự mở nắp tủ điện hay tháo ổ cắm đang có nguồn 220V tại nhà.', 535, 940);
+      ctx.restore();
+    }
+
+    // =========================================================================
+    // SCENE 2 (22..52s): MODEL #2A — MCB TANG 1: THANH LUONG KIM (IEC 60898-1)
+    // =========================================================================
+    function renderScene2(lt) {
+      drawHeader('VỆ SĨ #1 · MCB TẦNG NHIỆT: THANH LƯỠNG KIM CHỐNG QUÁ TẢI', 'Hai lá kim loại giãn nở nhiệt khác nhau ép dính — tự uốn cong cắt mạch trước khi dây đồng chảy vỏ');
+
+      // Left Panel: PBR Cutaway of MCB Thermal Bimetal Trip
+      drawCard(72, 172, 1020, 836, 20, '#FFFFFF', '#CBD5E1');
+      // Molded breaker inner cavity
+      ctx.save();
+      ctx.fillStyle = '#E2E8F0';
+      rr(112, 212, 940, 756, 16); ctx.fill();
+      ctx.strokeStyle = '#94A3B8'; ctx.lineWidth = 3; ctx.stroke();
+      drawBolt(140, 240); drawBolt(1024, 240); drawBolt(140, 940); drawBolt(1024, 940);
+
+      // Overload progression: heats from lt=4s -> 14s, trips sharply at lt=14.2s!
+      const heat = easeInOut((lt - 3.5) / 10.5);
+      const tripped = lt >= 14.2;
+      const tripAnim = tripped ? easeOut((lt - 14.2) / 0.25) : 0;
+      const bend = heat * 78;
+
+      // Top copper terminal & bottom copper terminal
+      ctx.fillStyle = drawCopperGrad(260, 250, 340, 320);
+      rr(250, 248, 96, 70, 8); ctx.fill();
+      drawBolt(298, 283, 14);
+      ctx.fillStyle = drawCopperGrad(260, 840, 340, 910);
+      rr(250, 848, 96, 70, 8); ctx.fill();
+      drawBolt(298, 883, 14);
+
+      // Fixed contact + Moving contact lever
+      const leverAngle = -0.05 - tripAnim * 0.62;
+      ctx.save();
+      ctx.translate(298, 430);
+      ctx.rotate(leverAngle);
+      ctx.fillStyle = drawCopperGrad(-12, -110, 12, 0);
+      rr(-12, -110, 24, 110, 6); ctx.fill();
+      // Silver contact tip
+      ctx.fillStyle = '#F8FAFC';
+      ctx.beginPath(); ctx.arc(0, -108, 12, 0, Math.PI*2); ctx.fill();
+      ctx.restore();
+
+      // Current flow dots (stops immediately when tripped!)
+      if (!tripped) {
+        drawFlowDots([[298, 285], [298, 430], [340, 520], [340, 760], [298, 883]], lt, 160 + heat * 200, heat > 0.5 ? '#EF4444' : '#F59E0B', 14, 7);
+      }
+
+      // PBR 2-Layer Bimetallic Strip (Left: Brass orange-gold expands FAST, Right: Steel blue-grey expands SLOW)
+      const baseX = 430, baseY = 820, stripH = 340;
+      const tipX = baseX + bend;
+      const tipY = baseY - stripH;
+      // Thermal aura behind strip as it heats
+      if (heat > 0.15 && !tripped) {
+        const hg = ctx.createRadialGradient(baseX + bend*0.5, baseY - stripH*0.5, 20, baseX + bend*0.5, baseY - stripH*0.5, 190);
+        hg.addColorStop(0, `rgba(239, 68, 68, ${heat * 0.42})`);
+        hg.addColorStop(1, 'rgba(239, 68, 68, 0)');
+        ctx.fillStyle = hg;
+        ctx.fillRect(240, 420, 440, 440);
+      }
+      // Draw 2 curved laminated layers
+      ctx.lineCap = 'butt';
+      // Layer 1: Brass (left/outer convex curve)
+      ctx.strokeStyle = '#D97706'; ctx.lineWidth = 18;
+      ctx.beginPath();
+      ctx.moveTo(baseX - 9, baseY);
+      ctx.quadraticCurveTo(baseX - 9 + bend*0.28, baseY - stripH*0.5, tipX - 9, tipY);
+      ctx.stroke();
+      // Layer 2: Steel (right/inner concave curve)
+      ctx.strokeStyle = '#475569'; ctx.lineWidth = 18;
+      ctx.beginPath();
+      ctx.moveTo(baseX + 9, baseY);
+      ctx.quadraticCurveTo(baseX + 9 + bend*0.28, baseY - stripH*0.5, tipX + 9, tipY);
+      ctx.stroke();
+
+      // Mechanical trip latch & coil spring
+      const latchX = 528 + tripAnim * 48;
+      ctx.fillStyle = drawSteelGrad(latchX, 460, latchX + 180, 496);
+      rr(latchX, 462, 190, 34, 8); ctx.fill();
+      ctx.strokeStyle = '#334155'; ctx.lineWidth = 2; ctx.stroke();
+
+      // External toggle handle on right edge of MCB
+      ctx.save();
+      ctx.translate(870, 560);
+      ctx.rotate(tripped ? 0.52 : -0.45);
+      ctx.fillStyle = tripped ? '#16A34A' : '#0F172A';
+      rr(0, -26, 130, 52, 12); ctx.fill();
+      ctx.font = '800 22px LatoHeavy, sans-serif';
+      ctx.fillStyle = '#FFFFFF'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText(tripped ? 'OFF' : 'ON', 68, 1);
+      ctx.restore();
+
+      // Callout labels (Fixed-anchor — ZERO jitter!)
+      drawBadge(470, 880, 'LỚP 1: ĐỒNG THAU (GIÃN NHANH) + LỚP 2: THÉP (GIÃN CHẬM)', '#1E293B', '#FDE68A', 18);
+      drawBadge(730, 395, tripped ? 'CHỐT LÒ XO ĐÃ SẬP CẮT ĐIỆN!' : 'ĐANG TÍCH NHIỆT QUÁ TẢI…', tripped ? '#15803D' : '#B45309', '#FFFFFF', 22);
+      ctx.restore();
+
+      // Right Panel: IEC 60898-1 Thermal Curve & Reference Points (30°C)
+      drawCard(1124, 172, 724, 836, 20, '#FFFFFF', '#CBD5E1');
+      ctx.font = '800 28px LatoHeavy, BeVietnamPro, sans-serif';
+      ctx.fillStyle = '#0F172A'; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+      ctx.fillText('ĐƯỜNG CONG CẮT NHIỆT IEC 60898-1 (30°C)', 1164, 210);
+
+      // Axes
+      const gx = 1210, gy = 650, gw = 580, gh = 360;
+      ctx.strokeStyle = '#334155'; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(gx, gy - gh); ctx.lineTo(gx, gy); ctx.lineTo(gx + gw, gy); ctx.stroke();
+      ctx.font = '600 20px BeVietnamPro, sans-serif'; ctx.fillStyle = '#475569';
+      ctx.fillText('Thời gian cắt (s)', gx - 10, gy - gh - 34);
+      ctx.textAlign = 'right';
+      ctx.fillText('Bội số dòng điện (× In)', gx + gw, gy + 34);
+
+      // Smooth inverse-time thermal curve
+      ctx.strokeStyle = '#D97706'; ctx.lineWidth = 7; ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(gx + 75, gy - 335);
+      ctx.bezierCurveTo(gx + 115, gy - 210, gx + 230, gy - 110, gx + 430, gy - 62);
+      ctx.lineTo(gx + 435, gy - 12);
+      ctx.stroke();
+
+      // Highlight 1.13xIn and 1.45xIn fixed points
+      const p1 = easeOut((lt - 7.5) / 0.6);
+      const p2 = easeOut((lt - 11.5) / 0.6);
+      // 1.13x
+      ctx.save(); ctx.globalAlpha = p1;
+      ctx.setLineDash([7, 7]); ctx.strokeStyle = '#0F766E'; ctx.lineWidth = 2.5;
+      ctx.beginPath(); ctx.moveTo(gx + 95, gy); ctx.lineTo(gx + 95, gy - 285); ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.fillStyle = '#0F766E'; ctx.beginPath(); ctx.arc(gx + 95, gy - 285, 9, 0, Math.PI*2); ctx.fill();
+      ctx.font = '800 20px BeVietnamPro, sans-serif'; ctx.textAlign = 'left';
+      ctx.fillText('1,13 × In (18A): CHƯA CẮT (> 1 giờ)', gx + 115, gy - 300);
+      ctx.restore();
+
+      // 1.45x
+      ctx.save(); ctx.globalAlpha = p2;
+      ctx.setLineDash([7, 7]); ctx.strokeStyle = '#DC2626'; ctx.lineWidth = 2.5;
+      ctx.beginPath(); ctx.moveTo(gx + 215, gy); ctx.lineTo(gx + 215, gy - 165); ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.fillStyle = '#DC2626'; ctx.beginPath(); ctx.arc(gx + 215, gy - 165, 9, 0, Math.PI*2); ctx.fill();
+      ctx.font = '800 20px BeVietnamPro, sans-serif'; ctx.textAlign = 'left';
+      ctx.fillText('1,45 × In (23A): BẮT BUỘC CẮT (< 1 giờ)', gx + 235, gy - 180);
+      ctx.restore();
+
+      // Explanation cards below graph
+      drawCard(1164, 720, 644, 118, 14, '#F0FDF4', '#86EFAC');
+      ctx.font = '800 23px BeVietnamPro, sans-serif'; ctx.fillStyle = '#166534'; ctx.textAlign = 'left';
+      ctx.fillText('Vì sao cắt chậm? Tránh nhảy nhầm lúc đề-pa!', 1190, 742);
+      ctx.font = '600 21px BeVietnamPro, sans-serif'; ctx.fillStyle = '#15803D';
+      ctx.fillText('Tủ lạnh, máy bơm, điều hòa vọt dòng 1–2 giây khi bật.', 1190, 782);
+
+      drawCard(1164, 856, 644, 118, 14, '#FFF7ED', '#FDBA74');
+      ctx.font = '800 23px BeVietnamPro, sans-serif'; ctx.fillStyle = '#9A3412';
+      ctx.fillText('Quá tải càng lớn → Cắt càng nhanh!', 1190, 878);
+      ctx.font = '600 21px BeVietnamPro, sans-serif'; ctx.fillStyle = '#C2410C';
+      ctx.fillText('Ngắt điện gọn trước khi vỏ nhựa dây đồng kịp chảy.', 1190, 918);
+    }
+
+    // =========================================================================
+    // SCENE 3 (52..80s): MODEL #2B — CUON DIEN TU (<10ms) & BUONG DAP HO QUANG
+    // =========================================================================
+    function renderScene3(lt) {
+      drawHeader('VỆ SĨ #1 · TẦNG TỪ (< 0,01 GIÂY) & BUỒNG DẬP HỒ QUANG', 'Ngắn mạch phóng hàng nghìn Ampe — nam châm điện giật chốt tức thời & xẻ nhỏ tia lửa');
+
+      // Left: Solenoid electromagnetic hammer + Arc Chute splitter
+      drawCard(72, 172, 1140, 836, 20, '#FFFFFF', '#CBD5E1');
+      const fault = lt >= 6.0;
+      const slam = fault ? easeOut((lt - 6.0) / 0.18) : 0;
+      const arcPhase = fault ? clamp((lt - 6.1) / 3.5, 0, 1) : 0;
+
+      // Solenoid heavy copper coil windings (PBR shaded)
+      ctx.save();
+      ctx.fillStyle = '#E2E8F0';
+      rr(112, 212, 1060, 756, 16); ctx.fill();
+      ctx.font = '800 25px BeVietnamPro, sans-serif'; ctx.fillStyle = '#0F172A'; ctx.textAlign = 'left';
+      ctx.fillText('1. CUỘN DÂY ĐIỆN TỪ (SOLENOID)', 148, 240);
+
+      // Coil frame
+      for (let i = 0; i < 11; i++) {
+        const cx = 180 + i * 32;
+        ctx.fillStyle = drawCopperGrad(cx, 300, cx + 26, 440);
+        rr(cx, 295, 24, 150, 10); ctx.fill();
+        ctx.strokeStyle = '#78350F'; ctx.lineWidth = 1.5; ctx.stroke();
+      }
+      // Iron plunger slamming right!
+      const plungerX = 480 + slam * 145;
+      ctx.fillStyle = drawSteelGrad(plungerX, 345, plungerX + 190, 395);
+      rr(plungerX, 345, 190, 50, 10); ctx.fill();
+      ctx.strokeStyle = '#1E293B'; ctx.lineWidth = 2.5; ctx.stroke();
+      // Impact badge positioned cleanly BELOW plunger (zero overlap with photo!)
+      if (fault && lt < 14.0) {
+        drawBadge(565, 456, 'GIẬT CHỐT < 10 ms (0,01 GIÂY)!', '#DC2626', '#FFFFFF', 21);
+      }
+
+      // 2. Arc Chute ("Mang cá" 10 parallel brushed steel plates!)
+      ctx.font = '800 25px BeVietnamPro, sans-serif'; ctx.fillStyle = '#0F172A'; ctx.textAlign = 'left';
+      ctx.fillText('2. BUỒNG DẬP HỒ QUANG (LÁ THÉP MANG CÁ)', 148, 520);
+
+      // Contacts separating on left of arc chute
+      const sep = slam * 68;
+      ctx.fillStyle = drawCopperGrad(180, 620, 290, 660);
+      rr(170, 610, 120, 34, 8); ctx.fill();
+      ctx.fillStyle = drawCopperGrad(180, 740, 290, 780);
+      rr(170, 710 + sep, 120, 34, 8); ctx.fill();
+
+      // 10 parallel steel splitter plates
+      for (let k = 0; k < 10; k++) {
+        const py = 580 + k * 32;
+        ctx.fillStyle = drawSteelGrad(430, py, 740, py + 14);
+        rr(430, py, 310, 14, 4); ctx.fill();
+        ctx.strokeStyle = '#334155'; ctx.lineWidth = 1.5; ctx.stroke();
+      }
+
+      // Realistic jagged plasma arc filaments pushed into steel plates & sliced/extinguished!
+      if (fault && arcPhase < 0.92) {
+        const intensity = 1 - arcPhase;
+        ctx.save();
+        ctx.globalAlpha = intensity;
+        const pushX = 285 + easeOut(arcPhase * 1.4) * 320;
+        // Multi-layer volumetric plasma glow (NOT 3 flat ovals!)
+        const ag = ctx.createRadialGradient(pushX, 695, 10, pushX, 695, 140);
+        ag.addColorStop(0, 'rgba(255,255,255,0.95)');
+        ag.addColorStop(0.35, 'rgba(56,189,248,0.65)');
+        ag.addColorStop(0.7, 'rgba(249,115,22,0.35)');
+        ag.addColorStop(1, 'rgba(249,115,22,0)');
+        ctx.fillStyle = ag;
+        ctx.beginPath(); ctx.arc(pushX, 695, 140, 0, Math.PI*2); ctx.fill();
+
+        // Jagged lightning arc paths split between plates
+        ctx.strokeStyle = '#E0F2FE'; ctx.lineWidth = 4;
+        for (let b = 0; b < 5; b++) {
+          ctx.beginPath();
+          let ax = 285, ay = 628 + b * 22;
+          ctx.moveTo(ax, ay);
+          for (let s = 1; s <= 7; s++) {
+            const jx = ax + (pushX - 240) * (s / 7) + Math.sin(lt * 45 + b * 7 + s * 3) * 14;
+            const jy = ay + Math.cos(lt * 52 + s * 5 + b) * 18;
+            ctx.lineTo(jx, jy);
+          }
+          ctx.stroke();
+        }
+        ctx.restore();
+      }
+      drawBadge(945, 725, arcPhase >= 0.92 ? '✓ HỒ QUANG ĐÃ TẮT SẠCH!' : 'XẺ NHỎ TIA LỬA 3.000°C', arcPhase >= 0.92 ? '#15803D' : '#EA580C', '#FFFFFF', 21);
+
+      // Real photo inset of actual MCB arc chutes (wm_06)
+      if (IMG.arcReal && IMG.arcReal.complete) {
+        ctx.save();
+        rr(805, 232, 336, 224, 14); ctx.clip();
+        ctx.drawImage(IMG.arcReal, 805, 232, 336, 224);
+        ctx.restore();
+        ctx.strokeStyle = '#475569'; ctx.lineWidth = 3;
+        rr(805, 232, 336, 224, 14); ctx.stroke();
+        drawBadge(973, 476, 'Ảnh thật lá thép dập hồ quang MCB', '#0F172A', '#FDE68A', 17);
+      }
+      ctx.restore();
+
+      // Right: Type B / C / D Breaker Curves Table
+      drawCard(1244, 172, 604, 836, 20, '#FFFFFF', '#CBD5E1');
+      ctx.font = '800 30px LatoHeavy, BeVietnamPro, sans-serif'; ctx.fillStyle = '#0F172A'; ctx.textAlign = 'left';
+      ctx.fillText('GIẢI MÃ CHỮ B · C · D TRÊN MCB', 1284, 214);
+      const types = [
+        { code: 'LOẠI B', mult: '3 – 5 × In', use: 'Nhánh chiếu sáng, dây dẫn dài', sub: 'Cắt từ siêu nhạy, ít tải khởi động', col: '#0369A1', bg: '#F0F9FF' },
+        { code: 'LOẠI C', mult: '5 – 10 × In', use: 'Phổ biến nhất ở nhà Việt (C16, C20)', sub: 'Điều hòa, tủ lạnh đề-pa không nhảy nhầm', col: '#B45309', bg: '#FFFBEB' },
+        { code: 'LOẠI D', mult: '10 – 20 × In', use: 'Động cơ công nghiệp, máy hàn lớn', sub: 'Chịu dòng khởi động tức thời cực lớn', col: '#475569', bg: '#F8FAFC' },
+      ];
+      types.forEach((tp, idx) => {
+        const ty = 290 + idx * 230;
+        const p = easeOut((lt - (1.8 + idx * 1.4)) / 0.6);
+        ctx.save(); ctx.globalAlpha = 0.25 + 0.75 * p;
+        drawCard(1284, ty, 524, 198, 16, tp.bg, tp.col);
+        drawBadge(1382, ty + 48, tp.code, tp.col, '#FFFFFF', 24);
+        ctx.font = '800 32px LatoHeavy, sans-serif'; ctx.fillStyle = tp.col; ctx.textAlign = 'right';
+        ctx.fillText(tp.mult, 1778, ty + 32);
+        ctx.font = '800 24px BeVietnamPro, sans-serif'; ctx.fillStyle = '#0F172A'; ctx.textAlign = 'left';
+        ctx.fillText(tp.use, 1310, ty + 104);
+        ctx.font = '600 21px BeVietnamPro, sans-serif'; ctx.fillStyle = '#475569';
+        ctx.fillText(tp.sub, 1310, ty + 144);
+        ctx.restore();
+      });
+    }
+
+    // =========================================================================
+    // SCENE 4 (80..106s): MODEL #3 — BIEU DO SINH TU 50mA vs 16.000mA (>300x!)
+    // =========================================================================
+    function renderScene4(lt) {
+      drawHeader('CÚ LẬT RÙNG MÌNH: VÌ SAO MCB C16 KHÔNG CỨU MẠNG NGƯỜI?', 'Đối chiếu tiêu chuẩn sinh lý điện giật IEC 60479-1 (50 Hz) với ngưỡng cắt của MCB 16 Ampe');
+
+      // Left: Human Shock Physiology Scale (IEC 60479-1)
+      drawCard(72, 172, 920, 836, 20, '#FFFFFF', '#FCA5A5');
+      ctx.font = '800 30px LatoHeavy, BeVietnamPro, sans-serif'; ctx.fillStyle = '#991B1B'; ctx.textAlign = 'left';
+      ctx.fillText('NGƯỠNG CHỊU ĐỰNG CƠ THỂ NGƯỜI (IEC 60479-1)', 112, 214);
+
+      const zones = [
+        { ma: '10 – 20 mA', title: 'Cơ tay co cứng — Không thể tự buông dây!', w: 220, col: '#D97706', bg: '#FEF3C7', delay: 2.0 },
+        { ma: '30 – 50 mA', title: 'Ép chặt lồng ngực — Loạn nhịp tim nguy hiểm!', w: 420, col: '#EA580C', bg: '#FFEDD5', delay: 5.5 },
+        { ma: '200 – 250 mA (0,2s)', title: 'RUNG THẤT TIM — NGỪNG BƠM MÁU NGAY LẬP TỨC!', w: 790, col: '#DC2626', bg: '#FEE2E2', delay: 9.0 },
+      ];
+      zones.forEach((z, idx) => {
+        const y = 300 + idx * 215;
+        const p = easeOut((lt - z.delay) / 0.7);
+        ctx.save(); ctx.globalAlpha = p;
+        drawCard(112, y, 840, 180, 16, z.bg, z.col);
+        ctx.fillStyle = z.col;
+        rr(138, y + 24, z.w * p, 44, 10); ctx.fill();
+        ctx.font = '800 24px LatoHeavy, sans-serif'; ctx.fillStyle = '#FFFFFF'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+        ctx.fillText(z.ma, 156, y + 47);
+        ctx.font = '800 25px BeVietnamPro, sans-serif'; ctx.fillStyle = '#0F172A'; ctx.textBaseline = 'top';
+        ctx.fillText(z.title, 138, y + 96);
+        ctx.restore();
+      });
+
+      // Right: Shocking 300x Ratio Comparison Bar Chart
+      drawCard(1024, 172, 824, 836, 20, '#FFFFFF', '#CBD5E1');
+      ctx.font = '800 30px LatoHeavy, BeVietnamPro, sans-serif'; ctx.fillStyle = '#0F172A'; ctx.textAlign = 'left';
+      ctx.fillText('SO SÁNH TỶ LỆ THỰC TẾ (LỆCH > 300 LẦN!)', 1068, 214);
+
+      const baseY = 830;
+      const pBar = easeOut((lt - 12.5) / 1.0);
+      // Giant MCB C16 bar = 16,000 mA (520px tall!)
+      const mcbH = 510 * pBar;
+      const bg1 = ctx.createLinearGradient(0, baseY - mcbH, 0, baseY);
+      bg1.addColorStop(0, '#334155'); bg1.addColorStop(1, '#64748B');
+      ctx.fillStyle = bg1;
+      rr(1490, baseY - mcbH, 230, mcbH, [16, 16, 0, 0]); ctx.fill();
+      ctx.font = '800 34px LatoHeavy, sans-serif'; ctx.fillStyle = '#0F172A'; ctx.textAlign = 'center';
+      ctx.fillText('16.000 mA', 1605, baseY - mcbH - 48);
+      ctx.font = '600 22px BeVietnamPro, sans-serif'; ctx.fillStyle = '#475569';
+      ctx.fillText('MCB C16 (16A)', 1605, baseY + 26);
+
+      // Tiny 50 mA bar (to scale it's ~1.6px — show 10px visible sliver with honest callout!)
+      ctx.fillStyle = '#DC2626';
+      rr(1130, baseY - 12, 230, 12, [6, 6, 0, 0]); ctx.fill();
+      ctx.font = '800 34px LatoHeavy, sans-serif'; ctx.fillStyle = '#DC2626'; ctx.textAlign = 'center';
+      ctx.fillText('50 mA', 1245, baseY - 62);
+      ctx.font = '600 22px BeVietnamPro, sans-serif'; ctx.fillStyle = '#991B1B';
+      ctx.fillText('Đe dọa tính mạng', 1245, baseY + 26);
+
+      // Floor axis
+      ctx.strokeStyle = '#0F172A'; ctx.lineWidth = 4;
+      ctx.beginPath(); ctx.moveTo(1080, baseY); ctx.lineTo(1780, baseY); ctx.stroke();
+
+      // Big callout badge
+      const pCall = easeOut((lt - 16.0) / 0.6);
+      ctx.save(); ctx.globalAlpha = pCall;
+      drawBadge(1436, 936, 'LỆCH GẤP > 300 LẦN · 100 mA VỚI MCB CHỈ NHƯ BÓNG ĐÈN NGỦ!', '#DC2626', '#FFFFFF', 22);
+      ctx.restore();
+    }
+
+    // =========================================================================
+    // SCENE 5 (106..138s): MODEL #4 — LOI BIEN DONG HINH XUYEN RCBO (<40ms) + KINH LUP ANH THAT!
+    // =========================================================================
+    function renderScene5(lt) {
+      drawHeader('VỆ SĨ #2 · RCCB / RCBO: LÕI BIẾN DÒNG HÌNH XUYẾN 30 mA', 'Định luật Kirchhoff: Đếm dòng đi trên dây Lửa và dòng về trên dây Nguội — hụt 30 mA cắt < 0,04 giây');
+
+      // Left: Real Photo Teardown with LIVE OPTICAL MAGNIFYING GLASS (Satisfies ACTIVE_LESSONS.md!)
+      drawCard(72, 172, 620, 836, 20, '#FFFFFF', '#0F766E');
+      ctx.font = '800 24px BeVietnamPro, sans-serif'; ctx.fillStyle = '#0F766E'; ctx.textAlign = 'left';
+      ctx.fillText('SOI KÍNH LÚP RUỘT RCCB THẬT (MỞ VỎ)', 104, 204);
+      // Smoothly glide magnifying glass over wm_02_rccb_inside_toroid.jpg
+      const mx = 260 + Math.sin(lt * 0.45) * 145 + 110;
+      const my = 430 + Math.cos(lt * 0.38) * 75;
+      drawMagnifier(IMG.rccbInside, 102, 250, 560, 400, mx, my, 108, 2.3);
+
+      // Bottom left: Real cutout_rccb_test.png with Test T highlight
+      if (IMG.rccbCutout && IMG.rccbCutout.complete) {
+        ctx.drawImage(IMG.rccbCutout, 118, 675, 230, 262);
+      }
+      ctx.font = '800 23px BeVietnamPro, sans-serif'; ctx.fillStyle = '#0F172A'; ctx.textAlign = 'left';
+      ctx.fillText('Cách nhận diện ngoài vỏ:', 374, 706);
+      ctx.font = '600 21px BeVietnamPro, sans-serif'; ctx.fillStyle = '#334155';
+      ctx.fillText('• Có nút bấm nhỏ ghi chữ T', 374, 750);
+      ctx.fillText('• In rõ IΔn = 0,03A (30 mA)', 374, 788);
+      drawBadge(515, 868, 'RCCB: Chống giật', '#0369A1', '#FFFFFF', 19);
+      drawBadge(515, 922, 'RCBO: 2-TRONG-1', '#0F766E', '#FFFFFF', 19);
+
+      // Right: PBR Animated Toroidal Core Balance -> 30mA Fault -> <40ms Trip!
+      drawCard(724, 172, 1124, 836, 20, '#FFFFFF', '#CBD5E1');
+      const fault = lt >= 14.0;
+      const tripped = lt >= 22.0;
+
+      // Toroidal ferromagnetic ring (3D PBR shaded donut!)
+      const tcx = 1280, tcy = 500;
+      ctx.save();
+      // Residual magnetic glow when fault happens before trip
+      if (fault && !tripped) {
+        const rg = ctx.createRadialGradient(tcx, tcy, 80, tcx, tcy, 210);
+        rg.addColorStop(0, 'rgba(234, 179, 8, 0.45)');
+        rg.addColorStop(1, 'rgba(234, 179, 8, 0)');
+        ctx.fillStyle = rg;
+        ctx.beginPath(); ctx.arc(tcx, tcy, 210, 0, Math.PI*2); ctx.fill();
+      }
+      // Outer torus ring
+      const tg = ctx.createRadialGradient(tcx - 35, tcy - 35, 30, tcx, tcy, 155);
+      tg.addColorStop(0, '#94A3B8'); tg.addColorStop(0.65, '#334155'); tg.addColorStop(1, '#1E293B');
+      ctx.strokeStyle = tg; ctx.lineWidth = 46;
+      ctx.beginPath(); ctx.arc(tcx, tcy, 130, 0, Math.PI*2); ctx.stroke();
+      // Secondary copper sensing coil wrapped on bottom arc of toroid
+      for (let a = 0.35; a <= 0.65; a += 0.032) {
+        const ang = a * Math.PI * 2;
+        const x1 = tcx + Math.cos(ang) * 102, y1 = tcy + Math.sin(ang) * 102;
+        const x2 = tcx + Math.cos(ang) * 158, y2 = tcy + Math.sin(ang) * 158;
+        ctx.strokeStyle = fault && !tripped ? '#FACC15' : '#D97706';
+        ctx.lineWidth = 8; ctx.lineCap = 'round';
+        ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+      }
+
+      // Live Wire (Top, Left->Right, Amber-Red 10,000A) & Neutral Wire (Bottom, Right->Left, Cyan 10,000A -> 9,970A)
+      ctx.strokeStyle = '#DC2626'; ctx.lineWidth = 14;
+      ctx.beginPath(); ctx.moveTo(780, 455); ctx.lineTo(1760, 455); ctx.stroke();
+      ctx.strokeStyle = '#0284C7'; ctx.lineWidth = 14;
+      ctx.beginPath(); ctx.moveTo(780, 545); ctx.lineTo(1760, 545); ctx.stroke();
+
+      // Breaker contacts on left of toroid (open when tripped!)
+      if (tripped) {
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fillRect(880, 430, 86, 140);
+        ctx.strokeStyle = '#DC2626'; ctx.lineWidth = 10;
+        ctx.beginPath(); ctx.moveTo(880, 455); ctx.lineTo(950, 412); ctx.stroke();
+        ctx.strokeStyle = '#0284C7'; ctx.lineWidth = 10;
+        ctx.beginPath(); ctx.moveTo(880, 545); ctx.lineTo(950, 502); ctx.stroke();
+      } else {
+        drawFlowDots([[780, 455], [1760, 455]], lt, 220, '#FCA5A5', 12, 6);
+        drawFlowDots([[1760, 545], [780, 545]], lt, fault ? 185 : 220, '#7DD3FC', 12, 6);
+      }
+
+      // Leak branch to earth at right side when fault active!
+      if (fault && !tripped) {
+        ctx.strokeStyle = '#EF4444'; ctx.lineWidth = 8; ctx.setLineDash([12, 8]);
+        ctx.beginPath(); ctx.moveTo(1660, 455); ctx.lineTo(1660, 740); ctx.stroke();
+        ctx.setLineDash([]);
+        drawFlowDots([[1660, 455], [1660, 740]], lt, 180, '#FDE047', 6, 6);
+        drawBadge(1660, 775, 'RÒ 30 mA XUỐNG ĐẤT!', '#DC2626', '#FFFFFF', 19);
+      }
+
+      // Fixed-anchor current readouts (ZERO shaking!)
+      drawCard(785, 224, 330, 108, 14, '#FEF2F2', '#DC2626');
+      ctx.font = '700 20px BeVietnamPro, sans-serif'; ctx.fillStyle = '#991B1B'; ctx.textAlign = 'center';
+      ctx.fillText('DÒNG ĐI (DÂY LỬA L)', 950, 246);
+      ctx.font = '800 36px LatoHeavy, sans-serif'; ctx.fillStyle = '#DC2626';
+      ctx.fillText(tripped ? '0,000 A' : '10,000 A', 950, 282);
+
+      drawCard(1445, 224, 330, 108, 14, '#F0F9FF', '#0284C7');
+      ctx.font = '700 20px BeVietnamPro, sans-serif'; ctx.fillStyle = '#075985'; ctx.textAlign = 'center';
+      ctx.fillText('DÒNG VỀ (DÂY NGUỘI N)', 1610, 246);
+      ctx.font = '800 36px LatoHeavy, sans-serif'; ctx.fillStyle = '#0284C7';
+      ctx.fillText(tripped ? '0,000 A' : (fault ? '9,970 A' : '10,000 A'), 1610, 282);
+
+      // Status pill in bottom center (clean architectural readout, NOT a HUD pill!)
+      const statusTxt = tripped
+        ? '✓ ĐÃ NGẮT SẠCH CẢ 2 CỰC TRONG < 40 ms (0,04 GIÂY)!'
+        : (fault ? 'LỆCH 30 mA → TỪ TRƯỜNG DƯ KÍCH RƠ-LE!' : 'TỪ TRƯỜNG TRIỆT TIÊU = 0 (VÀO 10A = RA 10A)');
+      const statusCol = tripped ? '#15803D' : (fault ? '#DC2626' : '#0F766E');
+      drawBadge(1250, 738, statusTxt, statusCol, '#FFFFFF', 22);
+
+      // IEC 61008-1 speed comparison footer
+      drawCard(785, 815, 995, 148, 16, '#F8FAFC', '#94A3B8');
+      ctx.font = '800 24px BeVietnamPro, sans-serif'; ctx.fillStyle = '#0F172A'; ctx.textAlign = 'left';
+      ctx.fillText('TỐC ĐỘ CẮT CHUẨN IEC 61008-1 (30 mA):', 820, 840);
+      drawBadge(932, 916, '30 mA → < 300 ms', '#0369A1', '#FFFFFF', 18);
+      drawBadge(1182, 916, '60 mA → < 150 ms', '#B45309', '#FFFFFF', 18);
+      drawBadge(1542, 916, '150–250 mA → < 40 ms (7× CHỚP MẮT!)', '#DC2626', '#FFFFFF', 18);
+      ctx.restore();
+    }
+
+    // =========================================================================
+    // SCENE 6 (138..164s): MODEL #5 — MACH NUT TEST "T" & DIEM MU L+N
+    // =========================================================================
+    function renderScene6(lt) {
+      drawHeader('BÍ MẬT NÚT CHỮ "T" & ĐIỂM MÙ CHẾT NGƯỜI CỦA RCBO', 'Nút T tạo dòng rò giả lập qua điện trở kiểm tra lò xo — nhưng RCBO "mù" nếu chạm cả L & N!');
+
+      // Left Half: Test Button "T" Bypass Resistor Circuit
+      drawCard(72, 172, 870, 836, 20, '#FFFFFF', '#D97706');
+      ctx.font = '800 28px LatoHeavy, BeVietnamPro, sans-serif'; ctx.fillStyle = '#B45309'; ctx.textAlign = 'left';
+      ctx.fillText('1. BÊN TRONG NÚT CHỮ "T" (TEST)', 112, 212);
+
+      const pressed = (lt % 6.0) > 2.2;
+      // Toroid mini
+      ctx.strokeStyle = '#334155'; ctx.lineWidth = 28;
+      ctx.beginPath(); ctx.arc(500, 520, 95, 0, Math.PI*2); ctx.stroke();
+      // L & N wires
+      ctx.strokeStyle = '#DC2626'; ctx.lineWidth = 10;
+      ctx.beginPath(); ctx.moveTo(150, 480); ctx.lineTo(850, 480); ctx.stroke();
+      ctx.strokeStyle = '#0284C7'; ctx.lineWidth = 10;
+      ctx.beginPath(); ctx.moveTo(150, 560); ctx.lineTo(850, 560); ctx.stroke();
+
+      // Bypass wire going AROUND toroid through Yellow T Button + Pink Resistor!
+      ctx.strokeStyle = pressed ? '#F59E0B' : '#94A3B8'; ctx.lineWidth = 8;
+      ctx.beginPath();
+      ctx.moveTo(270, 480); ctx.lineTo(270, 315); ctx.lineTo(730, 315); ctx.lineTo(730, 560);
+      ctx.stroke();
+      if (pressed) {
+        drawFlowDots([[270, 480], [270, 315], [730, 315], [730, 560]], lt, 240, '#EF4444', 10, 6);
+      }
+
+      // Yellow Test Button T
+      ctx.fillStyle = pressed ? '#EAB308' : '#FDE047';
+      ctx.strokeStyle = '#854D0E'; ctx.lineWidth = 4;
+      rr(350, pressed ? 286 : 272, 110, 62, 14); ctx.fill(); ctx.stroke();
+      ctx.font = '800 34px LatoHeavy, sans-serif'; ctx.fillStyle = '#0F172A'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText('T', 405, pressed ? 317 : 303);
+
+      // Precision Pink/Beige Resistor
+      ctx.fillStyle = '#FDBA74'; ctx.strokeStyle = '#9A3412'; ctx.lineWidth = 3;
+      rr(530, 294, 130, 42, 12); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#B91C1C'; ctx.fillRect(558, 294, 10, 42);
+      ctx.fillStyle = '#1E293B'; ctx.fillRect(584, 294, 10, 42);
+      ctx.fillStyle = '#D97706'; ctx.fillRect(610, 294, 10, 42);
+      ctx.font = '700 19px BeVietnamPro, sans-serif'; ctx.fillStyle = '#7C2D12';
+      ctx.fillText('ĐIỆN TRỞ TẠO RÒ > 30 mA', 595, 362);
+
+      drawBadge(507, 720, pressed ? '✓ DÒNG CHẠY TẮT 1 CHIỀU → SẬP CẦN GẠT!' : 'NHẤN NÚT "T" ĐỂ THỬ CẢM BIẾN', pressed ? '#15803D' : '#B45309', '#FFFFFF', 22);
+      drawCard(112, 790, 790, 170, 14, '#FFFBEB', '#FCD34D');
+      ctx.font = '800 24px BeVietnamPro, sans-serif'; ctx.fillStyle = '#92400E'; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+      ctx.fillText('Khuyến cáo an toàn: Bấm thử nút "T" 1 lần / tháng!', 140, 816);
+      ctx.font = '600 21px BeVietnamPro, sans-serif'; ctx.fillStyle = '#78350F';
+      ctx.fillText('Tránh kẹt trục lò xo vì hơi ẩm mùa nồm và gỉ sét sau nhiều năm nằm im.', 140, 860);
+      ctx.fillText('Nếu bấm mà cần trơ ra không nhảy → Gọi thợ điện thay mới ngay!', 140, 898);
+
+      // Right Half: THE DEADLY BLIND SPOT (Insulated chair + touching L and N together)
+      drawCard(978, 172, 870, 836, 20, '#FEF2F2', '#DC2626');
+      ctx.font = '800 28px LatoHeavy, BeVietnamPro, sans-serif'; ctx.fillStyle = '#991B1B'; ctx.textAlign = 'left';
+      ctx.fillText('2. ĐIỂM MÙ CHẾT NGƯỜI: CHẠM CẢ L & N', 1018, 212);
+
+      // Toroid reading balanced!
+      ctx.strokeStyle = '#334155'; ctx.lineWidth = 24;
+      ctx.beginPath(); ctx.arc(1185, 450, 72, 0, Math.PI*2); ctx.stroke();
+      ctx.strokeStyle = '#DC2626'; ctx.lineWidth = 10;
+      ctx.beginPath(); ctx.moveTo(1030, 420); ctx.lineTo(1540, 420); ctx.stroke();
+      ctx.strokeStyle = '#0284C7'; ctx.lineWidth = 10;
+      ctx.beginPath(); ctx.moveTo(1030, 480); ctx.lineTo(1540, 480); ctx.stroke();
+
+      // Current loop passing straight through person isolated on wooden stool -> returns 100% to Neutral!
+      ctx.strokeStyle = '#EF4444'; ctx.lineWidth = 9;
+      ctx.beginPath(); ctx.moveTo(1540, 420); ctx.lineTo(1680, 420); ctx.lineTo(1680, 480); ctx.lineTo(1540, 480); ctx.stroke();
+      drawFlowDots([[1030, 420], [1680, 420], [1680, 480], [1030, 480]], lt, 230, '#FDE047', 14, 6);
+
+      // Stylized clean hazard silhouette card (insulated stool)
+      drawCard(1510, 350, 270, 210, 16, '#FFFFFF', '#DC2626');
+      ctx.font = '800 24px BeVietnamPro, sans-serif'; ctx.fillStyle = '#DC2626'; ctx.textAlign = 'center';
+      ctx.fillText('CHẠM CÙNG LÚC', 1645, 386);
+      ctx.fillText('DÂY LỬA + NGUỘI', 1645, 420);
+      ctx.font = '600 20px BeVietnamPro, sans-serif'; ctx.fillStyle = '#475569';
+      ctx.fillText('(Cách điện mặt đất)', 1645, 466);
+      ctx.fillText('0 mA thoát đất!', 1645, 502);
+
+      // Wooden chair insulation block below
+      ctx.fillStyle = '#B45309';
+      rr(1545, 585, 200, 24, 6); ctx.fill();
+      ctx.fillRect(1568, 609, 18, 70); ctx.fillRect(1704, 609, 18, 70);
+      ctx.font = '700 19px BeVietnamPro, sans-serif'; ctx.fillStyle = '#78350F';
+      ctx.fillText('GHẾ GỖ KHÔ / DÉP CÁCH ĐIỆN', 1645, 692);
+
+      drawBadge(1413, 756, 'DÒNG ĐI = DÒNG VỀ (100%) → RCBO KHÔNG NHẢY!', '#991B1B', '#FFFFFF', 22);
+      drawCard(1018, 815, 790, 145, 14, '#FFFFFF', '#FCA5A5');
+      ctx.font = '800 23px BeVietnamPro, sans-serif'; ctx.fillStyle = '#991B1B'; ctx.textAlign = 'left';
+      ctx.fillText('Lõi xuyến tưởng bạn là… một chiếc bóng đèn đang sáng!', 1046, 842);
+      ctx.font = '600 19.5px BeVietnamPro, sans-serif'; ctx.fillStyle = '#475569';
+      ctx.fillText('Đã lắp RCBO vẫn tuyệt đối KHÔNG chạm tay vào dây sống 220V.', 1046, 886);
+    }
+
+    // =========================================================================
+    // SCENE 7 (164..192s): MODEL #6 — 2 THE GIOI SONG SONG: KHONG PE vs CO PE
+    // =========================================================================
+    function renderScene7(lt) {
+      drawHeader('VỆ SĨ #3 · DÂY NỐI ĐẤT (PE) VS TỘI ÁC "BẺ CHÂN THỨ 3"', 'Dòng điện siêu lười: luôn chọn dây đồng PE vài Ôm thay vì cơ thể người 1.000–2.000 Ôm');
+
+      const faultT = clamp((lt - 4.0) / 1.0, 0, 1);
+      const rightTripped = lt >= 7.5;
+
+      // LEFT: NO PE (Bẻ chân thứ 3)
+      drawCard(72, 172, 870, 836, 20, '#FEF2F2', '#DC2626');
+      drawBadge(507, 224, '✕ KỊCH BẢN 1: BẺ CHÂN THỨ 3 / KHÔNG TIẾP ĐỊA', '#DC2626', '#FFFFFF', 22);
+
+      // Washing machine chassis glowing red 220V trap!
+      const glowA = 0.25 + 0.2 * Math.sin(lt * 8);
+      ctx.fillStyle = faultT > 0 ? `rgba(220, 38, 38, ${glowA})` : '#E2E8F0';
+      rr(210, 310, 340, 390, 20); ctx.fill();
+      ctx.strokeStyle = faultT > 0 ? '#DC2626' : '#475569'; ctx.lineWidth = 6; ctx.stroke();
+      // Drum window
+      ctx.fillStyle = '#F8FAFC'; ctx.beginPath(); ctx.arc(380, 520, 102, 0, Math.PI*2); ctx.fill();
+      ctx.strokeStyle = '#64748B'; ctx.lineWidth = 10; ctx.stroke();
+      // Rubber insulated feet
+      ctx.fillStyle = '#0F172A';
+      rr(235, 700, 44, 24, 6); ctx.fill(); rr(480, 700, 44, 24, 6); ctx.fill();
+      ctx.font = '700 18px BeVietnamPro, sans-serif'; ctx.fillStyle = '#475569'; ctx.textAlign = 'center';
+      ctx.fillText('Chân cao su cách điện (vỏ tích sẵn 220V!)', 380, 742);
+
+      // RCBO stays ON blindly
+      drawBadge(245, 280, 'RCBO: VẪN BẬT ON!', '#991B1B', '#FFFFFF', 19);
+
+      // Shock path through wet hand to floor!
+      if (lt >= 10.0) {
+        ctx.strokeStyle = '#DC2626'; ctx.lineWidth = 9;
+        ctx.beginPath(); ctx.moveTo(550, 480); ctx.lineTo(735, 480); ctx.lineTo(735, 750); ctx.stroke();
+        drawFlowDots([[550, 480], [735, 480], [735, 750]], lt, 220, '#FDE047', 8, 6);
+        drawCard(615, 420, 260, 145, 14, '#FFFFFF', '#DC2626');
+        ctx.font = '800 22px BeVietnamPro, sans-serif'; ctx.fillStyle = '#DC2626'; ctx.textAlign = 'center';
+        ctx.fillText('TAY ƯỚT CHẠM VỎ', 745, 452);
+        ctx.font = '800 28px LatoHeavy, sans-serif';
+        ctx.fillText('1.000–2.000 Ω', 745, 492);
+        ctx.font = '600 19px BeVietnamPro, sans-serif'; ctx.fillStyle = '#7F1D1D';
+        ctx.fillText('Xả 220V qua người!', 745, 532);
+      }
+      drawCard(112, 810, 790, 155, 14, '#FFFFFF', '#FCA5A5');
+      ctx.font = '800 23px BeVietnamPro, sans-serif'; ctx.fillStyle = '#991B1B'; ctx.textAlign = 'left';
+      ctx.fillText('Vỏ thép trở thành cái bẫy 220V im lặng chờ sẵn!', 138, 840);
+      ctx.font = '600 19px BeVietnamPro, sans-serif'; ctx.fillStyle = '#475569';
+      ctx.fillText('Ổ cắm 3 lỗ cắm vào tường chỉ có 2 dây cũng hoàn toàn rỗng tác dụng!', 138, 886);
+
+      // RIGHT: PROPER PE GROUNDING
+      drawCard(978, 172, 870, 836, 20, '#F0FDF4', '#16A34A');
+      drawBadge(1413, 224, '✓ KỊCH BẢN 2: NGUYÊN 3 CHÂN + DÂY PE CHUẨN', '#15803D', '#FFFFFF', 23);
+
+      // Safe washing machine chassis
+      ctx.fillStyle = '#FFFFFF';
+      rr(1116, 310, 340, 390, 20); ctx.fill();
+      ctx.strokeStyle = '#15803D'; ctx.lineWidth = 6; ctx.stroke();
+      ctx.fillStyle = '#F0FDF4'; ctx.beginPath(); ctx.arc(1286, 520, 102, 0, Math.PI*2); ctx.fill();
+      ctx.strokeStyle = '#16A34A'; ctx.lineWidth = 10; ctx.stroke();
+
+      drawBadge(1155, 280, rightTripped ? 'RCBO: ĐÃ SẬP NGẮT!' : 'RCBO: ĐANG GIÁM SÁT', rightTripped ? '#15803D' : '#0369A1', '#FFFFFF', 19);
+
+      // Yellow-Green PE Highway wire straight to Copper Ground Rod!
+      ctx.strokeStyle = '#16A34A'; ctx.lineWidth = 14;
+      ctx.beginPath(); ctx.moveTo(1456, 540); ctx.lineTo(1660, 540); ctx.lineTo(1660, 730); ctx.stroke();
+      ctx.strokeStyle = '#FACC15'; ctx.lineWidth = 6; ctx.setLineDash([16, 16]);
+      ctx.beginPath(); ctx.moveTo(1456, 540); ctx.lineTo(1660, 540); ctx.lineTo(1660, 730); ctx.stroke();
+      ctx.setLineDash([]);
+      if (faultT > 0 && !rightTripped) {
+        drawFlowDots([[1456, 540], [1660, 540], [1660, 730]], lt, 320, '#FFFFFF', 8, 6);
+      }
+
+      // Copper Earth Rod driven into soil
+      ctx.fillStyle = '#78350F'; rr(1540, 725, 240, 50, 10); ctx.fill();
+      ctx.fillStyle = drawCopperGrad(1650, 690, 1672, 770);
+      rr(1651, 690, 20, 82, 5); ctx.fill();
+      drawCard(1525, 380, 275, 130, 14, '#FFFFFF', '#16A34A');
+      ctx.font = '800 22px BeVietnamPro, sans-serif'; ctx.fillStyle = '#15803D'; ctx.textAlign = 'center';
+      ctx.fillText('ĐƯỜNG CAO TỐC PE', 1662, 408);
+      ctx.font = '800 30px LatoHeavy, sans-serif';
+      ctx.fillText('CHỈ VÀI ÔM!', 1662, 446);
+      ctx.font = '600 18px BeVietnamPro, sans-serif'; ctx.fillStyle = '#166534';
+      ctx.fillText('Xả thẳng xuống cọc đất', 1662, 484);
+
+      drawCard(1018, 810, 790, 155, 14, '#FFFFFF', '#86EFAC');
+      ctx.font = '800 24px BeVietnamPro, sans-serif'; ctx.fillStyle = '#166534'; ctx.textAlign = 'left';
+      ctx.fillText('Cắt sạch điện NGAY TRƯỚC KHI bạn kịp bước vào phòng!', 1048, 840);
+      ctx.font = '600 21px BeVietnamPro, sans-serif'; ctx.fillStyle = '#15803D';
+      ctx.fillText('Chân thứ 3 dài hơn = Vào trước, Ra sau — Hết hẳn tê vỏ nhôm laptop.', 1048, 886);
+    }
+
+    // =========================================================================
+    // SCENE 8 (192..218s): MODEL #7 — CAU CHI NHIET TCO (VIEN SAP CAM TU) + KINH LUP ANH THAT!
+    // =========================================================================
+    function renderScene8(lt) {
+      drawHeader('VỆ SĨ #4 · CẦU CHÌ NHIỆT (TCO) — LINH KIỆN "CẢM TỬ" CHẶN CHÁY', 'Khi rơ-le nhiệt kẹt dính ở dòng 7–8A bình thường (MCB không nhảy), viên sáp tan chảy cắt vĩnh viễn');
+
+      // Top Left: Real Macro Photo of Microtemp G4A00 with Live Magnifying Glass!
+      drawCard(72, 172, 620, 480, 20, '#FFFFFF', '#C2410C');
+      ctx.font = '800 23px BeVietnamPro, sans-serif'; ctx.fillStyle = '#9A3412'; ctx.textAlign = 'left';
+      ctx.fillText('ẢNH THẬT CẦU CHÌ NHIỆT MICROTEMP G4A00', 102, 204);
+      const lx = 240 + (lt * 22) % 280;
+      drawMagnifier(IMG.tcoReal, 102, 248, 560, 320, lx, 405, 96, 2.2);
+      ctx.font = '600 20px BeVietnamPro, sans-serif'; ctx.fillStyle = '#475569'; ctx.textAlign = 'center';
+      ctx.fillText('Nằm ép sát mâm đốt nồi cơm, ấm siêu tốc, quạt sưởi', 382, 594);
+
+      // Bottom Left: Why MCB + RCBO stay silent!
+      drawCard(72, 680, 620, 328, 20, '#FFF7ED', '#EA580C');
+      ctx.font = '800 26px BeVietnamPro, sans-serif'; ctx.fillStyle = '#9A3412'; ctx.textAlign = 'left';
+      ctx.fillText('VÌ SAO MCB & RCBO KHÔNG NHẢY?', 106, 718);
+      ctx.font = '600 22px BeVietnamPro, sans-serif'; ctx.fillStyle = '#431407';
+      ctx.fillText('• Mâm đốt vẫn ăn đúng dòng 7 – 8 Ampe', 106, 774);
+      ctx.fillText('• Không quá tải (< 16A), không rò đất (0 mA)', 106, 818);
+      ctx.fillText('• Nhiệt vọt lên 200 – 300°C chờ bùng cháy!', 106, 862);
+      drawBadge(382, 945, 'CẤM NỐI TẮT DÙNG CỐ KHI ĐÃ ĐỨT TCO!', '#DC2626', '#FFFFFF', 20);
+
+      // Right: Large PBR Macro Cross-Section of Thermal Cutoff Cylinder
+      drawCard(724, 172, 1124, 836, 20, '#FFFFFF', '#CBD5E1');
+      const heatP = easeInOut((lt - 3.0) / 8.0);
+      const melted = lt >= 11.2;
+      const snapP = melted ? easeOut((lt - 11.2) / 0.25) : 0;
+
+      // Temperature bar (fixed-anchor text!)
+      drawBadge(1286, 240, melted ? 'VƯỢT NGƯỠNG 185°C — VIÊN SÁP ĐÃ TAN CHẢY!' : 'NHIỆT ĐỘ MÂM ĐỐT ĐANG TĂNG VỌT…', melted ? '#DC2626' : '#D97706', '#FFFFFF', 24);
+
+      // External copper leads
+      ctx.fillStyle = drawCopperGrad(790, 520, 940, 560);
+      rr(790, 526, 180, 28, 8); ctx.fill();
+      ctx.fillStyle = drawCopperGrad(1610, 520, 1780, 560);
+      rr(1600, 526, 180, 28, 8); ctx.fill();
+
+      // Cutaway Metallic Shell Cylinder
+      ctx.fillStyle = drawSteelGrad(940, 410, 940, 670);
+      rr(940, 410, 690, 260, 46); ctx.fill();
+      ctx.fillStyle = '#F8FAFC';
+      rr(966, 436, 638, 208, 32); ctx.fill();
+
+      // Epoxy seal on right
+      ctx.fillStyle = '#B45309';
+      rr(1530, 436, 74, 208, [0, 32, 32, 0]); ctx.fill();
+
+      // Left Organic Thermal Wax Pellet (shrinks/liquefies when melted!)
+      const waxW = melted ? Math.max(24, 120 * (1 - snapP * 0.8)) : 120;
+      ctx.fillStyle = melted ? '#FDE047' : '#F59E0B';
+      rr(974, 456 + (melted ? snapP * 60 : 0), waxW, 168 - (melted ? snapP * 60 : 0), 16); ctx.fill();
+      ctx.font = '800 20px BeVietnamPro, sans-serif'; ctx.fillStyle = '#78350F'; ctx.textAlign = 'center';
+      if (!melted) ctx.fillText('VIÊN SÁP', 1034, 540);
+
+      // Sliding Star Contact + Compression Spring (snaps LEFT away from right lead when wax melts!)
+      const contactX = 1365 - snapP * 155;
+      // Right compression spring (extends when snapped!)
+      ctx.strokeStyle = '#475569'; ctx.lineWidth = 7;
+      ctx.beginPath();
+      const spStart = contactX + 35, spEnd = 1525;
+      for (let i = 0; i <= 8; i++) {
+        const sx = spStart + (spEnd - spStart) * (i / 8);
+        const sy = 540 + (i % 2 === 0 ? -34 : 34);
+        if (i === 0) ctx.moveTo(sx, 540); else ctx.lineTo(sx, sy);
+      }
+      ctx.stroke();
+
+      // Sliding Copper Contact Disc
+      ctx.fillStyle = drawCopperGrad(contactX - 24, 452, contactX + 24, 628);
+      rr(contactX - 22, 452, 44, 176, 12); ctx.fill();
+      // Right stationary pin inside shell
+      ctx.fillStyle = drawCopperGrad(1390, 520, 1550, 560);
+      rr(1390, 524, 170, 32, 8); ctx.fill();
+
+      // Current dots (stop dead when snapped!)
+      if (!melted) {
+        drawFlowDots([[790, 540], [1780, 540]], lt, 230, '#EF4444', 14, 7);
+      } else {
+        // Clear open air gap indicator positioned cleanly BELOW cylinder (zero overlap!)
+        drawBadge(1286, 700, 'TIẾP ĐIỂM ĐÃ TÁCH RỜI — NGẮT MẠCH VĨNH VIỄN!', '#DC2626', '#FFFFFF', 21);
+      }
+
+      // Bottom labels
+      drawCard(785, 735, 995, 224, 16, '#F8FAFC', '#94A3B8');
+      ctx.font = '800 25px BeVietnamPro, sans-serif'; ctx.fillStyle = '#0F172A'; ctx.textAlign = 'left';
+      ctx.fillText('CƠ CHẾ HY SINH 1 LẦN DUY NHẤT:', 820, 765);
+      ctx.font = '600 22px BeVietnamPro, sans-serif'; ctx.fillStyle = '#334155';
+      ctx.fillText('1. Bình thường: Viên sáp rắn ép chốt lò xo đóng kín mạch.', 820, 814);
+      ctx.fillText('2. Vượt ngưỡng 130°C / 185°C: Sáp tan chảy thành lỏng.', 820, 856);
+      ctx.fillText('3. Lò xo bung phăng kéo đứt lìa tiếp điểm — không tự phục hồi!', 820, 898);
+    }
+
+    // =========================================================================
+    // SCENE 9 (218..248s): MODEL #8 — RUOT O CAM: LA SAT MA vs THANH DONG + JOULE
+    // =========================================================================
+    function renderScene9(lt) {
+      drawHeader('VỆ SĨ #5 · MỔ RUỘT Ổ CẮM: LÁ SẮT MẠ LỎNG VS THANH ĐỒNG NGUYÊN KHỐI', 'Định luật Joule Q = I² · R · t — Nồi lẩu 2.000W (~9A) làm ổ rẻ cháy đen trong khi MCB 16A chưa nhảy!');
+
+      // LEFT: Cheap loose plated-iron jaws
+      drawCard(72, 172, 870, 836, 20, '#FEF2F2', '#DC2626');
+      drawBadge(507, 224, '✕ Ổ CẮM TRÔI NỔI: LÁ SẮT MẠ MỎNG LỎNG CHÂN', '#DC2626', '#FFFFFF', 22);
+
+      // Loose flimsy iron clips with oxidized dark gap & crackling heat
+      ctx.fillStyle = '#78716C';
+      rr(210, 320, 560, 260, 18); ctx.fill();
+      ctx.fillStyle = '#1C1917';
+      rr(230, 340, 520, 220, 14); ctx.fill();
+      // Loose bent thin iron strips
+      ctx.strokeStyle = '#A8A29E'; ctx.lineWidth = 10;
+      ctx.beginPath(); ctx.moveTo(270, 400); ctx.lineTo(420, 412); ctx.lineTo(490, 385); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(270, 500); ctx.lineTo(420, 488); ctx.lineTo(490, 518); ctx.stroke();
+      // Plug prongs loosely sitting inside with glowing orange resistance hot-spot!
+      ctx.fillStyle = drawSteelGrad(475, 428, 660, 468);
+      rr(475, 434, 210, 32, 6); ctx.fill();
+
+      // Thermal glow + sparks on loose contact!
+      const pulse = 0.65 + 0.35 * Math.sin(lt * 18);
+      const hg = ctx.createRadialGradient(485, 448, 8, 485, 448, 105);
+      hg.addColorStop(0, `rgba(255, 251, 235, ${pulse})`);
+      hg.addColorStop(0.35, `rgba(249, 115, 22, ${pulse * 0.85})`);
+      hg.addColorStop(1, 'rgba(220, 38, 38, 0)');
+      ctx.fillStyle = hg;
+      ctx.beginPath(); ctx.arc(485, 448, 105, 0, Math.PI*2); ctx.fill();
+      // Tiny sparking arcs
+      ctx.strokeStyle = '#FEF08A'; ctx.lineWidth = 3;
+      for (let k = 0; k < 4; k++) {
+        const ang = lt * 9 + k * 1.5;
+        ctx.beginPath(); ctx.moveTo(485, 448);
+        ctx.lineTo(485 + Math.cos(ang)*42, 448 + Math.sin(ang)*36); ctx.stroke();
+      }
+      drawBadge(507, 622, 'ĐIỆN TRỞ R TĂNG VỌT → CHẢY NHỰA Ở 9A!', '#B91C1C', '#FFFFFF', 22);
+
+      // Joule Formula Callout
+      drawCard(112, 680, 790, 286, 16, '#FFFFFF', '#FCA5A5');
+      ctx.font = '800 36px LatoHeavy, sans-serif'; ctx.fillStyle = '#DC2626'; ctx.textAlign = 'center';
+      ctx.fillText('Q  =  I²  ×  R  ×  t', 507, 718);
+      ctx.font = '600 22px BeVietnamPro, sans-serif'; ctx.fillStyle = '#1E293B'; ctx.textAlign = 'left';
+      ctx.fillText('• Quạt 100W → Nồi lẩu 2.000W: Dòng I tăng ~20 lần', 148, 782);
+      ctx.fillText('• Nhiệt Q tăng theo BÌNH PHƯƠNG (I²) → Gấp hàng trăm lần!', 148, 826);
+      ctx.fillText('• Dòng vẫn ~9A < 16A → MCB ngoài tủ điện KHÔNG NHẢY!', 148, 870);
+      ctx.fillText('• Nhựa tái chế giòn dễ chảy nhão, bùng lửa ngay bàn ăn.', 148, 914);
+
+      // RIGHT: Solid Phosphor-Bronze / Brass Busbar Socket
+      drawCard(978, 172, 870, 836, 20, '#F0FDF4', '#16A34A');
+      drawBadge(1413, 224, '✓ Ổ CẮM CHUẨN: THANH ĐỒNG NGUYÊN KHỐI CHỮ U', '#15803D', '#FFFFFF', 22);
+
+      // Solid thick gleaming copper busbar + tight U-spring jaws!
+      ctx.fillStyle = '#E2E8F0';
+      rr(1116, 320, 560, 260, 18); ctx.fill();
+      ctx.fillStyle = '#FFFFFF';
+      rr(1136, 340, 520, 220, 14); ctx.fill();
+      // Thick continuous copper bar
+      ctx.fillStyle = drawCopperGrad(1160, 385, 1620, 515);
+      rr(1165, 424, 240, 52, 8); ctx.fill();
+      // Tight elastic U-clamps hugging plug pin!
+      ctx.fillStyle = drawCopperGrad(1380, 390, 1470, 510);
+      rr(1385, 398, 90, 34, 10); ctx.fill();
+      rr(1385, 468, 90, 34, 10); ctx.fill();
+      // Solid plug prong firmly clamped
+      ctx.fillStyle = drawSteelGrad(1400, 434, 1610, 466);
+      rr(1400, 434, 215, 32, 6); ctx.fill();
+      drawBadge(1413, 622, '✓ ÔM KHÍT KHÔNG LỎNG · ĐIỆN TRỞ R CỰC NHỎ!', '#15803D', '#FFFFFF', 22);
+
+      // Real cutout power strip + 4 specs
+      if (IMG.stripCutout && IMG.stripCutout.complete) {
+        ctx.drawImage(IMG.stripCutout, 1035, 692, 340, 154);
+      }
+      drawCard(1395, 680, 412, 286, 16, '#FFFFFF', '#86EFAC');
+      ctx.font = '800 22px BeVietnamPro, sans-serif'; ctx.fillStyle = '#166534'; ctx.textAlign = 'left';
+      ctx.fillText('4 Dấu hiệu ổ cắm chuẩn:', 1422, 708);
+      ctx.font = '600 20px BeVietnamPro, sans-serif'; ctx.fillStyle = '#1E293B';
+      ctx.fillText('1. Thanh đồng dày liền mạch', 1422, 756);
+      ctx.fillText('2. Kẹp chữ U bám chắc nịch', 1422, 796);
+      ctx.fillText('3. Màn che chống trẻ nhỏ', 1422, 836);
+      ctx.fillText('4. Vỏ nhựa chống cháy lan', 1422, 876);
+      ctx.fillText('5. Chạy lẩu 1 tiếng vẫn mát!', 1422, 916);
+    }
+
+    // =========================================================================
+    // SCENE 10 (248..278s): CHECKLIST 2 PHUT AN TOAN (4 BUOC BEN NGOAI VO NHUA)
+    // =========================================================================
+    function renderScene10(lt) {
+      drawHeader('CHECKLIST 2 PHÚT TỰ KIỂM TRA AN TOÀN TẠI NHÀ', 'Chỉ thao tác BÊN NGOÀI vỏ nhựa — Tuyệt đối không tháo tủ điện hay chạm dây 220V!');
+
+      const steps = [
+        { num: 'BƯỚC 1', title: 'Mở cửa tủ điện soi mặt từng aptomat', desc: 'Phân biệt MCB (cần gạt trơn) với RCCB/RCBO (nút chữ "T" + 30 mA). Ưu tiên bình nóng lạnh & nhà tắm.', col: '#0369A1', delay: 1.0 },
+        { num: 'BƯỚC 2', title: 'Bấm dứt khoát nút chữ "T" mỗi tháng 1 lần', desc: 'Nhắc cả nhà lưu máy tính trước. Cần sập "tách" là còn sống → gạt lên lại. Trơ không nhảy → gọi thợ thay!', col: '#0F766E', delay: 8.5 },
+        { num: 'BƯỚC 3', title: 'Sờ mu bàn tay ngoài vỏ ổ cắm tải lớn', desc: 'Không cắm chung 2 máy tỏa nhiệt. Sau 15 phút thấy nóng ran, lỏng chân hay có mùi khét → thay ngay.', col: '#C2410C', delay: 16.5 },
+        { num: 'BƯỚC 4', title: 'Giữ nguyên phích 3 chân (PE) & kiểm tra tiếp địa', desc: 'Tuyệt đối không dùng kìm bẻ chân thứ 3 của máy giặt, bình nóng lạnh, lò vi sóng — nhờ thợ đo tiếp địa.', col: '#15803D', delay: 23.0 },
+      ];
+
+      steps.forEach((st, idx) => {
+        const y = 186 + idx * 206;
+        const active = lt >= st.delay;
+        const p = active ? easeOut((lt - st.delay) / 0.55) : 0.22;
+        ctx.save();
+        ctx.globalAlpha = p;
+        drawCard(96, y, 1728, 178, 18, active ? '#FFFFFF' : '#F8FAFC', active ? st.col : '#CBD5E1');
+        // Left step pill
+        ctx.fillStyle = st.col;
+        rr(126, y + 32, 190, 114, 14); ctx.fill();
+        ctx.font = '800 32px LatoHeavy, sans-serif'; ctx.fillStyle = '#FFFFFF';
+        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        ctx.fillText(st.num, 221, y + 90);
+        // Content
+        ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+        ctx.font = '800 31px BeVietnamPro, sans-serif'; ctx.fillStyle = '#0F172A';
+        ctx.fillText(st.title, 352, y + 36);
+        ctx.font = '600 22px BeVietnamPro, sans-serif'; ctx.fillStyle = '#475569';
+        ctx.fillText(st.desc, 352, y + 94);
+        // Checkmark on right when revealed
+        if (active) {
+          ctx.fillStyle = st.col;
+          ctx.beginPath(); ctx.arc(1748, y + 89, 32, 0, Math.PI*2); ctx.fill();
+          ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 6; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+          ctx.beginPath(); ctx.moveTo(1733, y + 89); ctx.lineTo(1744, y + 101); ctx.lineTo(1766, y + 77); ctx.stroke();
+        }
+        ctx.restore();
+      });
+    }
+
+    // Main timeline router (278.0s total across 10 studio PBR scenes)
+    window.renderFrame = function(tSec) {
+      ctx.drawImage(bgPlate, 0, 0);
+      if (tSec < 22)       renderScene1(tSec);
+      else if (tSec < 52)  renderScene2(tSec - 22);
+      else if (tSec < 80)  renderScene3(tSec - 52);
+      else if (tSec < 106) renderScene4(tSec - 80);
+      else if (tSec < 138) renderScene5(tSec - 106);
+      else if (tSec < 164) renderScene6(tSec - 138);
+      else if (tSec < 192) renderScene7(tSec - 164);
+      else if (tSec < 218) renderScene8(tSec - 192);
+      else if (tSec < 248) renderScene9(tSec - 218);
+      else                 renderScene10(tSec - 248);
+    };
+
+    // Wait for all hardware images/cutouts to load BEFORE setting __V10_READY!
+    keys.forEach(k => {
+      const im = new Image();
+      im.onload = im.onerror = () => {
+        loaded++;
+        if (loaded === keys.length) {
+          window.__V10_READY = true;
+          window.renderFrame(0);
+        }
+      };
+      im.src = ASSETS[k];
+      IMG[k] = im;
+    });
+  })();
+  </script>
+</body>
+</html>

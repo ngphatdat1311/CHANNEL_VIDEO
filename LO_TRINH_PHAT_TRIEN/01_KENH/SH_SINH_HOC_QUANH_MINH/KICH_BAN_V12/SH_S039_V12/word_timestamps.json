@@ -1,0 +1,2862 @@
+{
+  "version": "12.0",
+  "engine": "faster-whisper-large-v3-turbo-int8-cpu",
+  "channel": "SH",
+  "highlight_color": "#5EEAD4",
+  "audio_file": "dialogue_master_vi.wav",
+  "audio_duration_s": 56.22,
+  "align_elapsed_s": 59.28,
+  "stats": {
+    "exact_matched": 228,
+    "total_words": 233,
+    "exact_match_rate": 0.979,
+    "whisper_raw_words": 234
+  },
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 2.05,
+      "text": "Cả tuần thức tới 1 giờ sáng chạy",
+      "words": [
+        {
+          "w": "Cả",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "w": "tuần",
+          "start": 0.36,
+          "end": 0.62
+        },
+        {
+          "w": "thức",
+          "start": 0.62,
+          "end": 0.86
+        },
+        {
+          "w": "tới",
+          "start": 0.86,
+          "end": 1.06
+        },
+        {
+          "w": "1",
+          "start": 1.06,
+          "end": 1.32
+        },
+        {
+          "w": "giờ",
+          "start": 1.32,
+          "end": 1.54
+        },
+        {
+          "w": "sáng",
+          "start": 1.54,
+          "end": 1.84
+        },
+        {
+          "w": "chạy",
+          "start": 1.84,
+          "end": 2.06
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 2.06,
+      "end": 3.69,
+      "text": "deadline, cuối tuần ngủ thẳng cẳng",
+      "words": [
+        {
+          "w": "deadline,",
+          "start": 2.06,
+          "end": 2.36
+        },
+        {
+          "w": "cuối",
+          "start": 2.52,
+          "end": 2.64
+        },
+        {
+          "w": "tuần",
+          "start": 2.64,
+          "end": 2.88
+        },
+        {
+          "w": "ngủ",
+          "start": 2.88,
+          "end": 3.12
+        },
+        {
+          "w": "thẳng",
+          "start": 3.12,
+          "end": 3.44
+        },
+        {
+          "w": "cẳng",
+          "start": 3.44,
+          "end": 3.7
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 3.7,
+      "end": 5.37,
+      "text": "12 tiếng để trả nợ — nhưng sao",
+      "words": [
+        {
+          "w": "12",
+          "start": 3.7,
+          "end": 4.12
+        },
+        {
+          "w": "tiếng",
+          "start": 4.12,
+          "end": 4.5
+        },
+        {
+          "w": "để",
+          "start": 4.5,
+          "end": 4.62
+        },
+        {
+          "w": "trả",
+          "start": 4.62,
+          "end": 4.82
+        },
+        {
+          "w": "nợ",
+          "start": 4.82,
+          "end": 5.0
+        },
+        {
+          "w": "—",
+          "start": 5.0,
+          "end": 5.1
+        },
+        {
+          "w": "nhưng",
+          "start": 5.1,
+          "end": 5.16
+        },
+        {
+          "w": "sao",
+          "start": 5.16,
+          "end": 5.38
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "start": 5.38,
+      "end": 7.06,
+      "text": "sáng thứ Hai dậy vẫn mệt đứ đừ?",
+      "words": [
+        {
+          "w": "sáng",
+          "start": 5.38,
+          "end": 5.6
+        },
+        {
+          "w": "thứ",
+          "start": 5.6,
+          "end": 5.76
+        },
+        {
+          "w": "Hai",
+          "start": 5.76,
+          "end": 5.94
+        },
+        {
+          "w": "dậy",
+          "start": 5.94,
+          "end": 6.16
+        },
+        {
+          "w": "vẫn",
+          "start": 6.16,
+          "end": 6.42
+        },
+        {
+          "w": "mệt",
+          "start": 6.42,
+          "end": 6.62
+        },
+        {
+          "w": "đứ",
+          "start": 6.62,
+          "end": 6.82
+        },
+        {
+          "w": "đừ?",
+          "start": 6.82,
+          "end": 7.06
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "start": 7.12,
+      "end": 8.67,
+      "text": "Bởi giấc ngủ không phải tài khoản",
+      "words": [
+        {
+          "w": "Bởi",
+          "start": 7.12,
+          "end": 7.36
+        },
+        {
+          "w": "giấc",
+          "start": 7.36,
+          "end": 7.56
+        },
+        {
+          "w": "ngủ",
+          "start": 7.56,
+          "end": 7.78
+        },
+        {
+          "w": "không",
+          "start": 7.78,
+          "end": 8.02
+        },
+        {
+          "w": "phải",
+          "start": 8.02,
+          "end": 8.3
+        },
+        {
+          "w": "tài",
+          "start": 8.3,
+          "end": 8.48
+        },
+        {
+          "w": "khoản",
+          "start": 8.48,
+          "end": 8.68
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "start": 8.68,
+      "end": 10.35,
+      "text": "ngân hàng — ngủ bù một cục không",
+      "words": [
+        {
+          "w": "ngân",
+          "start": 8.68,
+          "end": 8.88
+        },
+        {
+          "w": "hàng",
+          "start": 8.88,
+          "end": 9.12
+        },
+        {
+          "w": "—",
+          "start": 9.12,
+          "end": 9.24
+        },
+        {
+          "w": "ngủ",
+          "start": 9.24,
+          "end": 9.4
+        },
+        {
+          "w": "bù",
+          "start": 9.4,
+          "end": 9.56
+        },
+        {
+          "w": "một",
+          "start": 9.56,
+          "end": 9.82
+        },
+        {
+          "w": "cục",
+          "start": 9.82,
+          "end": 10.08
+        },
+        {
+          "w": "không",
+          "start": 10.08,
+          "end": 10.36
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "start": 10.36,
+      "end": 12.02,
+      "text": "xóa được nợ ngủ, mà còn làm lệch",
+      "words": [
+        {
+          "w": "xóa",
+          "start": 10.36,
+          "end": 10.64
+        },
+        {
+          "w": "được",
+          "start": 10.64,
+          "end": 10.76
+        },
+        {
+          "w": "nợ",
+          "start": 10.76,
+          "end": 10.96
+        },
+        {
+          "w": "ngủ,",
+          "start": 10.96,
+          "end": 11.18
+        },
+        {
+          "w": "mà",
+          "start": 11.18,
+          "end": 11.36
+        },
+        {
+          "w": "còn",
+          "start": 11.36,
+          "end": 11.54
+        },
+        {
+          "w": "làm",
+          "start": 11.54,
+          "end": 11.76
+        },
+        {
+          "w": "lệch",
+          "start": 11.76,
+          "end": 12.04
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "start": 12.03,
+      "end": 12.75,
+      "text": "đồng hồ sinh học!",
+      "words": [
+        {
+          "w": "đồng",
+          "start": 12.04,
+          "end": 12.24
+        },
+        {
+          "w": "hồ",
+          "start": 12.24,
+          "end": 12.38
+        },
+        {
+          "w": "sinh",
+          "start": 12.38,
+          "end": 12.6
+        },
+        {
+          "w": "học!",
+          "start": 12.6,
+          "end": 12.7
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "start": 12.76,
+      "end": 14.16,
+      "text": "Ngày thường bạn dậy lúc 6 giờ,",
+      "words": [
+        {
+          "w": "Ngày",
+          "start": 12.76,
+          "end": 12.9
+        },
+        {
+          "w": "thường",
+          "start": 12.9,
+          "end": 13.14
+        },
+        {
+          "w": "bạn",
+          "start": 13.14,
+          "end": 13.34
+        },
+        {
+          "w": "dậy",
+          "start": 13.34,
+          "end": 13.52
+        },
+        {
+          "w": "lúc",
+          "start": 13.52,
+          "end": 13.7
+        },
+        {
+          "w": "6",
+          "start": 13.7,
+          "end": 13.92
+        },
+        {
+          "w": "giờ,",
+          "start": 13.92,
+          "end": 14.16
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "start": 14.24,
+      "end": 16.03,
+      "text": "cuối tuần ngủ tới 11 giờ trưa là",
+      "words": [
+        {
+          "w": "cuối",
+          "start": 14.24,
+          "end": 14.4
+        },
+        {
+          "w": "tuần",
+          "start": 14.4,
+          "end": 14.56
+        },
+        {
+          "w": "ngủ",
+          "start": 14.56,
+          "end": 14.76
+        },
+        {
+          "w": "tới",
+          "start": 14.76,
+          "end": 14.92
+        },
+        {
+          "w": "11",
+          "start": 14.92,
+          "end": 15.3
+        },
+        {
+          "w": "giờ",
+          "start": 15.3,
+          "end": 15.58
+        },
+        {
+          "w": "trưa",
+          "start": 15.58,
+          "end": 15.86
+        },
+        {
+          "w": "là",
+          "start": 15.86,
+          "end": 16.04
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "start": 16.04,
+      "end": 17.8,
+      "text": "cơ thể bị lệch tới 5 múi giờ ngay",
+      "words": [
+        {
+          "w": "cơ",
+          "start": 16.04,
+          "end": 16.24
+        },
+        {
+          "w": "thể",
+          "start": 16.24,
+          "end": 16.38
+        },
+        {
+          "w": "bị",
+          "start": 16.38,
+          "end": 16.54
+        },
+        {
+          "w": "lệch",
+          "start": 16.54,
+          "end": 16.76
+        },
+        {
+          "w": "tới",
+          "start": 16.76,
+          "end": 16.92
+        },
+        {
+          "w": "5",
+          "start": 16.92,
+          "end": 17.32
+        },
+        {
+          "w": "múi",
+          "start": 17.32,
+          "end": 17.58
+        },
+        {
+          "w": "giờ",
+          "start": 17.58,
+          "end": 17.72
+        },
+        {
+          "w": "ngay",
+          "start": 17.72,
+          "end": 18.08
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "start": 17.81,
+      "end": 18.53,
+      "text": "tại giường.",
+      "words": [
+        {
+          "w": "tại",
+          "start": 18.08,
+          "end": 18.24
+        },
+        {
+          "w": "giường.",
+          "start": 18.24,
+          "end": 18.54
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "start": 18.54,
+      "end": 21.33,
+      "text": "Khoa học gọi đó là lệch múi giờ xã",
+      "words": [
+        {
+          "w": "Khoa",
+          "start": 18.54,
+          "end": 19.1
+        },
+        {
+          "w": "học",
+          "start": 19.1,
+          "end": 19.3
+        },
+        {
+          "w": "gọi",
+          "start": 19.3,
+          "end": 19.56
+        },
+        {
+          "w": "đó",
+          "start": 19.56,
+          "end": 19.8
+        },
+        {
+          "w": "là",
+          "start": 19.8,
+          "end": 20.14
+        },
+        {
+          "w": "lệch",
+          "start": 20.14,
+          "end": 20.54
+        },
+        {
+          "w": "múi",
+          "start": 20.54,
+          "end": 20.84
+        },
+        {
+          "w": "giờ",
+          "start": 20.84,
+          "end": 21.04
+        },
+        {
+          "w": "xã",
+          "start": 21.04,
+          "end": 21.34
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "start": 21.34,
+      "end": 22.81,
+      "text": "hội — chẳng khác gì bạn bay từ",
+      "words": [
+        {
+          "w": "hội",
+          "start": 21.34,
+          "end": 21.56
+        },
+        {
+          "w": "—",
+          "start": 21.56,
+          "end": 21.66
+        },
+        {
+          "w": "chẳng",
+          "start": 21.66,
+          "end": 21.76
+        },
+        {
+          "w": "khác",
+          "start": 21.76,
+          "end": 21.9
+        },
+        {
+          "w": "gì",
+          "start": 21.9,
+          "end": 22.12
+        },
+        {
+          "w": "bạn",
+          "start": 22.12,
+          "end": 22.38
+        },
+        {
+          "w": "bay",
+          "start": 22.38,
+          "end": 22.6
+        },
+        {
+          "w": "từ",
+          "start": 22.6,
+          "end": 22.82
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "start": 22.82,
+      "end": 24.93,
+      "text": "Việt Nam sang châu Âu rồi sáng thứ",
+      "words": [
+        {
+          "w": "Việt",
+          "start": 22.82,
+          "end": 23.06
+        },
+        {
+          "w": "Nam",
+          "start": 23.06,
+          "end": 23.34
+        },
+        {
+          "w": "sang",
+          "start": 23.34,
+          "end": 23.6
+        },
+        {
+          "w": "châu",
+          "start": 23.6,
+          "end": 23.78
+        },
+        {
+          "w": "Âu",
+          "start": 23.78,
+          "end": 24.02
+        },
+        {
+          "w": "rồi",
+          "start": 24.12,
+          "end": 24.48
+        },
+        {
+          "w": "sáng",
+          "start": 24.48,
+          "end": 24.78
+        },
+        {
+          "w": "thứ",
+          "start": 24.78,
+          "end": 24.94
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "start": 24.94,
+      "end": 25.88,
+      "text": "Hai bay ngược về!",
+      "words": [
+        {
+          "w": "Hai",
+          "start": 24.94,
+          "end": 25.16
+        },
+        {
+          "w": "bay",
+          "start": 25.16,
+          "end": 25.44
+        },
+        {
+          "w": "ngược",
+          "start": 25.44,
+          "end": 25.66
+        },
+        {
+          "w": "về!",
+          "start": 25.66,
+          "end": 25.88
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "start": 25.96,
+      "end": 27.91,
+      "text": "Hệ quả là tối Chủ Nhật não tiết",
+      "words": [
+        {
+          "w": "Hệ",
+          "start": 25.96,
+          "end": 26.1
+        },
+        {
+          "w": "quả",
+          "start": 26.1,
+          "end": 26.34
+        },
+        {
+          "w": "là",
+          "start": 26.34,
+          "end": 26.62
+        },
+        {
+          "w": "tối",
+          "start": 26.62,
+          "end": 26.92
+        },
+        {
+          "w": "Chủ",
+          "start": 26.92,
+          "end": 27.12
+        },
+        {
+          "w": "Nhật",
+          "start": 27.12,
+          "end": 27.3
+        },
+        {
+          "w": "não",
+          "start": 27.44,
+          "end": 27.6
+        },
+        {
+          "w": "tiết",
+          "start": 27.6,
+          "end": 27.92
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "start": 27.92,
+      "end": 29.98,
+      "text": "Melatonin gọi buồn ngủ muộn hẳn,",
+      "words": [
+        {
+          "w": "Melatonin",
+          "start": 27.92,
+          "end": 28.66
+        },
+        {
+          "w": "gọi",
+          "start": 28.66,
+          "end": 28.94
+        },
+        {
+          "w": "buồn",
+          "start": 28.94,
+          "end": 29.16
+        },
+        {
+          "w": "ngủ",
+          "start": 29.16,
+          "end": 29.34
+        },
+        {
+          "w": "muộn",
+          "start": 29.34,
+          "end": 29.64
+        },
+        {
+          "w": "hẳn,",
+          "start": 29.64,
+          "end": 29.98
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "start": 30.2,
+      "end": 31.85,
+      "text": "khiến bạn trằn trọc cả đêm rồi",
+      "words": [
+        {
+          "w": "khiến",
+          "start": 30.2,
+          "end": 30.46
+        },
+        {
+          "w": "bạn",
+          "start": 30.46,
+          "end": 30.64
+        },
+        {
+          "w": "trằn",
+          "start": 30.64,
+          "end": 30.88
+        },
+        {
+          "w": "trọc",
+          "start": 30.88,
+          "end": 31.12
+        },
+        {
+          "w": "cả",
+          "start": 31.12,
+          "end": 31.32
+        },
+        {
+          "w": "đêm",
+          "start": 31.32,
+          "end": 31.6
+        },
+        {
+          "w": "rồi",
+          "start": 31.72,
+          "end": 31.86
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "start": 31.86,
+      "end": 32.92,
+      "text": "sáng thứ Hai kiệt sức.",
+      "words": [
+        {
+          "w": "sáng",
+          "start": 31.86,
+          "end": 32.04
+        },
+        {
+          "w": "thứ",
+          "start": 32.04,
+          "end": 32.24
+        },
+        {
+          "w": "Hai",
+          "start": 32.24,
+          "end": 32.44
+        },
+        {
+          "w": "kiệt",
+          "start": 32.44,
+          "end": 32.76
+        },
+        {
+          "w": "sức.",
+          "start": 32.76,
+          "end": 32.92
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "start": 33.04,
+      "end": 34.39,
+      "text": "Nghiên cứu trên tạp chí Current",
+      "words": [
+        {
+          "w": "Nghiên",
+          "start": 33.04,
+          "end": 33.14
+        },
+        {
+          "w": "cứu",
+          "start": 33.14,
+          "end": 33.38
+        },
+        {
+          "w": "trên",
+          "start": 33.38,
+          "end": 33.58
+        },
+        {
+          "w": "tạp",
+          "start": 33.58,
+          "end": 33.82
+        },
+        {
+          "w": "chí",
+          "start": 33.82,
+          "end": 34.04
+        },
+        {
+          "w": "Current",
+          "start": 34.04,
+          "end": 34.4
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "start": 34.4,
+      "end": 36.53,
+      "text": "Biology còn cho thấy kiểu ngủ bù",
+      "words": [
+        {
+          "w": "Biology",
+          "start": 34.4,
+          "end": 34.94
+        },
+        {
+          "w": "còn",
+          "start": 34.94,
+          "end": 35.5
+        },
+        {
+          "w": "cho",
+          "start": 35.5,
+          "end": 35.66
+        },
+        {
+          "w": "thấy",
+          "start": 35.66,
+          "end": 35.88
+        },
+        {
+          "w": "kiểu",
+          "start": 35.88,
+          "end": 36.14
+        },
+        {
+          "w": "ngủ",
+          "start": 36.14,
+          "end": 36.34
+        },
+        {
+          "w": "bù",
+          "start": 36.34,
+          "end": 36.54
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "start": 36.54,
+      "end": 38.66,
+      "text": "này dễ gây rối loạn chuyển hóa và",
+      "words": [
+        {
+          "w": "này",
+          "start": 36.54,
+          "end": 36.78
+        },
+        {
+          "w": "dễ",
+          "start": 36.78,
+          "end": 37.2
+        },
+        {
+          "w": "gây",
+          "start": 37.2,
+          "end": 37.46
+        },
+        {
+          "w": "rối",
+          "start": 37.46,
+          "end": 37.7
+        },
+        {
+          "w": "loạn",
+          "start": 37.7,
+          "end": 37.94
+        },
+        {
+          "w": "chuyển",
+          "start": 37.94,
+          "end": 38.16
+        },
+        {
+          "w": "hóa",
+          "start": 38.16,
+          "end": 38.46
+        },
+        {
+          "w": "và",
+          "start": 38.46,
+          "end": 38.7
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "start": 38.67,
+      "end": 39.39,
+      "text": "tăng cân hơn.",
+      "words": [
+        {
+          "w": "tăng",
+          "start": 38.7,
+          "end": 38.98
+        },
+        {
+          "w": "cân",
+          "start": 38.98,
+          "end": 39.16
+        },
+        {
+          "w": "hơn.",
+          "start": 39.16,
+          "end": 39.4
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "start": 39.4,
+      "end": 41.69,
+      "text": "Cách trả nợ chuẩn sinh học rất đơn",
+      "words": [
+        {
+          "w": "Cách",
+          "start": 39.4,
+          "end": 39.92
+        },
+        {
+          "w": "trả",
+          "start": 39.92,
+          "end": 40.14
+        },
+        {
+          "w": "nợ",
+          "start": 40.14,
+          "end": 40.38
+        },
+        {
+          "w": "chuẩn",
+          "start": 40.38,
+          "end": 40.7
+        },
+        {
+          "w": "sinh",
+          "start": 40.7,
+          "end": 40.94
+        },
+        {
+          "w": "học",
+          "start": 40.94,
+          "end": 41.08
+        },
+        {
+          "w": "rất",
+          "start": 41.08,
+          "end": 41.42
+        },
+        {
+          "w": "đơn",
+          "start": 41.42,
+          "end": 41.7
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "start": 41.7,
+      "end": 43.21,
+      "text": "giản: cuối tuần chỉ nên dậy trễ",
+      "words": [
+        {
+          "w": "giản:",
+          "start": 41.7,
+          "end": 41.96
+        },
+        {
+          "w": "cuối",
+          "start": 42.0,
+          "end": 42.12
+        },
+        {
+          "w": "tuần",
+          "start": 42.12,
+          "end": 42.34
+        },
+        {
+          "w": "chỉ",
+          "start": 42.34,
+          "end": 42.54
+        },
+        {
+          "w": "nên",
+          "start": 42.54,
+          "end": 42.76
+        },
+        {
+          "w": "dậy",
+          "start": 42.76,
+          "end": 43.0
+        },
+        {
+          "w": "trễ",
+          "start": 43.0,
+          "end": 43.22
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "start": 43.22,
+      "end": 44.62,
+      "text": "hơn tối đa 1 tiếng so với ngày",
+      "words": [
+        {
+          "w": "hơn",
+          "start": 43.22,
+          "end": 43.44
+        },
+        {
+          "w": "tối",
+          "start": 43.44,
+          "end": 43.7
+        },
+        {
+          "w": "đa",
+          "start": 43.7,
+          "end": 43.94
+        },
+        {
+          "w": "1",
+          "start": 43.94,
+          "end": 44.14
+        },
+        {
+          "w": "tiếng",
+          "start": 44.14,
+          "end": 44.5
+        },
+        {
+          "w": "so",
+          "start": 44.5,
+          "end": 44.72
+        },
+        {
+          "w": "với",
+          "start": 44.72,
+          "end": 44.88
+        },
+        {
+          "w": "ngày",
+          "start": 44.88,
+          "end": 45.0
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "start": 44.63,
+      "end": 45.35,
+      "text": "thường.",
+      "words": [
+        {
+          "w": "thường.",
+          "start": 45.0,
+          "end": 45.26
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "start": 45.36,
+      "end": 46.71,
+      "text": "Nếu vẫn buồn ngủ, hãy chợp mắt",
+      "words": [
+        {
+          "w": "Nếu",
+          "start": 45.36,
+          "end": 45.52
+        },
+        {
+          "w": "vẫn",
+          "start": 45.52,
+          "end": 45.68
+        },
+        {
+          "w": "buồn",
+          "start": 45.68,
+          "end": 45.88
+        },
+        {
+          "w": "ngủ,",
+          "start": 45.88,
+          "end": 46.06
+        },
+        {
+          "w": "hãy",
+          "start": 46.16,
+          "end": 46.28
+        },
+        {
+          "w": "chợp",
+          "start": 46.28,
+          "end": 46.54
+        },
+        {
+          "w": "mắt",
+          "start": 46.54,
+          "end": 46.72
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "start": 46.72,
+      "end": 48.87,
+      "text": "trưa 20 phút rồi đi ngủ sớm hơn",
+      "words": [
+        {
+          "w": "trưa",
+          "start": 46.72,
+          "end": 46.98
+        },
+        {
+          "w": "20",
+          "start": 46.98,
+          "end": 47.34
+        },
+        {
+          "w": "phút",
+          "start": 47.34,
+          "end": 47.64
+        },
+        {
+          "w": "rồi",
+          "start": 47.64,
+          "end": 47.88
+        },
+        {
+          "w": "đi",
+          "start": 47.88,
+          "end": 48.14
+        },
+        {
+          "w": "ngủ",
+          "start": 48.14,
+          "end": 48.36
+        },
+        {
+          "w": "sớm",
+          "start": 48.36,
+          "end": 48.68
+        },
+        {
+          "w": "hơn",
+          "start": 48.68,
+          "end": 48.88
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "start": 48.88,
+      "end": 50.41,
+      "text": "vào tối hôm sau để đồng hồ trong",
+      "words": [
+        {
+          "w": "vào",
+          "start": 48.88,
+          "end": 49.04
+        },
+        {
+          "w": "tối",
+          "start": 49.04,
+          "end": 49.22
+        },
+        {
+          "w": "hôm",
+          "start": 49.22,
+          "end": 49.38
+        },
+        {
+          "w": "sau",
+          "start": 49.38,
+          "end": 49.62
+        },
+        {
+          "w": "để",
+          "start": 49.62,
+          "end": 49.82
+        },
+        {
+          "w": "đồng",
+          "start": 49.82,
+          "end": 50.02
+        },
+        {
+          "w": "hồ",
+          "start": 50.02,
+          "end": 50.24
+        },
+        {
+          "w": "trong",
+          "start": 50.24,
+          "end": 50.42
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "start": 50.42,
+      "end": 51.28,
+      "text": "não không bị loạn.",
+      "words": [
+        {
+          "w": "não",
+          "start": 50.42,
+          "end": 50.62
+        },
+        {
+          "w": "không",
+          "start": 50.62,
+          "end": 50.92
+        },
+        {
+          "w": "bị",
+          "start": 50.92,
+          "end": 51.06
+        },
+        {
+          "w": "loạn.",
+          "start": 51.06,
+          "end": 51.28
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "start": 51.32,
+      "end": 52.75,
+      "text": "Đêm qua bạn đi ngủ lúc mấy giờ —",
+      "words": [
+        {
+          "w": "Đêm",
+          "start": 51.32,
+          "end": 51.46
+        },
+        {
+          "w": "qua",
+          "start": 51.46,
+          "end": 51.64
+        },
+        {
+          "w": "bạn",
+          "start": 51.64,
+          "end": 51.8
+        },
+        {
+          "w": "đi",
+          "start": 51.8,
+          "end": 51.96
+        },
+        {
+          "w": "ngủ",
+          "start": 51.96,
+          "end": 52.14
+        },
+        {
+          "w": "lúc",
+          "start": 52.14,
+          "end": 52.32
+        },
+        {
+          "w": "mấy",
+          "start": 52.32,
+          "end": 52.52
+        },
+        {
+          "w": "giờ",
+          "start": 52.52,
+          "end": 52.68
+        },
+        {
+          "w": "—",
+          "start": 52.68,
+          "end": 52.76
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "start": 52.76,
+      "end": 54.85,
+      "text": "hội trước 12 giờ hay hội cú đêm 2",
+      "words": [
+        {
+          "w": "hội",
+          "start": 52.76,
+          "end": 52.94
+        },
+        {
+          "w": "trước",
+          "start": 52.94,
+          "end": 53.18
+        },
+        {
+          "w": "12",
+          "start": 53.18,
+          "end": 53.52
+        },
+        {
+          "w": "giờ",
+          "start": 53.52,
+          "end": 53.78
+        },
+        {
+          "w": "hay",
+          "start": 53.78,
+          "end": 53.98
+        },
+        {
+          "w": "hội",
+          "start": 53.98,
+          "end": 54.22
+        },
+        {
+          "w": "cú",
+          "start": 54.22,
+          "end": 54.42
+        },
+        {
+          "w": "đêm",
+          "start": 54.42,
+          "end": 54.66
+        },
+        {
+          "w": "2",
+          "start": 54.66,
+          "end": 54.86
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "start": 54.86,
+      "end": 55.58,
+      "text": "giờ sáng?",
+      "words": [
+        {
+          "w": "giờ",
+          "start": 54.86,
+          "end": 55.02
+        },
+        {
+          "w": "sáng?",
+          "start": 55.02,
+          "end": 55.34
+        }
+      ]
+    }
+  ],
+  "flat_words": [
+    {
+      "cue_index": 1,
+      "w": "Cả",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "cue_index": 1,
+      "w": "tuần",
+      "start": 0.36,
+      "end": 0.62
+    },
+    {
+      "cue_index": 1,
+      "w": "thức",
+      "start": 0.62,
+      "end": 0.86
+    },
+    {
+      "cue_index": 1,
+      "w": "tới",
+      "start": 0.86,
+      "end": 1.06
+    },
+    {
+      "cue_index": 1,
+      "w": "1",
+      "start": 1.06,
+      "end": 1.32
+    },
+    {
+      "cue_index": 1,
+      "w": "giờ",
+      "start": 1.32,
+      "end": 1.54
+    },
+    {
+      "cue_index": 1,
+      "w": "sáng",
+      "start": 1.54,
+      "end": 1.84
+    },
+    {
+      "cue_index": 1,
+      "w": "chạy",
+      "start": 1.84,
+      "end": 2.06
+    },
+    {
+      "cue_index": 2,
+      "w": "deadline,",
+      "start": 2.06,
+      "end": 2.36
+    },
+    {
+      "cue_index": 2,
+      "w": "cuối",
+      "start": 2.52,
+      "end": 2.64
+    },
+    {
+      "cue_index": 2,
+      "w": "tuần",
+      "start": 2.64,
+      "end": 2.88
+    },
+    {
+      "cue_index": 2,
+      "w": "ngủ",
+      "start": 2.88,
+      "end": 3.12
+    },
+    {
+      "cue_index": 2,
+      "w": "thẳng",
+      "start": 3.12,
+      "end": 3.44
+    },
+    {
+      "cue_index": 2,
+      "w": "cẳng",
+      "start": 3.44,
+      "end": 3.7
+    },
+    {
+      "cue_index": 3,
+      "w": "12",
+      "start": 3.7,
+      "end": 4.12
+    },
+    {
+      "cue_index": 3,
+      "w": "tiếng",
+      "start": 4.12,
+      "end": 4.5
+    },
+    {
+      "cue_index": 3,
+      "w": "để",
+      "start": 4.5,
+      "end": 4.62
+    },
+    {
+      "cue_index": 3,
+      "w": "trả",
+      "start": 4.62,
+      "end": 4.82
+    },
+    {
+      "cue_index": 3,
+      "w": "nợ",
+      "start": 4.82,
+      "end": 5.0
+    },
+    {
+      "cue_index": 3,
+      "w": "—",
+      "start": 5.0,
+      "end": 5.1
+    },
+    {
+      "cue_index": 3,
+      "w": "nhưng",
+      "start": 5.1,
+      "end": 5.16
+    },
+    {
+      "cue_index": 3,
+      "w": "sao",
+      "start": 5.16,
+      "end": 5.38
+    },
+    {
+      "cue_index": 4,
+      "w": "sáng",
+      "start": 5.38,
+      "end": 5.6
+    },
+    {
+      "cue_index": 4,
+      "w": "thứ",
+      "start": 5.6,
+      "end": 5.76
+    },
+    {
+      "cue_index": 4,
+      "w": "Hai",
+      "start": 5.76,
+      "end": 5.94
+    },
+    {
+      "cue_index": 4,
+      "w": "dậy",
+      "start": 5.94,
+      "end": 6.16
+    },
+    {
+      "cue_index": 4,
+      "w": "vẫn",
+      "start": 6.16,
+      "end": 6.42
+    },
+    {
+      "cue_index": 4,
+      "w": "mệt",
+      "start": 6.42,
+      "end": 6.62
+    },
+    {
+      "cue_index": 4,
+      "w": "đứ",
+      "start": 6.62,
+      "end": 6.82
+    },
+    {
+      "cue_index": 4,
+      "w": "đừ?",
+      "start": 6.82,
+      "end": 7.06
+    },
+    {
+      "cue_index": 5,
+      "w": "Bởi",
+      "start": 7.12,
+      "end": 7.36
+    },
+    {
+      "cue_index": 5,
+      "w": "giấc",
+      "start": 7.36,
+      "end": 7.56
+    },
+    {
+      "cue_index": 5,
+      "w": "ngủ",
+      "start": 7.56,
+      "end": 7.78
+    },
+    {
+      "cue_index": 5,
+      "w": "không",
+      "start": 7.78,
+      "end": 8.02
+    },
+    {
+      "cue_index": 5,
+      "w": "phải",
+      "start": 8.02,
+      "end": 8.3
+    },
+    {
+      "cue_index": 5,
+      "w": "tài",
+      "start": 8.3,
+      "end": 8.48
+    },
+    {
+      "cue_index": 5,
+      "w": "khoản",
+      "start": 8.48,
+      "end": 8.68
+    },
+    {
+      "cue_index": 6,
+      "w": "ngân",
+      "start": 8.68,
+      "end": 8.88
+    },
+    {
+      "cue_index": 6,
+      "w": "hàng",
+      "start": 8.88,
+      "end": 9.12
+    },
+    {
+      "cue_index": 6,
+      "w": "—",
+      "start": 9.12,
+      "end": 9.24
+    },
+    {
+      "cue_index": 6,
+      "w": "ngủ",
+      "start": 9.24,
+      "end": 9.4
+    },
+    {
+      "cue_index": 6,
+      "w": "bù",
+      "start": 9.4,
+      "end": 9.56
+    },
+    {
+      "cue_index": 6,
+      "w": "một",
+      "start": 9.56,
+      "end": 9.82
+    },
+    {
+      "cue_index": 6,
+      "w": "cục",
+      "start": 9.82,
+      "end": 10.08
+    },
+    {
+      "cue_index": 6,
+      "w": "không",
+      "start": 10.08,
+      "end": 10.36
+    },
+    {
+      "cue_index": 7,
+      "w": "xóa",
+      "start": 10.36,
+      "end": 10.64
+    },
+    {
+      "cue_index": 7,
+      "w": "được",
+      "start": 10.64,
+      "end": 10.76
+    },
+    {
+      "cue_index": 7,
+      "w": "nợ",
+      "start": 10.76,
+      "end": 10.96
+    },
+    {
+      "cue_index": 7,
+      "w": "ngủ,",
+      "start": 10.96,
+      "end": 11.18
+    },
+    {
+      "cue_index": 7,
+      "w": "mà",
+      "start": 11.18,
+      "end": 11.36
+    },
+    {
+      "cue_index": 7,
+      "w": "còn",
+      "start": 11.36,
+      "end": 11.54
+    },
+    {
+      "cue_index": 7,
+      "w": "làm",
+      "start": 11.54,
+      "end": 11.76
+    },
+    {
+      "cue_index": 7,
+      "w": "lệch",
+      "start": 11.76,
+      "end": 12.04
+    },
+    {
+      "cue_index": 8,
+      "w": "đồng",
+      "start": 12.04,
+      "end": 12.24
+    },
+    {
+      "cue_index": 8,
+      "w": "hồ",
+      "start": 12.24,
+      "end": 12.38
+    },
+    {
+      "cue_index": 8,
+      "w": "sinh",
+      "start": 12.38,
+      "end": 12.6
+    },
+    {
+      "cue_index": 8,
+      "w": "học!",
+      "start": 12.6,
+      "end": 12.7
+    },
+    {
+      "cue_index": 9,
+      "w": "Ngày",
+      "start": 12.76,
+      "end": 12.9
+    },
+    {
+      "cue_index": 9,
+      "w": "thường",
+      "start": 12.9,
+      "end": 13.14
+    },
+    {
+      "cue_index": 9,
+      "w": "bạn",
+      "start": 13.14,
+      "end": 13.34
+    },
+    {
+      "cue_index": 9,
+      "w": "dậy",
+      "start": 13.34,
+      "end": 13.52
+    },
+    {
+      "cue_index": 9,
+      "w": "lúc",
+      "start": 13.52,
+      "end": 13.7
+    },
+    {
+      "cue_index": 9,
+      "w": "6",
+      "start": 13.7,
+      "end": 13.92
+    },
+    {
+      "cue_index": 9,
+      "w": "giờ,",
+      "start": 13.92,
+      "end": 14.16
+    },
+    {
+      "cue_index": 10,
+      "w": "cuối",
+      "start": 14.24,
+      "end": 14.4
+    },
+    {
+      "cue_index": 10,
+      "w": "tuần",
+      "start": 14.4,
+      "end": 14.56
+    },
+    {
+      "cue_index": 10,
+      "w": "ngủ",
+      "start": 14.56,
+      "end": 14.76
+    },
+    {
+      "cue_index": 10,
+      "w": "tới",
+      "start": 14.76,
+      "end": 14.92
+    },
+    {
+      "cue_index": 10,
+      "w": "11",
+      "start": 14.92,
+      "end": 15.3
+    },
+    {
+      "cue_index": 10,
+      "w": "giờ",
+      "start": 15.3,
+      "end": 15.58
+    },
+    {
+      "cue_index": 10,
+      "w": "trưa",
+      "start": 15.58,
+      "end": 15.86
+    },
+    {
+      "cue_index": 10,
+      "w": "là",
+      "start": 15.86,
+      "end": 16.04
+    },
+    {
+      "cue_index": 11,
+      "w": "cơ",
+      "start": 16.04,
+      "end": 16.24
+    },
+    {
+      "cue_index": 11,
+      "w": "thể",
+      "start": 16.24,
+      "end": 16.38
+    },
+    {
+      "cue_index": 11,
+      "w": "bị",
+      "start": 16.38,
+      "end": 16.54
+    },
+    {
+      "cue_index": 11,
+      "w": "lệch",
+      "start": 16.54,
+      "end": 16.76
+    },
+    {
+      "cue_index": 11,
+      "w": "tới",
+      "start": 16.76,
+      "end": 16.92
+    },
+    {
+      "cue_index": 11,
+      "w": "5",
+      "start": 16.92,
+      "end": 17.32
+    },
+    {
+      "cue_index": 11,
+      "w": "múi",
+      "start": 17.32,
+      "end": 17.58
+    },
+    {
+      "cue_index": 11,
+      "w": "giờ",
+      "start": 17.58,
+      "end": 17.72
+    },
+    {
+      "cue_index": 11,
+      "w": "ngay",
+      "start": 17.72,
+      "end": 18.08
+    },
+    {
+      "cue_index": 12,
+      "w": "tại",
+      "start": 18.08,
+      "end": 18.24
+    },
+    {
+      "cue_index": 12,
+      "w": "giường.",
+      "start": 18.24,
+      "end": 18.54
+    },
+    {
+      "cue_index": 13,
+      "w": "Khoa",
+      "start": 18.54,
+      "end": 19.1
+    },
+    {
+      "cue_index": 13,
+      "w": "học",
+      "start": 19.1,
+      "end": 19.3
+    },
+    {
+      "cue_index": 13,
+      "w": "gọi",
+      "start": 19.3,
+      "end": 19.56
+    },
+    {
+      "cue_index": 13,
+      "w": "đó",
+      "start": 19.56,
+      "end": 19.8
+    },
+    {
+      "cue_index": 13,
+      "w": "là",
+      "start": 19.8,
+      "end": 20.14
+    },
+    {
+      "cue_index": 13,
+      "w": "lệch",
+      "start": 20.14,
+      "end": 20.54
+    },
+    {
+      "cue_index": 13,
+      "w": "múi",
+      "start": 20.54,
+      "end": 20.84
+    },
+    {
+      "cue_index": 13,
+      "w": "giờ",
+      "start": 20.84,
+      "end": 21.04
+    },
+    {
+      "cue_index": 13,
+      "w": "xã",
+      "start": 21.04,
+      "end": 21.34
+    },
+    {
+      "cue_index": 14,
+      "w": "hội",
+      "start": 21.34,
+      "end": 21.56
+    },
+    {
+      "cue_index": 14,
+      "w": "—",
+      "start": 21.56,
+      "end": 21.66
+    },
+    {
+      "cue_index": 14,
+      "w": "chẳng",
+      "start": 21.66,
+      "end": 21.76
+    },
+    {
+      "cue_index": 14,
+      "w": "khác",
+      "start": 21.76,
+      "end": 21.9
+    },
+    {
+      "cue_index": 14,
+      "w": "gì",
+      "start": 21.9,
+      "end": 22.12
+    },
+    {
+      "cue_index": 14,
+      "w": "bạn",
+      "start": 22.12,
+      "end": 22.38
+    },
+    {
+      "cue_index": 14,
+      "w": "bay",
+      "start": 22.38,
+      "end": 22.6
+    },
+    {
+      "cue_index": 14,
+      "w": "từ",
+      "start": 22.6,
+      "end": 22.82
+    },
+    {
+      "cue_index": 15,
+      "w": "Việt",
+      "start": 22.82,
+      "end": 23.06
+    },
+    {
+      "cue_index": 15,
+      "w": "Nam",
+      "start": 23.06,
+      "end": 23.34
+    },
+    {
+      "cue_index": 15,
+      "w": "sang",
+      "start": 23.34,
+      "end": 23.6
+    },
+    {
+      "cue_index": 15,
+      "w": "châu",
+      "start": 23.6,
+      "end": 23.78
+    },
+    {
+      "cue_index": 15,
+      "w": "Âu",
+      "start": 23.78,
+      "end": 24.02
+    },
+    {
+      "cue_index": 15,
+      "w": "rồi",
+      "start": 24.12,
+      "end": 24.48
+    },
+    {
+      "cue_index": 15,
+      "w": "sáng",
+      "start": 24.48,
+      "end": 24.78
+    },
+    {
+      "cue_index": 15,
+      "w": "thứ",
+      "start": 24.78,
+      "end": 24.94
+    },
+    {
+      "cue_index": 16,
+      "w": "Hai",
+      "start": 24.94,
+      "end": 25.16
+    },
+    {
+      "cue_index": 16,
+      "w": "bay",
+      "start": 25.16,
+      "end": 25.44
+    },
+    {
+      "cue_index": 16,
+      "w": "ngược",
+      "start": 25.44,
+      "end": 25.66
+    },
+    {
+      "cue_index": 16,
+      "w": "về!",
+      "start": 25.66,
+      "end": 25.88
+    },
+    {
+      "cue_index": 17,
+      "w": "Hệ",
+      "start": 25.96,
+      "end": 26.1
+    },
+    {
+      "cue_index": 17,
+      "w": "quả",
+      "start": 26.1,
+      "end": 26.34
+    },
+    {
+      "cue_index": 17,
+      "w": "là",
+      "start": 26.34,
+      "end": 26.62
+    },
+    {
+      "cue_index": 17,
+      "w": "tối",
+      "start": 26.62,
+      "end": 26.92
+    },
+    {
+      "cue_index": 17,
+      "w": "Chủ",
+      "start": 26.92,
+      "end": 27.12
+    },
+    {
+      "cue_index": 17,
+      "w": "Nhật",
+      "start": 27.12,
+      "end": 27.3
+    },
+    {
+      "cue_index": 17,
+      "w": "não",
+      "start": 27.44,
+      "end": 27.6
+    },
+    {
+      "cue_index": 17,
+      "w": "tiết",
+      "start": 27.6,
+      "end": 27.92
+    },
+    {
+      "cue_index": 18,
+      "w": "Melatonin",
+      "start": 27.92,
+      "end": 28.66
+    },
+    {
+      "cue_index": 18,
+      "w": "gọi",
+      "start": 28.66,
+      "end": 28.94
+    },
+    {
+      "cue_index": 18,
+      "w": "buồn",
+      "start": 28.94,
+      "end": 29.16
+    },
+    {
+      "cue_index": 18,
+      "w": "ngủ",
+      "start": 29.16,
+      "end": 29.34
+    },
+    {
+      "cue_index": 18,
+      "w": "muộn",
+      "start": 29.34,
+      "end": 29.64
+    },
+    {
+      "cue_index": 18,
+      "w": "hẳn,",
+      "start": 29.64,
+      "end": 29.98
+    },
+    {
+      "cue_index": 19,
+      "w": "khiến",
+      "start": 30.2,
+      "end": 30.46
+    },
+    {
+      "cue_index": 19,
+      "w": "bạn",
+      "start": 30.46,
+      "end": 30.64
+    },
+    {
+      "cue_index": 19,
+      "w": "trằn",
+      "start": 30.64,
+      "end": 30.88
+    },
+    {
+      "cue_index": 19,
+      "w": "trọc",
+      "start": 30.88,
+      "end": 31.12
+    },
+    {
+      "cue_index": 19,
+      "w": "cả",
+      "start": 31.12,
+      "end": 31.32
+    },
+    {
+      "cue_index": 19,
+      "w": "đêm",
+      "start": 31.32,
+      "end": 31.6
+    },
+    {
+      "cue_index": 19,
+      "w": "rồi",
+      "start": 31.72,
+      "end": 31.86
+    },
+    {
+      "cue_index": 20,
+      "w": "sáng",
+      "start": 31.86,
+      "end": 32.04
+    },
+    {
+      "cue_index": 20,
+      "w": "thứ",
+      "start": 32.04,
+      "end": 32.24
+    },
+    {
+      "cue_index": 20,
+      "w": "Hai",
+      "start": 32.24,
+      "end": 32.44
+    },
+    {
+      "cue_index": 20,
+      "w": "kiệt",
+      "start": 32.44,
+      "end": 32.76
+    },
+    {
+      "cue_index": 20,
+      "w": "sức.",
+      "start": 32.76,
+      "end": 32.92
+    },
+    {
+      "cue_index": 21,
+      "w": "Nghiên",
+      "start": 33.04,
+      "end": 33.14
+    },
+    {
+      "cue_index": 21,
+      "w": "cứu",
+      "start": 33.14,
+      "end": 33.38
+    },
+    {
+      "cue_index": 21,
+      "w": "trên",
+      "start": 33.38,
+      "end": 33.58
+    },
+    {
+      "cue_index": 21,
+      "w": "tạp",
+      "start": 33.58,
+      "end": 33.82
+    },
+    {
+      "cue_index": 21,
+      "w": "chí",
+      "start": 33.82,
+      "end": 34.04
+    },
+    {
+      "cue_index": 21,
+      "w": "Current",
+      "start": 34.04,
+      "end": 34.4
+    },
+    {
+      "cue_index": 22,
+      "w": "Biology",
+      "start": 34.4,
+      "end": 34.94
+    },
+    {
+      "cue_index": 22,
+      "w": "còn",
+      "start": 34.94,
+      "end": 35.5
+    },
+    {
+      "cue_index": 22,
+      "w": "cho",
+      "start": 35.5,
+      "end": 35.66
+    },
+    {
+      "cue_index": 22,
+      "w": "thấy",
+      "start": 35.66,
+      "end": 35.88
+    },
+    {
+      "cue_index": 22,
+      "w": "kiểu",
+      "start": 35.88,
+      "end": 36.14
+    },
+    {
+      "cue_index": 22,
+      "w": "ngủ",
+      "start": 36.14,
+      "end": 36.34
+    },
+    {
+      "cue_index": 22,
+      "w": "bù",
+      "start": 36.34,
+      "end": 36.54
+    },
+    {
+      "cue_index": 23,
+      "w": "này",
+      "start": 36.54,
+      "end": 36.78
+    },
+    {
+      "cue_index": 23,
+      "w": "dễ",
+      "start": 36.78,
+      "end": 37.2
+    },
+    {
+      "cue_index": 23,
+      "w": "gây",
+      "start": 37.2,
+      "end": 37.46
+    },
+    {
+      "cue_index": 23,
+      "w": "rối",
+      "start": 37.46,
+      "end": 37.7
+    },
+    {
+      "cue_index": 23,
+      "w": "loạn",
+      "start": 37.7,
+      "end": 37.94
+    },
+    {
+      "cue_index": 23,
+      "w": "chuyển",
+      "start": 37.94,
+      "end": 38.16
+    },
+    {
+      "cue_index": 23,
+      "w": "hóa",
+      "start": 38.16,
+      "end": 38.46
+    },
+    {
+      "cue_index": 23,
+      "w": "và",
+      "start": 38.46,
+      "end": 38.7
+    },
+    {
+      "cue_index": 24,
+      "w": "tăng",
+      "start": 38.7,
+      "end": 38.98
+    },
+    {
+      "cue_index": 24,
+      "w": "cân",
+      "start": 38.98,
+      "end": 39.16
+    },
+    {
+      "cue_index": 24,
+      "w": "hơn.",
+      "start": 39.16,
+      "end": 39.4
+    },
+    {
+      "cue_index": 25,
+      "w": "Cách",
+      "start": 39.4,
+      "end": 39.92
+    },
+    {
+      "cue_index": 25,
+      "w": "trả",
+      "start": 39.92,
+      "end": 40.14
+    },
+    {
+      "cue_index": 25,
+      "w": "nợ",
+      "start": 40.14,
+      "end": 40.38
+    },
+    {
+      "cue_index": 25,
+      "w": "chuẩn",
+      "start": 40.38,
+      "end": 40.7
+    },
+    {
+      "cue_index": 25,
+      "w": "sinh",
+      "start": 40.7,
+      "end": 40.94
+    },
+    {
+      "cue_index": 25,
+      "w": "học",
+      "start": 40.94,
+      "end": 41.08
+    },
+    {
+      "cue_index": 25,
+      "w": "rất",
+      "start": 41.08,
+      "end": 41.42
+    },
+    {
+      "cue_index": 25,
+      "w": "đơn",
+      "start": 41.42,
+      "end": 41.7
+    },
+    {
+      "cue_index": 26,
+      "w": "giản:",
+      "start": 41.7,
+      "end": 41.96
+    },
+    {
+      "cue_index": 26,
+      "w": "cuối",
+      "start": 42.0,
+      "end": 42.12
+    },
+    {
+      "cue_index": 26,
+      "w": "tuần",
+      "start": 42.12,
+      "end": 42.34
+    },
+    {
+      "cue_index": 26,
+      "w": "chỉ",
+      "start": 42.34,
+      "end": 42.54
+    },
+    {
+      "cue_index": 26,
+      "w": "nên",
+      "start": 42.54,
+      "end": 42.76
+    },
+    {
+      "cue_index": 26,
+      "w": "dậy",
+      "start": 42.76,
+      "end": 43.0
+    },
+    {
+      "cue_index": 26,
+      "w": "trễ",
+      "start": 43.0,
+      "end": 43.22
+    },
+    {
+      "cue_index": 27,
+      "w": "hơn",
+      "start": 43.22,
+      "end": 43.44
+    },
+    {
+      "cue_index": 27,
+      "w": "tối",
+      "start": 43.44,
+      "end": 43.7
+    },
+    {
+      "cue_index": 27,
+      "w": "đa",
+      "start": 43.7,
+      "end": 43.94
+    },
+    {
+      "cue_index": 27,
+      "w": "1",
+      "start": 43.94,
+      "end": 44.14
+    },
+    {
+      "cue_index": 27,
+      "w": "tiếng",
+      "start": 44.14,
+      "end": 44.5
+    },
+    {
+      "cue_index": 27,
+      "w": "so",
+      "start": 44.5,
+      "end": 44.72
+    },
+    {
+      "cue_index": 27,
+      "w": "với",
+      "start": 44.72,
+      "end": 44.88
+    },
+    {
+      "cue_index": 27,
+      "w": "ngày",
+      "start": 44.88,
+      "end": 45.0
+    },
+    {
+      "cue_index": 28,
+      "w": "thường.",
+      "start": 45.0,
+      "end": 45.26
+    },
+    {
+      "cue_index": 29,
+      "w": "Nếu",
+      "start": 45.36,
+      "end": 45.52
+    },
+    {
+      "cue_index": 29,
+      "w": "vẫn",
+      "start": 45.52,
+      "end": 45.68
+    },
+    {
+      "cue_index": 29,
+      "w": "buồn",
+      "start": 45.68,
+      "end": 45.88
+    },
+    {
+      "cue_index": 29,
+      "w": "ngủ,",
+      "start": 45.88,
+      "end": 46.06
+    },
+    {
+      "cue_index": 29,
+      "w": "hãy",
+      "start": 46.16,
+      "end": 46.28
+    },
+    {
+      "cue_index": 29,
+      "w": "chợp",
+      "start": 46.28,
+      "end": 46.54
+    },
+    {
+      "cue_index": 29,
+      "w": "mắt",
+      "start": 46.54,
+      "end": 46.72
+    },
+    {
+      "cue_index": 30,
+      "w": "trưa",
+      "start": 46.72,
+      "end": 46.98
+    },
+    {
+      "cue_index": 30,
+      "w": "20",
+      "start": 46.98,
+      "end": 47.34
+    },
+    {
+      "cue_index": 30,
+      "w": "phút",
+      "start": 47.34,
+      "end": 47.64
+    },
+    {
+      "cue_index": 30,
+      "w": "rồi",
+      "start": 47.64,
+      "end": 47.88
+    },
+    {
+      "cue_index": 30,
+      "w": "đi",
+      "start": 47.88,
+      "end": 48.14
+    },
+    {
+      "cue_index": 30,
+      "w": "ngủ",
+      "start": 48.14,
+      "end": 48.36
+    },
+    {
+      "cue_index": 30,
+      "w": "sớm",
+      "start": 48.36,
+      "end": 48.68
+    },
+    {
+      "cue_index": 30,
+      "w": "hơn",
+      "start": 48.68,
+      "end": 48.88
+    },
+    {
+      "cue_index": 31,
+      "w": "vào",
+      "start": 48.88,
+      "end": 49.04
+    },
+    {
+      "cue_index": 31,
+      "w": "tối",
+      "start": 49.04,
+      "end": 49.22
+    },
+    {
+      "cue_index": 31,
+      "w": "hôm",
+      "start": 49.22,
+      "end": 49.38
+    },
+    {
+      "cue_index": 31,
+      "w": "sau",
+      "start": 49.38,
+      "end": 49.62
+    },
+    {
+      "cue_index": 31,
+      "w": "để",
+      "start": 49.62,
+      "end": 49.82
+    },
+    {
+      "cue_index": 31,
+      "w": "đồng",
+      "start": 49.82,
+      "end": 50.02
+    },
+    {
+      "cue_index": 31,
+      "w": "hồ",
+      "start": 50.02,
+      "end": 50.24
+    },
+    {
+      "cue_index": 31,
+      "w": "trong",
+      "start": 50.24,
+      "end": 50.42
+    },
+    {
+      "cue_index": 32,
+      "w": "não",
+      "start": 50.42,
+      "end": 50.62
+    },
+    {
+      "cue_index": 32,
+      "w": "không",
+      "start": 50.62,
+      "end": 50.92
+    },
+    {
+      "cue_index": 32,
+      "w": "bị",
+      "start": 50.92,
+      "end": 51.06
+    },
+    {
+      "cue_index": 32,
+      "w": "loạn.",
+      "start": 51.06,
+      "end": 51.28
+    },
+    {
+      "cue_index": 33,
+      "w": "Đêm",
+      "start": 51.32,
+      "end": 51.46
+    },
+    {
+      "cue_index": 33,
+      "w": "qua",
+      "start": 51.46,
+      "end": 51.64
+    },
+    {
+      "cue_index": 33,
+      "w": "bạn",
+      "start": 51.64,
+      "end": 51.8
+    },
+    {
+      "cue_index": 33,
+      "w": "đi",
+      "start": 51.8,
+      "end": 51.96
+    },
+    {
+      "cue_index": 33,
+      "w": "ngủ",
+      "start": 51.96,
+      "end": 52.14
+    },
+    {
+      "cue_index": 33,
+      "w": "lúc",
+      "start": 52.14,
+      "end": 52.32
+    },
+    {
+      "cue_index": 33,
+      "w": "mấy",
+      "start": 52.32,
+      "end": 52.52
+    },
+    {
+      "cue_index": 33,
+      "w": "giờ",
+      "start": 52.52,
+      "end": 52.68
+    },
+    {
+      "cue_index": 33,
+      "w": "—",
+      "start": 52.68,
+      "end": 52.76
+    },
+    {
+      "cue_index": 34,
+      "w": "hội",
+      "start": 52.76,
+      "end": 52.94
+    },
+    {
+      "cue_index": 34,
+      "w": "trước",
+      "start": 52.94,
+      "end": 53.18
+    },
+    {
+      "cue_index": 34,
+      "w": "12",
+      "start": 53.18,
+      "end": 53.52
+    },
+    {
+      "cue_index": 34,
+      "w": "giờ",
+      "start": 53.52,
+      "end": 53.78
+    },
+    {
+      "cue_index": 34,
+      "w": "hay",
+      "start": 53.78,
+      "end": 53.98
+    },
+    {
+      "cue_index": 34,
+      "w": "hội",
+      "start": 53.98,
+      "end": 54.22
+    },
+    {
+      "cue_index": 34,
+      "w": "cú",
+      "start": 54.22,
+      "end": 54.42
+    },
+    {
+      "cue_index": 34,
+      "w": "đêm",
+      "start": 54.42,
+      "end": 54.66
+    },
+    {
+      "cue_index": 34,
+      "w": "2",
+      "start": 54.66,
+      "end": 54.86
+    },
+    {
+      "cue_index": 35,
+      "w": "giờ",
+      "start": 54.86,
+      "end": 55.02
+    },
+    {
+      "cue_index": 35,
+      "w": "sáng?",
+      "start": 55.02,
+      "end": 55.34
+    }
+  ]
+}

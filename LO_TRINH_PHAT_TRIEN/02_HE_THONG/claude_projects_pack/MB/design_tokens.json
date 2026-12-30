@@ -1,0 +1,1234 @@
+{
+  "version": "8.0",
+  "updated": "2026-12-06",
+  "platform_policy": "BY_MONETIZATION_TRACK",
+  "v8_animated_story": {
+    "enabled": true,
+    "style_anchor": "Quà Tặng Cuộc Sống — 2.5D animated storytelling with 2-3 recurring characters per channel",
+    "primary_language": "vi",
+    "en_expansion": "PHASE_2_AFTER_VI_LOCKED",
+    "characters_config": "02_HE_THONG/config/v8_characters_10_channels.json",
+    "visual_engine": "ANTIGRAVITY_PRO_MAX_TECH_STACK_IMAGE_GEN_PLUS_2_5D_RIG_WEBGL_CHROME_24FPS",
+    "audio_engine": "GEMINI_TTS_MULTI_SPEAKER_PLUS_3_LAYER_MIX_IN_MP4",
+    "audio_tool": "02_HE_THONG/tools/voiceover_studio_v8.py",
+    "script_docx_tool": "02_HE_THONG/tools/build_v8_script_docx.py",
+    "per_video_stages": 5,
+    "require_5_stage_plan_in_every_script": true,
+    "script_depth_minimums": {
+      "short_min_shots": 14,
+      "short_target_words_vi": [220, 270],
+      "long_min_shots": 30,
+      "long_target_words_vi": [1800, 2400]
+    },
+    "rolling_script_pack_size": {
+      "shorts": 4,
+      "long": 1,
+      "total": 5,
+      "folder_name": "KICH_BAN_V8"
+    }
+  },
+  "max_craft_policy": {
+    "mode": "UNLIMITED_TOKEN_BUDGET_ZERO_SHORTCUTS_V6_2",
+    "quality_over_speed": true,
+    "forbid_token_saving_shortcuts": true,
+    "forbid_batch_quality_degradation": true,
+    "require_offscreen_procedural_textures": true,
+    "require_multi_blend_lighting_compositing": true,
+    "require_micro_details_and_real_physics": true,
+    "allow_webgl_threejs_when_beneficial": true,
+    "require_3_layer_cinematic_foley_sfx": true,
+    "visual_qa_min_scene_score_out_of_10": 9.0,
+    "visual_qa_min_thumbnail_score_out_of_10": 9.5,
+    "mandatory_polish_loop_if_below_threshold": true,
+    "one_command_autopilot_builtin": true,
+    "builtin_deep_planning_and_relentless_goal_execution": true
+  },
+  "allowed_formats": "SEE_monetization_tracks",
+  "forbidden_platforms": "SEE_monetization_tracks",
+  "primary_ais": {
+    "model": "DUAL_INDEPENDENT_FULL_STACK_A_TO_Z",
+    "ai_1": "Claude",
+    "ai_2": "Antigravity"
+  },
+  "visual_policy": {
+    "method_all_channels": "100PCT_PURE_CODE_LIVING_WORLD_CINEMATIC_REALISM_V6_1",
+    "engine": "HTML5_CANVAS_2D_CSS3_SVG_WEBGL_CHROME_24FPS_TO_FFMPEG",
+    "engine_script": "02_HE_THONG/tools/render_chrome_24fps.mjs",
+    "forbid_ai_images_in_video": true,
+    "forbid_img_tags_in_video": true,
+    "forbid_dark_ai_template_repeat": true,
+    "require_unique_natural_color_world_per_episode": true,
+    "require_min_3_depth_layers": true,
+    "require_procedural_materiality": true,
+    "require_volumetric_lighting_and_directional_shadows": true,
+    "require_real_physics_effects": true,
+    "forbid_flat_clipart_shapes": true,
+    "forbid_two_box_check_x_cards": true,
+    "forbid_text_in_circle_placeholders": true,
+    "forbid_dashboard_kpi_bars": true,
+    "forbid_channel_host_or_mascot": true,
+    "forbid_primitive_human_drawing": true,
+    "outro_forbid_channel_logo": true,
+    "outro_require_unique_spoken_subscribe_cta_per_episode": true,
+    "long_video_subtitle_mode": "SOFT_CC_ONLY_NO_BURN_IN",
+    "long_video_ab_thumbnails_count": 3,
+    "long_video_ab_thumbnail_check_px": [
+      168,
+      94
+    ],
+    "require_self_critique_visual_qa": true,
+    "packaging_policy": "ZIP_ONLY_IN_SAN_PHAM",
+    "all_10_channels_active": [
+      "KH",
+      "LS",
+      "SH",
+      "LK",
+      "TC",
+      "TT",
+      "SA",
+      "TN",
+      "QL",
+      "MB"
+    ],
+    "ai_images_in_video_exception": "NONE. Affiliate track may use owner-shot or rights-cleared real product photos/clips only (logged in NGUON_ANH_SAN_PHAM.md)."
+  },
+  "safe_zones": {
+    "short_1080x1920": {
+      "width": 1080,
+      "height": 1920,
+      "top_ui_clear_y": [
+        0,
+        170
+      ],
+      "header_zone": {
+        "x1": 100,
+        "y1": 170,
+        "x2": 940,
+        "y2": 320
+      },
+      "stage_zone": {
+        "x1": 100,
+        "y1": 340,
+        "x2": 940,
+        "y2": 1230
+      },
+      "subtitle_zone": {
+        "x1": 120,
+        "y1": 1260,
+        "x2": 920,
+        "y2": 1490
+      },
+      "outro_cta_zone": {
+        "x1": 140,
+        "y1": 650,
+        "x2": 940,
+        "y2": 1200
+      },
+      "forbidden_bottom_ui_y": [
+        1510,
+        1920
+      ],
+      "forbidden_right_ui_x": [
+        945,
+        1080
+      ],
+      "min_box_padding_x": 24,
+      "min_box_padding_y": 14,
+      "min_element_gap": 16,
+      "outro_duration_s": [
+        3.0,
+        4.0
+      ]
+    },
+    "long_1920x1080": {
+      "width": 1920,
+      "height": 1080,
+      "burn_in_subtitles": false,
+      "soft_cc_srt_upload": true,
+      "header_zone": {
+        "x1": 115,
+        "y1": 60,
+        "x2": 1805,
+        "y2": 145
+      },
+      "stage_zone": {
+        "x1": 115,
+        "y1": 150,
+        "x2": 1805,
+        "y2": 955
+      },
+      "soft_cc_clear_hint_zone": {
+        "x1": 180,
+        "y1": 890,
+        "x2": 1740,
+        "y2": 1020
+      },
+      "end_screen_video_slots": [
+        {
+          "name": "next_video_left",
+          "x1": 160,
+          "y1": 310,
+          "x2": 840,
+          "y2": 692
+        },
+        {
+          "name": "next_video_right",
+          "x1": 1080,
+          "y1": 310,
+          "x2": 1760,
+          "y2": 692
+        }
+      ],
+      "min_box_padding_x": 28,
+      "min_box_padding_y": 16,
+      "min_element_gap": 20,
+      "outro_duration_s": [
+        8.0,
+        12.0
+      ]
+    },
+    "banner_2560x1440": {
+      "width": 2560,
+      "height": 1440,
+      "mobile_safe_zone": {
+        "x1": 507,
+        "y1": 508,
+        "x2": 2053,
+        "y2": 931
+      },
+      "text_safe_zone": {
+        "x1": 560,
+        "y1": 545,
+        "x2": 2000,
+        "y2": 895
+      },
+      "title_size_px": [
+        116,
+        148
+      ],
+      "slogan_size_px": [
+        44,
+        54
+      ],
+      "max_text_tiers": 2,
+      "full_bleed_required": true,
+      "forbid_center_glass_box": true,
+      "forbid_host_or_mascot": true
+    }
+  },
+  "channels": {
+    "KH": {
+      "status": "ACTIVE",
+      "dir": "01_KENH/KH_KHOA_HOC_GIAI_MA",
+      "assets_dir": "03_TAI_SAN_KENH/KH - Khoa Học Giải Mã",
+      "name_vi": "Khoa Học Giải Mã",
+      "name_en": "Science Decoded",
+      "slogan_vi": "Giải mã cơ chế ẩn sau đời sống",
+      "slogan_en": "Everyday mysteries, real physics",
+      "handle_vi": "@khoahocgiaimax",
+      "handle_en": "@ScienceDecodedDaily",
+      "palette": {
+        "bg": "#0B2027",
+        "surface": "#12313B",
+        "surface_border": "#255766",
+        "primary_accent": "#FFB703",
+        "secondary_accent": "#4CC9F0",
+        "text_main": "#F5FAFC",
+        "text_muted": "#B0CED8",
+        "danger": "#FF595E",
+        "success": "#52B788"
+      },
+      "fonts": {
+        "heading": "Lato-Black.ttf",
+        "heading_fallback": "/usr/share/fonts/truetype/lato/Lato-Black.ttf",
+        "body": "BeVietnamPro-SemiBold.ttf",
+        "body_fallback": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+      },
+      "hybrid_visual_dna": {
+        "ai_layer": "Cinematic editorial macro physics & real-world phenomena photography/illustration in deep ocean-teal #0B2027 with amber #FFB703 rim light, zero text, zero humans/mascots.",
+        "code_layer": "Dynamic vector force arrows, thermal/pressure live meters, optical wave interference shaders, particle simulations, crisp split-screen A/B comparisons."
+      },
+      "voice_tone_dna": {
+        "vi": "Ngạc nhiên, sôi nổi, tò mò như người thích thí nghiệm kể cho bạn nghe điều vừa phát hiện.",
+        "en": "Curious, crisp Veritasium/Action-Lab storyteller cadence with punchy contrasts and natural contractions."
+      },
+      "outro_cta": {
+        "vi": "Nếu bạn cũng hay tò mò vì sao đời sống vận hành như vậy, bấm đăng ký để mình cùng giải mã thêm nhiều điều thú vị ở tập sau nhé!",
+        "en": "If you love seeing how everyday science really works, hit subscribe and I'll catch you in the next breakdown."
+      },
+      "seo_strategy_en": "Curiosity-gap everyday physics & macro engineering (Veritasium / Action Lab / Steve Mould style).",
+      "posting_vi": {
+        "shorts_days": [
+          "T2",
+          "T3",
+          "T4",
+          "T5",
+          "T6"
+        ],
+        "shorts_time": "19:00 UTC+7",
+        "hot_slot": "T7 19:00 UTC+7",
+        "long_slot": "CN (tuần lẻ) 10:00 UTC+7"
+      },
+      "posting_en": {
+        "shorts_days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "shorts_time": "23:30 UTC+7 (11:30 EST)",
+        "hot_slot": "Sat 23:30 UTC+7",
+        "long_slot": "Sun (odd weeks) 22:00 UTC+7 (10:00 EST)"
+      },
+      "channel_keywords": {
+        "vi": "khoa học giải mã, kiến thức khoa học, vật lý đời sống, hóa học quanh ta, giải thích hiện tượng tự nhiên, vì sao, khoa học thú vị, hiện tượng vật lý, khoa học thường thức, giải mã khoa học, thiên tai thời tiết, thí nghiệm vật lý, kiến thức bổ ích, sự thật khoa học, khám phá khoa học, kiến thức mỗi ngày",
+        "en": "science decoded, everyday physics, how things work, science explained, physics mysteries, natural phenomena, chemistry explained, surprising science facts, educational documentary, science shorts, weather physics, engineering science, counterintuitive physics, real science, stem education, curiosity science"
+      },
+      "handles": {
+        "vi": "@khoahocgiaimax",
+        "en": "@ScienceDecodedOfficial"
+      },
+      "cinematic_realism_v6_1": "Bối cảnh vật lý & đời sống thực tế 3+ lớp chiều sâu (gian bếp nắng sáng, đỉnh núi mây trôi, đường phố mưa nắng, phòng thí nghiệm sáng, ô tô/nhà cửa có ánh sáng phản chiếu & chất liệu thật) — CẤM nền xanh đen tối AI & bảng thanh trượt.",
+      "monetization_track": "YPP",
+      "tts_studio_audio": {
+        "voice_vi": "gemini-vi-Puck",
+        "voice_en": "gemini-en-Zephyr",
+        "bgm_primary": {
+          "id": "ch_kh_discovery",
+          "title": "Discovery",
+          "artist": "Scott Buckley",
+          "license": "CC BY 4.0",
+          "credit": "'Discovery' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
+        },
+        "bgm_secondary": {
+          "id": "ch_kh_complex",
+          "title": "The Complex",
+          "artist": "Kevin MacLeod",
+          "license": "CC BY 4.0",
+          "credit": "\"The Complex\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0"
+        },
+        "sfx_focus": "Crisp everyday physics Foley (boiling water, glass clinks, airflow, thermal hiss, clean transitions); avoid heavy <80Hz rumble so TTS Studio BGM sits cleanly."
+      }
+    },
+    "LK": {
+      "status": "ACTIVE",
+      "dir": "01_KENH/LK_LINH_KIEN_QUANH_TA",
+      "assets_dir": "03_TAI_SAN_KENH/LK - Linh Kiện Quanh Ta",
+      "name_vi": "Linh Kiện Quanh Ta",
+      "name_en": "Components Around Us",
+      "slogan_vi": "Mổ xẻ công nghệ trong từng món đồ",
+      "slogan_en": "Inside the tech you use every day",
+      "handle_vi": "@LinhKienQuanhTa",
+      "handle_en": "@ComponentsAroundUs",
+      "palette": {
+        "bg": "#061325",
+        "surface": "#0E2240",
+        "surface_border": "#1B4473",
+        "primary_accent": "#00E5FF",
+        "secondary_accent": "#FF6B35",
+        "text_main": "#EFF7FF",
+        "text_muted": "#9BBCE0",
+        "danger": "#FF4D4F",
+        "success": "#3DDC97"
+      },
+      "fonts": {
+        "heading": "Lato-Heavy.ttf",
+        "heading_fallback": "/usr/share/fonts/truetype/lato/Lato-Heavy.ttf",
+        "body": "BeVietnamPro-SemiBold.ttf",
+        "body_fallback": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+      },
+      "hybrid_visual_dna": {
+        "ai_layer": "High-precision 3D macro hardware cutaway & PCB micro-photography in deep navy #061325 with copper-orange #FF6B35 & cyan #00E5FF highlights, zero chip labels/text, zero humans.",
+        "code_layer": "Animated X-ray casing wipe transitions, glowing current/signal pulse traces, oscilloscope waveforms, pinout callout loupes, schematic block diagrams."
+      },
+      "voice_tone_dna": {
+        "vi": "Dứt khoát, rành mạch, hào hứng kiểu kỹ sư bóc máy cho bạn xem tận ruột linh kiện.",
+        "en": "Sharp, tactile Branch-Education / Real-Engineering teardown tone — clear stakes, zero dry datasheet recitation."
+      },
+      "outro_cta": {
+        "vi": "Muốn mổ xẻ thêm những món đồ bạn dùng mỗi ngày? Nhấn đăng ký kênh ngay để không bỏ lỡ tập bóc máy tiếp theo nhé!",
+        "en": "Want to see what's really hiding inside the tech you use every day? Subscribe so you don't miss the next teardown."
+      },
+      "seo_strategy_en": "Hardware teardown & hidden engineering failure modes (Branch Education / Real Engineering / Technology Connections style).",
+      "posting_vi": {
+        "shorts_days": [
+          "T2",
+          "T4",
+          "T6",
+          "CN"
+        ],
+        "shorts_time": "20:00 UTC+7",
+        "long_slot": "T7 (tuần chẵn) 19:30 UTC+7"
+      },
+      "posting_en": {
+        "shorts_days": [
+          "Mon",
+          "Wed",
+          "Fri",
+          "Sun"
+        ],
+        "shorts_time": "00:00 UTC+7 (12:00 EST)",
+        "long_slot": "Sat (even weeks) 23:00 UTC+7 (11:00 EST)"
+      },
+      "channel_keywords": {
+        "vi": "linh kiện quanh ta, linh kiện điện tử, điện tử cơ bản, mổ xẻ thiết bị, nguyên lý hoạt động, kỹ thuật điện tử, pin lithium, củ sạc nhanh, an toàn điện, thiết bị gia dụng, vi mạch bán dẫn, cảm biến điện tử, điện dân dụng, công nghệ phần cứng, giải mã công nghệ, kiến thức điện tử",
+        "en": "components around us, electronics explained, how electronics work, hardware teardown, electrical engineering, semiconductor chips, lithium battery science, circuit basics, power electronics, everyday tech, engineering documentary, sensors explained, electrical safety, gadget internals, tech mechanisms"
+      },
+      "handles": {
+        "vi": "@linhkienquanhta",
+        "en": "@ComponentsAroundUs"
+      },
+      "cinematic_realism_v6_1": "Bối cảnh mổ xẻ phần cứng siêu sắc nét (bàn kỹ thuật sáng có kính lúp, bảng mạch đồng nhiều lớp có ánh kim phản chiếu, nam châm/cuộn dây đồng/thấu kính quang học/cell pin cắt lớp 3D có hạt electron & luồng nhiệt thật) — CẤM khối hộp chữ nhật phẳng 1 màu.",
+      "monetization_track": "AFF",
+      "tts_studio_audio": {
+        "voice_vi": "gemini-vi-Orus",
+        "voice_en": "gemini-en-Sadaltager",
+        "bgm_primary": {
+          "id": "ch_lk_techlive",
+          "title": "Tech Live",
+          "artist": "Kevin MacLeod",
+          "license": "CC BY 4.0",
+          "credit": "\"Tech Live\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0"
+        },
+        "bgm_secondary": {
+          "id": "ch_lk_electro",
+          "title": "Electro Cabello",
+          "artist": "Kevin MacLeod",
+          "license": "CC BY 4.0",
+          "credit": "\"Electro Cabello\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0"
+        },
+        "sfx_focus": "Tactile mechanical/electronic Foley (precision clicks, screwdriver turns, subtle relay/circuit snaps, clean servo whir); avoid constant hum."
+      }
+    },
+    "SH": {
+      "status": "ACTIVE",
+      "dir": "01_KENH/SH_SINH_HOC_QUANH_MINH",
+      "assets_dir": "03_TAI_SAN_KENH/SH - Sinh Học Quanh Mình",
+      "name_vi": "Sinh Học Quanh Mình",
+      "name_en": "Life Around Us",
+      "slogan_vi": "Nhìn gần hơn, hiểu sự sống",
+      "slogan_en": "Look closer, understand life",
+      "handle_vi": "@sinhhocquanhminhh",
+      "handle_en": "@LifeAroundUsDaily",
+      "palette": {
+        "bg": "#0F2E1D",
+        "surface": "#18442C",
+        "surface_border": "#2E734D",
+        "primary_accent": "#7AE582",
+        "secondary_accent": "#FFF8E7",
+        "text_main": "#F4FAF5",
+        "text_muted": "#B8DBC2",
+        "danger": "#F07167",
+        "success": "#7AE582"
+      },
+      "fonts": {
+        "heading": "DejaVuSans-Bold.ttf",
+        "heading_fallback": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+        "body": "BeVietnamPro-SemiBold.ttf",
+        "body_fallback": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+      },
+      "hybrid_visual_dna": {
+        "ai_layer": "Luminous organic botanical & clean anatomical/microscopic science illustration in deep emerald #0F2E1D with glowing mint #7AE582 & warm cream #FFF8E7 accents, zero gore, zero text, zero hosts.",
+        "code_layer": "Pulsing vascular/nerve signal flows, circular microscope zoom loupes, layered tissue reveal animations, biological time-lapse counters."
+      },
+      "voice_tone_dna": {
+        "vi": "Ấm áp, tinh tế, thấu cảm — dẫn người xem lắng nghe chính cơ thể và thế giới sống quanh mình.",
+        "en": "Warm, awe-inspiring biology storytelling (Kurzgesagt / Institute of Human Anatomy / SciShow tone) — vivid sensory metaphors."
+      },
+      "outro_cta": {
+        "vi": "Cơ thể mình và thiên nhiên còn vô số cơ chế kỳ diệu lắm — hãy đăng ký kênh để cùng khám phá tiếp ở video sau nha!",
+        "en": "Your body and nature have plenty more wild tricks up their sleeves — subscribe so we can explore the next one together."
+      },
+      "seo_strategy_en": "Human body systems & fascinating biological survival mechanisms (Kurzgesagt / Institute of Human Anatomy style).",
+      "posting_vi": {
+        "shorts_days": [
+          "T3",
+          "T5",
+          "T7",
+          "CN"
+        ],
+        "shorts_time": "19:30 UTC+7",
+        "long_slot": "CN (tuần chẵn) 10:00 UTC+7"
+      },
+      "posting_en": {
+        "shorts_days": [
+          "Tue",
+          "Thu",
+          "Sat",
+          "Sun"
+        ],
+        "shorts_time": "06:30 UTC+7 (18:30 EST)",
+        "long_slot": "Sun (even weeks) 22:00 UTC+7 (10:00 EST)"
+      },
+      "channel_keywords": {
+        "vi": "sinh học quanh mình, cơ thể người, giải mã cơ thể, sinh học đời sống, kiến thức sinh học, khoa học sức khỏe, não bộ và giấc ngủ, hệ miễn dịch, thế giới động vật, thiên nhiên kỳ thú, vi sinh vật, sinh thái học, vì sao cơ thể, khám phá tự nhiên, kiến thức khoa học, sinh vật quanh ta",
+        "en": "life around us, human body explained, biology documentary, how your body works, brain science, sleep science, immune system, wildlife biology, nature facts, microbiology, human anatomy, animal behavior, everyday biology, science of life, evolution explained, health science"
+      },
+      "handles": {
+        "vi": "@sinhhocquanhminhh",
+        "en": "@LifeAroundUsScience"
+      },
+      "cinematic_realism_v6_1": "Thế giới sinh học hữu cơ & giải phẫu sạch sẽ tươi sáng (phòng thu nắng ấm, quán kem pastel, ao nòng nọc lục bảo, nước ngọc lam caustic, rừng mưa, mô học & dây thần kinh phát sáng tự nhiên không ghê rợn) — CẤM hình học bệt 1 màu.",
+      "monetization_track": "YPP",
+      "tts_studio_audio": {
+        "voice_vi": "gemini-vi-Aoede",
+        "voice_en": "gemini-en-Callirrhoe",
+        "bgm_primary": {
+          "id": "ch_sh_solace",
+          "title": "Solace",
+          "artist": "Scott Buckley",
+          "license": "CC BY 4.0",
+          "credit": "'Solace' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
+        },
+        "bgm_secondary": {
+          "id": "ch_sh_borealis",
+          "title": "Borealis",
+          "artist": "Scott Buckley",
+          "license": "CC BY 4.0",
+          "credit": "'Borealis' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
+        },
+        "sfx_focus": "Organic natural Foley (soft heartbeat pulse, leaf rustle, water ripples, subtle cellular swells); zero melodic pads or heavy sub-bass."
+      }
+    },
+    "TC": {
+      "status": "ACTIVE",
+      "dir": "01_KENH/TC_TIEN_BAC_DE_HIEU",
+      "assets_dir": "03_TAI_SAN_KENH/TC - Tiền Bạc Dễ Hiểu",
+      "name_vi": "Tiền Bạc Dễ Hiểu",
+      "name_en": "Money Made Clear",
+      "slogan_vi": "Nhìn rõ dòng tiền, giữ vững quyết định",
+      "slogan_en": "Clear money math, zero hype",
+      "handle_vi": "@tienbacdehieu",
+      "handle_en": "@MoneyMadeClear",
+      "palette": {
+        "bg": "#11161F",
+        "surface": "#1A2230",
+        "surface_border": "#2E3B52",
+        "primary_accent": "#F2C94C",
+        "secondary_accent": "#10B981",
+        "text_main": "#F8FAFC",
+        "text_muted": "#A9B6C9",
+        "danger": "#EF4444",
+        "success": "#10B981"
+      },
+      "fonts": {
+        "heading": "NotoSerif-Bold.ttf",
+        "heading_fallback": "/usr/share/fonts/truetype/noto/NotoSerif-Bold.ttf",
+        "body": "BeVietnamPro-SemiBold.ttf",
+        "body_fallback": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+      },
+      "hybrid_visual_dna": {
+        "ai_layer": "Luxury minimalist financial documentary scenes (modern architecture, calm urban economy, abstract glass-and-brass balance compositions) in charcoal-obsidian #11161F with gold #F2C94C light, zero cash piles, zero text, zero real bank logos, zero hosts.",
+        "code_layer": "Smooth real-time animated compound-interest & cashflow charts, live ticking counters, side-by-side decision ledgers, clearly labeled illustrative UI mockups."
+      },
+      "voice_tone_dna": {
+        "vi": "Điềm tĩnh, sắc bén, thực tế — không hô hào làm giàu, bóc thẳng phép tính để người xem tự sáng mắt.",
+        "en": "Calm, razor-sharp editorial finance explainer (Patrick Boyle / How Money Works / ColdFusion style) — data-first, wry clarity."
+      },
+      "outro_cta": {
+        "vi": "Nếu thấy góc nhìn tiền bạc này rõ ràng và dễ áp dụng, cho kênh một lượt đăng ký để giữ ví tiền luôn tỉnh táo nhé!",
+        "en": "If this made the money math finally click, hit subscribe for more clear, no-hype breakdowns."
+      },
+      "seo_strategy_en": "High-RPM personal finance mechanics, hidden economic math & behavioral economics (How Money Works / Patrick Boyle style).",
+      "posting_vi": {
+        "shorts_days": [
+          "T2",
+          "T4",
+          "T6"
+        ],
+        "shorts_time": "20:30 UTC+7",
+        "long_slot": "T7 (tuần lẻ) 20:00 UTC+7"
+      },
+      "posting_en": {
+        "shorts_days": [
+          "Mon",
+          "Wed",
+          "Fri"
+        ],
+        "shorts_time": "07:00 UTC+7 (19:00 EST)",
+        "long_slot": "Sat (odd weeks) 23:30 UTC+7 (11:30 EST)"
+      },
+      "channel_keywords": {
+        "vi": "tiền bạc dễ hiểu, tài chính cá nhân, kiến thức tài chính, quản lý tiền bạc, cảnh báo lừa đảo, lãi kép, lạm phát, thẻ tín dụng, tiết kiệm thông minh, dòng tiền, kinh tế đời sống, tư duy tài chính, bẫy tài chính, ngân hàng và tiền tệ, quản lý chi tiêu, giáo dục tài chính",
+        "en": "money made clear, personal finance explained, financial literacy, how money works, scam awareness, compound interest, inflation explained, banking basics, credit card math, behavioral economics, cash flow, everyday economics, money psychology, debt math, consumer protection, smart money"
+      },
+      "handles": {
+        "vi": "@tienbacdehieu",
+        "en": "@MoneyMadeClearOfficial"
+      },
+      "cinematic_realism_v6_1": "Bối cảnh kinh tế đời sống chân thực (quầy siêu thị ngập nắng, quán cà phê, quầy giao dịch ngân hàng đá sáng, bàn làm việc gỗ sồi có sổ chi tiêu & đồng xu kim loại ánh sáng thật, phố thị hiện đại) — CẤM bảng dashboard tối & thẻ số phẳng thay cho câu chuyện đời thực.",
+      "monetization_track": "YPP",
+      "tts_studio_audio": {
+        "voice_vi": "gemini-vi-Rasalgethi",
+        "voice_en": "gemini-en-Enceladus",
+        "bgm_primary": {
+          "id": "ch_tc_shuffle",
+          "title": "George Street Shuffle",
+          "artist": "Kevin MacLeod",
+          "license": "CC BY 4.0",
+          "credit": "\"George Street Shuffle\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0"
+        },
+        "bgm_secondary": {
+          "id": "ch_tc_lobby",
+          "title": "Lobby Time",
+          "artist": "Kevin MacLeod",
+          "license": "CC BY 4.0",
+          "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0"
+        },
+        "sfx_focus": "Clean editorial Foley (receipt printer zip, crisp coin/paper rustle, subtle counter chime, light room tone); stay sparse so jazz BGM breathes."
+      }
+    },
+    "LS": {
+      "status": "ACTIVE",
+      "dir": "01_KENH/LS_BI_AN_BON_PHUONG",
+      "assets_dir": "03_TAI_SAN_KENH/LS - Bí Ẩn Bốn Phương",
+      "name_vi": "Bí Ẩn Bốn Phương",
+      "name_en": "World Mysteries Decoded",
+      "slogan_vi": "Mỗi bí ẩn là một cánh cửa văn hóa",
+      "slogan_en": "Legends, history & untold mysteries",
+      "handle_vi": "@bianbonphuong",
+      "handle_en": "@WorldMysteriesDecoded",
+      "palette": {
+        "bg": "#131B32",
+        "surface": "#1D294A",
+        "surface_border": "#3A4E82",
+        "primary_accent": "#E0A526",
+        "secondary_accent": "#8B5CF6",
+        "tertiary_accent": "#2A9D8F",
+        "text_main": "#F5EFE6",
+        "text_muted": "#C8C1B4",
+        "danger": "#D95D39",
+        "success": "#2A9D8F"
+      },
+      "fonts": {
+        "heading": "NotoSerif-Bold.ttf",
+        "heading_fallback": "/usr/share/fonts/truetype/noto/NotoSerif-Bold.ttf",
+        "body": "BeVietnamPro-SemiBold.ttf",
+        "body_fallback": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+      },
+      "hybrid_visual_dna": {
+        "ai_layer": "Rich 2D cinematic painterly folklore & historical mystery oil illustrations in midnight-indigo #131B32 with antique gold #E0A526 & mystic violet #8B5CF6 lighting, respectful regional culture, strictly zero text/runes/numbers, zero channel host.",
+        "code_layer": "Atmospheric drifting mist/ember overlays, animated historical timeline bars, accurate geographic route vectors, magnifying artifact callouts, mandatory classification badges (Truyền thuyết / Chưa có lời giải / Đã được giải thích)."
+      },
+      "voice_tone_dna": {
+        "vi": "Trầm lắng, lôi cuốn, tôn trọng văn hóa — như người kể hồ sơ giải mật giữa đêm khuya nhưng luôn trung thực khoa học.",
+        "en": "Atmospheric, investigative documentary cadence (LEMMiNO / Trey the Explainer / Great Art Explained tone) — calm wonder, zero cheap jump-scares."
+      },
+      "outro_cta": {
+        "vi": "Vẫn còn rất nhiều bí ẩn khắp thế giới đang chờ được lật mở — bấm đăng ký để đồng hành cùng hành trình tiếp theo nhé!",
+        "en": "There are still countless mysteries around the world waiting to be uncovered — subscribe and join me for the next one."
+      },
+      "seo_strategy_en": "Deep-dive historical mysteries, ancient engineering & comparative world folklore (LEMMiNO / History Time style).",
+      "posting_vi": {
+        "shorts_days": [
+          "T3",
+          "T5",
+          "T7"
+        ],
+        "shorts_time": "21:00 UTC+7",
+        "long_slot": "T6 (tuần chẵn) 20:00 UTC+7"
+      },
+      "posting_en": {
+        "shorts_days": [
+          "Tue",
+          "Thu",
+          "Sat"
+        ],
+        "shorts_time": "00:30 UTC+7 (12:30 EST)",
+        "long_slot": "Fri (even weeks) 23:30 UTC+7 (11:30 EST)"
+      },
+      "channel_keywords": {
+        "vi": "bí ẩn bốn phương, bí ẩn thế giới, bí ẩn lịch sử, truyền thuyết thế giới, giải mã bí ẩn, khảo cổ học, nền văn minh cổ đại, bí ẩn chưa có lời giải, lịch sử cổ đại, kỳ quan bí ẩn, thần thoại thế giới, văn hóa dân gian, hồ sơ bí ẩn, khám phá lịch sử, truyền thuyết Việt Nam, bí ẩn nhân loại",
+        "en": "world mysteries decoded, unsolved mysteries, ancient history, lost civilizations, historical mysteries, archaeology documentary, mythology explained, ancient artifacts, mystery documentary, forgotten history, legends around the world, unexplained history, ancient engineering, historical enigmas, folklore explained"
+      },
+      "handles": {
+        "vi": "@bianbonphuong",
+        "en": "@WorldMysteriesDecoded"
+      },
+      "cinematic_realism_v6_1": "Bối cảnh lịch sử & khảo cổ chân thực điện ảnh như National Geographic (đền đài đá sa thạch có vân gạch & rêu phong, tàu gỗ trên biển có sóng phản chiếu & bọt trắng, lửa Bezier đa tầng + khói + tàn lửa, bản đồ địa hình cổ) — CẤM tháp hình chữ nhật chồng hay lửa chấm tròn.",
+      "monetization_track": "YPP",
+      "tts_studio_audio": {
+        "voice_vi": "gemini-vi-Charon",
+        "voice_en": "gemini-en-Algenib",
+        "bgm_primary": {
+          "id": "ch_ls_passage",
+          "title": "Passage of Time",
+          "artist": "Scott Buckley",
+          "license": "CC BY 4.0",
+          "credit": "'Passage of Time' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
+        },
+        "bgm_secondary": {
+          "id": "ch_ls_signal",
+          "title": "Signal to Noise",
+          "artist": "Scott Buckley",
+          "license": "CC BY 4.0",
+          "credit": "'Signal to Noise' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
+        },
+        "sfx_focus": "Spatial ancient ambience (stone echo, torch crackle, wind, ocean waves, parchment rustle); keep low-end light so orchestral BGM never muddies."
+      }
+    },
+    "TT": {
+      "status": "ACTIVE",
+      "dir": "01_KENH/TT_THE_GIOI_THUAT_TOAN",
+      "assets_dir": "03_TAI_SAN_KENH/TT - Thế Giới Thuật Toán",
+      "name_vi": "Thế Giới Thuật Toán",
+      "name_en": "World of Algorithms",
+      "slogan_vi": "Tư duy thuật toán phía sau màn hình",
+      "slogan_en": "The logic behind the screen",
+      "handle_vi": "@TheGioiThuatToan",
+      "handle_en": "@WorldOfAlgorithms",
+      "palette": {
+        "bg": "#0B0F1E",
+        "surface": "#151C36",
+        "surface_border": "#2F3C6E",
+        "primary_accent": "#8B5CF6",
+        "secondary_accent": "#3DDC97",
+        "text_main": "#F4F6FF",
+        "text_muted": "#A9B3D6",
+        "danger": "#F43F5E",
+        "success": "#3DDC97"
+      },
+      "fonts": {
+        "heading": "Lato-Heavy.ttf",
+        "body": "BeVietnamPro-SemiBold.ttf",
+        "heading_fallback": "/usr/share/fonts/truetype/lato/Lato-Heavy.ttf",
+        "body_fallback": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+      },
+      "hybrid_visual_dna": {
+        "ai_layer": "Abstract geometric dark-obsidian CS visual worlds (#0B0F1E, violet #8B5CF6, mint #3DDC97), zero robots/mascots, zero text.",
+        "code_layer": "Real executable step-by-step algorithm animations (sorting, graphs, pathfinding, compression, ML)."
+      },
+      "voice_tone_dna": {
+        "vi": "Thông minh, mạch lạc, gỡ rối khái niệm phức tạp thành trò chơi trực quan.",
+        "en": "Clear 3Blue1Brown / Reducible visual-intuition style."
+      },
+      "outro_cta": {
+        "vi": "Nếu bạn muốn nhìn thấu cách thuật toán vận hành quanh mình, nhấn đăng ký kênh để gặp lại ở bài toán tiếp theo nhé!",
+        "en": "If you enjoy seeing the hidden math behind modern software, hit subscribe for the next visual breakdown."
+      },
+      "channel_keywords": {
+        "vi": "thế giới thuật toán, thuật toán quanh ta, khoa học máy tính, lập trình trực quan, trí tuệ nhân tạo, cấu trúc dữ liệu, giải mã thuật toán, công nghệ thông tin, cách hoạt động của internet, bảo mật mã hóa, tư duy logic, thuật toán YouTube, học lập trình dễ hiểu, máy học AI",
+        "en": "algorithms around us, computer science explained, visual algorithms, how algorithms work, data structures, artificial intelligence basics, cryptography explained, how the internet works, coding concepts, machine learning explained, tech logic, software engineering, recommendation algorithms"
+      },
+      "handles": {
+        "vi": "@thegioithuattoan",
+        "en": "@AlgorithmsAroundUs"
+      },
+      "seo_strategy_en": "Visual algorithms, AI internals, internet infrastructure & real-world software miracles (3Blue1Brown / Reducible / Fireship-depth clarity).",
+      "posting_vi": {
+        "shorts_days": [
+          "T2",
+          "T4",
+          "T6"
+        ],
+        "shorts_time": "19:45 UTC+7",
+        "long_slot": "CN (tuần lẻ) 19:30 UTC+7"
+      },
+      "posting_en": {
+        "shorts_days": [
+          "Mon",
+          "Wed",
+          "Fri"
+        ],
+        "shorts_time": "22:30 UTC+7 (10:30 EST)",
+        "long_slot": "Sun (odd weeks) 23:00 UTC+7 (11:00 EST)"
+      },
+      "cinematic_realism_v6_1": "Bối cảnh đời thực sáng hiện đại (ngã tư đô thị nắng sớm cho Google Maps, quán cà phê đông người cho Shazam, tháp điều khiển sân bay, trung tâm dữ liệu kính sáng, phòng làm việc gỗ sồi); trực quan hóa thuật toán gắn trực tiếp lên không gian thực tế ≥ 3 lớp chiều sâu, ánh sáng & chất liệu thật — CẤM nền đen ma trận rập khuôn, CẤM ô chữ A/B hay vòng tròn ghi số vô hồn.",
+      "monetization_track": "YPP",
+      "tts_studio_audio": {
+        "voice_vi": "gemini-vi-Fenrir",
+        "voice_en": "gemini-en-Schedar",
+        "bgm_primary": {
+          "id": "ch_tt_decoherence",
+          "title": "Decoherence",
+          "artist": "Scott Buckley",
+          "license": "CC BY 4.0",
+          "credit": "'Decoherence' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
+        },
+        "bgm_secondary": {
+          "id": "ch_tt_crypto",
+          "title": "Crypto",
+          "artist": "Kevin MacLeod",
+          "license": "CC BY 4.0",
+          "credit": "\"Crypto\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0"
+        },
+        "sfx_focus": "Crisp high-frequency logic cues (soft key taps, light sorting ticks, subtle optical sweep); zero tonal synth drones inside SFX WAV."
+      }
+    },
+    "SA": {
+      "status": "ACTIVE",
+      "dir": "01_KENH/SA_DOC_SACH_CUNG_MINH",
+      "assets_dir": "03_TAI_SAN_KENH/SA - Đọc Sách Cùng Mình",
+      "name_vi": "Đọc Sách Cùng Mình",
+      "name_en": "Read and Reflect",
+      "slogan_vi": "Một ý hay, một góc nhìn sâu",
+      "slogan_en": "Deep ideas from timeless books",
+      "handle_vi": "@DocSachCungMinh",
+      "handle_en": "@ReadAndReflectDaily",
+      "palette": {
+        "bg": "#1F1611",
+        "surface": "#2E2119",
+        "surface_border": "#543D2E",
+        "primary_accent": "#E8A849",
+        "secondary_accent": "#F3E5D0",
+        "text_main": "#FAF4EC",
+        "text_muted": "#CFC0AE",
+        "danger": "#D95D39",
+        "success": "#7FB069"
+      },
+      "fonts": {
+        "heading": "NotoSerif-Bold.ttf",
+        "body": "BeVietnamPro-SemiBold.ttf",
+        "heading_fallback": "/usr/share/fonts/truetype/noto/NotoSerif-Bold.ttf",
+        "body_fallback": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+      },
+      "hybrid_visual_dna": {
+        "ai_layer": "Warm literary painterly metaphors & cozy book-table cinematography (#1F1611, amber #E8A849), zero text, zero hosts.",
+        "code_layer": "Clean animated mental-model maps, highlighted quote cards, structured comparison frameworks."
+      },
+      "voice_tone_dna": {
+        "vi": "Chậm rãi, sâu lắng, đối thoại chân thành như hai người bạn bàn về một cuốn sách hay.",
+        "en": "Thoughtful, grounded essayist cadence (Einzelgänger / School of Life clarity without clichés)."
+      },
+      "outro_cta": {
+        "vi": "Nếu ý tưởng này khiến bạn muốn suy ngẫm thêm, bấm đăng ký kênh để cùng nhau mở trang sách tiếp theo nhé!",
+        "en": "If this idea gave you something worth thinking about, subscribe and let's explore the next book together."
+      },
+      "channel_keywords": {
+        "vi": "đọc sách cùng mình, tóm tắt sách hay, phân tích sách, ý tưởng từ sách, sách phát triển bản thân, sách tâm lý học, sách kinh tế, sách lịch sử, review sách chân thật, bài học từ sách, văn hóa đọc, tư duy phản biện, kiến thức từ sách, sách hay nên đọc",
+        "en": "books decoded, book analysis, key book ideas, nonfiction explained, psychology books, history books, economics books, big ideas from books, book insights, reading habits, critical thinking, timeless books, deep book breakdown, intellectual documentary"
+      },
+      "handles": {
+        "vi": "@docsachcungminh",
+        "en": "@BooksDecodedOfficial"
+      },
+      "seo_strategy_en": "Timeless book insights, iconic psychology experiments & Stoic/Eastern philosophy applied to modern stress (Einzelganger / Escaping Ordinary / Kurzgesagt editorial tone).",
+      "posting_vi": {
+        "shorts_days": [
+          "T3",
+          "T5",
+          "CN"
+        ],
+        "shorts_time": "20:45 UTC+7",
+        "long_slot": "T7 (tuần chẵn) 20:30 UTC+7"
+      },
+      "posting_en": {
+        "shorts_days": [
+          "Tue",
+          "Thu",
+          "Sun"
+        ],
+        "shorts_time": "07:30 UTC+7 (19:30 EST)",
+        "long_slot": "Sat (even weeks) 22:00 UTC+7 (10:00 EST)"
+      },
+      "cinematic_realism_v6_1": "Thế giới điện ảnh văn học ấm áp đời thực (thư viện gỗ sồi nắng xiên, trang giấy kem có vân sợi, phòng thí nghiệm tâm lý học cổ điển, quán trà chiều, sân khấu ánh đèn thật, phố mưa châu Âu); nhân vật vector có biểu cảm tự nhiên, ≥ 3 lớp chiều sâu, ánh sáng volumetric — CẤM nền tối buồn tẻ lặp lại, CẤM thẻ trích dẫn chữ phẳng 1 màu thay cho cảnh chuyện.",
+      "monetization_track": "AFF",
+      "tts_studio_audio": {
+        "voice_vi": "gemini-vi-Vindemiatrix",
+        "voice_en": "gemini-en-Sulafat",
+        "bgm_primary": {
+          "id": "ch_sa_reverie",
+          "title": "Reverie",
+          "artist": "Scott Buckley",
+          "license": "CC BY 4.0",
+          "credit": "'Reverie' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
+        },
+        "bgm_secondary": {
+          "id": "ch_sa_moonlight",
+          "title": "Moonlight",
+          "artist": "Scott Buckley",
+          "license": "CC BY 4.0",
+          "credit": "'Moonlight' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
+        },
+        "sfx_focus": "Intimate warm Foley (paper page turn, pen on paper, gentle rain/tea steam, quiet room air); ultra-gentle so piano BGM feels serene."
+      }
+    },
+    "TN": {
+      "status": "ACTIVE",
+      "dir": "01_KENH/TN_TIN_RO_MOI_NGAY",
+      "assets_dir": "03_TAI_SAN_KENH/TN - Tin Rõ Mỗi Ngày",
+      "name_vi": "Tin Rõ Mỗi Ngày",
+      "name_en": "News in Context",
+      "slogan_vi": "Thời sự có bối cảnh, rõ ràng đa chiều",
+      "slogan_en": "Global stories in clear context",
+      "handle_vi": "@TinRoMoiNgay",
+      "handle_en": "@NewsInContextDaily",
+      "palette": {
+        "bg": "#0D1829",
+        "surface": "#162640",
+        "surface_border": "#2B4670",
+        "primary_accent": "#E63946",
+        "secondary_accent": "#90E0EF",
+        "text_main": "#F8FAFC",
+        "text_muted": "#AEBFD6",
+        "danger": "#E63946",
+        "success": "#2EC4B6"
+      },
+      "fonts": {
+        "heading": "Lato-Black.ttf",
+        "body": "BeVietnamPro-SemiBold.ttf",
+        "heading_fallback": "/usr/share/fonts/truetype/lato/Lato-Black.ttf",
+        "body_fallback": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+      },
+      "hybrid_visual_dna": {
+        "ai_layer": "Clean global journalism editorial scenes & geopolitical backdrops (#0D1829, crimson #E63946), zero text, zero anchors.",
+        "code_layer": "Animated map overlays, timeline markers, verified data charts, source citations."
+      },
+      "voice_tone_dna": {
+        "vi": "Khách quan, gọn gàng, đặt sự kiện vào đúng bối cảnh lịch sử và số liệu.",
+        "en": "Crisp Vox / Economist explainer journalism — calm, structured, multi-angle."
+      },
+      "outro_cta": {
+        "vi": "Để hiểu rõ bản chất đằng sau mỗi tin nóng thay vì chỉ đọc tiêu đề, hãy đăng ký kênh ngay hôm nay nhé!",
+        "en": "To understand the full context behind the headlines, subscribe for the next deep dive."
+      },
+      "channel_keywords": {
+        "vi": "tin rõ mỗi ngày, giải mã thời sự, bối cảnh tin tức, phân tích kinh tế thế giới, địa chính trị dễ hiểu, tin tức khoa học công nghệ, sự kiện quốc tế, phân tích đa chiều, hiểu đúng thời sự, kiến thức xã hội, tin tức chuyên sâu, giải thích tin nóng",
+        "en": "news decoded, current events explained, geopolitics explained, global economy, news context, world affairs documentary, tech news analysis, policy explained, history behind the news, objective explainer, global trends, international relations"
+      },
+      "handles": {
+        "vi": "@tinromoingay",
+        "en": "@NewsDecodedGlobal"
+      },
+      "seo_strategy_en": "Evergreen global context, maritime chokepoints, supply chains, macroeconomics & smart news literacy (Vox / Johnny Harris / RealLifeLore objective documentary clarity).",
+      "posting_vi": {
+        "shorts_days": [
+          "T2",
+          "T4",
+          "T6",
+          "CN"
+        ],
+        "shorts_time": "18:30 UTC+7",
+        "long_slot": "T6 (tuần lẻ) 20:00 UTC+7"
+      },
+      "posting_en": {
+        "shorts_days": [
+          "Mon",
+          "Wed",
+          "Fri",
+          "Sun"
+        ],
+        "shorts_time": "23:00 UTC+7 (11:00 EST)",
+        "long_slot": "Fri (odd weeks) 23:00 UTC+7 (11:00 EST)"
+      },
+      "cinematic_realism_v6_1": "Bối cảnh địa chính trị & kinh tế đời thực chân thực (cảng container nắng biển có cần cẩu thép & sóng phản chiếu, kênh đào Suez/Panama nhìn từ trên cao có tàu hàng chi tiết, nhà máy quang khắc phòng sạch sáng trắng, nông trại cà phê Tây Nguyên, siêu thị sáng đèn, tòa nhà ngân hàng đá cẩm thạch) — CẤM vẽ biểu đồ cột phẳng hay bảng số khô khan thay cho hiện trường thực tế!",
+      "monetization_track": "YPP",
+      "tts_studio_audio": {
+        "voice_vi": "gemini-vi-Kore",
+        "voice_en": "gemini-en-Erinome",
+        "bgm_primary": {
+          "id": "ch_tn_investigations",
+          "title": "Investigations",
+          "artist": "Kevin MacLeod",
+          "license": "CC BY 4.0",
+          "credit": "\"Investigations\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0"
+        },
+        "bgm_secondary": {
+          "id": "ch_tn_mystery",
+          "title": "Comfortable Mystery",
+          "artist": "Kevin MacLeod",
+          "license": "CC BY 4.0",
+          "credit": "\"Comfortable Mystery\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0"
+        },
+        "sfx_focus": "Documentary newsroom & field ambience (subtle harbor/city air, crisp map/camera shutter cues, clean transitions); zero dramatic stings."
+      }
+    },
+    "QL": {
+      "status": "ACTIVE",
+      "dir": "01_KENH/QL_QUAN_LY_DE_HIEU",
+      "assets_dir": "03_TAI_SAN_KENH/QL - Quản Lý Dễ Hiểu",
+      "name_vi": "Quản Lý Dễ Hiểu",
+      "name_en": "Management Made Clear",
+      "slogan_vi": "Rõ việc, hiểu người, vận hành gọn",
+      "slogan_en": "Clear systems, stronger teams",
+      "handle_vi": "@QuanLyDeHieu",
+      "handle_en": "@ManagementMadeClear",
+      "palette": {
+        "bg": "#17223B",
+        "surface": "#223254",
+        "surface_border": "#3A5282",
+        "primary_accent": "#F28F3B",
+        "secondary_accent": "#64DFDF",
+        "text_main": "#F5F7FA",
+        "text_muted": "#B4C2DC",
+        "danger": "#E63946",
+        "success": "#4ADE80"
+      },
+      "fonts": {
+        "heading": "Lato-Black.ttf",
+        "body": "BeVietnamPro-SemiBold.ttf",
+        "heading_fallback": "/usr/share/fonts/truetype/lato/Lato-Black.ttf",
+        "body_fallback": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+      },
+      "hybrid_visual_dna": {
+        "ai_layer": "Modern architectural workspace & organizational system metaphors (#17223B, terracotta-amber #F28F3B), zero text, zero hosts.",
+        "code_layer": "Animated org-flow diagrams, bottleneck simulations, KPI/decision matrices."
+      },
+      "voice_tone_dna": {
+        "vi": "Thực chiến, thẳng thắn, tôn trọng con người — nói trúng nỗi đau đội nhóm.",
+        "en": "Practical executive clarity — concrete case studies, zero corporate jargon."
+      },
+      "outro_cta": {
+        "vi": "Nếu bạn muốn công việc và đội nhóm chạy mượt hơn mỗi tuần, bấm đăng ký kênh để xem tiếp các bài phân tích sau nhé!",
+        "en": "If you want sharper systems and calmer teams, hit subscribe for our next management breakdown."
+      },
+      "channel_keywords": {
+        "vi": "quản lý dễ hiểu, kỹ năng quản lý, quản trị công việc, quản trị đội nhóm, năng suất làm việc, quy trình vận hành, lãnh đạo thực chiến, quản lý thời gian, giao tiếp công sở, xây dựng hệ thống, quản trị doanh nghiệp nhỏ, kỹ năng mềm đi làm",
+        "en": "management made clear, leadership explained, team management, workplace productivity, operations systems, project management, business frameworks, practical management, organizational psychology, time management, career growth, effective leadership"
+      },
+      "handles": {
+        "vi": "@quanlydehieu",
+        "en": "@ManagementMadeClear"
+      },
+      "seo_strategy_en": "Workplace psychology, FBI negotiation tactics, organizational laws & iconic corporate case studies (Harvard Business Review / Vox / Modern MBA storytelling).",
+      "posting_vi": {
+        "shorts_days": [
+          "T3",
+          "T5",
+          "T7"
+        ],
+        "shorts_time": "19:15 UTC+7",
+        "long_slot": "CN (tuần chẵn) 19:30 UTC+7"
+      },
+      "posting_en": {
+        "shorts_days": [
+          "Tue",
+          "Thu",
+          "Sat"
+        ],
+        "shorts_time": "22:00 UTC+7 (10:00 EST)",
+        "long_slot": "Sun (even weeks) 22:30 UTC+7 (10:30 EST)"
+      },
+      "cinematic_realism_v6_1": "Không gian công sở & doanh nghiệp sống động như phim (phòng họp kính sáng ngập nắng nhìn ra thành phố, bàn gỗ sồi có hồ sơ/tách cà phê, dây chuyền nhà máy Toyota sáng rực, xưởng phim sáng tạo Pixar, quán cà phê thương lượng 1-1); nhân vật đồng nghiệp & sếp vector có tư thế/ngôn ngữ cơ thể sinh động — CẤM vẽ sơ đồ hộp tổ chức phẳng hay bảng KPI thanh trượt thay cho tình huống con người!",
+      "monetization_track": "YPP",
+      "tts_studio_audio": {
+        "voice_vi": "gemini-vi-Iapetus",
+        "voice_en": "gemini-en-Achird",
+        "bgm_primary": {
+          "id": "ch_ql_wallpaper",
+          "title": "Wallpaper",
+          "artist": "Kevin MacLeod",
+          "license": "CC BY 4.0",
+          "credit": "\"Wallpaper\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0"
+        },
+        "bgm_secondary": {
+          "id": "ch_ql_forecast",
+          "title": "Local Forecast",
+          "artist": "Kevin MacLeod",
+          "license": "CC BY 4.0",
+          "credit": "\"Local Forecast\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0"
+        },
+        "sfx_focus": "Bright workspace Foley (marker on whiteboard, card slide, crisp office air, subtle transition whoosh); keep clean & uncluttered."
+      }
+    },
+    "MB": {
+      "status": "ACTIVE",
+      "dir": "01_KENH/MB_ME_BE_MAC_DEP",
+      "assets_dir": "03_TAI_SAN_KENH/MB - Mẹ Bé Mặc Đẹp",
+      "name_vi": "Mẹ Bé Mặc Đẹp",
+      "name_en": "Style for Mum and Little Ones",
+      "slogan_vi": "Thoải mái, tinh tế, hợp nhà mình",
+      "slogan_en": "Effortless comfort for mum & kids",
+      "handle_vi": "@MeBeMacDep",
+      "handle_en": "@StyleForMumAndKids",
+      "palette": {
+        "bg": "#2D1B27",
+        "surface": "#3F2637",
+        "surface_border": "#6B435E",
+        "primary_accent": "#E5989B",
+        "secondary_accent": "#F6E8DF",
+        "text_main": "#FDF7F4",
+        "text_muted": "#DEC7CE",
+        "danger": "#E05A47",
+        "success": "#81B29A"
+      },
+      "fonts": {
+        "heading": "NotoSerif-Bold.ttf",
+        "body": "BeVietnamPro-SemiBold.ttf",
+        "heading_fallback": "/usr/share/fonts/truetype/noto/NotoSerif-Bold.ttf",
+        "body_fallback": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+      },
+      "hybrid_visual_dna": {
+        "ai_layer": "Soft organic textile macro & timeless wardrobe flat-lay compositions (#2D1B27, rose-gold #E5989B, cream #F6E8DF), zero text, zero hosts, honest affiliate guides: useful even without buying, disclosed links, no hype.",
+        "code_layer": "Fabric breathability comparisons, color-palette swatches, seasonal layering checklists."
+      },
+      "voice_tone_dna": {
+        "vi": "Nhẹ nhàng, thực tế, tinh tế như người chị giàu kinh nghiệm chọn vải và phối đồ cho cả nhà.",
+        "en": "Warm, practical wardrobe & textile guide — honest comfort first."
+      },
+      "outro_cta": {
+        "vi": "Nếu bạn thích những mẹo chọn đồ gọn nhẹ và thoải mái cho cả mẹ và bé, bấm đăng ký kênh để hẹn gặp ở video sau nha!",
+        "en": "If you love practical, comfortable style tips for busy families, hit subscribe and see you in the next video."
+      },
+      "channel_keywords": {
+        "vi": "mẹ bé mặc đẹp, thời trang mẹ và bé, chọn vải cho bé, chất liệu an toàn cho trẻ, phối đồ mẹ và bé, chăm sóc quần áo trẻ em, vải cotton hữu cơ, đồ mặc thoải mái cho bé, kinh nghiệm chọn đồ sơ sinh, phong cách gia đình tinh tế",
+        "en": "smart parenting style, kids fabric guide, breathable baby clothes, parent and child style, safe textiles for kids, practical family wardrobe, organic cotton guide, comfortable toddler outfits, minimalist family fashion, textile science for parents"
+      },
+      "handles": {
+        "vi": "@mebemacdep",
+        "en": "@SmartParentingStyle"
+      },
+      "seo_strategy_en": "Optical styling illusions, textile science, pediatric clothing safety & practical wardrobe math for busy parents (bright editorial lifestyle + textile macro science).",
+      "posting_vi": {
+        "shorts_days": [
+          "T2",
+          "T4",
+          "T6",
+          "CN"
+        ],
+        "shorts_time": "20:15 UTC+7",
+        "long_slot": "T7 (tuần lẻ) 10:00 UTC+7"
+      },
+      "posting_en": {
+        "shorts_days": [
+          "Mon",
+          "Wed",
+          "Fri",
+          "Sun"
+        ],
+        "shorts_time": "21:30 UTC+7 (09:30 EST)",
+        "long_slot": "Sat (odd weeks) 21:30 UTC+7 (09:30 EST)"
+      },
+      "cinematic_realism_v6_1": "Bối cảnh gia đình & thời trang tươi sáng ấm áp (phòng thay đồ gỗ sáng nắng mai có gương toàn thân, phóng đại vi cấu trúc sợi vải cotton/tre/linen đan chéo có bóng đổ sợi thật, phòng ngủ em bé màu kem pastel, hồ bơi nước ngọc lam trong vắt, sân phơi nắng gió) — CẤM nền tối u ám, CẤM vẽ áo quần thành hình thang phẳng 1 màu hay thẻ 2 ô ✕/✓ sơ sài!",
+      "monetization_track": "AFF",
+      "tts_studio_audio": {
+        "voice_vi": "gemini-vi-Leda",
+        "voice_en": "gemini-en-Autonoe",
+        "bgm_primary": {
+          "id": "ch_mb_carefree",
+          "title": "Carefree",
+          "artist": "Kevin MacLeod",
+          "license": "CC BY 4.0",
+          "credit": "\"Carefree\" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0"
+        },
+        "bgm_secondary": {
+          "id": "ch_mb_glow",
+          "title": "Glow",
+          "artist": "Scott Buckley",
+          "license": "CC BY 4.0",
+          "credit": "'Glow' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
+        },
+        "sfx_focus": "Soft tactile lifestyle Foley (gentle cotton/linen fabric brush, soft water droplets, warm morning room tone); zero sharp harsh transients."
+      }
+    }
+  },
+  "visual_policy_v6_1": {
+    "updated": "2026-11-29",
+    "quality_benchmark": "Kurzgesagt / Vox / TED-Ed / National Geographic — 3+ atmospheric depth layers, procedural stone/wood/metal/fabric/water/skin materiality, directional shadows & rim light, real Bezier multi-layer fire/smoke/caustic-water physics, zero flat clipart, zero 2-box cards or text circles.",
+    "forbid_crude_pil_boxes": true,
+    "ai_images_in_video": false,
+    "outro_no_logo": true,
+    "zero_mc_mascot": true,
+    "zip_only_in_san_pham": true
+  },
+  "monetization_tracks": {
+    "YPP": {
+      "channels": [
+        "KH",
+        "LS",
+        "SH",
+        "TC",
+        "TT",
+        "TN",
+        "QL"
+      ],
+      "goal": "YouTube Partner Program ad revenue, watch time, subscribers",
+      "platforms": [
+        "youtube"
+      ],
+      "allowed_formats": [
+        "youtube_long_16x9",
+        "youtube_shorts_9x16"
+      ],
+      "forbidden_platforms": [
+        "tiktok",
+        "facebook",
+        "instagram",
+        "reels",
+        "shopee",
+        "web_bio",
+        "threads"
+      ],
+      "rules": "OWNER_RULES.md + MASTER_STANDARD.md"
+    },
+    "AFF": {
+      "channels": [
+        "MB",
+        "LK",
+        "SA"
+      ],
+      "goal": "Trustworthy product/book recommendations earning affiliate commission",
+      "platforms": [
+        "youtube",
+        "tiktok",
+        "tiktok_shop",
+        "shopee_video",
+        "shopee_affiliate",
+        "facebook_reels"
+      ],
+      "allowed_formats": [
+        "youtube_long_16x9",
+        "youtube_shorts_9x16",
+        "tiktok_9x16",
+        "shopee_video_9x16",
+        "facebook_reels_9x16"
+      ],
+      "forbidden_platforms": [
+        "instagram",
+        "web_bio",
+        "threads"
+      ],
+      "require_affiliate_disclosure_onscreen_and_description": true,
+      "forbid_fabricated_prices_discounts_reviews_tests_specs_links": true,
+      "allow_rights_cleared_real_product_media_in_video": true,
+      "forbid_ai_images_presented_as_real_product": true,
+      "product_brief_file": "SAN_PHAM_BRIEF.json",
+      "media_rights_log": "NGUON_ANH_SAN_PHAM.md",
+      "rules": "AFFILIATE_HANDBOOK.md (overrides YPP-only rules where they conflict)",
+      "phase": {
+        "current": "BUILD_AUDIENCE",
+        "links_enabled": false,
+        "since": "2026-12-01",
+        "review_after": "about 2027-03/04 — only the owner switches links_enabled to true",
+        "rule": "Grow the MB/LK/SA audience first: value-first videos, no affiliate links, no TikTok Shop/Shopee cart, no shopping CTA, no disclosure line needed. Keep roadmap funnel fields (funnel_stage, product_category, link_plan) as the future plan; do not ask for SAN_PHAM_BRIEF.json or book links yet. When links_enabled becomes true, AFFILIATE_HANDBOOK §7 disclosure is mandatory again."
+      }
+    }
+  },
+  "honesty_policy_v6_3": {
+    "score_only_after_real_render_inspection": true,
+    "mark_uninspected_as": "CHUA_KIEM",
+    "forbid_fabricated_sources_quotes_data": true,
+    "label_certainty": [
+      "fact",
+      "theory",
+      "hypothesis",
+      "estimate",
+      "speculation",
+      "artistic_interpretation"
+    ],
+    "status_labels": [
+      "HOAN_THANH",
+      "MOT_PHAN",
+      "CHUA_LAM",
+      "CHUA_KIEM"
+    ],
+    "require_storyboard_before_code": true,
+    "require_preview_before_final_render": true,
+    "forbid_constant_zoom_as_default_camera": true
+  },
+  "storage_policy": {
+    "filesystem": "FAT32",
+    "max_file_bytes": 4294967295,
+    "zip_only_in_san_pham": true,
+    "one_zip_per_episode_default": true
+  },
+  "tts_studio_audio_standard": {
+    "version": "7.1",
+    "tool": "find_product_china-ytb9 (/tts)",
+    "sample_rate_hz": 48000,
+    "video_sfx_layer": "SFX V4.1 only (48kHz stereo AAC 192k, peak -20 to -24 dBTP, 0 voice, 0 music, clean <80Hz)",
+    "tts_mix_preset": "bgMode=mix, videoOriginalVolume=100%, voiceVolume=130% (Gemini Studio), bgMusicVolume=18% (-18 LUFS mastered CC BY 4.0 + 2.2kHz vocal-pocket EQ + sidechain ducking)",
+    "attribution_policy": "Include the chosen track's CC BY 4.0 credit line at the end of YouTube description when BGM is enabled."
+  }
+}

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<style>
+@font-face {
+  font-family: 'BeVietnamPro';
+  src: url('file:///run/media/nguyendat/USB_DATA/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/BeVietnamPro-Bold.ttf') format('truetype');
+  font-weight: 700;
+}
+@font-face {
+  font-family: 'BeVietnamPro';
+  src: url('file:///run/media/nguyendat/USB_DATA/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/BeVietnamPro-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+}
+@font-face {
+  font-family: 'LatoBlack';
+  src: url('file:///run/media/nguyendat/USB_DATA/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/Lato-Black.ttf') format('truetype');
+  font-weight: 900;
+}
+html, body { margin: 0; padding: 0; width: 1080px; height: 1920px; overflow: hidden; }
+canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const MODE = 'm01';
+const W = 1080, H = 1920;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+let paperM01 = null, paperM02 = null;
+
+function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+function easeOutCubic(x) { const c = clamp(x, 0, 1); return 1 - Math.pow(1 - c, 3); }
+function roundRectPath(c, x, y, w, h, r) {
+  c.beginPath();
+  c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r);
+  c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r);
+  c.arcTo(x, y, x + w, y, r); c.closePath();
+}
+
+function buildPaperCanvas(bgHex, dotHex) {
+  const oc = document.createElement('canvas');
+  oc.width = W; oc.height = H;
+  const g = oc.getContext('2d');
+  const grad = g.createRadialGradient(W*0.5, H*0.42, 120, W*0.5, H*0.5, 1180);
+  grad.addColorStop(0, bgHex);
+  grad.addColorStop(1, bgHex === '#F4F6F8' ? '#E5EAF1' : '#ECE5D8');
+  g.fillStyle = grad; g.fillRect(0, 0, W, H);
+  g.fillStyle = dotHex;
+  for (let y = 120; y < H - 120; y += 48)
+    for (let x = 72; x < W - 72; x += 48)
+      g.fillRect(x, y, 2, 2);
+  let seed = 4024;
+  const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+  g.fillStyle = 'rgba(15, 23, 42, 0.018)';
+  for (let i = 0; i < 4000; i++) g.fillRect(rnd()*W, rnd()*H, 2, 2);
+  return oc;
+}
+
+function drawMachinedGauge(c, cx, cy, R, title, frac, fixedLabel, accentHex, ticks) {
+  c.save();
+  c.beginPath(); c.arc(cx, cy + 10, R + 8, 0, Math.PI * 2);
+  c.fillStyle = 'rgba(15, 23, 42, 0.13)'; c.fill();
+  const bz = c.createLinearGradient(cx - R, cy - R, cx + R, cy + R);
+  bz.addColorStop(0, '#CBD5E1'); bz.addColorStop(0.38, '#64748B');
+  bz.addColorStop(0.56, '#F8FAFC'); bz.addColorStop(0.88, '#475569'); bz.addColorStop(1, '#94A3B8');
+  c.beginPath(); c.arc(cx, cy, R, 0, Math.PI * 2); c.fillStyle = bz; c.fill();
+  c.beginPath(); c.arc(cx, cy, R - 12, 0, Math.PI * 2); c.fillStyle = '#1E293B'; c.fill();
+  const dial = c.createRadialGradient(cx - R*0.18, cy - R*0.2, 10, cx, cy, R - 16);
+  dial.addColorStop(0, '#FFFFFF'); dial.addColorStop(1, '#F1F5F9');
+  c.beginPath(); c.arc(cx, cy, R - 16, 0, Math.PI * 2); c.fillStyle = dial; c.fill();
+
+  const startA = Math.PI * 0.78, endA = Math.PI * 2.22, spanA = endA - startA;
+  c.lineWidth = 10;
+  c.beginPath(); c.arc(cx, cy, R - 30, startA, startA + spanA * 0.4); c.strokeStyle = '#16A34A'; c.stroke();
+  c.beginPath(); c.arc(cx, cy, R - 30, startA + spanA * 0.4, endA); c.strokeStyle = '#0284C7'; c.stroke();
+
+  const nMaj = ticks.length - 1;
+  for (let i = 0; i <= nMaj * 4; i++) {
+    const f = i / (nMaj * 4), a = startA + f * spanA, maj = i % 4 === 0;
+    c.beginPath();
+    c.moveTo(cx + Math.cos(a)*(R - 22), cy + Math.sin(a)*(R - 22));
+    c.lineTo(cx + Math.cos(a)*(maj ? R - 40 : R - 32), cy + Math.sin(a)*(maj ? R - 40 : R - 32));
+    c.strokeStyle = maj ? '#0F172A' : '#94A3B8'; c.lineWidth = maj ? 3 : 1.6; c.stroke();
+    if (maj) {
+      c.font = '800 18px BeVietnamPro, sans-serif'; c.fillStyle = '#334155';
+      c.textAlign = 'center'; c.textBaseline = 'middle';
+      c.fillText(ticks[i/4], cx + Math.cos(a)*(R - 62), cy + Math.sin(a)*(R - 62));
+    }
+  }
+  c.font = '800 19px BeVietnamPro, sans-serif'; c.fillStyle = '#475569';
+  c.textAlign = 'center'; c.fillText(title, cx, cy - 30);
+  c.font = '900 30px LatoBlack, BeVietnamPro, sans-serif';
+  c.fillStyle = accentHex; c.fillText(fixedLabel, cx, cy + 58);
+
+  const nAng = startA + clamp(frac, 0, 1) * spanA;
+  c.save(); c.translate(cx, cy); c.rotate(nAng);
+  c.beginPath(); c.moveTo(-18, -4); c.lineTo(R - 36, -1.5); c.lineTo(R - 36, 1.5); c.lineTo(-18, 4);
+  c.closePath(); c.fillStyle = '#DC2626'; c.fill(); c.restore();
+  c.beginPath(); c.arc(cx, cy, 14, 0, Math.PI * 2); c.fillStyle = '#1E293B'; c.fill();
+  c.restore();
+}
+
+// =========================================================================
+// MODEL M01 (B03 · 5.23s): Spring Roll Cross-Section — Internal Moisture Migration
+// =========================================================================
+function renderM01(t) {
+  ctx.drawImage(paperM01, 0, 0);
+  const prog = easeOutCubic(clamp(t / 3.8, 0, 1));
+
+  // Editorial Header
+  ctx.save();
+  ctx.fillStyle = '#0F172A'; ctx.font = '900 44px LatoBlack, BeVietnamPro, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('MẶT CẮT CUỐN NEM CHIÊN 1 LẦN', W/2, 224);
+  ctx.fillStyle = '#0284C7'; ctx.font = '800 28px BeVietnamPro, sans-serif';
+  ctx.fillText('HƠI NƯỚC TỪ LÕI ĐẨY NGƯỢC RA LÀM ỈU VỎ', W/2, 272);
+  ctx.restore();
+
+  // Photorealistic Cross-Section of Golden Vietnamese Spring Roll (centered at y=635)
+  const cx = W / 2, cy = 635, outerR = 250, innerR = 192;
+  ctx.save();
+  // Grounded soft shadow
+  ctx.beginPath(); ctx.ellipse(cx, cy + outerR + 22, outerR * 0.92, 26, 0, 0, Math.PI * 2);
+  ctx.fillStyle = 'rgba(15, 23, 42, 0.14)'; ctx.fill();
+
+  // Outer crispy rice-paper crust ring (shifts slightly soggy-muted as moisture reaches crust!)
+  const crustG = ctx.createRadialGradient(cx - 50, cy - 50, innerR - 10, cx, cy, outerR);
+  crustG.addColorStop(0, '#F59E0B');
+  crustG.addColorStop(0.55, prog > 0.55 ? '#B47B38' : '#D97706');
+  crustG.addColorStop(1, '#92400E');
+  ctx.beginPath(); ctx.arc(cx, cy, outerR, 0, Math.PI * 2);
+  ctx.fillStyle = crustG; ctx.fill();
+  ctx.strokeStyle = '#78350F'; ctx.lineWidth = 6; ctx.stroke();
+
+  // Blue moisture soak ring forming inside the golden crust as prog rises!
+  if (prog > 0.25) {
+    const soakA = clamp((prog - 0.25) / 0.75, 0, 1) * 0.52;
+    ctx.beginPath(); ctx.arc(cx, cy, outerR - 28, 0, Math.PI * 2);
+    ctx.strokeStyle = `rgba(14, 165, 233, ${soakA})`; ctx.lineWidth = 36; ctx.stroke();
+  }
+
+  // Inner hot meat + wood-ear mushroom + carrot filling texture (deterministic)
+  const coreG = ctx.createRadialGradient(cx, cy, 10, cx, cy, innerR);
+  coreG.addColorStop(0, '#FDE68A'); coreG.addColorStop(0.65, '#E7C598'); coreG.addColorStop(1, '#B8895A');
+  ctx.beginPath(); ctx.arc(cx, cy, innerR, 0, Math.PI * 2);
+  ctx.fillStyle = coreG; ctx.fill();
+  ctx.strokeStyle = '#9A6334'; ctx.lineWidth = 4; ctx.stroke();
+
+  // Filling bits (minced pork, carrot orange cubes, wood-ear dark strips, glass noodles)
+  let s = 909;
+  const rnd = () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; };
+  for (let i = 0; i < 42; i++) {
+    const ang = rnd() * Math.PI * 2;
+    const rad = Math.sqrt(rnd()) * (innerR - 26);
+    const fx = cx + Math.cos(ang)*rad, fy = cy + Math.sin(ang)*rad;
+    const kind = i % 3;
+    ctx.fillStyle = kind === 0 ? '#EA580C' : (kind === 1 ? '#3F2E21' : '#D9A074');
+    ctx.beginPath(); ctx.ellipse(fx, fy, 11 + rnd()*8, 6 + rnd()*5, rnd()*Math.PI, 0, Math.PI*2);
+    ctx.fill();
+  }
+
+  // 8 animated H2O moisture droplets pushing outward from hot core into golden crust!
+  for (let i = 0; i < 8; i++) {
+    const ang = (i / 8) * Math.PI * 2;
+    const travel = ((t * 0.55 + i * 0.13) % 1.0);
+    const rPos = 115 + travel * 112;
+    const mx = cx + Math.cos(ang) * rPos;
+    const my = cy + Math.sin(ang) * rPos;
+    ctx.beginPath(); ctx.arc(mx, my, 20, 0, Math.PI * 2);
+    ctx.fillStyle = '#0284C7'; ctx.fill();
+    ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 3; ctx.stroke();
+    ctx.fillStyle = '#FFFFFF'; ctx.font = '800 15px BeVietnamPro, sans-serif';
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('H₂O', mx, my + 1);
+  }
+
+  // Center thermal label badge drawn ON TOP so H2O droplets never clip the text!
+  roundRectPath(ctx, cx - 108, cy - 30, 216, 60, 14);
+  ctx.fillStyle = 'rgba(220, 38, 38, 0.95)'; ctx.fill();
+  ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 2.5; ctx.stroke();
+  ctx.fillStyle = '#FFFFFF'; ctx.font = '800 24px BeVietnamPro, sans-serif';
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText('LÕI NÓNG ~85°C', cx, cy + 1);
+  ctx.restore();
+
+  // Machined Crust Moisture Gauge below (rises from 12% GIÒN -> 78% ỈU MỀM!)
+  const mFrac = 0.14 + 0.72 * prog;
+  drawMachinedGauge(ctx, W/2, 1140, 200, 'ĐỘ ẨM VỎ NEM', mFrac, prog > 0.55 ? 'ỈU MỀM!' : 'GIÒN RỤM', prog > 0.55 ? '#0284C7' : '#16A34A', ['0%', '25%', '50%', '75%', '100%']);
+
+  ctx.save();
+  ctx.fillStyle = '#334155'; ctx.font = '800 27px BeVietnamPro, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('Sau 15 phút: hơi nước từ lõi làm ướt sũng vỏ bánh đa!', W/2, 1396);
+  ctx.restore();
+}
+
+// =========================================================================
+// MODEL M02 (B06 · 7.17s): 3-Layer Escalation (155°C -> Rest 10m -> 185°C 60s Glassy Crust)
+// =========================================================================
+function renderM02(t) {
+  ctx.drawImage(paperM02, 0, 0);
+
+  // Header
+  ctx.save();
+  ctx.fillStyle = '#0F172A'; ctx.font = '900 44px LatoBlack, BeVietnamPro, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('CÔNG THỨC 3 BƯỚC GIÒN TỚI TỐI', W/2, 224);
+  ctx.fillStyle = '#D97706'; ctx.font = '800 28px BeVietnamPro, sans-serif';
+  ctx.fillText('TÁCH HƠI ẨM & KHÓA CỨNG MẠNG TINH BỘT', W/2, 272);
+  ctx.restore();
+
+  // 3 Clean Escalation Step Cards (Light Editorial Print, 0 dark AI boxes!)
+  const steps = [
+    { num: 'BƯỚC 1', temp: '155°C', title: 'Chiên lần 1 · Chín nhân', desc: 'Làm chín thịt rau & đẩy nước ra sát mặt vỏ.', col: '#EA580C', tStart: 0.0 },
+    { num: 'BƯỚC 2', temp: '10 PHÚT', title: 'Vớt nghỉ · Thoát sạch ẩm', desc: 'Hơi nước trong lõi bay hết ra không khí.', col: '#0284C7', tStart: 1.0 },
+    { num: 'BƯỚC 3', temp: '185°C · 60s', title: 'Sốc nhiệt · Khóa vỏ kính', desc: 'Nước bề mặt bốc hơi tức thì, tinh bột cứng giòn!', col: '#16A34A', tStart: 2.0 },
+  ];
+
+  const cardX = 72, cardW = W - 144, cardH = 165, gap = 24;
+  for (let i = 0; i < 3; i++) {
+    const st = steps[i];
+    const p = easeOutCubic(clamp((t - st.tStart) / 0.55, 0, 1));
+    const cy = 316 + i * (cardH + gap);
+    ctx.save();
+    ctx.globalAlpha = 0.25 + 0.75 * p;
+    roundRectPath(ctx, cardX, cy, cardW, cardH, 20);
+    ctx.fillStyle = '#FFFFFF'; ctx.fill();
+    ctx.strokeStyle = p > 0.7 ? st.col : '#CBD5E1'; ctx.lineWidth = p > 0.7 ? 4 : 2; ctx.stroke();
+
+    // Left temperature pill inside card
+    roundRectPath(ctx, cardX + 20, cy + 22, 230, cardH - 44, 14);
+    ctx.fillStyle = st.col; ctx.fill();
+    ctx.fillStyle = '#FFFFFF'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.font = '800 22px BeVietnamPro, sans-serif'; ctx.fillText(st.num, cardX + 135, cy + 58);
+    ctx.font = '900 32px LatoBlack, BeVietnamPro, sans-serif'; ctx.fillText(st.temp, cardX + 135, cy + 106);
+
+    // Right text
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#0F172A'; ctx.font = '800 31px BeVietnamPro, sans-serif';
+    ctx.fillText(st.title, cardX + 276, cy + 62);
+    ctx.fillStyle = '#475569'; ctx.font = '700 24px BeVietnamPro, sans-serif';
+    ctx.fillText(st.desc, cardX + 276, cy + 112);
+    ctx.restore();
+  }
+
+  // Bottom Optical Loupe Panel: Micro-view of Starch Glassy Crust locking at 185°C!
+  const lx = 72, ly = 892, lw = W - 144, lh = 460;
+  ctx.save();
+  roundRectPath(ctx, lx, ly, lw, lh, 24);
+  ctx.fillStyle = '#FFFFFF'; ctx.fill();
+  ctx.strokeStyle = '#D97706'; ctx.lineWidth = 3.5; ctx.stroke();
+
+  roundRectPath(ctx, lx, ly, lw, 66, 24);
+  ctx.fillStyle = '#D97706'; ctx.fill();
+  ctx.fillRect(lx, ly + 42, lw, 24);
+  ctx.fillStyle = '#FFFFFF'; ctx.font = '800 27px BeVietnamPro, sans-serif';
+  ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+  ctx.fillText('SOI VI MÔ LỚP VỎ Ở 185°C (60 GIÂY)', lx + 28, ly + 34);
+
+  // Micro cross-section crust band
+  const bandX = lx + 44, bandY = ly + 225, bandW = lw - 88, bandH = 128;
+  const lockP = easeOutCubic(clamp((t - 2.4) / 2.2, 0, 1));
+  const crustGrad = ctx.createLinearGradient(bandX, bandY, bandX, bandY + bandH);
+  crustGrad.addColorStop(0, '#F59E0B'); crustGrad.addColorStop(0.5, '#D97706'); crustGrad.addColorStop(1, '#B45309');
+  roundRectPath(ctx, bandX, bandY, bandW, bandH, 16);
+  ctx.fillStyle = crustGrad; ctx.fill();
+  ctx.strokeStyle = '#78350F'; ctx.lineWidth = 4; ctx.stroke();
+
+  // Crispy air-pocket micro-bubbles inside glassy starch matrix (deterministic honeycomb)
+  for (let i = 0; i < 14; i++) {
+    const bx = bandX + 46 + (i * 58);
+    const by = bandY + 42 + ((i % 2) * 42);
+    const br = 12 + (i % 3) * 5 * (0.4 + 0.6 * lockP);
+    ctx.beginPath(); ctx.arc(bx, by, br, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(254, 243, 199, 0.85)'; ctx.fill();
+    ctx.strokeStyle = '#92400E'; ctx.lineWidth = 2; ctx.stroke();
+  }
+
+  // Rapid steam bubbles escaping UPWARD out of the crust during 60s shock-fry!
+  for (let i = 0; i < 9; i++) {
+    const ph = (t * 1.1 + i * 0.21) % 1.0;
+    const sx = bandX + 60 + i * 92;
+    const sy = bandY - 12 - ph * 108;
+    ctx.beginPath(); ctx.arc(sx, sy, 13 * (1 - ph * 0.35), 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(14, 165, 233, ${0.88 * (1 - ph)})`; ctx.fill();
+  }
+  ctx.fillStyle = '#0284C7'; ctx.font = '800 22px BeVietnamPro, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('↑ Hơi ẩm bốc sạch tức thì ở 185°C ↑', W/2, ly + 104);
+
+  ctx.fillStyle = '#16A34A'; ctx.font = '900 27px LatoBlack, BeVietnamPro, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('MẠNG TINH BỘT KHÓA KHÔ NHƯ KÍNH → GIÒN TỚI TỐI!', W/2, ly + lh - 44);
+  ctx.restore();
+}
+
+function renderFrame(tSec) {
+  const t = Number(tSec) || 0;
+  if (MODE === 'm01') renderM01(t);
+  else renderM02(t);
+}
+
+document.fonts.ready.then(() => {
+  paperM01 = buildPaperCanvas('#F4F6F8', 'rgba(15, 23, 42, 0.09)');
+  paperM02 = buildPaperCanvas('#F6F3EC', 'rgba(15, 23, 42, 0.08)');
+  window.renderFrame = renderFrame;
+  window.__READY = true;
+  renderFrame(0);
+});
+</script>
+</body>
+</html>

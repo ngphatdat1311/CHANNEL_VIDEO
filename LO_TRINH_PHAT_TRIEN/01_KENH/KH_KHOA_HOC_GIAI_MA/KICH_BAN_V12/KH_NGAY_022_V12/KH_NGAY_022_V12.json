@@ -1,0 +1,106 @@
+{
+  "episode_id": "KH_NGAY_022_V12",
+  "channel": "KH",
+  "format": "SHORT",
+  "version": "V12.3",
+  "edit_archetype": 3,
+  "edit_archetype_name": "Zoom-Inside X-Ray Journey (Zoom-Through -> Real-Photo Cutaway -> Pull-Back)",
+  "ending_type": "SEAMLESS_LOOP",
+  "title_vi": "Chạm tay nắm cửa bị giật điện: dòng điện bao nhiêu vôn?",
+  "hook_card_yellow": {
+    "line1": "CHẠM TAY NẮM CỬA",
+    "line2": "GIẬT 10.000 VÔN?!",
+    "duration_sec": 3.1
+  },
+  "bgm_track": "bgm_tech_cipher.mp3",
+  "voice": {
+    "engine": "gemini-3.1-flash-tts-preview",
+    "voice_name": "Puck",
+    "gender": "male",
+    "mode": "paragraph",
+    "target_wps": "4.15-4.45"
+  },
+  "lines": [
+    {
+      "id": "B01",
+      "paragraph": 1,
+      "beat_type": "HOOK_YELLOW_CARD",
+      "bgm_cut": false,
+      "text_display": "Vừa chạm tay nắm cửa mùa đông là giật bắn người — bạn có biết cú giật đó lên tới tận 10.000 vôn không?!",
+      "text_tts": "Vừa chạm tay nắm cửa mùa đông là giật bắn người — bạn có biết cú giật đó lên tới tận mười nghìn vôn không?!",
+      "transition_out": "hard_cut"
+    },
+    {
+      "id": "B02",
+      "paragraph": 1,
+      "beat_type": "PARADOX_REVEAL",
+      "bgm_cut": true,
+      "text_display": "Cao gấp 45 lần điện ổ cắm trong nhà, vậy mà ta chỉ giật mình một cái chứ không hề nguy hiểm! Chuyện gì vừa xảy ra?",
+      "text_tts": "Cao gấp bốn mươi lăm lần điện ổ cắm trong nhà, vậy mà ta chỉ giật mình một cái chứ không hề nguy hiểm! Chuyện gì vừa xảy ra?",
+      "transition_out": "txZoomThrough"
+    },
+    {
+      "id": "B03",
+      "paragraph": 2,
+      "beat_type": "ELI5_SUMMER_HUMIDITY",
+      "bgm_cut": false,
+      "text_display": "Mùa hè trời ẩm, hơi nước tạo một lớp màng dẫn siêu mỏng giúp điện tích trên người thoát đi êm ru ngay lập tức.",
+      "text_tts": "Mùa hè trời ẩm, hơi nước tạo một lớp màng dẫn siêu mỏng giúp điện tích trên người thoát đi êm ru ngay lập tức.",
+      "transition_out": "txTactileSlidePush('left')"
+    },
+    {
+      "id": "B04",
+      "paragraph": 2,
+      "beat_type": "WINTER_DRY_BUILDUP",
+      "bgm_cut": false,
+      "text_display": "Nhưng sang trời đông hanh khô dưới 40% ẩm, áo len cọ xát biến cơ thể bạn thành cục pin tích điện khổng lồ!",
+      "text_tts": "Nhưng sang trời đông hanh khô dưới bốn mươi phần trăm ẩm, áo len cọ xát biến cơ thể bạn thành cục pin tích điện khổng lồ!",
+      "transition_out": "txZoomThrough"
+    },
+    {
+      "id": "B05",
+      "paragraph": 3,
+      "beat_type": "MODEL_1_SPARK_GAP_XRAY",
+      "bgm_cut": true,
+      "text_display": "Khi ngón tay cách tay nắm kim loại chỉ 3 mm, điện áp 10.000 vôn xé toạc không khí thành một tia sét tí hon!",
+      "text_tts": "Khi ngón tay cách tay nắm kim loại chỉ ba mi-li-mét, điện áp mười nghìn vôn xé toạc không khí thành một tia sét tí hon!",
+      "transition_out": "txTactileSlidePush('left')"
+    },
+    {
+      "id": "B06",
+      "paragraph": 3,
+      "beat_type": "MODEL_2_ENERGY_VS_MAINS",
+      "bgm_cut": false,
+      "text_display": "Nghe 10.000 vôn rất đáng sợ, nhưng cú phóng này chỉ kéo dài vài phần tỷ giây với năng lượng bé hơn một hạt gạo!",
+      "text_tts": "Nghe mười nghìn vôn rất đáng sợ, nhưng cú phóng này chỉ kéo dài vài phần tỷ giây với năng lượng bé hơn một hạt gạo!",
+      "transition_out": "hard_cut"
+    },
+    {
+      "id": "B07",
+      "paragraph": 3,
+      "beat_type": "MAINS_220V_CONTRAST",
+      "bgm_cut": true,
+      "text_display": "Nó cạn sạch ngay lập tức, hoàn toàn khác điện lưới 220 vôn bơm dòng liên tục không ngừng nghỉ qua tim bạn!",
+      "text_tts": "Nó cạn sạch ngay lập tức, hoàn toàn khác điện lưới hai trăm hai mươi vôn bơm dòng liên tục không ngừng nghỉ qua tim bạn!",
+      "transition_out": "txWhipPanMotionBlur('right')"
+    },
+    {
+      "id": "B08",
+      "paragraph": 4,
+      "beat_type": "PRACTICAL_KEY_HACK",
+      "bgm_cut": false,
+      "text_display": "Mẹo một giây hết giật: lấy chìa khóa kim loại chạm cửa trước, tia lửa nhảy ở đầu chìa chứ không chích vào ngón tay!",
+      "text_tts": "Mẹo một giây hết giật: lấy chìa khóa kim loại chạm cửa trước, tia lửa nhảy ở đầu chìa chứ không chích vào ngón tay!",
+      "transition_out": "hard_cut"
+    },
+    {
+      "id": "B09",
+      "paragraph": 4,
+      "beat_type": "ENDING_MIC_DROP",
+      "bgm_cut": false,
+      "text_display": "Nhớ mẹo nhỏ này suốt mùa hanh khô — chạm chìa khóa trước, hết sạch cảnh giật bắn người!",
+      "text_tts": "Nhớ mẹo nhỏ này suốt mùa hanh khô — chạm chìa khóa trước, hết sạch cảnh giật bắn người!",
+      "transition_out": "clean_end"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+Cùng in sạc nhanh 65W, vỏ ngoài giống hệt nhau — nhưng mổ bụng củ sạc 50 nghìn cạnh củ 500 nghìn, bạn sẽ rùng mình!
+
+Hãy tưởng tượng ổ điện 220V là hồ thủy điện áp suất khủng. Chiếc điện thoại lại chỉ chịu nổi dòng 5 đến 20V êm dịu.
+
+Bên trong củ sạc chuẩn có đủ ba lớp gác cổng: cầu chì nhiệt chống quá tải, tụ lọc nhiễu, và rãnh cách ly chuẩn I-E-C.
+
+Giữa mạch điện lưới và đầu U-S-B phải chừa khoảng trống cách điện tối thiểu 5 đến 6 mi-li-mét.
+
+Khoan đã, vậy củ sạc 50 nghìn thì sao? Mổ ra trống huơ trống hoác: cắt sạch cầu chì, bỏ tụ lọc, ép khoảng cách an toàn xuống chưa tới 1 mi-li-mét!
+
+Sự thật là chỉ cần trời nồm ẩm hay hạt bụi dẫn điện lọt vào, điện cao áp có thể đánh xuyên thẳng ra dây sạc.
+
+Kiểm định thực tế của tổ chức U-L trên 400 củ sạc nhái cho thấy tới 99% trượt ngay bài thử cách điện.
+
+Nhưng tuyệt đối đừng tự cạy củ sạc ở nhà nhé. Bạn chỉ cần để ý trọng lượng đầm tay và độ nóng sau 30 phút cắm sạc.
+
+Còn bạn, bạn đang trung thành với củ sạc theo máy hay đã chuyển sang sạc GaN rời?

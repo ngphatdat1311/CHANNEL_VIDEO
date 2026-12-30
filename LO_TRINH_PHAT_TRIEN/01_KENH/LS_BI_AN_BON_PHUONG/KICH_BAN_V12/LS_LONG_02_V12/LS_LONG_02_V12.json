@@ -1,0 +1,611 @@
+{
+  "episode": "LS_LONG_02",
+  "channel": "LS",
+  "format": "long",
+  "version": "12.3",
+  "voice_gender": "male",
+  "voice_name": "Puck",
+  "style_preset": "CLEAN_REAL_FOOTAGE_V12_3_ZERO_JITTER",
+  "cut_off_date": "20/12/2026",
+  "ls_truth_label": "ĐÃ ĐƯỢC GIẢI THÍCH MỘT PHẦN",
+  "yellow_hook_card": [
+    "4 THÀNH PHỐ CỔ CHÂU Á",
+    "BIẾN MẤT KỲ LẠ KHỎI BẢN ĐỒ!"
+  ],
+  "title_options": [
+    "Bí mật 4 thành phố cổ bị chôn vùi kỳ lạ nhất châu Á",
+    "4 siêu đô thị cổ châu Á đột ngột biến mất: Khoa học giải mã!",
+    "Từ Óc Eo đến Angkor: Vì sao 4 thành phố cổ châu Á bỗng trống rỗng?"
+  ],
+  "title_selected": "Bí mật 4 thành phố cổ bị chôn vùi kỳ lạ nhất châu Á",
+  "ending_type": "Long Binge Bridge",
+  "edit_archetype": 3,
+  "bgm_tone": "serious",
+  "lead_in_s": 0.14,
+  "lines": [
+    {
+      "scene_id": "C1_01",
+      "chapter": 1,
+      "paragraph": 1,
+      "beat_type": "HOOK",
+      "text_display": "Bạn có tin không? Ngay dưới cánh đồng lúa An Giang từng có thương cảng giao thương tận Đế chế La Mã cách đây 2.000 năm!",
+      "text_tts": "Bạn có tin không? Ngay dưới cánh đồng lúa An Giang từng có thương cảng giao thương tận Đế chế La Mã cách đây hai nghìn năm!"
+    },
+    {
+      "scene_id": "C1_02",
+      "chapter": 1,
+      "paragraph": 1,
+      "beat_type": "HOOK",
+      "text_display": "Xa hơn về phía Tây, giữa rừng già Campuchia, một đại đô thị gần một triệu dân bỗng bị rễ cây nuốt chửng chỉ trong vài thế hệ.",
+      "text_tts": "Xa hơn về phía Tây, giữa rừng già Campuchia, một đại đô thị gần một triệu dân bỗng bị rễ cây nuốt chửng chỉ trong vài thế hệ."
+    },
+    {
+      "scene_id": "C1_03",
+      "chapter": 1,
+      "paragraph": 1,
+      "beat_type": "HOOK",
+      "text_display": "Và tại Trung Quốc, một thành phố 1.400 năm tuổi với cổng đá chạm rồng vẫn đứng nguyên vẹn dưới đáy hồ sâu 40 mét.",
+      "text_tts": "Và tại Trung Quốc, một thành phố một nghìn bốn trăm năm tuổi với cổng đá chạm rồng vẫn đứng nguyên vẹn dưới đáy hồ sâu bốn mươi mét."
+    },
+    {
+      "scene_id": "C1_04",
+      "chapter": 1,
+      "paragraph": 1,
+      "beat_type": "SETUP",
+      "text_display": "Vì sao những đô thị rực rỡ bậc nhất châu Á lại đột ngột biến mất khỏi bản đồ lịch sử?",
+      "text_tts": "Vì sao những đô thị rực rỡ bậc nhất châu Á lại đột ngột biến mất khỏi bản đồ lịch sử?"
+    },
+    {
+      "scene_id": "C1_05",
+      "chapter": 1,
+      "paragraph": 1,
+      "beat_type": "TRUTH_LABEL",
+      "text_display": "Khác với những lời đồn đoán thần bí trên mạng, hồ sơ hôm nay thuộc nhóm đã được giải thích một phần nhờ khảo cổ học hiện đại.",
+      "text_tts": "Khác với những lời đồn đoán thần bí trên mạng, hồ sơ hôm nay thuộc nhóm đã được giải thích một phần nhờ khảo cổ học hiện đại."
+    },
+    {
+      "scene_id": "C1_06",
+      "chapter": 1,
+      "paragraph": 1,
+      "beat_type": "PROMISE",
+      "text_display": "Từ ảnh không ảnh, tia laser xuyên rừng đến vòng năm gỗ cổ thụ. Khoa học đã ghép lại sự thật sau 4 thành phố chôn vùi kỳ lạ nhất châu Á.",
+      "text_tts": "Từ ảnh không ảnh, tia la ze xuyên rừng đến vòng năm gỗ cổ thụ. Khoa học đã ghép lại sự thật sau bốn thành phố chôn vùi kỳ lạ nhất châu Á."
+    },
+    {
+      "scene_id": "C1_07",
+      "chapter": 1,
+      "paragraph": 2,
+      "beat_type": "REHOOK",
+      "text_display": "Nhưng bất ngờ nhất không nằm ở cảnh hoang tàn. Mà nằm ở một sợi dây vô hình nối chung số phận của cả 4 nền văn minh.",
+      "text_tts": "Nhưng bất ngờ nhất không nằm ở cảnh hoang tàn. Mà nằm ở một sợi dây vô hình nối chung số phận của cả bốn nền văn minh."
+    },
+    {
+      "scene_id": "C1_08",
+      "chapter": 1,
+      "paragraph": 2,
+      "beat_type": "BRIDGE",
+      "text_display": "Để thấy rõ sợi dây đó, điểm dừng chân đầu tiên nằm ngay trên mảnh đất Việt Nam. Đó là thương cảng Óc Eo của vương quốc Phù Nam.",
+      "text_tts": "Để thấy rõ sợi dây đó, điểm dừng chân đầu tiên nằm ngay trên mảnh đất Việt Nam. Đó là thương cảng Óc Eo của vương quốc Phù Nam."
+    },
+    {
+      "scene_id": "C2_01",
+      "chapter": 2,
+      "paragraph": 2,
+      "beat_type": "CHAPTER_OPEN",
+      "text_display": "Chương hai: Óc Eo – Phù Nam, thương cảng La Mã giữa lòng miền Tây Việt Nam.",
+      "text_tts": "Chương hai, Óc Eo Phù Nam, thương cảng La Mã giữa lòng miền Tây Việt Nam."
+    },
+    {
+      "scene_id": "C2_02",
+      "chapter": 2,
+      "paragraph": 2,
+      "beat_type": "STORY",
+      "text_display": "Đầu thập niên 1940, máy bay trinh sát bay qua vùng trũng chân núi Ba Thê ở An Giang. Các phi công bỗng chụp được một cảnh tượng lạ lùng.",
+      "text_tts": "Đầu thập niên một nghìn chín trăm bốn mươi, máy bay trinh sát bay qua vùng trũng chân núi Ba Thê ở An Giang. Các phi công bỗng chụp được một cảnh tượng lạ lùng."
+    },
+    {
+      "scene_id": "C2_03",
+      "chapter": 2,
+      "paragraph": 2,
+      "beat_type": "STORY",
+      "text_display": "Bên dưới lớp phù sa và ruộng lúa thẳng cánh cò bay là mạng đường nét vuông vức khổng lồ. Chúng kéo dài hàng chục cây số như dấu tích đô thị cổ.",
+      "text_tts": "Bên dưới lớp phù sa và ruộng lúa thẳng cánh cò bay là mạng đường nét vuông vức khổng lồ. Chúng kéo dài hàng chục cây số như dấu tích đô thị cổ."
+    },
+    {
+      "scene_id": "C2_04",
+      "chapter": 2,
+      "paragraph": 2,
+      "beat_type": "DATA_BOMB",
+      "text_display": "Năm 1944, nhà khảo cổ người Pháp Louis Malleret quyết định khai quật cánh đồng này. Ông mở ra một kho báu làm chấn động giới sử học Đông Nam Á.",
+      "text_tts": "Năm một nghìn chín trăm bốn mươi tư, nhà khảo cổ người Pháp Lu i Ma lơ rê quyết định khai quật cánh đồng này. Ông mở ra một kho báu làm chấn động giới sử học Đông Nam Á."
+    },
+    {
+      "scene_id": "C2_05",
+      "chapter": 2,
+      "paragraph": 3,
+      "beat_type": "REHOOK",
+      "text_display": "Khoan đã — bạn đoán xem món cổ vật gây sốc nhất được đào lên từ lòng đất An Giang là gì?",
+      "text_tts": "Khoan đã, bạn đoán xem món cổ vật gây sốc nhất được đào lên từ lòng đất An Giang là gì?"
+    },
+    {
+      "scene_id": "C2_06",
+      "chapter": 2,
+      "paragraph": 3,
+      "beat_type": "PROOF",
+      "text_display": "Đó là tấm huy chương vàng dập chân dung Hoàng đế La Mã Antoninus Pius đúc năm 152. Bên cạnh đó còn có đồng tiền của Hoàng đế Marcus Aurelius.",
+      "text_tts": "Đó là tấm huy chương vàng dập chân dung Hoàng đế La Mã An tô ni nút Pi út đúc năm một trăm năm mươi hai. Bên cạnh đó còn có đồng tiền của Hoàng đế Mác cút Au rê li út."
+    },
+    {
+      "scene_id": "C2_07",
+      "chapter": 2,
+      "paragraph": 3,
+      "beat_type": "CONTEXT",
+      "text_display": "Không chỉ có vàng La Mã, lớp đất Óc Eo còn chứa gương đồng thời Hán. Các nhà khảo cổ còn tìm thấy con dấu chữ Phạn Ấn Độ và đá quý Ba Tư.",
+      "text_tts": "Không chỉ có vàng La Mã, lớp đất Óc Eo còn chứa gương đồng thời Hán. Các nhà khảo cổ còn tìm thấy con dấu chữ Phạn Ấn Độ và đá quý Ba Tư."
+    },
+    {
+      "scene_id": "C2_08",
+      "chapter": 2,
+      "paragraph": 3,
+      "beat_type": "EXPLAIN",
+      "text_display": "Từ thế kỷ thứ nhất đến thế kỷ thứ 7, Óc Eo là thương cảng quốc tế sầm uất bậc nhất của vương quốc cổ Phù Nam.",
+      "text_tts": "Từ thế kỷ thứ nhất đến thế kỷ thứ bảy, Óc Eo là thương cảng quốc tế sầm uất bậc nhất của vương quốc cổ Phù Nam."
+    },
+    {
+      "scene_id": "C2_09",
+      "chapter": 2,
+      "paragraph": 3,
+      "beat_type": "DETAIL",
+      "text_display": "Sứ giả Trung Hoa thế kỷ thứ 3 tên Khang Thái từng chép lại sự giàu có này. Ông mô tả người Phù Nam đóng thuyền buồm khổng lồ chở hàng trăm người vượt biển.",
+      "text_tts": "Sứ giả Trung Hoa thế kỷ thứ ba tên Khang Thái từng chép lại sự giàu có này. Ông mô tả người Phù Nam đóng thuyền buồm khổng lồ chở hàng trăm người vượt biển."
+    },
+    {
+      "scene_id": "C2_10",
+      "chapter": 2,
+      "paragraph": 3,
+      "beat_type": "DETAIL",
+      "text_display": "Người Phù Nam đã đào một mạng kênh rạch thẳng tắp nối thành phố thẳng ra vịnh Thái Lan. Dưới lòng đất Gò Cây Thị vẫn còn nền móng đền gạch đồ sộ.",
+      "text_tts": "Người Phù Nam đã đào một mạng kênh rạch thẳng tắp nối thành phố thẳng ra vịnh Thái Lan. Dưới lòng đất Gò Cây Thị vẫn còn nền móng đền gạch đồ sộ."
+    },
+    {
+      "scene_id": "C2_10B",
+      "chapter": 2,
+      "paragraph": 3,
+      "beat_type": "DETAIL",
+      "text_display": "Không chỉ mua đi bán lại, các nhà khảo cổ còn tìm thấy hàng loạt khuôn đúc trang sức vàng và xưởng chế tác hạt thủy tinh ngay tại chỗ. Óc Eo thực sự là một trung tâm thủ công mỹ nghệ cỡ lớn của cả vùng biển Nam Á và Đông Nam Á.",
+      "text_tts": "Không chỉ mua đi bán lại, các nhà khảo cổ còn tìm thấy hàng loạt khuôn đúc trang sức vàng và xưởng chế tác hạt thủy tinh ngay tại chỗ. Óc Eo thực sự là một trung tâm thủ công mỹ nghệ cỡ lớn của cả vùng biển Nam Á và Đông Nam Á."
+    },
+    {
+      "scene_id": "C2_11",
+      "chapter": 2,
+      "paragraph": 3,
+      "beat_type": "DETAIL",
+      "text_display": "Thuyền buôn từ Ấn Độ Dương sang Trung Hoa đều phải ghé qua đây chờ gió mùa đổi chiều. Nhờ vậy, Óc Eo trở thành trạm trung chuyển giàu bậc nhất thời cổ.",
+      "text_tts": "Thuyền buôn từ Ấn Độ Dương sang Trung Hoa đều phải ghé qua đây chờ gió mùa đổi chiều. Nhờ vậy, Óc Eo trở thành trạm trung chuyển giàu bậc nhất thời cổ."
+    },
+    {
+      "scene_id": "C2_12",
+      "chapter": 2,
+      "paragraph": 4,
+      "beat_type": "REHOOK",
+      "text_display": "Vậy tại sao một thương cảng giàu có tầm cỡ quốc tế như thế lại biến mất sạch sẽ dưới lớp bùn lầy?",
+      "text_tts": "Vậy tại sao một thương cảng giàu có tầm cỡ quốc tế như thế lại biến mất sạch sẽ dưới lớp bùn lầy?"
+    },
+    {
+      "scene_id": "C2_13",
+      "chapter": 2,
+      "paragraph": 4,
+      "beat_type": "CAUSE",
+      "text_display": "Giới khảo cổ và địa chất chỉ ra hai cú đánh chí mạng vào thế kỷ thứ 6 và thứ 7.",
+      "text_tts": "Giới khảo cổ và địa chất chỉ ra hai cú đánh chí mạng vào thế kỷ thứ sáu và thứ bảy."
+    },
+    {
+      "scene_id": "C2_14",
+      "chapter": 2,
+      "paragraph": 4,
+      "beat_type": "CAUSE",
+      "text_display": "Thứ nhất, kỹ thuật đóng tàu tiến bộ giúp thương thuyền đi thẳng qua eo biển Malacca. Họ không còn cần ghé vòng qua vịnh Thái Lan nữa.",
+      "text_tts": "Thứ nhất, kỹ thuật đóng tàu tiến bộ giúp thương thuyền đi thẳng qua eo biển Ma lắc ca. Họ không còn cần ghé vòng qua vịnh Thái Lan nữa."
+    },
+    {
+      "scene_id": "C2_15",
+      "chapter": 2,
+      "paragraph": 4,
+      "beat_type": "CAUSE",
+      "text_display": "Thứ hai, mực nước biển biến động cùng phù sa sông Mê Kông bồi lắng dần đã bịt kín kênh đào. Vùng thương cảng sầm uất dần hóa thành đầm lầy.",
+      "text_tts": "Thứ hai, mực nước biển biến động cùng phù sa sông Mê Kông bồi lắng dần đã bịt kín kênh đào. Vùng thương cảng sầm uất dần hóa thành đầm lầy."
+    },
+    {
+      "scene_id": "C2_16",
+      "chapter": 2,
+      "paragraph": 4,
+      "beat_type": "OUTCOME",
+      "text_display": "Năm 2022, khu di tích Óc Eo – Ba Thê vào Danh sách Dự kiến Di sản Thế giới của UNESCO. Nó nhắc ta về một đế chế biển từng huy hoàng ngay tại Việt Nam.",
+      "text_tts": "Năm hai nghìn không trăm hai mươi hai, khu di tích Óc Eo Ba Thê vào Danh sách Dự kiến Di sản Thế giới của U nét cô. Nó nhắc ta về một đế chế biển từng huy hoàng ngay tại Việt Nam."
+    },
+    {
+      "scene_id": "C3_01",
+      "chapter": 3,
+      "paragraph": 4,
+      "beat_type": "CHAPTER_OPEN",
+      "text_display": "Nếu Óc Eo bị chôn vùi dưới đồng ruộng, thì thành phố thứ hai lại bị cả khu rừng nhiệt đới nuốt chửng. Đó là siêu đô thị Angkor ở Campuchia.",
+      "text_tts": "Nếu Óc Eo bị chôn vùi dưới đồng ruộng, thì thành phố thứ hai lại bị cả khu rừng nhiệt đới nuốt chửng. Đó là siêu đô thị Ăng co ở Campuchia."
+    },
+    {
+      "scene_id": "C3_02",
+      "chapter": 3,
+      "paragraph": 4,
+      "beat_type": "STORY",
+      "text_display": "Chương ba: Angkor, đại đô thị bị xóa sổ bởi chính hệ thống thủy lợi vĩ đại nhất thời trung cổ.",
+      "text_tts": "Chương ba, Ăng co, đại đô thị bị xóa sổ bởi chính hệ thống thủy lợi vĩ đại nhất thời trung cổ."
+    },
+    {
+      "scene_id": "C3_03",
+      "chapter": 3,
+      "paragraph": 4,
+      "beat_type": "MYTH_BUST",
+      "text_display": "Suốt hơn một thế kỷ, du khách chỉ biết đến Angkor qua những ngôi đền đá phủ rêu. Nổi tiếng nhất là Angkor Wat hay đền Ta Prohm đầy rễ cây khổng lồ.",
+      "text_tts": "Suốt hơn một thế kỷ, du khách chỉ biết đến Ăng co qua những ngôi đền đá phủ rêu. Nổi tiếng nhất là Ăng co Oát hay đền Ta Prôm đầy rễ cây khổng lồ."
+    },
+    {
+      "scene_id": "C3_04",
+      "chapter": 3,
+      "paragraph": 4,
+      "beat_type": "REHOOK",
+      "text_display": "Nhưng sự thật là những ngôi đền đá đó chỉ như phần lõi tí hon của một con quái vật đô thị thật sự.",
+      "text_tts": "Nhưng sự thật là những ngôi đền đá đó chỉ như phần lõi tí hon của một con quái vật đô thị thật sự."
+    },
+    {
+      "scene_id": "C3_05",
+      "chapter": 3,
+      "paragraph": 5,
+      "beat_type": "DATA_BOMB",
+      "text_display": "Năm 2013, nhà khảo cổ Damian Evans công bố nghiên cứu chấn động trên tạp chí khoa học PNAS. Nhóm ông gắn máy quét laser LiDAR lên trực thăng bay qua rừng.",
+      "text_tts": "Năm hai nghìn không trăm mười ba, nhà khảo cổ Đê mi ân Ê vân công bố nghiên cứu chấn động trên tạp chí khoa học Pi en ây ét. Nhóm ông gắn máy quét la ze Lai đa lên trực thăng bay qua rừng."
+    },
+    {
+      "scene_id": "C3_06",
+      "chapter": 3,
+      "paragraph": 5,
+      "beat_type": "TECH",
+      "text_display": "Hàng tỷ xung laser xuyên qua tán rừng dày đặc đã lột trần mặt đất bên dưới. Cả một mạng đường phố, ao hồ và khu dân cư bỗng hiện nguyên hình.",
+      "text_tts": "Hàng tỷ xung la ze xuyên qua tán rừng dày đặc đã lột trần mặt đất bên dưới. Cả một mạng đường phố, ao hồ và khu dân cư bỗng hiện nguyên hình."
+    },
+    {
+      "scene_id": "C3_07",
+      "chapter": 3,
+      "paragraph": 5,
+      "beat_type": "TECH",
+      "text_display": "Tia laser thậm chí còn phát hiện kinh đô cổ Mahendraparvata ẩn kín trên đỉnh núi Kulen. Nơi này đã bị rừng rậm che giấu suốt hơn một nghìn năm.",
+      "text_tts": "Tia la ze thậm chí còn phát hiện kinh đô cổ Ma hen ra pác va ta ẩn kín trên đỉnh núi Cu len. Nơi này đã bị rừng rậm che giấu suốt hơn một nghìn năm."
+    },
+    {
+      "scene_id": "C3_08",
+      "chapter": 3,
+      "paragraph": 5,
+      "beat_type": "SCALE",
+      "text_display": "Vào thời đỉnh cao thế kỷ 12, Đại Angkor trải rộng gần 1.000 cây số vuông và nuôi sống khoảng 750.000 người. Cùng lúc đó, thành London của Anh mới có vài chục nghìn dân.",
+      "text_tts": "Vào thời đỉnh cao thế kỷ mười hai, Đại Ăng co trải rộng gần một nghìn cây số vuông và nuôi sống khoảng bảy trăm năm mươi nghìn người. Cùng lúc đó, thành Luân Đôn của Anh mới có vài chục nghìn dân."
+    },
+    {
+      "scene_id": "C3_09",
+      "chapter": 3,
+      "paragraph": 5,
+      "beat_type": "MECHANISM",
+      "text_display": "Bí quyết nuôi sống hàng trăm nghìn người giữa vùng khí hậu gió mùa nằm ở các hồ chứa nhân tạo gọi là baray.",
+      "text_tts": "Bí quyết nuôi sống hàng trăm nghìn người giữa vùng khí hậu gió mùa nằm ở các hồ chứa nhân tạo gọi là ba ray."
+    },
+    {
+      "scene_id": "C3_10",
+      "chapter": 3,
+      "paragraph": 5,
+      "beat_type": "MECHANISM",
+      "text_display": "Riêng Tây Baray đã dài tới 8 cây số và rộng hơn 2 cây số. Nó tích trữ hàng chục triệu mét khối nước mùa mưa để tưới cho ba vụ lúa mỗi năm.",
+      "text_tts": "Riêng Tây Ba ray đã dài tới tám cây số và rộng hơn hai cây số. Nó tích trữ hàng chục triệu mét khối nước mùa mưa để tưới cho ba vụ lúa mỗi năm."
+    },
+    {
+      "scene_id": "C3_10B",
+      "chapter": 3,
+      "paragraph": 5,
+      "beat_type": "DETAIL",
+      "text_display": "Suốt 400 năm, các triều vua Khmer liên tục nắn dòng, đào thêm kênh mới và đắp đê cao hơn để chinh phục thiên nhiên. Nhưng chính sự đồ sộ quá mức đó lại biến toàn bộ thành phố thành một cỗ máy mong manh, chỉ cần một mắt xích gãy là kéo sập cả dây chuyền.",
+      "text_tts": "Suốt bốn trăm năm, các triều vua Khơ me liên tục nắn dòng, đào thêm kênh mới và đắp đê cao hơn để chinh phục thiên nhiên. Nhưng chính sự đồ sộ quá mức đó lại biến toàn bộ thành phố thành một cỗ máy mong manh, chỉ cần một mắt xích gãy là kéo sập cả dây chuyền."
+    },
+    {
+      "scene_id": "C3_11",
+      "chapter": 3,
+      "paragraph": 5,
+      "beat_type": "REHOOK",
+      "text_display": "Vậy điều gì đã quật ngã siêu đô thị lớn nhất thế giới tiền công nghiệp chỉ trong vòng một thế kỷ?",
+      "text_tts": "Vậy điều gì đã quật ngã siêu đô thị lớn nhất thế giới tiền công nghiệp chỉ trong vòng một thế kỷ?"
+    },
+    {
+      "scene_id": "C3_12",
+      "chapter": 3,
+      "paragraph": 6,
+      "beat_type": "PROOF",
+      "text_display": "Lời giải đầy bất ngờ lại được tìm thấy ngay tại rừng pơ-mu ngàn năm tuổi ở Bidoup Núi Bà, tỉnh Lâm Đồng của Việt Nam.",
+      "text_tts": "Lời giải đầy bất ngờ lại được tìm thấy ngay tại rừng pơ mu ngàn năm tuổi ở Bi đúp Núi Bà, tỉnh Lâm Đồng của Việt Nam."
+    },
+    {
+      "scene_id": "C3_13",
+      "chapter": 3,
+      "paragraph": 6,
+      "beat_type": "DATA_BOMB",
+      "text_display": "Năm 2010, nhóm nhà khí hậu học Brendan Buckley đọc các vòng năm gỗ cổ thụ như một cuốn băng ghi âm lượng mưa. Kết quả đăng trên tạp chí PNAS khiến giới khoa học rùng mình.",
+      "text_tts": "Năm hai nghìn không trăm mười, nhóm nhà khí hậu học Bren đần Bấc li đọc các vòng năm gỗ cổ thụ như một cuốn băng ghi âm lượng mưa. Kết quả đăng trên tạp chí Pi en ây ét khiến giới khoa học rùng mình."
+    },
+    {
+      "scene_id": "C3_14",
+      "chapter": 3,
+      "paragraph": 6,
+      "beat_type": "CAUSE",
+      "text_display": "Giữa thế kỷ 14 và đầu thế kỷ 15, khu vực này hứng hai đợt siêu hạn hán kéo dài hàng chục năm. Xen giữa hạn hán lại là những trận lũ quét cực đoan.",
+      "text_tts": "Giữa thế kỷ mười bốn và đầu thế kỷ mười lăm, khu vực này hứng hai đợt siêu hạn hán kéo dài hàng chục năm. Xen giữa hạn hán lại là những trận lũ quét cực đoan."
+    },
+    {
+      "scene_id": "C3_15",
+      "chapter": 3,
+      "paragraph": 6,
+      "beat_type": "CAUSE",
+      "text_display": "Hạn hán làm cạn kiệt các hồ baray. Rồi những cơn lũ dữ dội sau đó lại xói vỡ hệ thống kênh mương vốn đã quá cồng kềnh và cứng nhắc.",
+      "text_tts": "Hạn hán làm cạn kiệt các hồ ba ray. Rồi những cơn lũ dữ dội sau đó lại xói vỡ hệ thống kênh mương vốn đã quá cồng kềnh và cứng nhắc."
+    },
+    {
+      "scene_id": "C3_16",
+      "chapter": 3,
+      "paragraph": 6,
+      "beat_type": "OUTCOME",
+      "text_display": "Lương thực sụp đổ cùng áp lực chiến tranh từ vương quốc Ayutthaya năm 1431. Hoàng gia Khmer buộc phải dời đô về phía Nam, trả lại Angkor cho rừng già.",
+      "text_tts": "Lương thực sụp đổ cùng áp lực chiến tranh từ vương quốc A yút tha ya năm một nghìn bốn trăm ba mươi mốt. Hoàng gia Khơ me buộc phải dời đô về phía Nam, trả lại Ăng co cho rừng già."
+    },
+    {
+      "scene_id": "C4_01",
+      "chapter": 4,
+      "paragraph": 6,
+      "beat_type": "CHAPTER_OPEN",
+      "text_display": "Nếu Óc Eo và Angkor biến mất vì thiên nhiên khắc nghiệt, thì thành phố thứ ba lại mang số phận hoàn toàn trái ngược.",
+      "text_tts": "Nếu Óc Eo và Ăng co biến mất vì thiên nhiên khắc nghiệt, thì thành phố thứ ba lại mang số phận hoàn toàn trái ngược."
+    },
+    {
+      "scene_id": "C4_02",
+      "chapter": 4,
+      "paragraph": 6,
+      "beat_type": "STORY",
+      "text_display": "Chương bốn: Sư Tử Thành, thành phố cổ 1.400 năm bị đóng băng dưới đáy hồ sâu 40 mét ở Trung Quốc.",
+      "text_tts": "Chương bốn, Sư Tử Thành, thành phố cổ một nghìn bốn trăm năm bị đóng băng dưới đáy hồ sâu bốn mươi mét ở Trung Quốc."
+    },
+    {
+      "scene_id": "C4_03",
+      "chapter": 4,
+      "paragraph": 6,
+      "beat_type": "CONTEXT",
+      "text_display": "Nằm dưới chân núi Ngũ Sư ở tỉnh Chiết Giang, Sư Tử Thành xây dựng từ thời nhà Đường khoảng năm 621. Nơi này từng cực kỳ sầm uất suốt hai triều Minh và Thanh.",
+      "text_tts": "Nằm dưới chân núi Ngũ Sư ở tỉnh Chiết Giang, Sư Tử Thành xây dựng từ thời nhà Đường khoảng năm sáu trăm hai mươi mốt. Nơi này từng cực kỳ sầm uất suốt hai triều Minh và Thanh."
+    },
+    {
+      "scene_id": "C4_04",
+      "chapter": 4,
+      "paragraph": 6,
+      "beat_type": "DETAIL",
+      "text_display": "Tòa thành có 5 cổng thành đồ sộ với những con phố lát đá rộng rãi. Dọc phố là hàng trăm ngôi nhà gỗ và cổng đá chạm rồng phượng tinh xảo.",
+      "text_tts": "Tòa thành có năm cổng thành đồ sộ với những con phố lát đá rộng rãi. Dọc phố là hàng trăm ngôi nhà gỗ và cổng đá chạm rồng phượng tinh xảo."
+    },
+    {
+      "scene_id": "C4_05",
+      "chapter": 4,
+      "paragraph": 7,
+      "beat_type": "REHOOK",
+      "text_display": "Khoan đã — không có động đất, không sóng thần, cũng chẳng có giặc ngoại xâm. Vậy ai đã nhấn chìm cả tòa thành lịch sử này?",
+      "text_tts": "Khoan đã, không có động đất, không sóng thần, cũng chẳng có giặc ngoại xâm. Vậy ai đã nhấn chìm cả tòa thành lịch sử này?"
+    },
+    {
+      "scene_id": "C4_06",
+      "chapter": 4,
+      "paragraph": 7,
+      "beat_type": "CAUSE",
+      "text_display": "Câu trả lời chính là bàn tay con người hiện đại. Năm 1959, chính quyền xây đập thủy điện khổng lồ trên sông Tân An để cấp điện cho miền Đông Trung Quốc.",
+      "text_tts": "Câu trả lời chính là bàn tay con người hiện đại. Năm một nghìn chín trăm năm mươi chín, chính quyền xây đập thủy điện khổng lồ trên sông Tân An để cấp điện cho miền Đông Trung Quốc."
+    },
+    {
+      "scene_id": "C4_07",
+      "chapter": 4,
+      "paragraph": 7,
+      "beat_type": "DATA_BOMB",
+      "text_display": "Gần 300.000 người dân buộc phải di dời khỏi quê hương tổ tiên. Nước dâng ngập cả thung lũng, tạo nên hồ nhân tạo Thiên Đảo với hơn 1.078 hòn đảo lớn nhỏ.",
+      "text_tts": "Gần ba trăm nghìn người dân buộc phải di dời khỏi quê hương tổ tiên. Nước dâng ngập cả thung lũng, tạo nên hồ nhân tạo Thiên Đảo với hơn một nghìn không trăm bảy mươi tám hòn đảo lớn nhỏ."
+    },
+    {
+      "scene_id": "C4_08",
+      "chapter": 4,
+      "paragraph": 7,
+      "beat_type": "STORY",
+      "text_display": "Toàn bộ Sư Tử Thành chìm nghỉm ở độ sâu từ 26 đến 40 mét. Suốt hơn 40 năm, thành phố gần như bị thế giới lãng quên dưới làn nước tĩnh lặng.",
+      "text_tts": "Toàn bộ Sư Tử Thành chìm nghỉm ở độ sâu từ hai mươi sáu đến bốn mươi mét. Suốt hơn bốn mươi năm, thành phố gần như bị thế giới lãng quên dưới làn nước tĩnh lặng."
+    },
+    {
+      "scene_id": "C4_09",
+      "chapter": 4,
+      "paragraph": 7,
+      "beat_type": "TWIST",
+      "text_display": "Nhưng điều kỳ diệu xảy ra vào năm 2001 khi các thợ lặn thám hiểm lần đầu chiếu đèn pin xuống đáy hồ tối đen.",
+      "text_tts": "Nhưng điều kỳ diệu xảy ra vào năm hai nghìn không trăm linh một khi các thợ lặn thám hiểm lần đầu chiếu đèn pin xuống đáy hồ tối đen."
+    },
+    {
+      "scene_id": "C4_10",
+      "chapter": 4,
+      "paragraph": 7,
+      "beat_type": "MECHANISM",
+      "text_display": "Làn nước ngọt lạnh, ít dòng chảy và không có nắng gió đã đóng vai trò như một lồng kính bảo tồn hoàn hảo.",
+      "text_tts": "Làn nước ngọt lạnh, ít dòng chảy và không có nắng gió đã đóng vai trò như một lồng kính bảo tồn hoàn hảo."
+    },
+    {
+      "scene_id": "C4_11",
+      "chapter": 4,
+      "paragraph": 7,
+      "beat_type": "DETAIL",
+      "text_display": "Hơn 265 cổng đá chạm khắc chữ Hán, tường thành triều Minh đến cả xà gỗ trong nhà dân vẫn đứng nguyên vẹn. Thời gian như bị đóng băng từ đúng năm 1959.",
+      "text_tts": "Hơn hai trăm sáu mươi lăm cổng đá chạm khắc chữ Hán, tường thành triều Minh đến cả xà gỗ trong nhà dân vẫn đứng nguyên vẹn. Thời gian như bị đóng băng từ đúng năm một nghìn chín trăm năm mươi chín."
+    },
+    {
+      "scene_id": "C4_11B",
+      "chapter": 4,
+      "paragraph": 7,
+      "beat_type": "DETAIL",
+      "text_display": "Mỗi khi thợ lặn chuyên nghiệp hạ xuống làn nước lạnh 10 đến 20 độ C, ánh đèn pin lại lướt qua đôi sư tử đá uy nghi. Những tấm biển khắc niên hiệu vẫn đọc rõ từng nét. Cảm giác như đang bay giữa con phố cổ không một bóng người.",
+      "text_tts": "Mỗi khi thợ lặn chuyên nghiệp hạ xuống làn nước lạnh mười đến hai mươi độ Xê, ánh đèn pin lại lướt qua đôi sư tử đá uy nghi. Những tấm biển khắc niên hiệu vẫn đọc rõ từng nét. Cảm giác như đang bay giữa con phố cổ không một bóng người."
+    },
+    {
+      "scene_id": "C4_12",
+      "chapter": 4,
+      "paragraph": 7,
+      "beat_type": "OUTCOME",
+      "text_display": "Ngày nay, Sư Tử Thành được gọi là Atlantis của phương Đông. Nó cho thấy nước vừa xóa sổ một vùng đất, vừa giữ nguyên ký ức lịch sử.",
+      "text_tts": "Ngày nay, Sư Tử Thành được gọi là Át lan tít của phương Đông. Nó cho thấy nước vừa xóa sổ một vùng đất, vừa giữ nguyên ký ức lịch sử."
+    },
+    {
+      "scene_id": "C5_01",
+      "chapter": 5,
+      "paragraph": 8,
+      "beat_type": "CHAPTER_OPEN",
+      "text_display": "Còn thành phố thứ tư mới thực sự khiến các nhà khảo cổ đau đầu nhất. Nó cổ xưa gấp ba lần Sư Tử Thành và đi trước thời đại hàng nghìn năm.",
+      "text_tts": "Còn thành phố thứ tư mới thực sự khiến các nhà khảo cổ đau đầu nhất. Nó cổ xưa gấp ba lần Sư Tử Thành và đi trước thời đại hàng nghìn năm."
+    },
+    {
+      "scene_id": "C5_02",
+      "chapter": 5,
+      "paragraph": 8,
+      "beat_type": "STORY",
+      "text_display": "Chương năm: Mohenjo-daro, thành phố 4.500 năm với hệ thống cống ngầm khiến kỹ sư hiện đại ngỡ ngàng.",
+      "text_tts": "Chương năm, Mô hen giô Đa rô, thành phố bốn nghìn năm trăm năm với hệ thống cống ngầm khiến kỹ sư hiện đại ngỡ ngàng."
+    },
+    {
+      "scene_id": "C5_03",
+      "chapter": 5,
+      "paragraph": 8,
+      "beat_type": "CONTEXT",
+      "text_display": "Nằm bên bờ sông Ấn thuộc Pakistan ngày nay, Mohenjo-daro là trung tâm rực rỡ bậc nhất của văn minh sông Ấn từ khoảng năm 2500 trước Công nguyên.",
+      "text_tts": "Nằm bên bờ sông Ấn thuộc Pa kít xtan ngày nay, Mô hen giô Đa rô là trung tâm rực rỡ bậc nhất của văn minh sông Ấn từ khoảng năm hai nghìn năm trăm trước Công nguyên."
+    },
+    {
+      "scene_id": "C5_04",
+      "chapter": 5,
+      "paragraph": 8,
+      "beat_type": "DETAIL",
+      "text_display": "Khoảng 40.000 cư dân sống trong những ngôi nhà gạch nung hai tầng quy hoạch vuông góc như bàn cờ. Gạch xây khắp vùng đều chuẩn đúng một tỷ lệ 1:2:4 đáng kinh ngạc.",
+      "text_tts": "Khoảng bốn mươi nghìn cư dân sống trong những ngôi nhà gạch nung hai tầng quy hoạch vuông góc như bàn cờ. Gạch xây khắp vùng đều chuẩn đúng một tỷ lệ một hai bốn đáng kinh ngạc."
+    },
+    {
+      "scene_id": "C5_05",
+      "chapter": 5,
+      "paragraph": 8,
+      "beat_type": "REHOOK",
+      "text_display": "Nhưng chi tiết khiến bất kỳ kỹ sư xây dựng hiện đại nào cũng phải ngả mũ nằm ở ngay dưới lòng đường phố.",
+      "text_tts": "Nhưng chi tiết khiến bất kỳ kỹ sư xây dựng hiện đại nào cũng phải ngả mũ nằm ở ngay dưới lòng đường phố."
+    },
+    {
+      "scene_id": "C5_06",
+      "chapter": 5,
+      "paragraph": 8,
+      "beat_type": "DETAIL",
+      "text_display": "Hầu hết nhà dân đều có phòng tắm riêng và giếng nước sạch. Đường ống thoát nước từ trong nhà nối thẳng ra cống gạch có nắp đậy chạy dọc đại lộ.",
+      "text_tts": "Hầu hết nhà dân đều có phòng tắm riêng và giếng nước sạch. Đường ống thoát nước từ trong nhà nối thẳng ra cống gạch có nắp đậy chạy dọc đại lộ."
+    },
+    {
+      "scene_id": "C5_07",
+      "chapter": 5,
+      "paragraph": 8,
+      "beat_type": "DETAIL",
+      "text_display": "Ở khu thành cao trung tâm còn có Đại Hồ Tắm rộng gần 90 mét vuông. Hồ được chống thấm bằng gạch khít mạch và nhựa đường tự nhiên kiên cố.",
+      "text_tts": "Ở khu thành cao trung tâm còn có Đại Hồ Tắm rộng gần chín mươi mét vuông. Hồ được chống thấm bằng gạch khít mạch và nhựa đường tự nhiên kiên cố."
+    },
+    {
+      "scene_id": "C5_07B",
+      "chapter": 5,
+      "paragraph": 8,
+      "beat_type": "DETAIL",
+      "text_display": "Bên cạnh kiến trúc, thương nhân nơi đây còn dùng bộ quả cân bằng đá được chuẩn hóa chính xác tới từng gam trên khắp vùng rộng hơn một nghìn cây số. Điều đó chứng tỏ một trình độ tổ chức xã hội và thương mại vượt xa trí tưởng tượng của nhiều người về thời đồ đồng.",
+      "text_tts": "Bên cạnh kiến trúc, thương nhân nơi đây còn dùng bộ quả cân bằng đá được chuẩn hóa chính xác tới từng gam trên khắp vùng rộng hơn một nghìn cây số. Điều đó chứng tỏ một trình độ tổ chức xã hội và thương mại vượt xa trí tưởng tượng của nhiều người về thời đồ đồng."
+    },
+    {
+      "scene_id": "C5_08",
+      "chapter": 5,
+      "paragraph": 8,
+      "beat_type": "REHOOK",
+      "text_display": "Kỳ lạ hơn nữa, khi khai quật vào thập niên 1920, các nhà khảo cổ tìm thấy tượng đồng Thiếu nữ nhảy múa tinh xảo. Nhưng lại chẳng thấy cung điện vua chúa hay vũ khí chiến tranh lớn.",
+      "text_tts": "Kỳ lạ hơn nữa, khi khai quật vào thập niên một nghìn chín trăm hai mươi, các nhà khảo cổ tìm thấy tượng đồng Thiếu nữ nhảy múa tinh xảo. Nhưng lại chẳng thấy cung điện vua chúa hay vũ khí chiến tranh lớn."
+    },
+    {
+      "scene_id": "C5_09",
+      "chapter": 5,
+      "paragraph": 9,
+      "beat_type": "MYTH_BUST",
+      "text_display": "Từng có giả thuyết giật gân rằng thành phố bị ngoại bang xâm lược và phá hủy trong một đêm. Nhưng giám định khảo cổ hiện đại đã bác bỏ hoàn toàn câu chuyện đó.",
+      "text_tts": "Từng có giả thuyết giật gân rằng thành phố bị ngoại bang xâm lược và phá hủy trong một đêm. Nhưng giám định khảo cổ hiện đại đã bác bỏ hoàn toàn câu chuyện đó."
+    },
+    {
+      "scene_id": "C5_10",
+      "chapter": 5,
+      "paragraph": 9,
+      "beat_type": "CAUSE",
+      "text_display": "Sự thật lặng lẽ hơn nhiều: khoảng năm 1900 trước Công nguyên, gió mùa Ấn Độ Dương suy yếu kéo dài hàng trăm năm. Dòng sông cổ nuôi sống vùng này dần khô cạn và đổi dòng.",
+      "text_tts": "Sự thật lặng lẽ hơn nhiều, khoảng năm một nghìn chín trăm trước Công nguyên, gió mùa Ấn Độ Dương suy yếu kéo dài hàng trăm năm. Dòng sông cổ nuôi sống vùng này dần khô cạn và đổi dòng."
+    },
+    {
+      "scene_id": "C5_11",
+      "chapter": 5,
+      "paragraph": 9,
+      "beat_type": "CAUSE",
+      "text_display": "Mất nước tưới nông nghiệp và đứt gãy thương mại, cư dân Mohenjo-daro lặng lẽ thu dọn đồ đạc. Họ tản dần về những ngôi làng nhỏ ở phía Đông.",
+      "text_tts": "Mất nước tưới nông nghiệp và đứt gãy thương mại, cư dân Mô hen giô Đa rô lặng lẽ thu dọn đồ đạc. Họ tản dần về những ngôi làng nhỏ ở phía Đông."
+    },
+    {
+      "scene_id": "C5_12",
+      "chapter": 5,
+      "paragraph": 9,
+      "beat_type": "UNSOLVED_HOOK",
+      "text_display": "Bí ẩn lớn nhất còn treo lơ lửng đến tận hôm nay là chữ viết trên hàng nghìn con dấu đá. Suốt một thế kỷ, vẫn chưa ai trên thế giới đọc được.",
+      "text_tts": "Bí ẩn lớn nhất còn treo lơ lửng đến tận hôm nay là chữ viết trên hàng nghìn con dấu đá. Suốt một thế kỷ, vẫn chưa ai trên thế giới đọc được."
+    },
+    {
+      "scene_id": "C6_01",
+      "chapter": 6,
+      "paragraph": 9,
+      "beat_type": "SYNTHESIS",
+      "text_display": "Nhìn lại cả 4 thành phố chôn vùi kỳ lạ nhất châu Á, bạn đã thấy sợi dây chung từ đầu video chưa?",
+      "text_tts": "Nhìn lại cả bốn thành phố chôn vùi kỳ lạ nhất châu Á, bạn đã thấy sợi dây chung từ đầu vi đê ô chưa?"
+    },
+    {
+      "scene_id": "C6_02",
+      "chapter": 6,
+      "paragraph": 9,
+      "beat_type": "SYNTHESIS",
+      "text_display": "Óc Eo, Angkor, Mohenjo-daro và Sư Tử Thành đều vươn lên đỉnh cao nhờ biết thuần hóa dòng nước. Từ kênh đào, hồ baray cho đến hệ thống cống ngầm.",
+      "text_tts": "Óc Eo, Ăng co, Mô hen giô Đa rô và Sư Tử Thành đều vươn lên đỉnh cao nhờ biết thuần hóa dòng nước. Từ kênh đào, hồ ba ray cho đến hệ thống cống ngầm."
+    },
+    {
+      "scene_id": "C6_03",
+      "chapter": 6,
+      "paragraph": 9,
+      "beat_type": "SYNTHESIS",
+      "text_display": "Nhưng khi dòng nước thay đổi vì khí hậu hoặc vì chính tham vọng con người. Ngay cả những đế chế trăm nghìn dân cũng có thể lùi vào im lặng.",
+      "text_tts": "Nhưng khi dòng nước thay đổi vì khí hậu hoặc vì chính tham vọng con người. Ngay cả những đế chế trăm nghìn dân cũng có thể lùi vào im lặng."
+    },
+    {
+      "scene_id": "C6_04",
+      "chapter": 6,
+      "paragraph": 9,
+      "beat_type": "BINGE_BRIDGE",
+      "text_display": "Trong 4 thành phố này, bạn ấn tượng nhất với thương cảng Óc Eo của Việt Nam hay thành cổ dưới nước Sư Tử Thành? Hãy chia sẻ suy nghĩ của bạn bên dưới nhé.",
+      "text_tts": "Trong bốn thành phố này, bạn ấn tượng nhất với thương cảng Óc Eo của Việt Nam hay thành cổ dưới nước Sư Tử Thành? Hãy chia sẻ suy nghĩ của bạn bên dưới nhé."
+    },
+    {
+      "scene_id": "C6_05",
+      "chapter": 6,
+      "paragraph": 9,
+      "beat_type": "BINGE_BRIDGE",
+      "text_display": "Và ở tập phim tài liệu tiếp theo trên kênh Bí Ẩn Bốn Phương, chúng ta sẽ giải mã đại án hiện đại: chuyến bay MH370. Năm mảnh ghép bằng chứng thật giữa Ấn Độ Dương sẽ mở ra điều gì? Hẹn gặp bạn ở tập tới!",
+      "text_tts": "Và ở tập phim tài liệu tiếp theo trên kênh Bí Ẩn Bốn Phương, chúng ta sẽ giải mã đại án hiện đại, chuyến bay Em Hát Ba Bảy Không. Năm mảnh ghép bằng chứng thật giữa Ấn Độ Dương sẽ mở ra điều gì? Hẹn gặp bạn ở tập tới!"
+    }
+  ]
+}

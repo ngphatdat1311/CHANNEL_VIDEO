@@ -1,0 +1,351 @@
+{
+  "version": "12.0-V3",
+  "channel": "TC",
+  "name_vi": "Tiền Bạc Dễ Hiểu",
+  "updated_at": "2026-12-21T00:10:59",
+  "episodes_logged": [
+    {
+      "episode": "TC_S007",
+      "date": "2026-12-20",
+      "score": 8.8,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "TC-0040D1",
+        "TC-3D305B",
+        "TC-627B9F"
+      ],
+      "graduated_fixed": [],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "TC_S008",
+      "date": "2026-12-20",
+      "score": 9.0,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "TC-24CAAF",
+        "TC-6A21DD",
+        "TC-A285B1"
+      ],
+      "graduated_fixed": [],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "TC_V123_ZERO_JITTER_LOCK",
+      "date": "2026-12-20",
+      "score": 8.8,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "TC-D1EFB4",
+        "TC-E6AAD0",
+        "TC-FBF5FE"
+      ],
+      "graduated_fixed": [
+        "TC-MD_0637E5",
+        "TC-MD_98C3A6",
+        "TC-MD_2FD6F8",
+        "TC-MD_EF84AE"
+      ],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "TC_S009",
+      "date": "2026-12-21",
+      "score": 9.2,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "TC-5DEB74",
+        "TC-6DA2D7",
+        "TC-E3BF1C"
+      ],
+      "graduated_fixed": [
+        "TC-0040D1",
+        "TC-627B9F",
+        "TC-3D305B"
+      ],
+      "source": "v12_record_episode"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "TC-MD_0637E5",
+      "key": "MD_0637E5",
+      "category": "visual",
+      "title": "Tri-Layer Hybrid `~55–60%` Quay thật + `~35–40%` Mô hình Tài chính Editorial (`V12.0`)",
+      "rule": "Kết hợp clip 1080p/4K thật cận vật thể với mô hình tờ hóa đơn xé mép, bảng tính chạy số cơ học (odometer) và so sánh trực quan đồng bộ ánh sáng ban ngày.",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "TC-MD_98C3A6",
+      "key": "MD_98C3A6",
+      "category": "culture",
+      "title": "Khớp bối cảnh Việt Nam tuyệt đối (0 tiền USD / 0 tháp Dubai / 0 chữ ngoại ngữ lộ rõ)",
+      "rule": "Khi kể chuyện túi tiền và nhà cửa người Việt, ưu tiên góc cận tay/vật thể trung tính hoặc phố xá Đông Nam Á/Việt Nam thật thay vì clip tiền Mỹ, hóa đơn ngoại ngữ hay skyline Trung Đông/Âu–Mỹ.",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "TC-MD_2FD6F8",
+      "key": "MD_2FD6F8",
+      "category": "audio",
+      "title": "Khóa 1 Model TTS Duy Nhất & Phiên âm số tiền chuẩn (`V12.0`)",
+      "rule": "Mặc định `gemini-3.1-flash-tts-preview` (khóa cứng 1 model xuyên suốt cả tập, không nhảy `3.1 → 2.5` làm đổi màu giọng; `VieNeu Minh Triết T=0.52` chỉ dùng dự phòng toàn bài). Luôn viết `\"vàng bốn số chín\"`, tách viết tắt (`\"ét dây xi\"`) và kiểm nghe 100%.",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "TC-MD_EF84AE",
+      "key": "MD_EF84AE",
+      "category": "audio",
+      "title": "Phụ đề 1 dòng siêu gọn (`≤ 31 ký tự`)",
+      "rule": "Giữ phụ đề 1 dòng duy nhất, đổi nhịp `1,1–1,7s`, kết hợp cắt nhạc cứng (`bgm_cuts`) đúng cú lật (`B02`, `B08`) để người xem điện thoại lướt qua là bị hút ngay.",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "TC-0040D1",
+      "key": null,
+      "category": "pacing",
+      "title": "Nhịp chuyển cảnh B05/B07 còn cắt thẳng chưa có 0.18s crossfade mềm",
+      "rule": "Thêm xfade 0.18s khi chuyển giữa footage thật và thẻ đối chiếu giấy sáng để mượt mắt hơn",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TC_S007"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "TC-627B9F",
+      "key": null,
+      "category": "visual",
+      "title": "Một số câu phụ đề còn 6-7 từ hơi dài trên màn hình nhỏ",
+      "rule": "Giữ trần cứng 4-5 từ mỗi dòng sub giống clip mẫu để người xem liếc 0.2s đọc hết ngay",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TC_S007"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "TC-3D305B",
+      "key": null,
+      "category": "visual",
+      "title": "Chỉ giữ được 2 ảnh gốc sau khi loại ảnh mờ (cảnh báo sàn 3 ảnh)",
+      "rule": "Săn dự phòng thêm 1-2 ảnh macro sắc nét hơn từ đầu Đợt 2/5 để luôn vượt sàn 3 ảnh không bị WARN",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TC_S007"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "TC-A285B1",
+      "key": null,
+      "category": "audio",
+      "title": "Beat B08 đọc hơi nhanh 5.21 w/s so với nhịp 4.1 w/s chung",
+      "rule": "Tách thêm dấu phẩy/ngắt nghỉ nhỏ ở câu giải pháp để người nghe kịp thấm con số",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TC_S008"
+      ]
+    },
+    {
+      "id": "TC-24CAAF",
+      "key": null,
+      "category": "visual",
+      "title": "1 ảnh dự phòng (-hDVFECK798) có độ nét 13.8 hơi mềm hơn ngưỡng 16",
+      "rule": "Ưu tiên lọc ảnh Unsplash sharp >= 18 ngay từ Đợt 2/5 để đạt 0 WARN tuyệt đối",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TC_S008"
+      ]
+    },
+    {
+      "id": "TC-6A21DD",
+      "key": null,
+      "category": "visual",
+      "title": "Cảnh màn hình máy POS đầu video có 1 dòng chữ ngoại ngữ mờ ở góc trên trái",
+      "rule": "Crop sát hơn vào thẻ và phím bấm POS để khung hình trung tính tuyệt đối",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TC_S008"
+      ]
+    },
+    {
+      "id": "TC-FBF5FE",
+      "key": null,
+      "category": "tech",
+      "title": "V12.3 Zero-Jitter: Render đồng bộ canvas.toDataURL + intra-only (-g 1 -bf 0)",
+      "rule": "BẮT BUỘC render mọi cảnh <canvas> bằng render_parallel_v12.mjs V12.3 (đọc đồng bộ canvas.toDataURL, cấm Page.captureScreenshot bất đồng bộ & cấm -c:v copy nối chunk B-frame)",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TC_V123_ZERO_JITTER_LOCK"
+      ]
+    },
+    {
+      "id": "TC-D1EFB4",
+      "key": null,
+      "category": "visual",
+      "title": "V12.3 Zero-Jitter: Bản đồ/giấy nền 2x supersampled offscreen & Fixed-Anchor Typography",
+      "rule": "Pre-render bản đồ/nền giấy lên offscreen canvas 2x (imageSmoothingQuality='high') để zoom/pan mượt 0 rung nét, và khóa tọa độ cố định cho số liệu (cấm số chạy giật đơn vị sang trái/phải)",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TC_V123_ZERO_JITTER_LOCK"
+      ]
+    },
+    {
+      "id": "TC-E6AAD0",
+      "key": null,
+      "category": "tech",
+      "title": "V12.3 Pre-Delivery Smoothness Audit bắt buộc qua qa_check.py --video",
+      "rule": "Trước khi đóng gói Đợt 5/5 trên cả 10 kênh, bắt buộc vượt cổng V12.3 Zero-Jitter trong qa_check.py --video xác nhận 0 khung hình đứng lặp (frozen duplicate frames) trong các cảnh chuyển động",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TC_V123_ZERO_JITTER_LOCK"
+      ]
+    },
+    {
+      "id": "TC-E3BF1C",
+      "key": null,
+      "category": "audio",
+      "title": "API TTS đoạn 2 lượt 1 bị nhảy tông sang giọng nữ trước khi phát hiện và thu lại",
+      "rule": "Giữ bắt buộc bước kiểm tai 100% ở Đợt 3/5 để bắt lỗi đổi giọng giữa các đoạn paragraph",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "TC_S009"
+      ]
+    },
+    {
+      "id": "TC-5DEB74",
+      "key": null,
+      "category": "visual",
+      "title": "Thẻ tĩnh trên nền tĩnh ban đầu bị cổng V12.3 Zero-Jitter bắt khựng khung hình",
+      "rule": "Luôn đặt nền video chuyển động làm mờ mềm + hiệu ứng thở/progress bar mượt 30fps trên mọi thẻ đồ họa",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "TC_S009"
+      ]
+    },
+    {
+      "id": "TC-6DA2D7",
+      "key": null,
+      "category": "pacing",
+      "title": "Câu chốt B09 đọc hơi nhanh 5.49 w/s",
+      "rule": "Thêm dấu phẩy hoặc ngắt nhịp 0.25s trước lời khuyên gửi bố mẹ ở cuối video",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "TC_S009"
+      ]
+    }
+  ],
+  "youtube_signals": {}
+}

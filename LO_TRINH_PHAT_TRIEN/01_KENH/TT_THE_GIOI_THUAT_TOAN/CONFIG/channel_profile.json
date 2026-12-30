@@ -1,0 +1,58 @@
+{
+  "version": "12.0-V3",
+  "channel_code": "TT",
+  "name_vi": "Thế Giới Thuật Toán",
+  "name_en": "World of Algorithms",
+  "monetization_track": "YPP",
+  "sdk_family": "SCIENCE_TECH",
+  "studio_identity": "Tactile Real-World Metaphor × CapCut Tech Edit",
+  "voice_profile": {
+    "primary_engine": "gemini",
+    "gemini_voice": "Achird",
+    "gemini_acting_vi": "Giọng nam trẻ thông minh, hoạt ngôn và dí dỏm (~3.9 từ/giây): giải thích logic cực kỳ dễ hiểu có đầu có đuôi như đang bày ví dụ thực tế trước mặt bạn, nhấn vui và sắc ở cú lật công nghệ, tuyệt đối không nói giọng kỹ thuật khô cứng.",
+    "vieneu_preset": "Quốc Tuấn",
+    "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/TT_ref.wav",
+    "vieneu_temp": 0.52,
+    "gender": "male",
+    "tts_mode": "paragraph",
+    "fallback_engine": "vieneu"
+  },
+  "audio_mix_v12": {
+    "family": "SCIENCE_TECH",
+    "mood": "Minimal pulsing synth/tech curiosity (subtle, crisp, zero rave)",
+    "bgm_db": -16.5,
+    "bgm_eq_cut_hz": 2600,
+    "bgm_eq_cut_db": -3.2,
+    "sc_threshold": 0.045,
+    "sc_ratio": 1.65,
+    "sc_attack_ms": 25,
+    "sc_release_ms": 360,
+    "subtitle_highlight_hex": "#2DD4BF"
+  },
+  "color_system": {
+    "bg": "#F8F7F4",
+    "surface": "#EAE7DF",
+    "ink": "#111827",
+    "primary": "#2B4EFF",
+    "accent": "#FF5C35"
+  },
+  "paths": {
+    "shared_engine_root": "../../02_HE_THONG",
+    "constitution": "../../02_HE_THONG/rules/V12_MASTER_CONSTITUTION.md",
+    "roadmap_master_json": "../../02_HE_THONG/roadmap/06_TT_500.json",
+    "cooldown_state_file": "../../02_HE_THONG/state_per_channel/cooldown_TT.json",
+    "dam_sqlite": "../../02_HE_THONG/state_per_channel/asset_dam_v12.sqlite",
+    "upload_delivery_dir": "SAN_PHAM_DANG",
+    "technical_vault_dir": "../../04_LUU_TRU/HO_SO_KY_THUAT/TT",
+    "learning_dir": "HOC_TAP"
+  },
+  "delivery_policy": {
+    "upload_dir_files": [
+      "video.mp4",
+      "thumbnail.png (or thumbnail_A/B/C.png for Long)",
+      "noi_dung_dang.txt"
+    ],
+    "safe_to_delete_after_upload": true,
+    "technical_vault_preserves_copyright_forever": true
+  }
+}

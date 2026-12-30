@@ -1,0 +1,274 @@
+{
+  "version": "12.0-V3",
+  "channel": "TN",
+  "name_vi": "Tin Rõ Mỗi Ngày",
+  "updated_at": "2026-12-20T19:06:55",
+  "episodes_logged": [
+    {
+      "episode": "TN_S001_V12",
+      "date": "2026-12-20",
+      "score": 8.5,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "TN-3C99F2",
+        "TN-7819E9",
+        "TN-AA9A12"
+      ],
+      "graduated_fixed": [],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "TN_S002_V12",
+      "date": "2026-12-20",
+      "score": 8.6,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "TN-1AB72F",
+        "TN-4EC878",
+        "TN-712677"
+      ],
+      "graduated_fixed": [],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "TN_S003_V12",
+      "date": "2026-12-20",
+      "score": 8.5,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "TN-7717E7",
+        "TN-A5FDC0",
+        "TN-C34CE3"
+      ],
+      "graduated_fixed": [],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "TN_V123_ZERO_JITTER_LOCK",
+      "date": "2026-12-20",
+      "score": 8.8,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "TN-D1EFB4",
+        "TN-E6AAD0",
+        "TN-FBF5FE"
+      ],
+      "graduated_fixed": [
+        "TN-7819E9",
+        "TN-AA9A12",
+        "TN-3C99F2"
+      ],
+      "source": "v12_record_episode"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "TN-7819E9",
+      "key": null,
+      "category": "audio",
+      "title": "Nhịp câu B08 hơi gấp (5.62 w/s > 5.45)",
+      "rule": "Khi viết câu ngắn 15-18 từ ở đoạn cuối cần chèn dấu phẩy hoặc tách nhịp thở nhẹ để tốc độ đọc không vượt 5.2 w/s",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TN_S001_V12"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "TN-AA9A12",
+      "key": null,
+      "category": "visual",
+      "title": "Clip cầu sông 44.2s ban đầu tối hơn mặt bằng ban ngày (36% pixel xanh đậm)",
+      "rule": "Luôn cân bằng phơi sáng ngay ở bước chuẩn hóa clip cho các cảnh mặt nước/bóng râm để tránh chênh sáng giữa các cảnh ban ngày",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TN_S001_V12"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "TN-3C99F2",
+      "key": null,
+      "category": "visual",
+      "title": "Một vài cụm phụ đề cuối câu bị lẻ 2-3 từ (như 'làn hạn chế,')",
+      "rule": "Tinh chỉnh thuật toán chia cụm phụ đề V12.2 gộp cụm lẻ <= 2 từ vào cụm liền trước nếu tổng <= 5 từ và <= 24 ký tự",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TN_S001_V12"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "TN-1AB72F",
+      "key": null,
+      "category": "pacing",
+      "title": "Cắt sang clip hạt cà phê ở 28.88s sớm khoảng 1.2s khi lời thoại vẫn đang nói 'lắp ráp điện tử' (30.0s)",
+      "rule": "Khi tách 1 beat thành 2 clip hình, bắt buộc tra mốc giây chính xác của từ khóa trong word_timestamps.json thay vì chia đôi đều thời lượng beat",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TN_S002_V12"
+      ]
+    },
+    {
+      "id": "TN-4EC878",
+      "key": null,
+      "category": "audio",
+      "title": "Câu liệt kê 3 vế B08 đọc hơi nhanh (5.62 w/s > 5.45)",
+      "rule": "Tránh viết câu liệt kê dài 3 vế nối phẩy ở cuối đoạn; tách thành 2 câu ngắn gọn có dấu chấm để giữ tốc độ tự nhiên <= 5.0 w/s",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TN_S002_V12"
+      ]
+    },
+    {
+      "id": "TN-712677",
+      "key": null,
+      "category": "visual",
+      "title": "Khung bàn laptop 46.5s hơi sáng gắt ở phần vỏ máy trắng do gamma=1.35",
+      "rule": "Khi nâng sáng clip có vùng trắng lớn (laptop/giấy), giới hạn brightness <= 0.08 và gamma <= 1.18 để giữ chi tiết vùng sáng",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TN_S002_V12"
+      ]
+    },
+    {
+      "id": "TN-7717E7",
+      "key": null,
+      "category": "audio",
+      "title": "Hai câu dài B01 (5.60 w/s) và B04 (5.64 w/s) vượt ngưỡng cảnh báo 5.45 w/s",
+      "rule": "Giữ độ dài mỗi câu <= 20 từ và tách thành 2 câu có dấu chấm thay vì nối dài bằng dấu gạch ngang/phẩy để đạt 0 WARN tốc độ",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TN_S003_V12"
+      ]
+    },
+    {
+      "id": "TN-A5FDC0",
+      "key": null,
+      "category": "culture",
+      "title": "Clip ga tàu 34.5s (119568.mp4) lộ biển tên ga nước ngoài '80 St-Hudson St' khi đang nói về Metro số 1 TP.HCM",
+      "rule": "Khi lọc mắt thật ở Đợt 2 cho chủ đề Việt Nam, kiểm kỹ biển hiệu nền và loại bỏ clip lộ biển tên đường/ga tiếng Anh hoặc nước ngoài",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TN_S003_V12"
+      ]
+    },
+    {
+      "id": "TN-C34CE3",
+      "key": null,
+      "category": "culture",
+      "title": "Clip vỉa hè đi bộ 50.2s (389491.mp4) có lá đỏ mùa thu ôn đới, hơi lệch khí hậu nhiệt đới Việt Nam",
+      "rule": "Ưu tiên cảnh vỉa hè cây xanh nhiệt đới hoặc góc cận chân người đi bộ trung tính cho chủ đề đô thị Việt Nam",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TN_S003_V12"
+      ]
+    },
+    {
+      "id": "TN-FBF5FE",
+      "key": null,
+      "category": "tech",
+      "title": "V12.3 Zero-Jitter: Render đồng bộ canvas.toDataURL + intra-only (-g 1 -bf 0)",
+      "rule": "BẮT BUỘC render mọi cảnh <canvas> bằng render_parallel_v12.mjs V12.3 (đọc đồng bộ canvas.toDataURL, cấm Page.captureScreenshot bất đồng bộ & cấm -c:v copy nối chunk B-frame)",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TN_V123_ZERO_JITTER_LOCK"
+      ]
+    },
+    {
+      "id": "TN-D1EFB4",
+      "key": null,
+      "category": "visual",
+      "title": "V12.3 Zero-Jitter: Bản đồ/giấy nền 2x supersampled offscreen & Fixed-Anchor Typography",
+      "rule": "Pre-render bản đồ/nền giấy lên offscreen canvas 2x (imageSmoothingQuality='high') để zoom/pan mượt 0 rung nét, và khóa tọa độ cố định cho số liệu (cấm số chạy giật đơn vị sang trái/phải)",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TN_V123_ZERO_JITTER_LOCK"
+      ]
+    },
+    {
+      "id": "TN-E6AAD0",
+      "key": null,
+      "category": "tech",
+      "title": "V12.3 Pre-Delivery Smoothness Audit bắt buộc qua qa_check.py --video",
+      "rule": "Trước khi đóng gói Đợt 5/5 trên cả 10 kênh, bắt buộc vượt cổng V12.3 Zero-Jitter trong qa_check.py --video xác nhận 0 khung hình đứng lặp (frozen duplicate frames) trong các cảnh chuyển động",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "TN_V123_ZERO_JITTER_LOCK"
+      ]
+    }
+  ],
+  "youtube_signals": {}
+}

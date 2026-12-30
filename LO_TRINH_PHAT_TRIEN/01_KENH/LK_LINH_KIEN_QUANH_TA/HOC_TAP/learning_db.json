@@ -1,0 +1,345 @@
+{
+  "version": "12.0-V3",
+  "channel": "LK",
+  "name_vi": "Linh Kiện Quanh Ta",
+  "updated_at": "2026-12-22T02:11:50",
+  "episodes_logged": [
+    {
+      "episode": "LK_V123_ZERO_JITTER_LOCK",
+      "date": "2026-12-20",
+      "score": 8.8,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "LK-D1EFB4",
+        "LK-E6AAD0",
+        "LK-FBF5FE"
+      ],
+      "graduated_fixed": [],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "LK_NGAY_006",
+      "date": "2026-12-21",
+      "score": 8.3,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "LK-157469",
+        "LK-690942",
+        "LK-C7BE29"
+      ],
+      "graduated_fixed": [],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "LK_NGAY_007",
+      "date": "2026-12-21",
+      "score": 8.4,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "LK-2E5144",
+        "LK-3BD524",
+        "LK-A66F56"
+      ],
+      "graduated_fixed": [],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "LK_NGAY_008",
+      "date": "2026-12-21",
+      "score": 8.5,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "LK-923F8F",
+        "LK-C73B0A",
+        "LK-F9470A"
+      ],
+      "graduated_fixed": [
+        "LK-FBF5FE",
+        "LK-D1EFB4",
+        "LK-E6AAD0"
+      ],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "LK_LONG_01",
+      "date": "2026-12-22",
+      "score": 8.6,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "LK-42CB04",
+        "LK-54E199",
+        "LK-93CFC4"
+      ],
+      "graduated_fixed": [
+        "LK-157469",
+        "LK-690942",
+        "LK-C7BE29"
+      ],
+      "source": "v12_record_episode"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "LK-FBF5FE",
+      "key": null,
+      "category": "tech",
+      "title": "V12.3 Zero-Jitter: Render đồng bộ canvas.toDataURL + intra-only (-g 1 -bf 0)",
+      "rule": "BẮT BUỘC render mọi cảnh <canvas> bằng render_parallel_v12.mjs V12.3 (đọc đồng bộ canvas.toDataURL, cấm Page.captureScreenshot bất đồng bộ & cấm -c:v copy nối chunk B-frame)",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LK_V123_ZERO_JITTER_LOCK"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "LK-D1EFB4",
+      "key": null,
+      "category": "visual",
+      "title": "V12.3 Zero-Jitter: Bản đồ/giấy nền 2x supersampled offscreen & Fixed-Anchor Typography",
+      "rule": "Pre-render bản đồ/nền giấy lên offscreen canvas 2x (imageSmoothingQuality='high') để zoom/pan mượt 0 rung nét, và khóa tọa độ cố định cho số liệu (cấm số chạy giật đơn vị sang trái/phải)",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LK_V123_ZERO_JITTER_LOCK"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "LK-E6AAD0",
+      "key": null,
+      "category": "tech",
+      "title": "V12.3 Pre-Delivery Smoothness Audit bắt buộc qua qa_check.py --video",
+      "rule": "Trước khi đóng gói Đợt 5/5 trên cả 10 kênh, bắt buộc vượt cổng V12.3 Zero-Jitter trong qa_check.py --video xác nhận 0 khung hình đứng lặp (frozen duplicate frames) trong các cảnh chuyển động",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "LK_V123_ZERO_JITTER_LOCK"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "LK-157469",
+      "key": null,
+      "category": "audio",
+      "title": "Tốc độ VieNeu Minh Triết trung bình 3.57 w/s hơi chậm hơn mục tiêu Short 4.10–4.65 w/s",
+      "rule": "Ưu tiên thử key Gemini 3.1 Puck trước; nếu fallback VieNeu thì rút ngắn dấu phẩy/khoảng nghỉ đoạn xuống 0.14s để đạt 4.0–4.4 w/s tự nhiên",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "LK_NGAY_006"
+      ],
+      "fixed_at": "2026-12-22"
+    },
+    {
+      "id": "LK-690942",
+      "key": null,
+      "category": "visual",
+      "title": "Clip nguồn Pixabay đôi khi có tên sai nội dung (5180 là đĩa than) hoặc baked-in duplicate frames (202987)",
+      "rule": "Luôn đối chiếu đúng số thứ tự file trong contact sheet khi copy và áp setpts=N/(30*TB) + mpdecimate ngay từ đầu để tránh phải nén lại MP4",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "LK_NGAY_006"
+      ],
+      "fixed_at": "2026-12-22"
+    },
+    {
+      "id": "LK-C7BE29",
+      "key": null,
+      "category": "visual",
+      "title": "Mô hình mặt cắt X-Ray PBR có nhãn phụ kiện gọn nhưng chưa có kính lúp phóng đại thực tế lên ảnh mạch thật ở…",
+      "rule": "Ở tập LK tiếp theo, bổ sung hiệu ứng kính lúp soi linh kiện trực tiếp lên ảnh chụp PCB thật ở đoạn giữa để tăng cảm giác Hands-On Teardown",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "LK_NGAY_006"
+      ],
+      "fixed_at": "2026-12-22"
+    },
+    {
+      "id": "LK-A66F56",
+      "key": null,
+      "category": "audio",
+      "title": "Tốc độ đọc trung bình VieNeu Minh Triết đạt 3.14 w/s (56.3s) vẫn hơi chậm hơn chuẩn Short 4.10–4.65 w/s",
+      "rule": "Khi dùng fallback VieNeu trên Short, rút độ dài kịch bản xuống ~195–205 từ để giữ thời lượng 46–52s dồn dập hơn",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "LK_NGAY_007"
+      ]
+    },
+    {
+      "id": "LK-2E5144",
+      "key": null,
+      "category": "tech",
+      "title": "2 clip Wikimedia Commons (real_03_mainboard_asm, real_05_typing_work) chỉ đạt 1280x720 nên khi cắt dọc 9:16…",
+      "rule": "Khi Pixabay bị chặn 429, chỉ chọn clip Wikimedia >= 1920x1080 hoặc ưu tiên ảnh chụp thật 3K–6K zoom mượt sub-pixel để giữ độ nét tuyệt đối",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "LK_NGAY_007"
+      ]
+    },
+    {
+      "id": "LK-3BD524",
+      "key": null,
+      "category": "visual",
+      "title": "Cảnh kính lúp soi cuộn biến áp đồng (t=17.5s) vẫn còn một góc nhỏ tấm biển bảo tàng ở sát mép dưới bên phải",
+      "rule": "Lần sau dùng ảnh bảo tàng kỹ thuật cần crop mạnh hơn (>= 1.28x) hoặc che khéo góc biển chú thích để 100% không còn chữ nước ngoài ở rìa khung",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "LK_NGAY_007"
+      ]
+    },
+    {
+      "id": "LK-C73B0A",
+      "key": null,
+      "category": "pacing",
+      "title": "Một vài cue phụ đề do Whisper tách từ bị rơi 1 từ đơn lẻ ('cái,', 'được.') làm nhịp đọc mắt hơi vụn ở…",
+      "rule": "Gộp các cue ngắn 1 từ vào câu liền trước trong phu_de_vi.srt trước khi render overlay để mỗi cue giữ 3–6 từ tròn nghĩa",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "LK_NGAY_008"
+      ]
+    },
+    {
+      "id": "LK-F9470A",
+      "key": null,
+      "category": "audio",
+      "title": "Tốc độ trung bình VieNeu Minh Triết đạt 3.45 w/s vẫn thấp nhẹ dưới ngưỡng WARN 3.65 w/s (dù thời lượng 47.4s…",
+      "rule": "Tiếp tục kiểm tra quota Gemini 3.1 Puck ở phiên mới; nếu fallback VieNeu thì rút khoảng nghỉ đoạn thêm một chút để đạt >= 3.7 w/s",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "LK_NGAY_008"
+      ]
+    },
+    {
+      "id": "LK-923F8F",
+      "key": null,
+      "category": "visual",
+      "title": "Cảnh real_01_boiling_water.mp4 (t=0.8s và t=39.5s) lặp lại cùng 1 nồi nước sôi dù khác mốc thời gian",
+      "rule": "Nên dùng 2 cảnh hoàn toàn khác vật thể (ấm siêu tốc điện mở nắp vs bếp nước sôi) để độ đa dạng thị giác cao hơn ở tập sau",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "LK_NGAY_008"
+      ]
+    },
+    {
+      "id": "LK-54E199",
+      "key": null,
+      "category": "visual",
+      "title": "Kho video thật 1080p ngang cho Long mới đạt 10 clip (phải bù thêm 41 ảnh 4K-6K dùng PIL AFFINE push-in) nên…",
+      "rule": "Ở tập Long tiếp theo, săn trước 20–25 clip 1080p+ ngang từ Wikimedia/Pexels/Pixabay để nâng tỷ lệ real-motion video lên >= 45% thời lượng",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "evidence": [
+        "LK_LONG_01"
+      ]
+    },
+    {
+      "id": "LK-42CB04",
+      "key": null,
+      "category": "tech",
+      "title": "Phải chạy 2 lượt ghép MP4 vì lượt 1 dùng FFmpeg zoompan gây giật bước nguyên ở t=532s và clip Wikimedia có…",
+      "rule": "Chuẩn hóa vĩnh viễn PIL Image.Transform.AFFINE 64-bit float cho mọi ảnh tĩnh (cấm FFmpeg zoompan) và luôn cắt -ss 1.5–2.0s đầu các clip Wikimedia ngay từ lần ghép đầu tiên",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "evidence": [
+        "LK_LONG_01"
+      ]
+    },
+    {
+      "id": "LK-93CFC4",
+      "key": null,
+      "category": "audio",
+      "title": "Gemini 3.1 Puck có 1 đoạn (para_04 lúc 02:33–03:28) bị lệch sang giọng miền Nam khi xoay key API — chỉ phát…",
+      "rule": "Luôn nghe kiểm định đủ từng đoạn sau khi thu Long trên Gemini 3.1 để bắt lệch vùng miền ngay trước khi hòa âm BGM/Foley",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "evidence": [
+        "LK_LONG_01"
+      ]
+    }
+  ],
+  "youtube_signals": {}
+}

@@ -1,0 +1,1027 @@
+{
+  "episode": "LK_LONG_01",
+  "channel": "LK",
+  "format": "long",
+  "lines": [
+    {
+      "id": "l001",
+      "paragraph": 1,
+      "text_display": "Một cú rò điện bình nóng lạnh chỉ mất 0,2 giây để làm tim ngừng đập.",
+      "text_tts": "Một cú rò điện bình nóng lạnh chỉ mất không phẩy hai giây để làm tim ngừng đập."
+    },
+    {
+      "id": "l002",
+      "paragraph": 1,
+      "text_display": "Thứ duy nhất chắn giữa bạn và nguồn 220 Vôn lại nằm sau nút chữ T bé xíu trên tủ điện.",
+      "text_tts": "Thứ duy nhất chắn giữa bạn và nguồn 220 Vôn lại nằm sau nút chữ T bé xíu trên tủ điện."
+    },
+    {
+      "id": "l003",
+      "paragraph": 1,
+      "text_display": "Thế nhưng 90 phần trăm gia đình Việt đóng nắp tủ suốt nhiều năm mà chưa từng bấm thử.",
+      "text_tts": "Thế nhưng 90 phần trăm gia đình Việt đóng nắp tủ suốt nhiều năm mà chưa từng bấm thử."
+    },
+    {
+      "id": "l004",
+      "paragraph": 1,
+      "text_display": "Cuối năm trời lạnh, bình nóng lạnh, nồi lẩu điện và máy sưởi chạy hết công suất cùng lúc.",
+      "text_tts": "Cuối năm trời lạnh, bình nóng lạnh, nồi lẩu điện và máy sưởi chạy hết công suất cùng lúc."
+    },
+    {
+      "id": "l005",
+      "paragraph": 1,
+      "text_display": "Khoan đã, aptomat tổng trong tủ điện nhà bạn có thực sự cứu được người khi rò điện không?",
+      "text_tts": "Khoan đã, aptomat tổng trong tủ điện nhà bạn có thực sự cứu được người khi rò điện không?"
+    },
+    {
+      "id": "l006",
+      "paragraph": 1,
+      "text_display": "Sự thật phũ phàng: chiếc aptomat phổ biến nhất trong hàng triệu ngôi nhà chỉ bảo vệ sợi dây đồng.",
+      "text_tts": "Sự thật phũ phàng: chiếc aptomat phổ biến nhất trong hàng triệu ngôi nhà chỉ bảo vệ sợi dây đồng."
+    },
+    {
+      "id": "l007",
+      "paragraph": 1,
+      "text_display": "Nó hoàn toàn không có nhiệm vụ cứu mạng bạn khi bị điện giật!",
+      "text_tts": "Nó hoàn toàn không có nhiệm vụ cứu mạng bạn khi bị điện giật!"
+    },
+    {
+      "id": "l008",
+      "paragraph": 1,
+      "text_display": "Chạm dây lửa 220 Vôn, chiếc cầu dao thường đó sẽ đứng nhìn trơ trơ không hề nhảy.",
+      "text_tts": "Chạm dây lửa 220 Vôn, chiếc cầu dao thường đó sẽ đứng nhìn trơ trơ không hề nhảy."
+    },
+    {
+      "id": "l009",
+      "paragraph": 1,
+      "text_display": "Để chặn cả cháy nhà lẫn điện giật, hệ thống điện chuẩn dựng lên pháo đài năm lớp.",
+      "text_tts": "Để chặn cả cháy nhà lẫn điện giật, hệ thống điện chuẩn dựng lên pháo đài năm lớp."
+    },
+    {
+      "id": "l010",
+      "paragraph": 1,
+      "text_display": "Năm linh kiện cơ khí và điện từ này đứng gác 24 trên 7 trong tường và ổ cắm nhà bạn.",
+      "text_tts": "Năm linh kiện cơ khí và điện từ này đứng gác 24 trên 7 trong tường và ổ cắm nhà bạn."
+    },
+    {
+      "id": "l011",
+      "paragraph": 1,
+      "text_display": "Lưu ý an toàn: tuyệt đối không tự mở tủ điện hay tháo ổ cắm 220 Vôn tại nhà.",
+      "text_tts": "Lưu ý an toàn: tuyệt đối không tự mở tủ điện hay tháo ổ cắm 220 Vôn tại nhà."
+    },
+    {
+      "id": "l012",
+      "paragraph": 1,
+      "text_display": "Mọi phần mổ xẻ hôm nay đều phân tích trên thiết bị đã ngắt điện hoàn toàn.",
+      "text_tts": "Mọi phần mổ xẻ hôm nay đều phân tích trên thiết bị đã ngắt điện hoàn toàn."
+    },
+    {
+      "id": "l013",
+      "paragraph": 2,
+      "text_display": "Nào, cùng mở hồ sơ năm vệ sĩ thầm lặng, bắt đầu từ lớp khiên đầu tiên: MCB.",
+      "text_tts": "Nào, cùng mở hồ sơ năm vệ sĩ thầm lặng, bắt đầu từ lớp khiên đầu tiên: Mờ Xê Bê."
+    },
+    {
+      "id": "l014",
+      "paragraph": 2,
+      "text_display": "Bên ngoài là khối nhựa trắng có một cần gạt, in mã quen thuộc như C16 hay C20.",
+      "text_tts": "Bên ngoài là khối nhựa trắng có một cần gạt, in mã quen thuộc như Xê 16 hay Xê 20."
+    },
+    {
+      "id": "l015",
+      "paragraph": 2,
+      "text_display": "Nhiều người tưởng bên trong có chip thông minh đo dòng mỗi giây.",
+      "text_tts": "Nhiều người tưởng bên trong có chip thông minh đo dòng mỗi giây."
+    },
+    {
+      "id": "l016",
+      "paragraph": 2,
+      "text_display": "Ai ngờ bổ đôi ra, bên trong thuần cơ khí và điện từ, chạy bền hàng chục năm không cần nguồn nuôi!",
+      "text_tts": "Ai ngờ bổ đôi ra, bên trong thuần cơ khí và điện từ, chạy bền hàng chục năm không cần nguồn nuôi!"
+    },
+    {
+      "id": "l017",
+      "paragraph": 2,
+      "text_display": "Hãy tưởng tượng dây điện âm tường như một ống nước cao áp.",
+      "text_tts": "Hãy tưởng tượng dây điện âm tường như một ống nước cao áp."
+    },
+    {
+      "id": "l018",
+      "paragraph": 2,
+      "text_display": "Cắm cùng lúc bếp từ, nồi lẩu, ấm siêu tốc và lò nướng vào một nhánh nhỏ làm dòng tăng vọt.",
+      "text_tts": "Cắm cùng lúc bếp từ, nồi lẩu, ấm siêu tốc và lò nướng vào một nhánh nhỏ làm dòng tăng vọt."
+    },
+    {
+      "id": "l019",
+      "paragraph": 2,
+      "text_display": "Lõi đồng nóng rực, vỏ nhựa chảy nhũn rồi bốc cháy âm ỉ ngay trong tường.",
+      "text_tts": "Lõi đồng nóng rực, vỏ nhựa chảy nhũn rồi bốc cháy âm ỉ ngay trong tường."
+    },
+    {
+      "id": "l020",
+      "paragraph": 2,
+      "text_display": "Để chặn cháy nhà, mỗi chiếc MCB chuẩn IEC 60898-1 giấu sẵn hai cơ cấu ngắt độc lập.",
+      "text_tts": "Để chặn cháy nhà, mỗi chiếc Mờ Xê Bê chuẩn I E C 60898 gạch 1 giấu sẵn hai cơ cấu ngắt độc lập."
+    },
+    {
+      "id": "l021",
+      "paragraph": 2,
+      "text_display": "Một cơ cấu cắt chậm cho quá tải, và một cơ cấu cắt siêu tốc cho chập mạch.",
+      "text_tts": "Một cơ cấu cắt chậm cho quá tải, và một cơ cấu cắt siêu tốc cho chập mạch."
+    },
+    {
+      "id": "l022",
+      "paragraph": 2,
+      "text_display": "Tầng cắt chậm dùng một thanh lưỡng kim.",
+      "text_tts": "Tầng cắt chậm dùng một thanh lưỡng kim."
+    },
+    {
+      "id": "l023",
+      "paragraph": 2,
+      "text_display": "Nó chạy đúng nguyên lý đĩa lưỡng kim trong ấm siêu tốc: hai lá kim loại giãn nở khác nhau ép dính làm một.",
+      "text_tts": "Nó chạy đúng nguyên lý đĩa lưỡng kim trong ấm siêu tốc: hai lá kim loại giãn nở khác nhau ép dính làm một."
+    },
+    {
+      "id": "l024",
+      "paragraph": 2,
+      "text_display": "Khi dòng vượt nhẹ định mức, nhiệt tích tụ khiến một mặt giãn dài nhanh hơn mặt kia.",
+      "text_tts": "Khi dòng vượt nhẹ định mức, nhiệt tích tụ khiến một mặt giãn dài nhanh hơn mặt kia."
+    },
+    {
+      "id": "l025",
+      "paragraph": 2,
+      "text_display": "Thanh kim loại từ từ uốn cong, đẩy bật chốt lò xo làm cần gạt sập \"tách\" cắt điện.",
+      "text_tts": "Thanh kim loại từ từ uốn cong, đẩy bật chốt lò xo làm cần gạt sập \"tách\" cắt điện."
+    },
+    {
+      "id": "l026",
+      "paragraph": 3,
+      "text_display": "Vì sao nó phải cắt chậm thay vì nhảy ngay?",
+      "text_tts": "Vì sao nó phải cắt chậm thay vì nhảy ngay?"
+    },
+    {
+      "id": "l027",
+      "paragraph": 3,
+      "text_display": "Bởi lúc tủ lạnh, máy bơm hay điều hòa khởi động, dòng điện luôn vọt cao trong một hai giây đầu.",
+      "text_tts": "Bởi lúc tủ lạnh, máy bơm hay điều hòa khởi động, dòng điện luôn vọt cao trong một hai giây đầu."
+    },
+    {
+      "id": "l028",
+      "paragraph": 3,
+      "text_display": "Nếu nhảy ngay, nhà bạn cứ bật máy bơm lên là tối om cả nhà!",
+      "text_tts": "Nếu nhảy ngay, nhà bạn cứ bật máy bơm lên là tối om cả nhà!"
+    },
+    {
+      "id": "l029",
+      "paragraph": 3,
+      "text_display": "Chuẩn IEC 60898-1 khóa rõ đường cong cắt nhiệt ở 30 độ C.",
+      "text_tts": "Chuẩn I E C 60898 gạch 1 khóa rõ đường cong cắt nhiệt ở 30 độ C."
+    },
+    {
+      "id": "l030",
+      "paragraph": 3,
+      "text_display": "Tại 1,13 lần định mức — như aptomat 16 Ampe gánh 18 Ampe — nó chưa được nhảy trong một giờ.",
+      "text_tts": "Tại một phẩy mười ba lần định mức, như aptomat 16 Ampe gánh 18 Ampe, nó chưa được nhảy trong một giờ."
+    },
+    {
+      "id": "l031",
+      "paragraph": 3,
+      "text_display": "Nhưng lên 1,45 lần — khoảng 23 Ampe — nó bắt buộc phải cắt trong dưới một giờ.",
+      "text_tts": "Nhưng lên một phẩy bốn lăm lần, khoảng 23 Ampe, nó bắt buộc phải cắt trong dưới một giờ."
+    },
+    {
+      "id": "l032",
+      "paragraph": 3,
+      "text_display": "Nhờ vậy vỏ nhựa dây đồng chưa kịp chảy thì điện đã ngắt gọn.",
+      "text_tts": "Nhờ vậy vỏ nhựa dây đồng chưa kịp chảy thì điện đã ngắt gọn."
+    },
+    {
+      "id": "l033",
+      "paragraph": 3,
+      "text_display": "Nhưng khoan đã, điều gì xảy ra nếu dây lửa chạm thẳng dây nguội gây chập mạch?",
+      "text_tts": "Nhưng khoan đã, điều gì xảy ra nếu dây lửa chạm thẳng dây nguội gây chập mạch?"
+    },
+    {
+      "id": "l034",
+      "paragraph": 3,
+      "text_display": "Lúc ngắn mạch, dòng phóng vọt lên hàng trăm, thậm chí hàng nghìn Ampe tức thì!",
+      "text_tts": "Lúc ngắn mạch, dòng phóng vọt lên hàng trăm, thậm chí hàng nghìn Ampe tức thì!"
+    },
+    {
+      "id": "l035",
+      "paragraph": 3,
+      "text_display": "Chờ thanh lưỡng kim uốn cong thì dây đồng đã nổ tóe lửa cháy phòng rồi.",
+      "text_tts": "Chờ thanh lưỡng kim uốn cong thì dây đồng đã nổ tóe lửa cháy phòng rồi."
+    },
+    {
+      "id": "l036",
+      "paragraph": 3,
+      "text_display": "Lúc này vệ sĩ thứ hai trong MCB ra tay: cuộn dây điện từ quấn quanh lõi sắt.",
+      "text_tts": "Lúc này vệ sĩ thứ hai trong Mờ Xê Bê ra tay: cuộn dây điện từ quấn quanh lõi sắt."
+    },
+    {
+      "id": "l037",
+      "paragraph": 3,
+      "text_display": "Khi chập mạch, dòng khổng lồ biến cuộn dây thành nam châm điện siêu mạnh.",
+      "text_tts": "Khi chập mạch, dòng khổng lồ biến cuộn dây thành nam châm điện siêu mạnh."
+    },
+    {
+      "id": "l038",
+      "paragraph": 3,
+      "text_display": "Lõi sắt giật phăng như búa máy, đập vào lẫy cơ khí và cắt mạch trong dưới 10 mili-giây!",
+      "text_tts": "Lõi sắt giật phăng như búa máy, đập vào lẫy cơ khí và cắt mạch trong dưới 10 mili-giây!"
+    },
+    {
+      "id": "l039",
+      "paragraph": 3,
+      "text_display": "Chưa tới 0,01 giây để dập tắt một cú ngắn mạch kinh hoàng.",
+      "text_tts": "Chưa tới không phẩy không một giây để dập tắt một cú ngắn mạch kinh hoàng."
+    },
+    {
+      "id": "l040",
+      "paragraph": 4,
+      "text_display": "Đó cũng là ý nghĩa chữ B, C, D in ngay trước số Ampe trên mặt aptomat.",
+      "text_tts": "Đó cũng là ý nghĩa chữ B, C, D in ngay trước số Ampe trên mặt aptomat."
+    },
+    {
+      "id": "l041",
+      "paragraph": 4,
+      "text_display": "Loại B cắt tức thời ở 3 đến 5 lần định mức, hợp cho nhánh chiếu sáng.",
+      "text_tts": "Loại B cắt tức thời ở 3 đến 5 lần định mức, hợp cho nhánh chiếu sáng."
+    },
+    {
+      "id": "l042",
+      "paragraph": 4,
+      "text_display": "Loại C — phổ biến nhất ở nhà Việt như C16, C20 — cắt ở 5 đến 10 lần để điều hòa thoải mái đề-pa.",
+      "text_tts": "Loại C, phổ biến nhất ở nhà Việt như Xê 16, Xê 20, cắt ở 5 đến 10 lần để điều hòa thoải mái đề-pa."
+    },
+    {
+      "id": "l043",
+      "paragraph": 4,
+      "text_display": "Loại D chịu được dòng khởi động 10 đến 20 lần cho động cơ công nghiệp lớn.",
+      "text_tts": "Loại D chịu được dòng khởi động 10 đến 20 lần cho động cơ công nghiệp lớn."
+    },
+    {
+      "id": "l044",
+      "paragraph": 4,
+      "text_display": "Chưa hết, góc dưới MCB còn giấu một bộ phận ít ai biết: buồng dập hồ quang.",
+      "text_tts": "Chưa hết, góc dưới Mờ Xê Bê còn giấu một bộ phận ít ai biết: buồng dập hồ quang."
+    },
+    {
+      "id": "l045",
+      "paragraph": 4,
+      "text_display": "Khi tách tiếp điểm lúc dòng nghìn Ampe đang chảy, khe không khí bùng tia hồ quang nóng vài nghìn độ C.",
+      "text_tts": "Khi tách tiếp điểm lúc dòng nghìn Ampe đang chảy, khe không khí bùng tia hồ quang nóng vài nghìn độ C."
+    },
+    {
+      "id": "l046",
+      "paragraph": 4,
+      "text_display": "Buồng dập gồm chục lá thép xếp song song như mang cá ngay sát tiếp điểm.",
+      "text_tts": "Buồng dập gồm chục lá thép xếp song song như mang cá ngay sát tiếp điểm."
+    },
+    {
+      "id": "l047",
+      "paragraph": 4,
+      "text_display": "Từ trường đẩy tia lửa vào khe lá thép, xẻ nhỏ ra hàng chục đoạn rồi dập tắt trong tích tắc.",
+      "text_tts": "Từ trường đẩy tia lửa vào khe lá thép, xẻ nhỏ ra hàng chục đoạn rồi dập tắt trong tích tắc."
+    },
+    {
+      "id": "l048",
+      "paragraph": 4,
+      "text_display": "Nghe tới đây, MCB có vẻ hoàn hảo: chống quá tải, cắt chập 0,01 giây, dập cả hồ quang.",
+      "text_tts": "Nghe tới đây, Mờ Xê Bê có vẻ hoàn hảo: chống quá tải, cắt chập không phẩy không một giây, dập cả hồ quang."
+    },
+    {
+      "id": "l049",
+      "paragraph": 4,
+      "text_display": "Nhưng đây chính là cú lật rùng mình nhất!",
+      "text_tts": "Nhưng đây chính là cú lật rùng mình nhất!"
+    },
+    {
+      "id": "l050",
+      "paragraph": 4,
+      "text_display": "MCB C16 cần ít nhất 16 Ampe — tức 16.000 mili-ampe — mới bắt đầu nóng thanh lưỡng kim.",
+      "text_tts": "Mờ Xê Bê Xê 16 cần ít nhất 16 Ampe, tức 16 nghìn mili-ampe, mới bắt đầu nóng thanh lưỡng kim."
+    },
+    {
+      "id": "l051",
+      "paragraph": 4,
+      "text_display": "Còn cơ thể người chịu được bao nhiêu dòng điện đi qua tim?",
+      "text_tts": "Còn cơ thể người chịu được bao nhiêu dòng điện đi qua tim?"
+    },
+    {
+      "id": "l052",
+      "paragraph": 4,
+      "text_display": "Theo chuẩn sinh lý điện giật IEC 60479-1 với điện lưới 50 Héc:",
+      "text_tts": "Theo chuẩn sinh lý điện giật I E C 60479 gạch 1 với điện lưới 50 Héc:"
+    },
+    {
+      "id": "l053",
+      "paragraph": 5,
+      "text_display": "Chỉ 10 đến 20 mili-ampe là cơ tay co cứng, không thể tự buông dây điện.",
+      "text_tts": "Chỉ 10 đến 20 mili-ampe là cơ tay co cứng, không thể tự buông dây điện."
+    },
+    {
+      "id": "l054",
+      "paragraph": 5,
+      "text_display": "Lên 30 đến 50 mili-ampe, lồng ngực ép chặt và nhịp tim loạn cực kỳ nguy hiểm.",
+      "text_tts": "Lên 30 đến 50 mili-ampe, lồng ngực ép chặt và nhịp tim loạn cực kỳ nguy hiểm."
+    },
+    {
+      "id": "l055",
+      "paragraph": 5,
+      "text_display": "Chạm 200 đến 250 mili-ampe trong 0,2 giây, tim có thể rung thất và ngừng bơm máu ngay lập tức!",
+      "text_tts": "Chạm 200 đến 250 mili-ampe trong không phẩy hai giây, tim có thể rung thất và ngừng bơm máu ngay lập tức!"
+    },
+    {
+      "id": "l056",
+      "paragraph": 5,
+      "text_display": "50 mili-ampe đã đe dọa tính mạng, còn MCB 16 Ampe phải tới 16.000 mili-ampe mới để mắt tới.",
+      "text_tts": "50 mili-ampe đã đe dọa tính mạng, còn Mờ Xê Bê 16 Ampe phải tới 16 nghìn mili-ampe mới để mắt tới."
+    },
+    {
+      "id": "l057",
+      "paragraph": 5,
+      "text_display": "Lệch nhau gấp hơn 300 lần!",
+      "text_tts": "Lệch nhau gấp hơn 300 lần!"
+    },
+    {
+      "id": "l058",
+      "paragraph": 5,
+      "text_display": "Đứng chân trần trên nền nhà tắm ướt chạm dây lửa, dòng 100 mili-ampe phóng qua người bạn.",
+      "text_tts": "Đứng chân trần trên nền nhà tắm ướt chạm dây lửa, dòng 100 mili-ampe phóng qua người bạn."
+    },
+    {
+      "id": "l059",
+      "paragraph": 5,
+      "text_display": "Với MCB thường, dòng đó chỉ nhỏ ngang bóng đèn ngủ nên nó cứ cấp điện đều đều!",
+      "text_tts": "Với Mờ Xê Bê thường, dòng đó chỉ nhỏ ngang bóng đèn ngủ nên nó cứ cấp điện đều đều!"
+    },
+    {
+      "id": "l060",
+      "paragraph": 5,
+      "text_display": "Vậy ai đủ tinh mắt phát hiện dòng rò bé xíu 30 mili-ampe để cứu người trong tích tắc?",
+      "text_tts": "Vậy ai đủ tinh mắt phát hiện dòng rò bé xíu 30 mili-ampe để cứu người trong tích tắc?"
+    },
+    {
+      "id": "l061",
+      "paragraph": 5,
+      "text_display": "Đó là vệ sĩ cứu mạng số hai: aptomat chống giật — mã kỹ thuật RCCB hoặc RCBO.",
+      "text_tts": "Đó là vệ sĩ cứu mạng số hai: aptomat chống giật, mã kỹ thuật Rờ Xê Xê Bê hoặc Rờ Xê Bê Ô."
+    },
+    {
+      "id": "l062",
+      "paragraph": 5,
+      "text_display": "Nhận diện bên ngoài cực dễ: cạnh cần gạt luôn có nút nhỏ ghi chữ T kèm dòng 30 mili-ampe.",
+      "text_tts": "Nhận diện bên ngoài cực dễ: cạnh cần gạt luôn có nút nhỏ ghi chữ T kèm dòng 30 mili-ampe."
+    },
+    {
+      "id": "l063",
+      "paragraph": 5,
+      "text_display": "Bên trong vỏ nhựa giấu một kiệt tác điện từ: lõi biến dòng hình xuyến.",
+      "text_tts": "Bên trong vỏ nhựa giấu một kiệt tác điện từ: lõi biến dòng hình xuyến."
+    },
+    {
+      "id": "l064",
+      "paragraph": 5,
+      "text_display": "Để hiểu trong 10 giây, hãy tưởng tượng ông bảo vệ siêu khó tính đứng gác cổng tòa nhà.",
+      "text_tts": "Để hiểu trong 10 giây, hãy tưởng tượng ông bảo vệ siêu khó tính đứng gác cổng tòa nhà."
+    },
+    {
+      "id": "l065",
+      "paragraph": 5,
+      "text_display": "Ông ta làm đúng một việc theo định luật Kirchhoff: đếm số người vào và số người ra.",
+      "text_tts": "Ông ta làm đúng một việc theo định luật Kiếc-hốp: đếm số người vào và số người ra."
+    },
+    {
+      "id": "l066",
+      "paragraph": 6,
+      "text_display": "Dây Lửa đưa điện vào thiết bị, còn dây Nguội dẫn dòng quay về.",
+      "text_tts": "Dây Lửa đưa điện vào thiết bị, còn dây Nguội dẫn dòng quay về."
+    },
+    {
+      "id": "l067",
+      "paragraph": 6,
+      "text_display": "Khi bình nóng lạnh chạy ổn, dây Lửa vào 10 Ampe thì dây Nguội về cũng tròn 10 Ampe.",
+      "text_tts": "Khi bình nóng lạnh chạy ổn, dây Lửa vào 10 Ampe thì dây Nguội về cũng tròn 10 Ampe."
+    },
+    {
+      "id": "l068",
+      "paragraph": 6,
+      "text_display": "Hai sợi dây luồn ngược chiều nhau xuyên qua một vòng lõi sắt hình bánh vòng.",
+      "text_tts": "Hai sợi dây luồn ngược chiều nhau xuyên qua một vòng lõi sắt hình bánh vòng."
+    },
+    {
+      "id": "l069",
+      "paragraph": 6,
+      "text_display": "Hai dòng bằng nhau ngược chiều khiến hai từ trường triệt tiêu về đúng số 0!",
+      "text_tts": "Hai dòng bằng nhau ngược chiều khiến hai từ trường triệt tiêu về đúng số 0!"
+    },
+    {
+      "id": "l070",
+      "paragraph": 6,
+      "text_display": "Ông bảo vệ thấy 100 người vào đủ 100 người ra nên ung dung giữ điện đóng.",
+      "text_tts": "Ông bảo vệ thấy 100 người vào đủ 100 người ra nên ung dung giữ điện đóng."
+    },
+    {
+      "id": "l071",
+      "paragraph": 6,
+      "text_display": "Nhưng ngay lúc bình nóng lạnh rò điện ra người bạn, một dòng 30 mili-ampe rẽ ngang xuống đất.",
+      "text_tts": "Nhưng ngay lúc bình nóng lạnh rò điện ra người bạn, một dòng 30 mili-ampe rẽ ngang xuống đất."
+    },
+    {
+      "id": "l072",
+      "paragraph": 6,
+      "text_display": "Dây Lửa vẫn đi 10,000 Ampe, nhưng dây Nguội chỉ thu về 9,970 Ampe!",
+      "text_tts": "Dây Lửa vẫn đi mười phẩy không không không Ampe, nhưng dây Nguội chỉ thu về chín phẩy chín bảy không Ampe!"
+    },
+    {
+      "id": "l073",
+      "paragraph": 6,
+      "text_display": "Thiếu đúng 30 mili-ampe biến mất không quay về theo đường cũ!",
+      "text_tts": "Thiếu đúng 30 mili-ampe biến mất không quay về theo đường cũ!"
+    },
+    {
+      "id": "l074",
+      "paragraph": 6,
+      "text_display": "Hai từ trường mất cân bằng, lập tức sinh dòng cảm ứng trong cuộn dây quấn quanh lõi xuyến.",
+      "text_tts": "Hai từ trường mất cân bằng, lập tức sinh dòng cảm ứng trong cuộn dây quấn quanh lõi xuyến."
+    },
+    {
+      "id": "l075",
+      "paragraph": 6,
+      "text_display": "Tín hiệu đánh thức rơ-le giật sập cả hai cực điện trong chớp mắt!",
+      "text_tts": "Tín hiệu đánh thức rơ-le giật sập cả hai cực điện trong chớp mắt!"
+    },
+    {
+      "id": "l076",
+      "paragraph": 6,
+      "text_display": "Theo chuẩn IEC 61008-1 cho aptomat chống giật 30 mili-ampe:",
+      "text_tts": "Theo chuẩn I E C 61008 gạch 1 cho aptomat chống giật 30 mili-ampe:"
+    },
+    {
+      "id": "l077",
+      "paragraph": 6,
+      "text_display": "Tại 30 mili-ampe, nó cắt dưới 300 mili-giây; tại 60 mili-ampe dưới 150 mili-giây.",
+      "text_tts": "Tại 30 mili-ampe, nó cắt dưới 300 mili-giây; tại 60 mili-ampe dưới 150 mili-giây."
+    },
+    {
+      "id": "l078",
+      "paragraph": 6,
+      "text_display": "Khi dòng rò vọt lên 150 đến 250 mili-ampe — vùng gây rung thất — nó cắt sạch trong dưới 40 mili-giây!",
+      "text_tts": "Khi dòng rò vọt lên 150 đến 250 mili-ampe, vùng gây rung thất, nó cắt sạch trong dưới 40 mili-giây!"
+    },
+    {
+      "id": "l079",
+      "paragraph": 6,
+      "text_display": "0,04 giây — nhanh gấp 7 lần một cái chớp mắt của con người!",
+      "text_tts": "không phẩy không bốn giây, nhanh gấp 7 lần một cái chớp mắt của con người!"
+    },
+    {
+      "id": "l080",
+      "paragraph": 7,
+      "text_display": "Bạn mới kịp thấy tê nhói, nguồn điện đã bị chặt đứt trước khi tim kịp tổn thương.",
+      "text_tts": "Bạn mới kịp thấy tê nhói, nguồn điện đã bị chặt đứt trước khi tim kịp tổn thương."
+    },
+    {
+      "id": "l081",
+      "paragraph": 7,
+      "text_display": "Phân biệt gọn RCCB và RCBO trong một câu nhé.",
+      "text_tts": "Phân biệt gọn Rờ Xê Xê Bê và Rờ Xê Bê Ô trong một câu nhé."
+    },
+    {
+      "id": "l082",
+      "paragraph": 7,
+      "text_display": "RCCB chỉ chống giật nên phải lắp kèm MCB; còn RCBO gộp cả chống chập lẫn chống giật vào một khối.",
+      "text_tts": "Rờ Xê Xê Bê chỉ chống giật nên phải lắp kèm Mờ Xê Bê; còn Rờ Xê Bê Ô gộp cả chống chập lẫn chống giật vào một khối."
+    },
+    {
+      "id": "l083",
+      "paragraph": 7,
+      "text_display": "Giờ mới tới bí mật của nút chữ T ở đầu video!",
+      "text_tts": "Giờ mới tới bí mật của nút chữ T ở đầu video!"
+    },
+    {
+      "id": "l084",
+      "paragraph": 7,
+      "text_display": "Nó không phải công tắc cơ bấm chơi cho vui.",
+      "text_tts": "Nó không phải công tắc cơ bấm chơi cho vui."
+    },
+    {
+      "id": "l085",
+      "paragraph": 7,
+      "text_display": "Bên trong, nút T nối với điện trở tạo dòng rò giả lập đấu vòng qua lõi xuyến.",
+      "text_tts": "Bên trong, nút T nối với điện trở tạo dòng rò giả lập đấu vòng qua lõi xuyến."
+    },
+    {
+      "id": "l086",
+      "paragraph": 7,
+      "text_display": "Bấm nút T, một dòng trên 30 mili-ampe chạy tắt một chiều qua lõi sắt.",
+      "text_tts": "Bấm nút T, một dòng trên 30 mili-ampe chạy tắt một chiều qua lõi sắt."
+    },
+    {
+      "id": "l087",
+      "paragraph": 7,
+      "text_display": "Giống như cho \"người đóng thế\" trèo tường ra ngoài xem ông bảo vệ còn tỉnh không!",
+      "text_tts": "Giống như cho \"người đóng thế\" trèo tường ra ngoài xem ông bảo vệ còn tỉnh không!"
+    },
+    {
+      "id": "l088",
+      "paragraph": 7,
+      "text_display": "Vì sao hãng khuyên mỗi tháng bấm thử nút T một lần?",
+      "text_tts": "Vì sao hãng khuyên mỗi tháng bấm thử nút T một lần?"
+    },
+    {
+      "id": "l089",
+      "paragraph": 7,
+      "text_display": "Vì aptomat nằm im trong tủ ẩm nhiều năm rất dễ kẹt trục lò xo bởi mùa nồm và gỉ sét.",
+      "text_tts": "Vì aptomat nằm im trong tủ ẩm nhiều năm rất dễ kẹt trục lò xo bởi mùa nồm và gỉ sét."
+    },
+    {
+      "id": "l090",
+      "paragraph": 7,
+      "text_display": "Không bấm thử định kỳ, tới ngày rò thật, chiếc aptomat kẹt chết sẽ lừa bạn rằng cả nhà đang an toàn!",
+      "text_tts": "Không bấm thử định kỳ, tới ngày rò thật, chiếc aptomat kẹt chết sẽ lừa bạn rằng cả nhà đang an toàn!"
+    },
+    {
+      "id": "l091",
+      "paragraph": 7,
+      "text_display": "Nhưng khoan đã, RCBO siêu đỉnh vậy vẫn có đúng một điểm mù chết người.",
+      "text_tts": "Nhưng khoan đã, Rờ Xê Bê Ô siêu đỉnh vậy vẫn có đúng một điểm mù chết người."
+    },
+    {
+      "id": "l092",
+      "paragraph": 7,
+      "text_display": "Đứng trên ghế gỗ khô cách điện hoàn toàn, rồi hai tay chạm CÙNG LÚC dây Lửa và dây Nguội.",
+      "text_tts": "Đứng trên ghế gỗ khô cách điện hoàn toàn, rồi hai tay chạm CÙNG LÚC dây Lửa và dây Nguội."
+    },
+    {
+      "id": "l093",
+      "paragraph": 7,
+      "text_display": "Dòng điện xuyên qua ngực bạn rồi quay đủ 100 phần trăm về dây Nguội, không lọt xuống đất!",
+      "text_tts": "Dòng điện xuyên qua ngực bạn rồi quay đủ 100 phần trăm về dây Nguội, không lọt xuống đất!"
+    },
+    {
+      "id": "l094",
+      "paragraph": 8,
+      "text_display": "Lõi xuyến đếm dòng đi bằng hệt dòng về nên tưởng bạn là bóng đèn đang sáng và không nhảy!",
+      "text_tts": "Lõi xuyến đếm dòng đi bằng hệt dòng về nên tưởng bạn là bóng đèn đang sáng và không nhảy!"
+    },
+    {
+      "id": "l095",
+      "paragraph": 8,
+      "text_display": "Bởi vậy lắp RCBO rồi vẫn tuyệt đối không được chạm tay vào dây điện sống.",
+      "text_tts": "Bởi vậy lắp Rờ Xê Bê Ô rồi vẫn tuyệt đối không được chạm tay vào dây điện sống."
+    },
+    {
+      "id": "l096",
+      "paragraph": 8,
+      "text_display": "Chưa hết! RCBO chỉ nhảy SAU KHI dòng rò đã chạy ra ngoài.",
+      "text_tts": "Chưa hết! Rờ Xê Bê Ô chỉ nhảy SAU KHI dòng rò đã chạy ra ngoài."
+    },
+    {
+      "id": "l097",
+      "paragraph": 8,
+      "text_display": "Có cách nào cắt điện vỏ máy giặt hay bình nóng lạnh NGAY TRƯỚC KHI tay bạn kịp chạm vào không?",
+      "text_tts": "Có cách nào cắt điện vỏ máy giặt hay bình nóng lạnh NGAY TRƯỚC KHI tay bạn kịp chạm vào không?"
+    },
+    {
+      "id": "l098",
+      "paragraph": 8,
+      "text_display": "Câu trả lời là CÓ — đó là vệ sĩ số ba: dây nối đất bảo vệ PE, lộ ra ở chân thứ ba trên phích cắm!",
+      "text_tts": "Câu trả lời là CÓ, đó là vệ sĩ số ba: dây nối đất bảo vệ Pê E, lộ ra ở chân thứ ba trên phích cắm!"
+    },
+    {
+      "id": "l099",
+      "paragraph": 8,
+      "text_display": "Thế nhưng có một nghịch lý ở Việt Nam khiến kỹ sư điện nào thấy cũng lạnh sống lưng.",
+      "text_tts": "Thế nhưng có một nghịch lý ở Việt Nam khiến kỹ sư điện nào thấy cũng lạnh sống lưng."
+    },
+    {
+      "id": "l100",
+      "paragraph": 8,
+      "text_display": "Trên mạng, những video bày cách lấy kìm bẻ gãy chân thứ ba hút hơn 80 nghìn lượt xem!",
+      "text_tts": "Trên mạng, những video bày cách lấy kìm bẻ gãy chân thứ ba hút hơn 80 nghìn lượt xem!"
+    },
+    {
+      "id": "l101",
+      "paragraph": 8,
+      "text_display": "Chỉ vì mua máy giặt, lò vi sóng hay ấm siêu tốc có phích ba chân mà ổ tường cũ chỉ hai lỗ.",
+      "text_tts": "Chỉ vì mua máy giặt, lò vi sóng hay ấm siêu tốc có phích ba chân mà ổ tường cũ chỉ hai lỗ."
+    },
+    {
+      "id": "l102",
+      "paragraph": 8,
+      "text_display": "Nhiều người tiện tay bẻ phăng chân giữa vứt sọt rác rồi cắm dùng ngon ơ!",
+      "text_tts": "Nhiều người tiện tay bẻ phăng chân giữa vứt sọt rác rồi cắm dùng ngon ơ!"
+    },
+    {
+      "id": "l103",
+      "paragraph": 8,
+      "text_display": "Khoan đã, hãy nhìn kỹ chiếc chân bạn vừa vứt đi!",
+      "text_tts": "Khoan đã, hãy nhìn kỹ chiếc chân bạn vừa vứt đi!"
+    },
+    {
+      "id": "l104",
+      "paragraph": 8,
+      "text_display": "Trên phích ba chân chuẩn, chân nối đất ở giữa luôn DÀI HƠN hai chân còn lại.",
+      "text_tts": "Trên phích ba chân chuẩn, chân nối đất ở giữa luôn DÀI HƠN hai chân còn lại."
+    },
+    {
+      "id": "l105",
+      "paragraph": 8,
+      "text_display": "Nó giữ quy tắc \"vào trước, ra sau\": vỏ máy nối đất an toàn TRƯỚC KHI nguồn 220 Vôn chạm vào.",
+      "text_tts": "Nó giữ quy tắc \"vào trước, ra sau\": vỏ máy nối đất an toàn TRƯỚC KHI nguồn 220 Vôn chạm vào."
+    },
+    {
+      "id": "l106",
+      "paragraph": 9,
+      "text_display": "Lúc rút ra, điện 220 Vôn ngắt sạch trước khi đường nối đất rời ổ cắm.",
+      "text_tts": "Lúc rút ra, điện 220 Vôn ngắt sạch trước khi đường nối đất rời ổ cắm."
+    },
+    {
+      "id": "l107",
+      "paragraph": 9,
+      "text_display": "Để hiểu sợi dây vàng sọc xanh lá này, chỉ cần nhớ: dòng điện cực kỳ lười biếng!",
+      "text_tts": "Để hiểu sợi dây vàng sọc xanh lá này, chỉ cần nhớ: dòng điện cực kỳ lười biếng!"
+    },
+    {
+      "id": "l108",
+      "paragraph": 9,
+      "text_display": "Có hai lối song song về đất, nó luôn đổ dồn vào đường có điện trở nhỏ nhất.",
+      "text_tts": "Có hai lối song song về đất, nó luôn đổ dồn vào đường có điện trở nhỏ nhất."
+    },
+    {
+      "id": "l109",
+      "paragraph": 9,
+      "text_display": "Da người ướt trong nhà tắm có điện trở khoảng 1.000 đến 2.000 Ôm.",
+      "text_tts": "Da người ướt trong nhà tắm có điện trở khoảng 1 nghìn đến 2 nghìn Ôm."
+    },
+    {
+      "id": "l110",
+      "paragraph": 9,
+      "text_display": "Còn sợi dây đồng nối đất chuẩn xuống cọc tiếp địa chỉ vài Ôm — dễ đi hơn cơ thể người hàng trăm lần!",
+      "text_tts": "Còn sợi dây đồng nối đất chuẩn xuống cọc tiếp địa chỉ vài Ôm, dễ đi hơn cơ thể người hàng trăm lần!"
+    },
+    {
+      "id": "l111",
+      "paragraph": 9,
+      "text_display": "So hai kịch bản khi dây lửa trong máy giặt rung lâu bị tróc vỏ chạm khung thép.",
+      "text_tts": "So hai kịch bản khi dây lửa trong máy giặt rung lâu bị tróc vỏ chạm khung thép."
+    },
+    {
+      "id": "l112",
+      "paragraph": 9,
+      "text_display": "Kịch bản một: bạn đã bẻ chân thứ ba, hoặc nhà không có dây tiếp địa.",
+      "text_tts": "Kịch bản một: bạn đã bẻ chân thứ ba, hoặc nhà không có dây tiếp địa."
+    },
+    {
+      "id": "l113",
+      "paragraph": 9,
+      "text_display": "Máy đứng trên chân cao su cách điện nên không có dòng thoát xuống đất, RCBO vẫn nằm im.",
+      "text_tts": "Máy đứng trên chân cao su cách điện nên không có dòng thoát xuống đất, Rờ Xê Bê Ô vẫn nằm im."
+    },
+    {
+      "id": "l114",
+      "paragraph": 9,
+      "text_display": "Cả vỏ thép máy giặt biến thành cái bẫy 220 Vôn im lặng chờ sẵn.",
+      "text_tts": "Cả vỏ thép máy giặt biến thành cái bẫy 220 Vôn im lặng chờ sẵn."
+    },
+    {
+      "id": "l115",
+      "paragraph": 9,
+      "text_display": "Lúc bạn đi chân trần mở cửa lấy quần áo, cơ thể bạn biến thành cầu xả điện xuống nền gạch ướt!",
+      "text_tts": "Lúc bạn đi chân trần mở cửa lấy quần áo, cơ thể bạn biến thành cầu xả điện xuống nền gạch ướt!"
+    },
+    {
+      "id": "l116",
+      "paragraph": 9,
+      "text_display": "Kịch bản hai: phích nguyên ba chân và ổ tường có dây nối đất PE xuống cọc đất chuẩn.",
+      "text_tts": "Kịch bản hai: phích nguyên ba chân và ổ tường có dây nối đất Pê E xuống cọc đất chuẩn."
+    },
+    {
+      "id": "l117",
+      "paragraph": 9,
+      "text_display": "Ngay giây phút dây lửa chạm khẽ vỏ thép, dòng điện thấy ngay đường cao tốc là dây đồng nối đất!",
+      "text_tts": "Ngay giây phút dây lửa chạm khẽ vỏ thép, dòng điện thấy ngay đường cao tốc là dây đồng nối đất!"
+    },
+    {
+      "id": "l118",
+      "paragraph": 9,
+      "text_display": "Nó xả ào xuống đất trong vài phần nghìn giây.",
+      "text_tts": "Nó xả ào xuống đất trong vài phần nghìn giây."
+    },
+    {
+      "id": "l119",
+      "paragraph": 10,
+      "text_display": "Lõi xuyến RCBO lập tức phát hiện hụt dòng và sập điện cả phòng NGAY TRƯỚC KHI bạn bước vào!",
+      "text_tts": "Lõi xuyến Rờ Xê Bê Ô lập tức phát hiện hụt dòng và sập điện cả phòng NGAY TRƯỚC KHI bạn bước vào!"
+    },
+    {
+      "id": "l120",
+      "paragraph": 10,
+      "text_display": "Nhà có tiếp địa chuẩn cũng hết hẳn cảm giác tê đầu ngón tay khi chạm vỏ nhôm laptop đang sạc.",
+      "text_tts": "Nhà có tiếp địa chuẩn cũng hết hẳn cảm giác tê đầu ngón tay khi chạm vỏ nhôm laptop đang sạc."
+    },
+    {
+      "id": "l121",
+      "paragraph": 10,
+      "text_display": "Nhưng cẩn thận cú lừa nhận thức rất nhiều gia đình hay dính!",
+      "text_tts": "Nhưng cẩn thận cú lừa nhận thức rất nhiều gia đình hay dính!"
+    },
+    {
+      "id": "l122",
+      "paragraph": 10,
+      "text_display": "Mua ổ cắm kéo dài ba lỗ xịn nhưng dây âm tường nhà chỉ có hai dây Lửa và Nguội.",
+      "text_tts": "Mua ổ cắm kéo dài ba lỗ xịn nhưng dây âm tường nhà chỉ có hai dây Lửa và Nguội."
+    },
+    {
+      "id": "l123",
+      "paragraph": 10,
+      "text_display": "Thì lỗ thứ ba kia chỉ là miếng đồng nằm lơ lửng, không hề xả được dòng rò!",
+      "text_tts": "Thì lỗ thứ ba kia chỉ là miếng đồng nằm lơ lửng, không hề xả được dòng rò!"
+    },
+    {
+      "id": "l124",
+      "paragraph": 10,
+      "text_display": "Khi xây sửa nhà, hãy nhờ thợ điện đi tiếp địa chuẩn cho bình nóng lạnh, máy giặt và bếp từ.",
+      "text_tts": "Khi xây sửa nhà, hãy nhờ thợ điện đi tiếp địa chuẩn cho bình nóng lạnh, máy giặt và bếp từ."
+    },
+    {
+      "id": "l125",
+      "paragraph": 10,
+      "text_display": "Ổ tường cũ hai lỗ thì dùng đầu chuyển phù hợp hoặc nhờ thợ nâng cấp, đừng bao giờ bẻ chân thứ ba.",
+      "text_tts": "Ổ tường cũ hai lỗ thì dùng đầu chuyển phù hợp hoặc nhờ thợ nâng cấp, đừng bao giờ bẻ chân thứ ba."
+    },
+    {
+      "id": "l126",
+      "paragraph": 10,
+      "text_display": "Khoan đã! Tủ điện đã đủ MCB, RCBO lẫn dây nối đất.",
+      "text_tts": "Khoan đã! Tủ điện đã đủ Mờ Xê Bê, Rờ Xê Bê Ô lẫn dây nối đất."
+    },
+    {
+      "id": "l127",
+      "paragraph": 10,
+      "text_display": "Vậy vì sao mùa lạnh cuối năm vẫn liên tiếp cháy bàn ăn từ nồi lẩu điện, máy sưởi hay ổ cắm kéo dài?",
+      "text_tts": "Vậy vì sao mùa lạnh cuối năm vẫn liên tiếp cháy bàn ăn từ nồi lẩu điện, máy sưởi hay ổ cắm kéo dài?"
+    },
+    {
+      "id": "l128",
+      "paragraph": 10,
+      "text_display": "Lạ ở chỗ aptomat ngoài tủ điện hoàn toàn không nhảy cho tới khi khói đen bốc mù mịt!",
+      "text_tts": "Lạ ở chỗ aptomat ngoài tủ điện hoàn toàn không nhảy cho tới khi khói đen bốc mù mịt!"
+    },
+    {
+      "id": "l129",
+      "paragraph": 10,
+      "text_display": "Đó là lúc vệ sĩ số bốn và số năm lên tiếng ngay tại thiết bị sát bên bạn.",
+      "text_tts": "Đó là lúc vệ sĩ số bốn và số năm lên tiếng ngay tại thiết bị sát bên bạn."
+    },
+    {
+      "id": "l130",
+      "paragraph": 10,
+      "text_display": "Vệ sĩ số bốn bé bằng hạt đậu nhưng mang sứ mệnh bi tráng: cầu chì nhiệt — TCO.",
+      "text_tts": "Vệ sĩ số bốn bé bằng hạt đậu nhưng mang sứ mệnh bi tráng: cầu chì nhiệt, Tê Xê Ô."
+    },
+    {
+      "id": "l131",
+      "paragraph": 11,
+      "text_display": "Nó nằm ép sát mâm nhiệt trong nồi cơm điện, ấm siêu tốc, máy sấy tóc và quạt sưởi.",
+      "text_tts": "Nó nằm ép sát mâm nhiệt trong nồi cơm điện, ấm siêu tốc, máy sấy tóc và quạt sưởi."
+    },
+    {
+      "id": "l132",
+      "paragraph": 11,
+      "text_display": "Khi rơ-le nhiệt chính bị tia lửa hàn dính chặt không nhả, mâm đốt nóng vọt lên 200 đến 300 độ C.",
+      "text_tts": "Khi rơ-le nhiệt chính bị tia lửa hàn dính chặt không nhả, mâm đốt nóng vọt lên 200 đến 300 độ C."
+    },
+    {
+      "id": "l133",
+      "paragraph": 11,
+      "text_display": "Đáng sợ ở chỗ dòng điện vẫn giữ đúng mức 7 hay 8 Ampe nên MCB lẫn RCBO ngoài tủ không nhảy!",
+      "text_tts": "Đáng sợ ở chỗ dòng điện vẫn giữ đúng mức 7 hay 8 Ampe nên Mờ Xê Bê lẫn Rờ Xê Bê Ô ngoài tủ không nhảy!"
+    },
+    {
+      "id": "l134",
+      "paragraph": 11,
+      "text_display": "Thứ duy nhất chặn hỏa hoạn lúc đó là ống cầu chì nhiệt ép sát mâm đốt.",
+      "text_tts": "Thứ duy nhất chặn hỏa hoạn lúc đó là ống cầu chì nhiệt ép sát mâm đốt."
+    },
+    {
+      "id": "l135",
+      "paragraph": 11,
+      "text_display": "Bên trong chứa viên sáp hữu cơ hoặc hợp kim nóng chảy chuẩn 130 hay 185 độ C giữ chốt lò xo.",
+      "text_tts": "Bên trong chứa viên sáp hữu cơ hoặc hợp kim nóng chảy chuẩn 130 hay 185 độ C giữ chốt lò xo."
+    },
+    {
+      "id": "l136",
+      "paragraph": 11,
+      "text_display": "Khi nhiệt vượt ngưỡng, viên sáp lập tức tan chảy, lò xo bung phăng kéo đứt lìa tiếp điểm vĩnh viễn!",
+      "text_tts": "Khi nhiệt vượt ngưỡng, viên sáp lập tức tan chảy, lò xo bung phăng kéo đứt lìa tiếp điểm vĩnh viễn!"
+    },
+    {
+      "id": "l137",
+      "paragraph": 11,
+      "text_display": "Cầu chì nhiệt là linh kiện cảm tử: nó hy sinh đúng một lần duy nhất và không tự hồi phục.",
+      "text_tts": "Cầu chì nhiệt là linh kiện cảm tử: nó hy sinh đúng một lần duy nhất và không tự hồi phục."
+    },
+    {
+      "id": "l138",
+      "paragraph": 11,
+      "text_display": "Nếu máy đã đứt cầu chì nhiệt, bộ điều nhiệt chính chắc chắn hỏng — tuyệt đối không nối tắt dùng cố!",
+      "text_tts": "Nếu máy đã đứt cầu chì nhiệt, bộ điều nhiệt chính chắc chắn hỏng, tuyệt đối không nối tắt dùng cố!"
+    },
+    {
+      "id": "l139",
+      "paragraph": 11,
+      "text_display": "Và vệ sĩ số năm — thủ phạm đứng sau vô số vụ cháy nổ mùa đông: thanh kẹp đồng trong ổ cắm!",
+      "text_tts": "Và vệ sĩ số năm, thủ phạm đứng sau vô số vụ cháy nổ mùa đông: thanh kẹp đồng trong ổ cắm!"
+    },
+    {
+      "id": "l140",
+      "paragraph": 11,
+      "text_display": "Mổ đôi hai ổ cắm vỏ ngoài giống hệt nhau: một chiếc trôi nổi siêu rẻ và một chiếc chuẩn kỹ thuật.",
+      "text_tts": "Mổ đôi hai ổ cắm vỏ ngoài giống hệt nhau: một chiếc trôi nổi siêu rẻ và một chiếc chuẩn kỹ thuật."
+    },
+    {
+      "id": "l141",
+      "paragraph": 11,
+      "text_display": "Bên trong ổ rẻ là mấy lá sắt mạ vàng mỏng tang cho giống đồng, hàn nối lem nhem.",
+      "text_tts": "Bên trong ổ rẻ là mấy lá sắt mạ vàng mỏng tang cho giống đồng, hàn nối lem nhem."
+    },
+    {
+      "id": "l142",
+      "paragraph": 12,
+      "text_display": "Cắm nồi lẩu điện hay máy sưởi 2.000 Oát, dòng qua khe cắm lên gần 9 Ampe.",
+      "text_tts": "Cắm nồi lẩu điện hay máy sưởi 2 nghìn Oát, dòng qua khe cắm lên gần 9 Ampe."
+    },
+    {
+      "id": "l143",
+      "paragraph": 12,
+      "text_display": "Cắm rút vài chục lần, lá sắt mất đàn hồi, há rộng làm phích cắm lỏng lẻo.",
+      "text_tts": "Cắm rút vài chục lần, lá sắt mất đàn hồi, há rộng làm phích cắm lỏng lẻo."
+    },
+    {
+      "id": "l144",
+      "paragraph": 12,
+      "text_display": "Nhớ định luật Joule: nhiệt lượng bằng bình phương dòng điện nhân điện trở tiếp xúc và thời gian.",
+      "text_tts": "Nhớ định luật Jun: nhiệt lượng bằng bình phương dòng điện nhân điện trở tiếp xúc và thời gian."
+    },
+    {
+      "id": "l145",
+      "paragraph": 12,
+      "text_display": "Từ quạt 100 Oát nhảy lên nồi lẩu 2.000 Oát — dòng tăng 20 lần — nhiệt tại khe cắm lỏng tăng hàng trăm lần!",
+      "text_tts": "Từ quạt 100 Oát nhảy lên nồi lẩu 2 nghìn Oát, dòng tăng 20 lần, nhiệt tại khe cắm lỏng tăng hàng trăm lần!"
+    },
+    {
+      "id": "l146",
+      "paragraph": 12,
+      "text_display": "Lá sắt lỏng chân lại oxy hóa đen đẩy điện trở tiếp xúc tăng cao ngất ngưởng.",
+      "text_tts": "Lá sắt lỏng chân lại oxy hóa đen đẩy điện trở tiếp xúc tăng cao ngất ngưởng."
+    },
+    {
+      "id": "l147",
+      "paragraph": 12,
+      "text_display": "Chỉ 15 phút ăn lẩu, khe cắm nóng hàng trăm độ C, phát tia hồ quang lẹt xẹt!",
+      "text_tts": "Chỉ 15 phút ăn lẩu, khe cắm nóng hàng trăm độ C, phát tia hồ quang lẹt xẹt!"
+    },
+    {
+      "id": "l148",
+      "paragraph": 12,
+      "text_display": "Vỏ nhựa giòn rẻ chảy nhão ra, hai cực xô vào nhau bùng cháy ngay trên bàn ăn.",
+      "text_tts": "Vỏ nhựa giòn rẻ chảy nhão ra, hai cực xô vào nhau bùng cháy ngay trên bàn ăn."
+    },
+    {
+      "id": "l149",
+      "paragraph": 12,
+      "text_display": "Trong khi dòng tổng vẫn quanh 9 Ampe, chưa đủ làm MCB 16 Ampe ngoài tủ điện nhảy!",
+      "text_tts": "Trong khi dòng tổng vẫn quanh 9 Ampe, chưa đủ làm Mờ Xê Bê 16 Ampe ngoài tủ điện nhảy!"
+    },
+    {
+      "id": "l150",
+      "paragraph": 12,
+      "text_display": "Đặt bên cạnh ruột ổ cắm chuẩn kỹ thuật, khác biệt rõ một trời một vực.",
+      "text_tts": "Đặt bên cạnh ruột ổ cắm chuẩn kỹ thuật, khác biệt rõ một trời một vực."
+    },
+    {
+      "id": "l151",
+      "paragraph": 12,
+      "text_display": "Bên trong là thanh đồng phốt-pho hoặc đồng thau nguyên khối dày chạy liền mạch, giảm tối đa mối hàn.",
+      "text_tts": "Bên trong là thanh đồng phốt-pho hoặc đồng thau nguyên khối dày chạy liền mạch, giảm tối đa mối hàn."
+    },
+    {
+      "id": "l152",
+      "paragraph": 12,
+      "text_display": "Lá kẹp chữ U đàn hồi ôm khít phích cắm, kèm màn che chống trẻ nhỏ và vỏ nhựa chống cháy lan.",
+      "text_tts": "Lá kẹp chữ U đàn hồi ôm khít phích cắm, kèm màn che chống trẻ nhỏ và vỏ nhựa chống cháy lan."
+    },
+    {
+      "id": "l153",
+      "paragraph": 12,
+      "text_display": "Đó là lý do ổ chuẩn gánh nồi lẩu cả tiếng vẫn mát, còn ổ lá sắt mười phút đã khét mùi nhựa.",
+      "text_tts": "Đó là lý do ổ chuẩn gánh nồi lẩu cả tiếng vẫn mát, còn ổ lá sắt mười phút đã khét mùi nhựa."
+    },
+    {
+      "id": "l154",
+      "paragraph": 13,
+      "text_display": "Cả năm tầng vệ sĩ đã lộ diện đủ. Hãy làm ngay bài kiểm tra bên ngoài mất đúng hai phút này.",
+      "text_tts": "Cả năm tầng vệ sĩ đã lộ diện đủ. Hãy làm ngay bài kiểm tra bên ngoài mất đúng hai phút này."
+    },
+    {
+      "id": "l155",
+      "paragraph": 13,
+      "text_display": "Nguyên tắc vàng: chỉ thao tác ngoài vỏ nhựa, tuyệt đối không tháo nắp che hay chạm dây 220 Vôn.",
+      "text_tts": "Nguyên tắc vàng: chỉ thao tác ngoài vỏ nhựa, tuyệt đối không tháo nắp che hay chạm dây 220 Vôn."
+    },
+    {
+      "id": "l156",
+      "paragraph": 13,
+      "text_display": "Bước một: mở cửa tủ điện soi mặt từng aptomat.",
+      "text_tts": "Bước một: mở cửa tủ điện soi mặt từng aptomat."
+    },
+    {
+      "id": "l157",
+      "paragraph": 13,
+      "text_display": "Cần gạt trơn là MCB; có thêm nút chữ T và dòng 30 mili-ampe mới là chống giật.",
+      "text_tts": "Cần gạt trơn là Mờ Xê Bê; có thêm nút chữ T và dòng 30 mili-ampe mới là chống giật."
+    },
+    {
+      "id": "l158",
+      "paragraph": 13,
+      "text_display": "Xem nhánh bình nóng lạnh, nhà tắm và bếp đã có aptomat chống giật chưa; chưa có thì nhờ thợ lắp bổ sung.",
+      "text_tts": "Xem nhánh bình nóng lạnh, nhà tắm và bếp đã có aptomat chống giật chưa; chưa có thì nhờ thợ lắp bổ sung."
+    },
+    {
+      "id": "l159",
+      "paragraph": 13,
+      "text_display": "Bước hai: nhắc cả nhà lưu dữ liệu máy tính, rồi bấm dứt khoát nút chữ T trên aptomat chống giật.",
+      "text_tts": "Bước hai: nhắc cả nhà lưu dữ liệu máy tính, rồi bấm dứt khoát nút chữ T trên aptomat chống giật."
+    },
+    {
+      "id": "l160",
+      "paragraph": 13,
+      "text_display": "Cần gạt sập cái \"tách\" ngay là cảm biến còn sống — bạn chỉ việc gạt lên lại.",
+      "text_tts": "Cần gạt sập cái \"tách\" ngay là cảm biến còn sống, bạn chỉ việc gạt lên lại."
+    },
+    {
+      "id": "l161",
+      "paragraph": 13,
+      "text_display": "Nếu bấm mà cần trơ ra không nhảy, gọi thợ thay mới ngay và duy trì bấm thử mỗi tháng một lần.",
+      "text_tts": "Nếu bấm mà cần trơ ra không nhảy, gọi thợ thay mới ngay và duy trì bấm thử mỗi tháng một lần."
+    },
+    {
+      "id": "l162",
+      "paragraph": 13,
+      "text_display": "Bước ba: không cắm chung hai máy tỏa nhiệt lớn vào cùng một ổ cắm kéo dài.",
+      "text_tts": "Bước ba: không cắm chung hai máy tỏa nhiệt lớn vào cùng một ổ cắm kéo dài."
+    },
+    {
+      "id": "l163",
+      "paragraph": 13,
+      "text_display": "Sau 15 phút chạy tải lớn, chạm nhẹ mu bàn tay ngoài vỏ ổ: nóng ran, lỏng chân hay khét mùi là thay ngay.",
+      "text_tts": "Sau 15 phút chạy tải lớn, chạm nhẹ mu bàn tay ngoài vỏ ổ: nóng ran, lỏng chân hay khét mùi là thay ngay."
+    },
+    {
+      "id": "l164",
+      "paragraph": 13,
+      "text_display": "Bước bốn: giữ nguyên phích ba chân trên máy giặt, bình nóng lạnh, lò vi sóng và nhờ thợ kiểm tra tiếp địa.",
+      "text_tts": "Bước bốn: giữ nguyên phích ba chân trên máy giặt, bình nóng lạnh, lò vi sóng và nhờ thợ kiểm tra tiếp địa."
+    },
+    {
+      "id": "l165",
+      "paragraph": 14,
+      "text_display": "Nhớ sơ đồ năm lớp: MCB giữ dây đồng, RCBO cứu người trong 0,04 giây, dây PE xả rò trước khi chạm.",
+      "text_tts": "Nhớ sơ đồ năm lớp: Mờ Xê Bê giữ dây đồng, Rờ Xê Bê Ô cứu người trong không phẩy không bốn giây, dây Pê E xả rò trước khi chạm."
+    },
+    {
+      "id": "l166",
+      "paragraph": 14,
+      "text_display": "Cầu chì nhiệt hy sinh chặn cháy trong máy, còn thanh đồng ổ cắm triệt tia lửa ngay tại điểm cắm.",
+      "text_tts": "Cầu chì nhiệt hy sinh chặn cháy trong máy, còn thanh đồng ổ cắm triệt tia lửa ngay tại điểm cắm."
+    },
+    {
+      "id": "l167",
+      "paragraph": 14,
+      "text_display": "Mạch 220 Vôn trong tường giờ bạn đã nhìn thấu từng lớp bảo vệ.",
+      "text_tts": "Mạch 220 Vôn trong tường giờ bạn đã nhìn thấu từng lớp bảo vệ."
+    },
+    {
+      "id": "l168",
+      "paragraph": 14,
+      "text_display": "Nhưng ngay sau ổ cắm đó, thứ tối nào bạn cũng cắm sát đầu giường tám tiếng lại là củ sạc điện thoại 65 Oát.",
+      "text_tts": "Nhưng ngay sau ổ cắm đó, thứ tối nào bạn cũng cắm sát đầu giường tám tiếng lại là củ sạc điện thoại 65 Oát."
+    },
+    {
+      "id": "l169",
+      "paragraph": 14,
+      "text_display": "Bạn có biết trong củ sạc nhái 50 nghìn, khe cách ly điện 220 Vôn bị ép xuống dưới một mili-mét không?",
+      "text_tts": "Bạn có biết trong củ sạc nhái 50 nghìn, khe cách ly điện 220 Vôn bị ép xuống dưới một mili-mét không?"
+    },
+    {
+      "id": "l170",
+      "paragraph": 14,
+      "text_display": "Xem tiếp ngay tập mổ bụng củ sạc 50 nghìn đối đầu 500 nghìn của Linh Kiện Quanh Ta để tận mắt thấy bí mật đó nhé!",
+      "text_tts": "Xem tiếp ngay tập mổ bụng củ sạc 50 nghìn đối đầu 500 nghìn của Linh Kiện Quanh Ta để tận mắt thấy bí mật đó nhé!"
+    }
+  ]
+}

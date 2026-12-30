@@ -1,0 +1,13 @@
+TỪ KHÓA KÊNH YOUTUBE STUDIO — THẾ GIỚI THUẬT TOÁN (TT · CHUẨN V5.0)
+Cách dán: YouTube Studio -> Cài đặt (Settings) -> Kênh (Channel) -> Thông tin cơ bản (Basic info) -> Từ khóa (Keywords)
+(Giới hạn YouTube: 500 ký tự — Copy nguyên 1 dòng dưới đây dán vào, YouTube sẽ tự tách thành từng thẻ!)
+
+================================================================
+1. TỪ KHÓA KÊNH VIỆT NAM (VI) — 271/500 ký tự
+================================================================
+thế giới thuật toán, thuật toán quanh ta, khoa học máy tính, lập trình trực quan, trí tuệ nhân tạo, cấu trúc dữ liệu, giải mã thuật toán, công nghệ thông tin, cách hoạt động của internet, bảo mật mã hóa, tư duy logic, thuật toán YouTube, học lập trình dễ hiểu, máy học AI
+
+================================================================
+2. CHANNEL KEYWORDS (EN INTERNATIONAL) — 291/500 chars
+================================================================
+algorithms around us, computer science explained, visual algorithms, how algorithms work, data structures, artificial intelligence basics, cryptography explained, how the internet works, coding concepts, machine learning explained, tech logic, software engineering, recommendation algorithms

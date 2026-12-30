@@ -1,0 +1,74 @@
+{
+  "version": "12.0",
+  "channel": "LS",
+  "episodes": [
+    {
+      "episode": "LS_NGAY_007",
+      "archetype": 3,
+      "assets": [
+        "meme_photo_detective_clue",
+        "ls_ancient_clue",
+        "ls_decoded",
+        "e3d_ship",
+        "e3d_magnifying",
+        "e3d_compass"
+      ]
+    },
+    {
+      "episode": "LS_NGAY_009",
+      "archetype": 4,
+      "assets": [],
+      "recorded_at": "2026-12-20T17:30:19"
+    },
+    {
+      "episode": "LS_NGAY_010",
+      "archetype": 5,
+      "assets": [],
+      "recorded_at": "2026-12-20T18:24:22"
+    },
+    {
+      "episode": "LS_NGAY_011",
+      "archetype": 1,
+      "assets": [],
+      "recorded_at": "2026-12-20T21:14:51"
+    },
+    {
+      "episode": "LS_NGAY_008",
+      "archetype": 2,
+      "assets": [],
+      "recorded_at": "2026-12-20T21:50:26"
+    },
+    {
+      "episode": "LS_LONG_02",
+      "archetype": 3,
+      "assets": [
+        "pixabay_clip_ancient_ruins_172471.mp4",
+        "pixabay_clip_ancient_ruins_199127.mp4",
+        "pixabay_clip_lake_mountains_china_310683.mp4",
+        "pixabay_clip_lake_mountains_china_310684.mp4",
+        "pixabay_clip_rice_field_river_119100.mp4",
+        "pixabay_clip_rice_field_river_119106.mp4",
+        "pixabay_clip_river_aerial_sunset_22609.mp4",
+        "pixabay_clip_river_aerial_sunset_85373.mp4",
+        "pixabay_clip_underwater_diver_340813.mp4",
+        "unsplash_ancient_brick_ruins_desert_FCZXYOlDGMo.jpg",
+        "unsplash_ancient_brick_ruins_desert_dtdaW64bIVU.jpg",
+        "unsplash_ancient_stone_temple_jungle_MGwzdECwkUs.jpg",
+        "unsplash_angkor_wat_temple_EY3tC81nFt0.jpg",
+        "unsplash_angkor_wat_temple_gt3gK_Wob2g.jpg",
+        "unsplash_china_ancient_water_town_ARosbKOjd68.jpg",
+        "unsplash_china_ancient_water_town_SdmYyjzweHg.jpg",
+        "unsplash_chinese_temple_lake_AbEDpzuXzas.jpg",
+        "unsplash_chinese_temple_lake_G-wOu0GmNPA.jpg",
+        "unsplash_mekong_delta_river_N4nqa6bc7n0.jpg",
+        "unsplash_mekong_delta_river_q8yPqjpYcxE.jpg",
+        "unsplash_pakistan_river_mountains_vfJKqrzYwqo.jpg",
+        "unsplash_ta_prohm_cambodia_0ubRkbQaZwg.jpg",
+        "unsplash_ta_prohm_cambodia_ssiwp2cmQys.jpg",
+        "unsplash_vietnam_mekong_rice_field_HVfc9d8cFmA.jpg",
+        "bgm_mystery_spacial_harvest.mp3"
+      ],
+      "recorded_at": "2026-12-20T23:31:54"
+    }
+  ]
+}

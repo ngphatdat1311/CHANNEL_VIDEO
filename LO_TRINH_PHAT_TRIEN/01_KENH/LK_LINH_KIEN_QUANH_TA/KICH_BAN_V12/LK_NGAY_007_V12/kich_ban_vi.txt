@@ -1,0 +1,17 @@
+Ngày xưa cục sạc laptop 100W nặng như cục gạch — nhưng giờ củ sạc GaN 100W bé xíu bỏ gọn túi quần! Bên trong nó giấu vật liệu gì?
+
+Muốn hiểu bí mật này, hãy tưởng tượng việc nạp điện như múc nước từ bể.
+
+Củ sạc cũ dùng chip Silicon đóng ngắt chậm rãi. Múc chậm thì phải vác cái xô cực to — đó chính là cuộn biến áp đồng và tụ điện khổng lồ bên trong cục gạch ngày xưa!
+
+Khoan đã, vậy chip GaN thay đổi cuộc chơi kiểu gì?
+
+GaN là viết tắt của Gallium Nitride, vật liệu bán dẫn có độ rộng vùng cấm lên tới 3,4 eV — rộng gấp ba lần Silicon.
+
+Nhờ đó, con chip tí hon này chịu điện áp cao hơn và đóng ngắt nhanh gấp nhiều lần. Múc nước siêu tốc thì chỉ cần cái cốc bé xíu vẫn đổ đầy 100W!
+
+Sự thật là khi tần số đóng ngắt tăng vọt, kích thước cuộn biến áp đồng được thu nhỏ đi hơn một nửa.
+
+Ít điện năng bị đốt thành nhiệt thừa giúp hiệu suất nhảy lên 93 đến 95%. Nhờ vậy, một củ sạc tí hon gánh trọn cả laptop lẫn điện thoại qua cổng USB-C.
+
+Một bước nhảy từ vật liệu bán dẫn đã giải phóng cái balo của bạn khỏi cục sạc nửa ký!

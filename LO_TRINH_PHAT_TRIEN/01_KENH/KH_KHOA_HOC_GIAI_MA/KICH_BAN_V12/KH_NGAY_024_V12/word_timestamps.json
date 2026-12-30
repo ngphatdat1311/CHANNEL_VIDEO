@@ -1,0 +1,2478 @@
+{
+  "version": "12.0",
+  "engine": "faster-whisper-large-v3-turbo-int8-cpu",
+  "channel": "KH",
+  "highlight_color": "#FFD166",
+  "audio_file": "dialogue_master_vi.wav",
+  "audio_duration_s": 50.26,
+  "align_elapsed_s": 31.01,
+  "stats": {
+    "exact_matched": 192,
+    "total_words": 201,
+    "exact_match_rate": 0.955,
+    "whisper_raw_words": 203
+  },
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 2.04,
+      "text": "Chiên nem rõ vàng giòn trên chảo,",
+      "words": [
+        {
+          "w": "Chiên",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "w": "nem",
+          "start": 0.36,
+          "end": 0.6
+        },
+        {
+          "w": "rõ",
+          "start": 0.6,
+          "end": 0.9
+        },
+        {
+          "w": "vàng",
+          "start": 0.9,
+          "end": 1.32
+        },
+        {
+          "w": "giòn",
+          "start": 1.32,
+          "end": 1.54
+        },
+        {
+          "w": "trên",
+          "start": 1.54,
+          "end": 1.72
+        },
+        {
+          "w": "chảo,",
+          "start": 1.72,
+          "end": 2.04
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 2.32,
+      "end": 4.57,
+      "text": "vừa gắp ra đĩa 15 phút đã mềm oặt",
+      "words": [
+        {
+          "w": "vừa",
+          "start": 2.32,
+          "end": 2.62
+        },
+        {
+          "w": "gắp",
+          "start": 2.62,
+          "end": 2.84
+        },
+        {
+          "w": "ra",
+          "start": 2.84,
+          "end": 2.96
+        },
+        {
+          "w": "đĩa",
+          "start": 2.96,
+          "end": 3.24
+        },
+        {
+          "w": "15",
+          "start": 3.24,
+          "end": 3.62
+        },
+        {
+          "w": "phút",
+          "start": 3.62,
+          "end": 4.0
+        },
+        {
+          "w": "đã",
+          "start": 4.0,
+          "end": 4.14
+        },
+        {
+          "w": "mềm",
+          "start": 4.14,
+          "end": 4.4
+        },
+        {
+          "w": "oặt",
+          "start": 4.4,
+          "end": 4.58
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 4.58,
+      "end": 6.29,
+      "text": "— nhưng quán ăn thêm đúng 60 giây",
+      "words": [
+        {
+          "w": "—",
+          "start": 4.58,
+          "end": 4.64
+        },
+        {
+          "w": "nhưng",
+          "start": 4.64,
+          "end": 4.72
+        },
+        {
+          "w": "quán",
+          "start": 4.72,
+          "end": 4.96
+        },
+        {
+          "w": "ăn",
+          "start": 4.96,
+          "end": 5.1
+        },
+        {
+          "w": "thêm",
+          "start": 5.1,
+          "end": 5.32
+        },
+        {
+          "w": "đúng",
+          "start": 5.32,
+          "end": 5.62
+        },
+        {
+          "w": "60",
+          "start": 5.62,
+          "end": 6.06
+        },
+        {
+          "w": "giây",
+          "start": 6.06,
+          "end": 6.3
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "start": 6.3,
+      "end": 7.64,
+      "text": "này mà giòn tới tối!",
+      "words": [
+        {
+          "w": "này",
+          "start": 6.3,
+          "end": 6.48
+        },
+        {
+          "w": "mà",
+          "start": 6.48,
+          "end": 6.9
+        },
+        {
+          "w": "giòn",
+          "start": 6.9,
+          "end": 7.12
+        },
+        {
+          "w": "tới",
+          "start": 7.12,
+          "end": 7.34
+        },
+        {
+          "w": "tối!",
+          "start": 7.34,
+          "end": 7.64
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "start": 7.78,
+      "end": 9.39,
+      "text": "Thủ phạm làm vỏ nem bị ỉu không",
+      "words": [
+        {
+          "w": "Thủ",
+          "start": 7.78,
+          "end": 7.96
+        },
+        {
+          "w": "phạm",
+          "start": 7.96,
+          "end": 8.24
+        },
+        {
+          "w": "làm",
+          "start": 8.24,
+          "end": 8.36
+        },
+        {
+          "w": "vỏ",
+          "start": 8.36,
+          "end": 8.58
+        },
+        {
+          "w": "nem",
+          "start": 8.58,
+          "end": 8.76
+        },
+        {
+          "w": "bị",
+          "start": 8.76,
+          "end": 8.92
+        },
+        {
+          "w": "ỉu",
+          "start": 8.92,
+          "end": 9.18
+        },
+        {
+          "w": "không",
+          "start": 9.18,
+          "end": 9.4
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "start": 9.4,
+      "end": 10.93,
+      "text": "phải do không khí bên ngoài — mà",
+      "words": [
+        {
+          "w": "phải",
+          "start": 9.4,
+          "end": 9.64
+        },
+        {
+          "w": "do",
+          "start": 9.64,
+          "end": 9.8
+        },
+        {
+          "w": "không",
+          "start": 9.8,
+          "end": 9.98
+        },
+        {
+          "w": "khí",
+          "start": 9.98,
+          "end": 10.2
+        },
+        {
+          "w": "bên",
+          "start": 10.2,
+          "end": 10.36
+        },
+        {
+          "w": "ngoài",
+          "start": 10.36,
+          "end": 10.68
+        },
+        {
+          "w": "—",
+          "start": 10.68,
+          "end": 10.9
+        },
+        {
+          "w": "mà",
+          "start": 10.9,
+          "end": 10.94
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "start": 10.94,
+      "end": 12.36,
+      "text": "là hơi nước từ chính nhân thịt rau",
+      "words": [
+        {
+          "w": "là",
+          "start": 10.94,
+          "end": 10.98
+        },
+        {
+          "w": "hơi",
+          "start": 10.98,
+          "end": 11.16
+        },
+        {
+          "w": "nước",
+          "start": 11.16,
+          "end": 11.38
+        },
+        {
+          "w": "từ",
+          "start": 11.38,
+          "end": 11.62
+        },
+        {
+          "w": "chính",
+          "start": 11.62,
+          "end": 11.86
+        },
+        {
+          "w": "nhân",
+          "start": 11.86,
+          "end": 12.18
+        },
+        {
+          "w": "thịt",
+          "start": 12.18,
+          "end": 12.44
+        },
+        {
+          "w": "rau",
+          "start": 12.44,
+          "end": 12.6
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "start": 12.37,
+      "end": 13.09,
+      "text": "bên trong!",
+      "words": [
+        {
+          "w": "bên",
+          "start": 12.6,
+          "end": 12.78
+        },
+        {
+          "w": "trong!",
+          "start": 12.78,
+          "end": 12.96
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "start": 13.1,
+      "end": 14.85,
+      "text": "Khi tắt bếp, nhiệt dư trong lõi",
+      "words": [
+        {
+          "w": "Khi",
+          "start": 13.1,
+          "end": 13.52
+        },
+        {
+          "w": "tắt",
+          "start": 13.52,
+          "end": 13.72
+        },
+        {
+          "w": "bếp,",
+          "start": 13.72,
+          "end": 13.94
+        },
+        {
+          "w": "nhiệt",
+          "start": 14.0,
+          "end": 14.18
+        },
+        {
+          "w": "dư",
+          "start": 14.18,
+          "end": 14.4
+        },
+        {
+          "w": "trong",
+          "start": 14.4,
+          "end": 14.58
+        },
+        {
+          "w": "lõi",
+          "start": 14.58,
+          "end": 14.86
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "start": 14.86,
+      "end": 16.51,
+      "text": "vẫn đẩy hơi nước thoát ngược ra",
+      "words": [
+        {
+          "w": "vẫn",
+          "start": 14.86,
+          "end": 15.12
+        },
+        {
+          "w": "đẩy",
+          "start": 15.12,
+          "end": 15.38
+        },
+        {
+          "w": "hơi",
+          "start": 15.38,
+          "end": 15.58
+        },
+        {
+          "w": "nước",
+          "start": 15.58,
+          "end": 15.78
+        },
+        {
+          "w": "thoát",
+          "start": 15.78,
+          "end": 16.1
+        },
+        {
+          "w": "ngược",
+          "start": 16.1,
+          "end": 16.36
+        },
+        {
+          "w": "ra",
+          "start": 16.36,
+          "end": 16.52
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "start": 16.52,
+      "end": 18.19,
+      "text": "ngoài, ngấm ướt sũng lớp bánh đa",
+      "words": [
+        {
+          "w": "ngoài,",
+          "start": 16.52,
+          "end": 16.78
+        },
+        {
+          "w": "ngấm",
+          "start": 16.86,
+          "end": 17.08
+        },
+        {
+          "w": "ướt",
+          "start": 17.08,
+          "end": 17.3
+        },
+        {
+          "w": "sũng",
+          "start": 17.3,
+          "end": 17.58
+        },
+        {
+          "w": "lớp",
+          "start": 17.58,
+          "end": 17.82
+        },
+        {
+          "w": "bánh",
+          "start": 17.82,
+          "end": 17.98
+        },
+        {
+          "w": "đa",
+          "start": 17.98,
+          "end": 18.2
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "start": 18.2,
+      "end": 18.92,
+      "text": "nem vừa chiên!",
+      "words": [
+        {
+          "w": "nem",
+          "start": 18.2,
+          "end": 18.38
+        },
+        {
+          "w": "vừa",
+          "start": 18.38,
+          "end": 18.6
+        },
+        {
+          "w": "chiên!",
+          "start": 18.6,
+          "end": 18.86
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "start": 18.94,
+      "end": 20.48,
+      "text": "Bởi vậy, chiên lần một ở lửa vừa",
+      "words": [
+        {
+          "w": "Bởi",
+          "start": 18.94,
+          "end": 19.08
+        },
+        {
+          "w": "vậy,",
+          "start": 19.08,
+          "end": 19.24
+        },
+        {
+          "w": "chiên",
+          "start": 19.28,
+          "end": 19.42
+        },
+        {
+          "w": "lần",
+          "start": 19.42,
+          "end": 19.62
+        },
+        {
+          "w": "một",
+          "start": 19.62,
+          "end": 19.8
+        },
+        {
+          "w": "ở",
+          "start": 19.8,
+          "end": 20.02
+        },
+        {
+          "w": "lửa",
+          "start": 20.02,
+          "end": 20.24
+        },
+        {
+          "w": "vừa",
+          "start": 20.24,
+          "end": 20.48
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "start": 20.56,
+      "end": 23.17,
+      "text": "155°C chỉ cần làm chín nhân và đẩy",
+      "words": [
+        {
+          "w": "155°C",
+          "start": 20.56,
+          "end": 21.64
+        },
+        {
+          "w": "chỉ",
+          "start": 21.74,
+          "end": 21.86
+        },
+        {
+          "w": "cần",
+          "start": 21.86,
+          "end": 22.04
+        },
+        {
+          "w": "làm",
+          "start": 22.04,
+          "end": 22.22
+        },
+        {
+          "w": "chín",
+          "start": 22.22,
+          "end": 22.54
+        },
+        {
+          "w": "nhân",
+          "start": 22.54,
+          "end": 22.74
+        },
+        {
+          "w": "và",
+          "start": 22.74,
+          "end": 22.94
+        },
+        {
+          "w": "đẩy",
+          "start": 22.94,
+          "end": 23.18
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "start": 23.18,
+      "end": 24.68,
+      "text": "bớt nước dồn ra sát bề mặt.",
+      "words": [
+        {
+          "w": "bớt",
+          "start": 23.18,
+          "end": 23.46
+        },
+        {
+          "w": "nước",
+          "start": 23.46,
+          "end": 23.7
+        },
+        {
+          "w": "dồn",
+          "start": 23.7,
+          "end": 24.02
+        },
+        {
+          "w": "ra",
+          "start": 24.02,
+          "end": 24.16
+        },
+        {
+          "w": "sát",
+          "start": 24.16,
+          "end": 24.38
+        },
+        {
+          "w": "bề",
+          "start": 24.38,
+          "end": 24.54
+        },
+        {
+          "w": "mặt.",
+          "start": 24.54,
+          "end": 24.68
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "start": 24.88,
+      "end": 27.41,
+      "text": "Khoan đã — vớt ra để nguội hẳn 10",
+      "words": [
+        {
+          "w": "Khoan",
+          "start": 24.88,
+          "end": 25.32
+        },
+        {
+          "w": "đã",
+          "start": 25.32,
+          "end": 25.5
+        },
+        {
+          "w": "—",
+          "start": 25.5,
+          "end": 25.74
+        },
+        {
+          "w": "vớt",
+          "start": 25.74,
+          "end": 26.1
+        },
+        {
+          "w": "ra",
+          "start": 26.1,
+          "end": 26.3
+        },
+        {
+          "w": "để",
+          "start": 26.3,
+          "end": 26.54
+        },
+        {
+          "w": "nguội",
+          "start": 26.54,
+          "end": 26.8
+        },
+        {
+          "w": "hẳn",
+          "start": 26.8,
+          "end": 27.1
+        },
+        {
+          "w": "10",
+          "start": 27.1,
+          "end": 27.42
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "start": 27.42,
+      "end": 29.23,
+      "text": "phút mới là bước vàng giúp toàn bộ",
+      "words": [
+        {
+          "w": "phút",
+          "start": 27.42,
+          "end": 27.74
+        },
+        {
+          "w": "mới",
+          "start": 27.74,
+          "end": 27.92
+        },
+        {
+          "w": "là",
+          "start": 27.92,
+          "end": 28.08
+        },
+        {
+          "w": "bước",
+          "start": 28.08,
+          "end": 28.28
+        },
+        {
+          "w": "vàng",
+          "start": 28.28,
+          "end": 28.56
+        },
+        {
+          "w": "giúp",
+          "start": 28.6,
+          "end": 28.8
+        },
+        {
+          "w": "toàn",
+          "start": 28.8,
+          "end": 29.06
+        },
+        {
+          "w": "bộ",
+          "start": 29.06,
+          "end": 29.24
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "start": 29.24,
+      "end": 30.5,
+      "text": "hơi ẩm trong lõi thoát sạch ra",
+      "words": [
+        {
+          "w": "hơi",
+          "start": 29.24,
+          "end": 29.46
+        },
+        {
+          "w": "ẩm",
+          "start": 29.58,
+          "end": 29.7
+        },
+        {
+          "w": "trong",
+          "start": 29.7,
+          "end": 29.84
+        },
+        {
+          "w": "lõi",
+          "start": 29.84,
+          "end": 30.14
+        },
+        {
+          "w": "thoát",
+          "start": 30.14,
+          "end": 30.46
+        },
+        {
+          "w": "sạch",
+          "start": 30.46,
+          "end": 30.78
+        },
+        {
+          "w": "ra",
+          "start": 30.78,
+          "end": 30.94
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "start": 30.51,
+      "end": 31.23,
+      "text": "ngoài!",
+      "words": [
+        {
+          "w": "ngoài!",
+          "start": 30.94,
+          "end": 31.18
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "start": 31.24,
+      "end": 32.85,
+      "text": "Lúc ăn mới thả chiên lần hai ở",
+      "words": [
+        {
+          "w": "Lúc",
+          "start": 31.24,
+          "end": 31.38
+        },
+        {
+          "w": "ăn",
+          "start": 31.38,
+          "end": 31.6
+        },
+        {
+          "w": "mới",
+          "start": 31.6,
+          "end": 31.82
+        },
+        {
+          "w": "thả",
+          "start": 31.82,
+          "end": 32.12
+        },
+        {
+          "w": "chiên",
+          "start": 32.12,
+          "end": 32.34
+        },
+        {
+          "w": "lần",
+          "start": 32.34,
+          "end": 32.5
+        },
+        {
+          "w": "hai",
+          "start": 32.5,
+          "end": 32.68
+        },
+        {
+          "w": "ở",
+          "start": 32.68,
+          "end": 32.86
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "start": 32.86,
+      "end": 35.81,
+      "text": "185°C đúng 60 giây: nước bay hơi",
+      "words": [
+        {
+          "w": "185°C",
+          "start": 32.86,
+          "end": 34.14
+        },
+        {
+          "w": "đúng",
+          "start": 34.26,
+          "end": 34.42
+        },
+        {
+          "w": "60",
+          "start": 34.42,
+          "end": 34.82
+        },
+        {
+          "w": "giây:",
+          "start": 34.82,
+          "end": 35.12
+        },
+        {
+          "w": "nước",
+          "start": 35.2,
+          "end": 35.36
+        },
+        {
+          "w": "bay",
+          "start": 35.36,
+          "end": 35.56
+        },
+        {
+          "w": "hơi",
+          "start": 35.56,
+          "end": 35.82
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "start": 35.82,
+      "end": 37.61,
+      "text": "tức thì, tinh bột khóa cứng giòn",
+      "words": [
+        {
+          "w": "tức",
+          "start": 35.82,
+          "end": 36.04
+        },
+        {
+          "w": "thì,",
+          "start": 36.04,
+          "end": 36.24
+        },
+        {
+          "w": "tinh",
+          "start": 36.3,
+          "end": 36.42
+        },
+        {
+          "w": "bột",
+          "start": 36.42,
+          "end": 36.62
+        },
+        {
+          "w": "khóa",
+          "start": 36.62,
+          "end": 37.06
+        },
+        {
+          "w": "cứng",
+          "start": 37.06,
+          "end": 37.24
+        },
+        {
+          "w": "giòn",
+          "start": 37.44,
+          "end": 37.62
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "start": 37.62,
+      "end": 38.36,
+      "text": "rụm như kính!",
+      "words": [
+        {
+          "w": "rụm",
+          "start": 37.62,
+          "end": 38.0
+        },
+        {
+          "w": "như",
+          "start": 38.0,
+          "end": 38.12
+        },
+        {
+          "w": "kính!",
+          "start": 38.12,
+          "end": 38.36
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "start": 38.72,
+      "end": 40.35,
+      "text": "Cộng thêm vài giọt chanh phết vỏ",
+      "words": [
+        {
+          "w": "Cộng",
+          "start": 38.72,
+          "end": 38.9
+        },
+        {
+          "w": "thêm",
+          "start": 38.9,
+          "end": 39.14
+        },
+        {
+          "w": "vài",
+          "start": 39.14,
+          "end": 39.46
+        },
+        {
+          "w": "giọt",
+          "start": 39.46,
+          "end": 39.66
+        },
+        {
+          "w": "chanh",
+          "start": 39.66,
+          "end": 39.84
+        },
+        {
+          "w": "phết",
+          "start": 39.98,
+          "end": 40.14
+        },
+        {
+          "w": "vỏ",
+          "start": 40.14,
+          "end": 40.36
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "start": 40.36,
+      "end": 41.79,
+      "text": "trước khi cuốn, phản ứng Maillard",
+      "words": [
+        {
+          "w": "trước",
+          "start": 40.36,
+          "end": 40.52
+        },
+        {
+          "w": "khi",
+          "start": 40.52,
+          "end": 40.68
+        },
+        {
+          "w": "cuốn,",
+          "start": 40.68,
+          "end": 40.92
+        },
+        {
+          "w": "phản",
+          "start": 41.0,
+          "end": 41.16
+        },
+        {
+          "w": "ứng",
+          "start": 41.16,
+          "end": 41.36
+        },
+        {
+          "w": "Maillard",
+          "start": 41.36,
+          "end": 41.8
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "start": 41.8,
+      "end": 43.56,
+      "text": "giúp nem vàng ruộm đều tăm tắp mà",
+      "words": [
+        {
+          "w": "giúp",
+          "start": 41.8,
+          "end": 42.12
+        },
+        {
+          "w": "nem",
+          "start": 42.12,
+          "end": 42.3
+        },
+        {
+          "w": "vàng",
+          "start": 42.3,
+          "end": 42.62
+        },
+        {
+          "w": "ruộm",
+          "start": 42.62,
+          "end": 42.86
+        },
+        {
+          "w": "đều",
+          "start": 42.86,
+          "end": 43.1
+        },
+        {
+          "w": "tăm",
+          "start": 43.1,
+          "end": 43.32
+        },
+        {
+          "w": "tắp",
+          "start": 43.32,
+          "end": 43.56
+        },
+        {
+          "w": "mà",
+          "start": 43.56,
+          "end": 43.76
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "start": 43.57,
+      "end": 44.29,
+      "text": "không cháy khét!",
+      "words": [
+        {
+          "w": "không",
+          "start": 43.76,
+          "end": 43.92
+        },
+        {
+          "w": "cháy",
+          "start": 43.92,
+          "end": 44.08
+        },
+        {
+          "w": "khét!",
+          "start": 44.08,
+          "end": 44.22
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "start": 44.3,
+      "end": 46.15,
+      "text": "Một mẹo nhỏ cứu cả mâm tất niên —",
+      "words": [
+        {
+          "w": "Một",
+          "start": 44.3,
+          "end": 44.46
+        },
+        {
+          "w": "mẹo",
+          "start": 44.46,
+          "end": 44.7
+        },
+        {
+          "w": "nhỏ",
+          "start": 44.7,
+          "end": 44.94
+        },
+        {
+          "w": "cứu",
+          "start": 44.94,
+          "end": 45.3
+        },
+        {
+          "w": "cả",
+          "start": 45.3,
+          "end": 45.46
+        },
+        {
+          "w": "mâm",
+          "start": 45.46,
+          "end": 45.72
+        },
+        {
+          "w": "tất",
+          "start": 45.72,
+          "end": 45.9
+        },
+        {
+          "w": "niên",
+          "start": 45.9,
+          "end": 46.08
+        },
+        {
+          "w": "—",
+          "start": 46.08,
+          "end": 46.16
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "start": 46.16,
+      "end": 47.67,
+      "text": "nhà bạn thuộc phe chiên ngập chảo",
+      "words": [
+        {
+          "w": "nhà",
+          "start": 46.16,
+          "end": 46.24
+        },
+        {
+          "w": "bạn",
+          "start": 46.24,
+          "end": 46.42
+        },
+        {
+          "w": "thuộc",
+          "start": 46.42,
+          "end": 46.66
+        },
+        {
+          "w": "phe",
+          "start": 46.66,
+          "end": 46.84
+        },
+        {
+          "w": "chiên",
+          "start": 46.84,
+          "end": 47.14
+        },
+        {
+          "w": "ngập",
+          "start": 47.14,
+          "end": 47.3
+        },
+        {
+          "w": "chảo",
+          "start": 47.48,
+          "end": 47.68
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "start": 47.68,
+      "end": 49.05,
+      "text": "dầu, hay phe nồi chiên không dầu",
+      "words": [
+        {
+          "w": "dầu,",
+          "start": 47.68,
+          "end": 47.88
+        },
+        {
+          "w": "hay",
+          "start": 47.88,
+          "end": 48.02
+        },
+        {
+          "w": "phe",
+          "start": 48.02,
+          "end": 48.28
+        },
+        {
+          "w": "nồi",
+          "start": 48.28,
+          "end": 48.5
+        },
+        {
+          "w": "chiên",
+          "start": 48.5,
+          "end": 48.72
+        },
+        {
+          "w": "không",
+          "start": 48.72,
+          "end": 48.84
+        },
+        {
+          "w": "dầu",
+          "start": 48.84,
+          "end": 49.06
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "start": 49.06,
+      "end": 49.78,
+      "text": "cho gọn?",
+      "words": [
+        {
+          "w": "cho",
+          "start": 49.06,
+          "end": 49.18
+        },
+        {
+          "w": "gọn?",
+          "start": 49.18,
+          "end": 49.38
+        }
+      ]
+    }
+  ],
+  "flat_words": [
+    {
+      "cue_index": 1,
+      "w": "Chiên",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "cue_index": 1,
+      "w": "nem",
+      "start": 0.36,
+      "end": 0.6
+    },
+    {
+      "cue_index": 1,
+      "w": "rõ",
+      "start": 0.6,
+      "end": 0.9
+    },
+    {
+      "cue_index": 1,
+      "w": "vàng",
+      "start": 0.9,
+      "end": 1.32
+    },
+    {
+      "cue_index": 1,
+      "w": "giòn",
+      "start": 1.32,
+      "end": 1.54
+    },
+    {
+      "cue_index": 1,
+      "w": "trên",
+      "start": 1.54,
+      "end": 1.72
+    },
+    {
+      "cue_index": 1,
+      "w": "chảo,",
+      "start": 1.72,
+      "end": 2.04
+    },
+    {
+      "cue_index": 2,
+      "w": "vừa",
+      "start": 2.32,
+      "end": 2.62
+    },
+    {
+      "cue_index": 2,
+      "w": "gắp",
+      "start": 2.62,
+      "end": 2.84
+    },
+    {
+      "cue_index": 2,
+      "w": "ra",
+      "start": 2.84,
+      "end": 2.96
+    },
+    {
+      "cue_index": 2,
+      "w": "đĩa",
+      "start": 2.96,
+      "end": 3.24
+    },
+    {
+      "cue_index": 2,
+      "w": "15",
+      "start": 3.24,
+      "end": 3.62
+    },
+    {
+      "cue_index": 2,
+      "w": "phút",
+      "start": 3.62,
+      "end": 4.0
+    },
+    {
+      "cue_index": 2,
+      "w": "đã",
+      "start": 4.0,
+      "end": 4.14
+    },
+    {
+      "cue_index": 2,
+      "w": "mềm",
+      "start": 4.14,
+      "end": 4.4
+    },
+    {
+      "cue_index": 2,
+      "w": "oặt",
+      "start": 4.4,
+      "end": 4.58
+    },
+    {
+      "cue_index": 3,
+      "w": "—",
+      "start": 4.58,
+      "end": 4.64
+    },
+    {
+      "cue_index": 3,
+      "w": "nhưng",
+      "start": 4.64,
+      "end": 4.72
+    },
+    {
+      "cue_index": 3,
+      "w": "quán",
+      "start": 4.72,
+      "end": 4.96
+    },
+    {
+      "cue_index": 3,
+      "w": "ăn",
+      "start": 4.96,
+      "end": 5.1
+    },
+    {
+      "cue_index": 3,
+      "w": "thêm",
+      "start": 5.1,
+      "end": 5.32
+    },
+    {
+      "cue_index": 3,
+      "w": "đúng",
+      "start": 5.32,
+      "end": 5.62
+    },
+    {
+      "cue_index": 3,
+      "w": "60",
+      "start": 5.62,
+      "end": 6.06
+    },
+    {
+      "cue_index": 3,
+      "w": "giây",
+      "start": 6.06,
+      "end": 6.3
+    },
+    {
+      "cue_index": 4,
+      "w": "này",
+      "start": 6.3,
+      "end": 6.48
+    },
+    {
+      "cue_index": 4,
+      "w": "mà",
+      "start": 6.48,
+      "end": 6.9
+    },
+    {
+      "cue_index": 4,
+      "w": "giòn",
+      "start": 6.9,
+      "end": 7.12
+    },
+    {
+      "cue_index": 4,
+      "w": "tới",
+      "start": 7.12,
+      "end": 7.34
+    },
+    {
+      "cue_index": 4,
+      "w": "tối!",
+      "start": 7.34,
+      "end": 7.64
+    },
+    {
+      "cue_index": 5,
+      "w": "Thủ",
+      "start": 7.78,
+      "end": 7.96
+    },
+    {
+      "cue_index": 5,
+      "w": "phạm",
+      "start": 7.96,
+      "end": 8.24
+    },
+    {
+      "cue_index": 5,
+      "w": "làm",
+      "start": 8.24,
+      "end": 8.36
+    },
+    {
+      "cue_index": 5,
+      "w": "vỏ",
+      "start": 8.36,
+      "end": 8.58
+    },
+    {
+      "cue_index": 5,
+      "w": "nem",
+      "start": 8.58,
+      "end": 8.76
+    },
+    {
+      "cue_index": 5,
+      "w": "bị",
+      "start": 8.76,
+      "end": 8.92
+    },
+    {
+      "cue_index": 5,
+      "w": "ỉu",
+      "start": 8.92,
+      "end": 9.18
+    },
+    {
+      "cue_index": 5,
+      "w": "không",
+      "start": 9.18,
+      "end": 9.4
+    },
+    {
+      "cue_index": 6,
+      "w": "phải",
+      "start": 9.4,
+      "end": 9.64
+    },
+    {
+      "cue_index": 6,
+      "w": "do",
+      "start": 9.64,
+      "end": 9.8
+    },
+    {
+      "cue_index": 6,
+      "w": "không",
+      "start": 9.8,
+      "end": 9.98
+    },
+    {
+      "cue_index": 6,
+      "w": "khí",
+      "start": 9.98,
+      "end": 10.2
+    },
+    {
+      "cue_index": 6,
+      "w": "bên",
+      "start": 10.2,
+      "end": 10.36
+    },
+    {
+      "cue_index": 6,
+      "w": "ngoài",
+      "start": 10.36,
+      "end": 10.68
+    },
+    {
+      "cue_index": 6,
+      "w": "—",
+      "start": 10.68,
+      "end": 10.9
+    },
+    {
+      "cue_index": 6,
+      "w": "mà",
+      "start": 10.9,
+      "end": 10.94
+    },
+    {
+      "cue_index": 7,
+      "w": "là",
+      "start": 10.94,
+      "end": 10.98
+    },
+    {
+      "cue_index": 7,
+      "w": "hơi",
+      "start": 10.98,
+      "end": 11.16
+    },
+    {
+      "cue_index": 7,
+      "w": "nước",
+      "start": 11.16,
+      "end": 11.38
+    },
+    {
+      "cue_index": 7,
+      "w": "từ",
+      "start": 11.38,
+      "end": 11.62
+    },
+    {
+      "cue_index": 7,
+      "w": "chính",
+      "start": 11.62,
+      "end": 11.86
+    },
+    {
+      "cue_index": 7,
+      "w": "nhân",
+      "start": 11.86,
+      "end": 12.18
+    },
+    {
+      "cue_index": 7,
+      "w": "thịt",
+      "start": 12.18,
+      "end": 12.44
+    },
+    {
+      "cue_index": 7,
+      "w": "rau",
+      "start": 12.44,
+      "end": 12.6
+    },
+    {
+      "cue_index": 8,
+      "w": "bên",
+      "start": 12.6,
+      "end": 12.78
+    },
+    {
+      "cue_index": 8,
+      "w": "trong!",
+      "start": 12.78,
+      "end": 12.96
+    },
+    {
+      "cue_index": 9,
+      "w": "Khi",
+      "start": 13.1,
+      "end": 13.52
+    },
+    {
+      "cue_index": 9,
+      "w": "tắt",
+      "start": 13.52,
+      "end": 13.72
+    },
+    {
+      "cue_index": 9,
+      "w": "bếp,",
+      "start": 13.72,
+      "end": 13.94
+    },
+    {
+      "cue_index": 9,
+      "w": "nhiệt",
+      "start": 14.0,
+      "end": 14.18
+    },
+    {
+      "cue_index": 9,
+      "w": "dư",
+      "start": 14.18,
+      "end": 14.4
+    },
+    {
+      "cue_index": 9,
+      "w": "trong",
+      "start": 14.4,
+      "end": 14.58
+    },
+    {
+      "cue_index": 9,
+      "w": "lõi",
+      "start": 14.58,
+      "end": 14.86
+    },
+    {
+      "cue_index": 10,
+      "w": "vẫn",
+      "start": 14.86,
+      "end": 15.12
+    },
+    {
+      "cue_index": 10,
+      "w": "đẩy",
+      "start": 15.12,
+      "end": 15.38
+    },
+    {
+      "cue_index": 10,
+      "w": "hơi",
+      "start": 15.38,
+      "end": 15.58
+    },
+    {
+      "cue_index": 10,
+      "w": "nước",
+      "start": 15.58,
+      "end": 15.78
+    },
+    {
+      "cue_index": 10,
+      "w": "thoát",
+      "start": 15.78,
+      "end": 16.1
+    },
+    {
+      "cue_index": 10,
+      "w": "ngược",
+      "start": 16.1,
+      "end": 16.36
+    },
+    {
+      "cue_index": 10,
+      "w": "ra",
+      "start": 16.36,
+      "end": 16.52
+    },
+    {
+      "cue_index": 11,
+      "w": "ngoài,",
+      "start": 16.52,
+      "end": 16.78
+    },
+    {
+      "cue_index": 11,
+      "w": "ngấm",
+      "start": 16.86,
+      "end": 17.08
+    },
+    {
+      "cue_index": 11,
+      "w": "ướt",
+      "start": 17.08,
+      "end": 17.3
+    },
+    {
+      "cue_index": 11,
+      "w": "sũng",
+      "start": 17.3,
+      "end": 17.58
+    },
+    {
+      "cue_index": 11,
+      "w": "lớp",
+      "start": 17.58,
+      "end": 17.82
+    },
+    {
+      "cue_index": 11,
+      "w": "bánh",
+      "start": 17.82,
+      "end": 17.98
+    },
+    {
+      "cue_index": 11,
+      "w": "đa",
+      "start": 17.98,
+      "end": 18.2
+    },
+    {
+      "cue_index": 12,
+      "w": "nem",
+      "start": 18.2,
+      "end": 18.38
+    },
+    {
+      "cue_index": 12,
+      "w": "vừa",
+      "start": 18.38,
+      "end": 18.6
+    },
+    {
+      "cue_index": 12,
+      "w": "chiên!",
+      "start": 18.6,
+      "end": 18.86
+    },
+    {
+      "cue_index": 13,
+      "w": "Bởi",
+      "start": 18.94,
+      "end": 19.08
+    },
+    {
+      "cue_index": 13,
+      "w": "vậy,",
+      "start": 19.08,
+      "end": 19.24
+    },
+    {
+      "cue_index": 13,
+      "w": "chiên",
+      "start": 19.28,
+      "end": 19.42
+    },
+    {
+      "cue_index": 13,
+      "w": "lần",
+      "start": 19.42,
+      "end": 19.62
+    },
+    {
+      "cue_index": 13,
+      "w": "một",
+      "start": 19.62,
+      "end": 19.8
+    },
+    {
+      "cue_index": 13,
+      "w": "ở",
+      "start": 19.8,
+      "end": 20.02
+    },
+    {
+      "cue_index": 13,
+      "w": "lửa",
+      "start": 20.02,
+      "end": 20.24
+    },
+    {
+      "cue_index": 13,
+      "w": "vừa",
+      "start": 20.24,
+      "end": 20.48
+    },
+    {
+      "cue_index": 14,
+      "w": "155°C",
+      "start": 20.56,
+      "end": 21.64
+    },
+    {
+      "cue_index": 14,
+      "w": "chỉ",
+      "start": 21.74,
+      "end": 21.86
+    },
+    {
+      "cue_index": 14,
+      "w": "cần",
+      "start": 21.86,
+      "end": 22.04
+    },
+    {
+      "cue_index": 14,
+      "w": "làm",
+      "start": 22.04,
+      "end": 22.22
+    },
+    {
+      "cue_index": 14,
+      "w": "chín",
+      "start": 22.22,
+      "end": 22.54
+    },
+    {
+      "cue_index": 14,
+      "w": "nhân",
+      "start": 22.54,
+      "end": 22.74
+    },
+    {
+      "cue_index": 14,
+      "w": "và",
+      "start": 22.74,
+      "end": 22.94
+    },
+    {
+      "cue_index": 14,
+      "w": "đẩy",
+      "start": 22.94,
+      "end": 23.18
+    },
+    {
+      "cue_index": 15,
+      "w": "bớt",
+      "start": 23.18,
+      "end": 23.46
+    },
+    {
+      "cue_index": 15,
+      "w": "nước",
+      "start": 23.46,
+      "end": 23.7
+    },
+    {
+      "cue_index": 15,
+      "w": "dồn",
+      "start": 23.7,
+      "end": 24.02
+    },
+    {
+      "cue_index": 15,
+      "w": "ra",
+      "start": 24.02,
+      "end": 24.16
+    },
+    {
+      "cue_index": 15,
+      "w": "sát",
+      "start": 24.16,
+      "end": 24.38
+    },
+    {
+      "cue_index": 15,
+      "w": "bề",
+      "start": 24.38,
+      "end": 24.54
+    },
+    {
+      "cue_index": 15,
+      "w": "mặt.",
+      "start": 24.54,
+      "end": 24.68
+    },
+    {
+      "cue_index": 16,
+      "w": "Khoan",
+      "start": 24.88,
+      "end": 25.32
+    },
+    {
+      "cue_index": 16,
+      "w": "đã",
+      "start": 25.32,
+      "end": 25.5
+    },
+    {
+      "cue_index": 16,
+      "w": "—",
+      "start": 25.5,
+      "end": 25.74
+    },
+    {
+      "cue_index": 16,
+      "w": "vớt",
+      "start": 25.74,
+      "end": 26.1
+    },
+    {
+      "cue_index": 16,
+      "w": "ra",
+      "start": 26.1,
+      "end": 26.3
+    },
+    {
+      "cue_index": 16,
+      "w": "để",
+      "start": 26.3,
+      "end": 26.54
+    },
+    {
+      "cue_index": 16,
+      "w": "nguội",
+      "start": 26.54,
+      "end": 26.8
+    },
+    {
+      "cue_index": 16,
+      "w": "hẳn",
+      "start": 26.8,
+      "end": 27.1
+    },
+    {
+      "cue_index": 16,
+      "w": "10",
+      "start": 27.1,
+      "end": 27.42
+    },
+    {
+      "cue_index": 17,
+      "w": "phút",
+      "start": 27.42,
+      "end": 27.74
+    },
+    {
+      "cue_index": 17,
+      "w": "mới",
+      "start": 27.74,
+      "end": 27.92
+    },
+    {
+      "cue_index": 17,
+      "w": "là",
+      "start": 27.92,
+      "end": 28.08
+    },
+    {
+      "cue_index": 17,
+      "w": "bước",
+      "start": 28.08,
+      "end": 28.28
+    },
+    {
+      "cue_index": 17,
+      "w": "vàng",
+      "start": 28.28,
+      "end": 28.56
+    },
+    {
+      "cue_index": 17,
+      "w": "giúp",
+      "start": 28.6,
+      "end": 28.8
+    },
+    {
+      "cue_index": 17,
+      "w": "toàn",
+      "start": 28.8,
+      "end": 29.06
+    },
+    {
+      "cue_index": 17,
+      "w": "bộ",
+      "start": 29.06,
+      "end": 29.24
+    },
+    {
+      "cue_index": 18,
+      "w": "hơi",
+      "start": 29.24,
+      "end": 29.46
+    },
+    {
+      "cue_index": 18,
+      "w": "ẩm",
+      "start": 29.58,
+      "end": 29.7
+    },
+    {
+      "cue_index": 18,
+      "w": "trong",
+      "start": 29.7,
+      "end": 29.84
+    },
+    {
+      "cue_index": 18,
+      "w": "lõi",
+      "start": 29.84,
+      "end": 30.14
+    },
+    {
+      "cue_index": 18,
+      "w": "thoát",
+      "start": 30.14,
+      "end": 30.46
+    },
+    {
+      "cue_index": 18,
+      "w": "sạch",
+      "start": 30.46,
+      "end": 30.78
+    },
+    {
+      "cue_index": 18,
+      "w": "ra",
+      "start": 30.78,
+      "end": 30.94
+    },
+    {
+      "cue_index": 19,
+      "w": "ngoài!",
+      "start": 30.94,
+      "end": 31.18
+    },
+    {
+      "cue_index": 20,
+      "w": "Lúc",
+      "start": 31.24,
+      "end": 31.38
+    },
+    {
+      "cue_index": 20,
+      "w": "ăn",
+      "start": 31.38,
+      "end": 31.6
+    },
+    {
+      "cue_index": 20,
+      "w": "mới",
+      "start": 31.6,
+      "end": 31.82
+    },
+    {
+      "cue_index": 20,
+      "w": "thả",
+      "start": 31.82,
+      "end": 32.12
+    },
+    {
+      "cue_index": 20,
+      "w": "chiên",
+      "start": 32.12,
+      "end": 32.34
+    },
+    {
+      "cue_index": 20,
+      "w": "lần",
+      "start": 32.34,
+      "end": 32.5
+    },
+    {
+      "cue_index": 20,
+      "w": "hai",
+      "start": 32.5,
+      "end": 32.68
+    },
+    {
+      "cue_index": 20,
+      "w": "ở",
+      "start": 32.68,
+      "end": 32.86
+    },
+    {
+      "cue_index": 21,
+      "w": "185°C",
+      "start": 32.86,
+      "end": 34.14
+    },
+    {
+      "cue_index": 21,
+      "w": "đúng",
+      "start": 34.26,
+      "end": 34.42
+    },
+    {
+      "cue_index": 21,
+      "w": "60",
+      "start": 34.42,
+      "end": 34.82
+    },
+    {
+      "cue_index": 21,
+      "w": "giây:",
+      "start": 34.82,
+      "end": 35.12
+    },
+    {
+      "cue_index": 21,
+      "w": "nước",
+      "start": 35.2,
+      "end": 35.36
+    },
+    {
+      "cue_index": 21,
+      "w": "bay",
+      "start": 35.36,
+      "end": 35.56
+    },
+    {
+      "cue_index": 21,
+      "w": "hơi",
+      "start": 35.56,
+      "end": 35.82
+    },
+    {
+      "cue_index": 22,
+      "w": "tức",
+      "start": 35.82,
+      "end": 36.04
+    },
+    {
+      "cue_index": 22,
+      "w": "thì,",
+      "start": 36.04,
+      "end": 36.24
+    },
+    {
+      "cue_index": 22,
+      "w": "tinh",
+      "start": 36.3,
+      "end": 36.42
+    },
+    {
+      "cue_index": 22,
+      "w": "bột",
+      "start": 36.42,
+      "end": 36.62
+    },
+    {
+      "cue_index": 22,
+      "w": "khóa",
+      "start": 36.62,
+      "end": 37.06
+    },
+    {
+      "cue_index": 22,
+      "w": "cứng",
+      "start": 37.06,
+      "end": 37.24
+    },
+    {
+      "cue_index": 22,
+      "w": "giòn",
+      "start": 37.44,
+      "end": 37.62
+    },
+    {
+      "cue_index": 23,
+      "w": "rụm",
+      "start": 37.62,
+      "end": 38.0
+    },
+    {
+      "cue_index": 23,
+      "w": "như",
+      "start": 38.0,
+      "end": 38.12
+    },
+    {
+      "cue_index": 23,
+      "w": "kính!",
+      "start": 38.12,
+      "end": 38.36
+    },
+    {
+      "cue_index": 24,
+      "w": "Cộng",
+      "start": 38.72,
+      "end": 38.9
+    },
+    {
+      "cue_index": 24,
+      "w": "thêm",
+      "start": 38.9,
+      "end": 39.14
+    },
+    {
+      "cue_index": 24,
+      "w": "vài",
+      "start": 39.14,
+      "end": 39.46
+    },
+    {
+      "cue_index": 24,
+      "w": "giọt",
+      "start": 39.46,
+      "end": 39.66
+    },
+    {
+      "cue_index": 24,
+      "w": "chanh",
+      "start": 39.66,
+      "end": 39.84
+    },
+    {
+      "cue_index": 24,
+      "w": "phết",
+      "start": 39.98,
+      "end": 40.14
+    },
+    {
+      "cue_index": 24,
+      "w": "vỏ",
+      "start": 40.14,
+      "end": 40.36
+    },
+    {
+      "cue_index": 25,
+      "w": "trước",
+      "start": 40.36,
+      "end": 40.52
+    },
+    {
+      "cue_index": 25,
+      "w": "khi",
+      "start": 40.52,
+      "end": 40.68
+    },
+    {
+      "cue_index": 25,
+      "w": "cuốn,",
+      "start": 40.68,
+      "end": 40.92
+    },
+    {
+      "cue_index": 25,
+      "w": "phản",
+      "start": 41.0,
+      "end": 41.16
+    },
+    {
+      "cue_index": 25,
+      "w": "ứng",
+      "start": 41.16,
+      "end": 41.36
+    },
+    {
+      "cue_index": 25,
+      "w": "Maillard",
+      "start": 41.36,
+      "end": 41.8
+    },
+    {
+      "cue_index": 26,
+      "w": "giúp",
+      "start": 41.8,
+      "end": 42.12
+    },
+    {
+      "cue_index": 26,
+      "w": "nem",
+      "start": 42.12,
+      "end": 42.3
+    },
+    {
+      "cue_index": 26,
+      "w": "vàng",
+      "start": 42.3,
+      "end": 42.62
+    },
+    {
+      "cue_index": 26,
+      "w": "ruộm",
+      "start": 42.62,
+      "end": 42.86
+    },
+    {
+      "cue_index": 26,
+      "w": "đều",
+      "start": 42.86,
+      "end": 43.1
+    },
+    {
+      "cue_index": 26,
+      "w": "tăm",
+      "start": 43.1,
+      "end": 43.32
+    },
+    {
+      "cue_index": 26,
+      "w": "tắp",
+      "start": 43.32,
+      "end": 43.56
+    },
+    {
+      "cue_index": 26,
+      "w": "mà",
+      "start": 43.56,
+      "end": 43.76
+    },
+    {
+      "cue_index": 27,
+      "w": "không",
+      "start": 43.76,
+      "end": 43.92
+    },
+    {
+      "cue_index": 27,
+      "w": "cháy",
+      "start": 43.92,
+      "end": 44.08
+    },
+    {
+      "cue_index": 27,
+      "w": "khét!",
+      "start": 44.08,
+      "end": 44.22
+    },
+    {
+      "cue_index": 28,
+      "w": "Một",
+      "start": 44.3,
+      "end": 44.46
+    },
+    {
+      "cue_index": 28,
+      "w": "mẹo",
+      "start": 44.46,
+      "end": 44.7
+    },
+    {
+      "cue_index": 28,
+      "w": "nhỏ",
+      "start": 44.7,
+      "end": 44.94
+    },
+    {
+      "cue_index": 28,
+      "w": "cứu",
+      "start": 44.94,
+      "end": 45.3
+    },
+    {
+      "cue_index": 28,
+      "w": "cả",
+      "start": 45.3,
+      "end": 45.46
+    },
+    {
+      "cue_index": 28,
+      "w": "mâm",
+      "start": 45.46,
+      "end": 45.72
+    },
+    {
+      "cue_index": 28,
+      "w": "tất",
+      "start": 45.72,
+      "end": 45.9
+    },
+    {
+      "cue_index": 28,
+      "w": "niên",
+      "start": 45.9,
+      "end": 46.08
+    },
+    {
+      "cue_index": 28,
+      "w": "—",
+      "start": 46.08,
+      "end": 46.16
+    },
+    {
+      "cue_index": 29,
+      "w": "nhà",
+      "start": 46.16,
+      "end": 46.24
+    },
+    {
+      "cue_index": 29,
+      "w": "bạn",
+      "start": 46.24,
+      "end": 46.42
+    },
+    {
+      "cue_index": 29,
+      "w": "thuộc",
+      "start": 46.42,
+      "end": 46.66
+    },
+    {
+      "cue_index": 29,
+      "w": "phe",
+      "start": 46.66,
+      "end": 46.84
+    },
+    {
+      "cue_index": 29,
+      "w": "chiên",
+      "start": 46.84,
+      "end": 47.14
+    },
+    {
+      "cue_index": 29,
+      "w": "ngập",
+      "start": 47.14,
+      "end": 47.3
+    },
+    {
+      "cue_index": 29,
+      "w": "chảo",
+      "start": 47.48,
+      "end": 47.68
+    },
+    {
+      "cue_index": 30,
+      "w": "dầu,",
+      "start": 47.68,
+      "end": 47.88
+    },
+    {
+      "cue_index": 30,
+      "w": "hay",
+      "start": 47.88,
+      "end": 48.02
+    },
+    {
+      "cue_index": 30,
+      "w": "phe",
+      "start": 48.02,
+      "end": 48.28
+    },
+    {
+      "cue_index": 30,
+      "w": "nồi",
+      "start": 48.28,
+      "end": 48.5
+    },
+    {
+      "cue_index": 30,
+      "w": "chiên",
+      "start": 48.5,
+      "end": 48.72
+    },
+    {
+      "cue_index": 30,
+      "w": "không",
+      "start": 48.72,
+      "end": 48.84
+    },
+    {
+      "cue_index": 30,
+      "w": "dầu",
+      "start": 48.84,
+      "end": 49.06
+    },
+    {
+      "cue_index": 31,
+      "w": "cho",
+      "start": 49.06,
+      "end": 49.18
+    },
+    {
+      "cue_index": 31,
+      "w": "gọn?",
+      "start": 49.18,
+      "end": 49.38
+    }
+  ]
+}

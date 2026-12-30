@@ -1,0 +1,59 @@
+{
+  "version": "12.0-V3",
+  "channel_code": "LS",
+  "name_vi": "Bí Ẩn Bốn Phương",
+  "name_en": "World Mysteries Decoded",
+  "monetization_track": "YPP",
+  "sdk_family": "ARCHIVAL_DOC",
+  "studio_identity": "Cinematic Archival Investigation × CapCut Rhythm",
+  "voice_profile": {
+    "primary_engine": "gemini",
+    "gemini_voice": "Charon",
+    "gemini_acting_vi": "Giọng nam trầm ấm kể chuyện trinh thám lịch sử cực kỳ lôi cuốn (~3.7 từ/giây): mạch lạc có đầu có đuôi, hạ giọng bí ẩn rồi nhấn bật đầy cảm xúc trước manh mối bất ngờ, nhả chữ tròn rõ dễ hiểu ngay lần nghe đầu — tuyệt đối không đọc đều đều hay vội vã.",
+    "vieneu_preset": "Thiện Minh",
+    "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/LS_ref.wav",
+    "vieneu_temp": 0.52,
+    "gender": "male",
+    "tts_mode": "paragraph",
+    "fallback_engine": "vieneu"
+  },
+  "audio_mix_v12": {
+    "family": "ARCHIVAL_DOC",
+    "mood": "Cinematic archival mystery & warm documentary pulse",
+    "bgm_db": -17.0,
+    "bgm_eq_cut_hz": 2200,
+    "bgm_eq_cut_db": -3.0,
+    "sc_threshold": 0.042,
+    "sc_ratio": 1.55,
+    "sc_attack_ms": 32,
+    "sc_release_ms": 400,
+    "subtitle_highlight_hex": "#FBBF24"
+  },
+  "color_system": {
+    "bg": "#1A1613",
+    "coded_model_bg_daylight": "#F5EFE4",
+    "surface": "#2A231E",
+    "ink": "#F3E9D8",
+    "primary": "#D4A359",
+    "accent": "#A62626"
+  },
+  "paths": {
+    "shared_engine_root": "../../02_HE_THONG",
+    "constitution": "../../02_HE_THONG/rules/V12_MASTER_CONSTITUTION.md",
+    "roadmap_master_json": "../../02_HE_THONG/roadmap/02_LS_500.json",
+    "cooldown_state_file": "../../02_HE_THONG/state_per_channel/cooldown_LS.json",
+    "dam_sqlite": "../../02_HE_THONG/state_per_channel/asset_dam_v12.sqlite",
+    "upload_delivery_dir": "SAN_PHAM_DANG",
+    "technical_vault_dir": "../../04_LUU_TRU/HO_SO_KY_THUAT/LS",
+    "learning_dir": "HOC_TAP"
+  },
+  "delivery_policy": {
+    "upload_dir_files": [
+      "video.mp4",
+      "thumbnail.png (or thumbnail_A/B/C.png for Long)",
+      "noi_dung_dang.txt"
+    ],
+    "safe_to_delete_after_upload": true,
+    "technical_vault_preserves_copyright_forever": true
+  }
+}

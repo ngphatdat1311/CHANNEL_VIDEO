@@ -1,0 +1,16 @@
+{
+  "channel_code": "TT",
+  "name_vi": "Thế Giới Thuật Toán",
+  "my_channel_url": "",
+  "note_huong_dan": "Dán đường link kênh YouTube thật của kênh này vào 'my_channel_url' (VD: https://www.youtube.com/@tenkenh) để hệ thống tự cào view/comment & tự tối ưu chất lượng ở V3 Đợt 2!",
+  "competitor_urls": [
+    {
+      "name": "3Blue1Brown",
+      "url": "https://www.youtube.com/@3blue1brown"
+    },
+    {
+      "name": "Fireship",
+      "url": "https://www.youtube.com/@Fireship"
+    }
+  ]
+}

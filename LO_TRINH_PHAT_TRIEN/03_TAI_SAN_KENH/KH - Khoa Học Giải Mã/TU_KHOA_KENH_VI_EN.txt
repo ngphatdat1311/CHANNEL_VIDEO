@@ -1,0 +1,13 @@
+TỪ KHÓA KÊNH YOUTUBE STUDIO — KHOA HỌC GIẢI MÃ (KH · CHUẨN V5.0)
+Cách dán: YouTube Studio -> Cài đặt (Settings) -> Kênh (Channel) -> Thông tin cơ bản (Basic info) -> Từ khóa (Keywords)
+(Giới hạn YouTube: 500 ký tự — Copy nguyên 1 dòng dưới đây dán vào, YouTube sẽ tự tách thành từng thẻ!)
+
+================================================================
+1. TỪ KHÓA KÊNH VIỆT NAM (VI) — 302/500 ký tự
+================================================================
+khoa học giải mã, kiến thức khoa học, vật lý đời sống, hóa học quanh ta, giải thích hiện tượng tự nhiên, vì sao, khoa học thú vị, hiện tượng vật lý, khoa học thường thức, giải mã khoa học, thiên tai thời tiết, thí nghiệm vật lý, kiến thức bổ ích, sự thật khoa học, khám phá khoa học, kiến thức mỗi ngày
+
+================================================================
+2. CHANNEL KEYWORDS (EN INTERNATIONAL) — 308/500 chars
+================================================================
+science decoded, everyday physics, how things work, science explained, physics mysteries, natural phenomena, chemistry explained, surprising science facts, educational documentary, science shorts, weather physics, engineering science, counterintuitive physics, real science, stem education, curiosity science

@@ -1,0 +1,59 @@
+{
+  "version": "12.0-V3",
+  "channel_code": "SH",
+  "name_vi": "Sinh Học Quanh Mình",
+  "name_en": "Life Around Us",
+  "monetization_track": "YPP",
+  "sdk_family": "EXPLAINER_SATIRE",
+  "studio_identity": "Micro-Nature Cinema × Interactive Creator Edit",
+  "voice_profile": {
+    "primary_engine": "gemini",
+    "gemini_voice": "Aoede",
+    "gemini_acting_vi": "Giọng nữ trẻ sáng, duyên dáng, giàu năng lượng kiểu storyteller Gen-Z thông minh (~3.9 từ/giây): kể chuyện có đầu có đuôi cực kỳ dễ hiểu, nhấn giọng tự nhiên hài hước ở các cú lật bất ngờ về cơ thể, ngắt nhịp rõ ràng — tuyệt đối không đột ngột hét to hay đọc vội vàng mất chữ.",
+    "vieneu_preset": "Ngọc Huyền",
+    "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/SH_ref.wav",
+    "vieneu_temp": 0.52,
+    "gender": "female",
+    "tts_mode": "paragraph",
+    "fallback_engine": "vieneu"
+  },
+  "audio_mix_v12": {
+    "family": "EXPLAINER_SATIRE",
+    "mood": "Playful micro-nature acoustic pizzicato & curiosity groove",
+    "bgm_db": -15.8,
+    "bgm_eq_cut_hz": 2400,
+    "bgm_eq_cut_db": -3.0,
+    "sc_threshold": 0.045,
+    "sc_ratio": 1.65,
+    "sc_attack_ms": 25,
+    "sc_release_ms": 350,
+    "subtitle_highlight_hex": "#5EEAD4"
+  },
+  "color_system": {
+    "bg": "#0F241D",
+    "coded_model_bg_daylight": "#F5F1E6",
+    "surface": "#F5F1E6",
+    "ink": "#182620",
+    "primary": "#2A9D8F",
+    "accent": "#E76F51"
+  },
+  "paths": {
+    "shared_engine_root": "../../02_HE_THONG",
+    "constitution": "../../02_HE_THONG/rules/V12_MASTER_CONSTITUTION.md",
+    "roadmap_master_json": "../../02_HE_THONG/roadmap/03_SH_500.json",
+    "cooldown_state_file": "../../02_HE_THONG/state_per_channel/cooldown_SH.json",
+    "dam_sqlite": "../../02_HE_THONG/state_per_channel/asset_dam_v12.sqlite",
+    "upload_delivery_dir": "SAN_PHAM_DANG",
+    "technical_vault_dir": "../../04_LUU_TRU/HO_SO_KY_THUAT/SH",
+    "learning_dir": "HOC_TAP"
+  },
+  "delivery_policy": {
+    "upload_dir_files": [
+      "video.mp4",
+      "thumbnail.png (or thumbnail_A/B/C.png for Long)",
+      "noi_dung_dang.txt"
+    ],
+    "safe_to_delete_after_upload": true,
+    "technical_vault_preserves_copyright_forever": true
+  }
+}

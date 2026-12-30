@@ -1,0 +1,9 @@
+THƯ MỤC ĐĂNG BÀI SIÊU GỌN — KÊNH LK (Linh Kiện Quanh Ta)
+================================================================
+- Mỗi tập hoàn thành nằm trong 1 thư mục con <MA_TAP>/ chứa ĐÚNG 3 THỨ:
+    1. video.mp4
+    2. thumbnail.png (hoặc thumbnail_A/B/C.png đối với video Long)
+    3. noi_dung_dang.txt (Tiêu đề, Mô tả, Hashtag, Bình luận ghim)
+- Sau khi đăng lên YouTube, bạn có thể XÓA THẲNG thư mục <MA_TAP>/ này cho nhẹ ổ!
+- Toàn bộ hồ sơ bản quyền (LICENSES_CREDITS.md), nguồn claim, phụ đề, audio audit đã được
+  tự động cất an toàn trọn đời tại: 04_LUU_TRU/HO_SO_KY_THUAT/LK/

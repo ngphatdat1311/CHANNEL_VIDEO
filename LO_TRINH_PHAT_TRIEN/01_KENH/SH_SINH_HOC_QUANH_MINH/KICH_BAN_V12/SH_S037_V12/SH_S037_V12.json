@@ -1,0 +1,90 @@
+{
+  "episode": "SH_S037",
+  "channel": "SH",
+  "format": "short",
+  "version": "12.2",
+  "voice_gender": "female",
+  "voice_name": "Aoede",
+  "style_preset": "CLEAN_REAL_FOOTAGE_V12_2",
+  "yellow_hook_card": [
+    "TAY LẠNH NHƯ ĐÁ?",
+    "KẾ HOẠCH CỨU TIM!"
+  ],
+  "title_options": [
+    "Tại sao trời lạnh ngón tay bạn lại tê cóng trước tiên?",
+    "Trời lạnh tay chân buốt như đá: Cơ thể yếu hay đang cứu tim?",
+    "Muốn tay hết lạnh cóng mùa đông: Đừng chỉ đeo găng tay!"
+  ],
+  "title_selected": "Tại sao trời lạnh ngón tay bạn lại tê cóng trước tiên?",
+  "ending_type": "Identity Split Debate",
+  "edit_archetype": 1,
+  "bgm_tone": "neutral",
+  "lead_in_s": 0.14,
+  "lines": [
+    {
+      "scene_id": "B01",
+      "paragraph": 1,
+      "beat_type": "HOOK",
+      "text_display": "Trời vừa trở lạnh là đầu ngón tay lạnh buốt như đá dù mặc áo phao dày cộp — đừng vội tưởng cơ thể mình yếu nhé!",
+      "text_tts": "Trời vừa trở lạnh là đầu ngón tay lạnh buốt như đá dù mặc áo phao dày cộp, đừng vội tưởng cơ thể mình yếu nhé!"
+    },
+    {
+      "scene_id": "B02",
+      "paragraph": 1,
+      "beat_type": "SELF_TEST",
+      "bgm_cut": true,
+      "text_display": "Thử áp hai đầu ngón tay lên cổ ngay lúc này đi: buốt lạnh đúng không? Thật ra đó là kế hoạch cứu mạng của não!",
+      "text_tts": "Thử áp hai đầu ngón tay lên cổ ngay lúc này đi: buốt lạnh đúng không? Thật ra đó là kế hoạch cứu mạng của não!"
+    },
+    {
+      "scene_id": "B03",
+      "paragraph": 1,
+      "beat_type": "SETUP",
+      "text_display": "Với cơ thể, tim, phổi và não là vùng lõi bắt buộc phải giữ chuẩn 37°C để duy trì sự sống.",
+      "text_tts": "Với cơ thể, tim, phổi và não là vùng lõi bắt buộc phải giữ chuẩn ba mươi bảy độ xê để duy trì sự sống."
+    },
+    {
+      "scene_id": "B04",
+      "paragraph": 2,
+      "beat_type": "MECHANISM",
+      "text_display": "Vừa thấy da báo lạnh, não lập tức bật chế độ co mạch ngoại vi — khóa bớt van dẫn máu ra đầu ngón tay, ngón chân và chóp mũi.",
+      "text_tts": "Vừa thấy da báo lạnh, não lập tức bật chế độ co mạch ngoại vi, khóa bớt van dẫn máu ra đầu ngón tay, ngón chân và chóp mũi."
+    },
+    {
+      "scene_id": "B05",
+      "paragraph": 2,
+      "beat_type": "DATA_BOMB",
+      "text_display": "Máu ấm được rút gấp về giữ ấm vùng lõi, bỏ lại các ngón tay mảnh, ít mỡ nên mất nhiệt cực nhanh.",
+      "text_tts": "Máu ấm được rút gấp về giữ ấm vùng lõi, bỏ lại các ngón tay mảnh, ít mỡ nên mất nhiệt cực nhanh."
+    },
+    {
+      "scene_id": "B06",
+      "paragraph": 2,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "Bởi vậy mới có mẹo ngược đời: muốn tay ấm nhanh, hãy đội mũ và giữ ấm ngực bụng trước khi đeo găng!",
+      "text_tts": "Bởi vậy mới có mẹo ngược đời: muốn tay ấm nhanh, hãy đội mũ và giữ ấm ngực bụng trước khi đeo găng!"
+    },
+    {
+      "scene_id": "B07",
+      "paragraph": 3,
+      "beat_type": "ACTION",
+      "text_display": "Khi vùng lõi đủ ấm, não mới yên tâm mở lại van để máu ấm chảy đều xuống bàn tay.",
+      "text_tts": "Khi vùng lõi đủ ấm, não mới yên tâm mở lại van để máu ấm chảy đều xuống bàn tay."
+    },
+    {
+      "scene_id": "B08",
+      "paragraph": 3,
+      "beat_type": "SAFETY",
+      "text_display": "Lưu ý nhỏ: nếu ngón tay hay trắng bệch, tím tái kèm đau tê dù trời mát, bạn nên đi khám kiểm tra tuần hoàn nhé.",
+      "text_tts": "Lưu ý nhỏ: nếu ngón tay hay trắng bệch, tím tái kèm đau tê dù trời mát, bạn nên đi khám kiểm tra tuần hoàn nhé."
+    },
+    {
+      "scene_id": "B09",
+      "paragraph": 3,
+      "beat_type": "ENDING",
+      "text_display": "Mùa đông này bạn thuộc hội tay chân băng giá hay hội lò sưởi di động?",
+      "text_tts": "Mùa đông này bạn thuộc hội tay chân băng giá hay hội lò sưởi di động?"
+    }
+  ]
+}

@@ -1,0 +1,2522 @@
+{
+  "version": "12.0",
+  "engine": "faster-whisper-large-v3-turbo-int8-cpu",
+  "channel": "SH",
+  "highlight_color": "#5EEAD4",
+  "audio_file": "dialogue_master_vi.wav",
+  "audio_duration_s": 49.95,
+  "align_elapsed_s": 37.89,
+  "stats": {
+    "exact_matched": 202,
+    "total_words": 205,
+    "exact_match_rate": 0.985,
+    "whisper_raw_words": 205
+  },
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 1.59,
+      "text": "Đi tiệc tất niên, có người nhấp",
+      "words": [
+        {
+          "w": "Đi",
+          "start": 0.0,
+          "end": 0.26
+        },
+        {
+          "w": "tiệc",
+          "start": 0.26,
+          "end": 0.44
+        },
+        {
+          "w": "tất",
+          "start": 0.44,
+          "end": 0.64
+        },
+        {
+          "w": "niên,",
+          "start": 0.64,
+          "end": 0.86
+        },
+        {
+          "w": "có",
+          "start": 0.94,
+          "end": 1.0
+        },
+        {
+          "w": "người",
+          "start": 1.0,
+          "end": 1.26
+        },
+        {
+          "w": "nhấp",
+          "start": 1.26,
+          "end": 1.6
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 1.6,
+      "end": 3.69,
+      "text": "nửa ly bia mặt đã đỏ như tôm luộc",
+      "words": [
+        {
+          "w": "nửa",
+          "start": 1.6,
+          "end": 1.94
+        },
+        {
+          "w": "ly",
+          "start": 1.94,
+          "end": 2.1
+        },
+        {
+          "w": "bia",
+          "start": 2.1,
+          "end": 2.32
+        },
+        {
+          "w": "mặt",
+          "start": 2.46,
+          "end": 2.58
+        },
+        {
+          "w": "đã",
+          "start": 2.58,
+          "end": 2.74
+        },
+        {
+          "w": "đỏ",
+          "start": 2.74,
+          "end": 2.98
+        },
+        {
+          "w": "như",
+          "start": 2.98,
+          "end": 3.26
+        },
+        {
+          "w": "tôm",
+          "start": 3.26,
+          "end": 3.54
+        },
+        {
+          "w": "luộc",
+          "start": 3.54,
+          "end": 3.7
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 3.7,
+      "end": 5.03,
+      "text": "— ai cũng trêu nhóm máu tốt, nhưng",
+      "words": [
+        {
+          "w": "—",
+          "start": 3.7,
+          "end": 3.74
+        },
+        {
+          "w": "ai",
+          "start": 3.74,
+          "end": 3.84
+        },
+        {
+          "w": "cũng",
+          "start": 3.84,
+          "end": 4.02
+        },
+        {
+          "w": "trêu",
+          "start": 4.02,
+          "end": 4.26
+        },
+        {
+          "w": "nhóm",
+          "start": 4.26,
+          "end": 4.46
+        },
+        {
+          "w": "máu",
+          "start": 4.46,
+          "end": 4.68
+        },
+        {
+          "w": "tốt,",
+          "start": 4.68,
+          "end": 4.86
+        },
+        {
+          "w": "nhưng",
+          "start": 4.92,
+          "end": 5.04
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "start": 5.04,
+      "end": 6.6,
+      "text": "sự thật hoàn toàn ngược lại!",
+      "words": [
+        {
+          "w": "sự",
+          "start": 5.04,
+          "end": 5.24
+        },
+        {
+          "w": "thật",
+          "start": 5.24,
+          "end": 5.46
+        },
+        {
+          "w": "hoàn",
+          "start": 5.46,
+          "end": 5.92
+        },
+        {
+          "w": "toàn",
+          "start": 5.92,
+          "end": 6.22
+        },
+        {
+          "w": "ngược",
+          "start": 6.22,
+          "end": 6.4
+        },
+        {
+          "w": "lại!",
+          "start": 6.4,
+          "end": 6.6
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "start": 6.66,
+      "end": 8.11,
+      "text": "Đỏ mặt không phải máu tốt, mà là",
+      "words": [
+        {
+          "w": "Đỏ",
+          "start": 6.66,
+          "end": 6.78
+        },
+        {
+          "w": "mặt",
+          "start": 6.78,
+          "end": 6.98
+        },
+        {
+          "w": "không",
+          "start": 6.98,
+          "end": 7.18
+        },
+        {
+          "w": "phải",
+          "start": 7.18,
+          "end": 7.4
+        },
+        {
+          "w": "máu",
+          "start": 7.4,
+          "end": 7.62
+        },
+        {
+          "w": "tốt,",
+          "start": 7.62,
+          "end": 7.8
+        },
+        {
+          "w": "mà",
+          "start": 7.88,
+          "end": 7.96
+        },
+        {
+          "w": "là",
+          "start": 7.96,
+          "end": 8.12
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "start": 8.12,
+      "end": 10.01,
+      "text": "dấu hiệu gan bạn đang ứ đọng một",
+      "words": [
+        {
+          "w": "dấu",
+          "start": 8.12,
+          "end": 8.38
+        },
+        {
+          "w": "hiệu",
+          "start": 8.38,
+          "end": 8.62
+        },
+        {
+          "w": "gan",
+          "start": 8.62,
+          "end": 8.86
+        },
+        {
+          "w": "bạn",
+          "start": 8.86,
+          "end": 9.08
+        },
+        {
+          "w": "đang",
+          "start": 9.08,
+          "end": 9.36
+        },
+        {
+          "w": "ứ",
+          "start": 9.36,
+          "end": 9.62
+        },
+        {
+          "w": "đọng",
+          "start": 9.62,
+          "end": 9.82
+        },
+        {
+          "w": "một",
+          "start": 9.82,
+          "end": 10.02
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "start": 10.02,
+      "end": 10.89,
+      "text": "chất độc cực mạnh!",
+      "words": [
+        {
+          "w": "chất",
+          "start": 10.02,
+          "end": 10.22
+        },
+        {
+          "w": "độc",
+          "start": 10.22,
+          "end": 10.42
+        },
+        {
+          "w": "cực",
+          "start": 10.42,
+          "end": 10.68
+        },
+        {
+          "w": "mạnh!",
+          "start": 10.68,
+          "end": 10.9
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "start": 10.9,
+      "end": 12.47,
+      "text": "Khi cồn vào cơ thể, gan chia hai",
+      "words": [
+        {
+          "w": "Khi",
+          "start": 10.9,
+          "end": 11.06
+        },
+        {
+          "w": "cồn",
+          "start": 11.06,
+          "end": 11.32
+        },
+        {
+          "w": "vào",
+          "start": 11.32,
+          "end": 11.42
+        },
+        {
+          "w": "cơ",
+          "start": 11.42,
+          "end": 11.62
+        },
+        {
+          "w": "thể,",
+          "start": 11.62,
+          "end": 11.76
+        },
+        {
+          "w": "gan",
+          "start": 11.84,
+          "end": 12.02
+        },
+        {
+          "w": "chia",
+          "start": 12.02,
+          "end": 12.24
+        },
+        {
+          "w": "hai",
+          "start": 12.24,
+          "end": 12.48
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "start": 12.48,
+      "end": 13.89,
+      "text": "bước: bước một biến cồn thành chất",
+      "words": [
+        {
+          "w": "bước:",
+          "start": 12.48,
+          "end": 12.68
+        },
+        {
+          "w": "bước",
+          "start": 12.78,
+          "end": 12.86
+        },
+        {
+          "w": "một",
+          "start": 12.86,
+          "end": 13.02
+        },
+        {
+          "w": "biến",
+          "start": 13.02,
+          "end": 13.26
+        },
+        {
+          "w": "cồn",
+          "start": 13.26,
+          "end": 13.52
+        },
+        {
+          "w": "thành",
+          "start": 13.52,
+          "end": 13.66
+        },
+        {
+          "w": "chất",
+          "start": 13.66,
+          "end": 13.9
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "start": 13.9,
+      "end": 15.55,
+      "text": "độc gây nóng mặt, tim đập nhanh.",
+      "words": [
+        {
+          "w": "độc",
+          "start": 13.9,
+          "end": 14.06
+        },
+        {
+          "w": "gây",
+          "start": 14.06,
+          "end": 14.32
+        },
+        {
+          "w": "nóng",
+          "start": 14.32,
+          "end": 14.58
+        },
+        {
+          "w": "mặt,",
+          "start": 14.58,
+          "end": 14.74
+        },
+        {
+          "w": "tim",
+          "start": 14.74,
+          "end": 14.88
+        },
+        {
+          "w": "đập",
+          "start": 14.88,
+          "end": 15.06
+        },
+        {
+          "w": "nhanh.",
+          "start": 15.06,
+          "end": 15.56
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "start": 15.56,
+      "end": 18.91,
+      "text": "Bước hai cần enzyme ALDH2 dọn sạch",
+      "words": [
+        {
+          "w": "Bước",
+          "start": 15.56,
+          "end": 15.82
+        },
+        {
+          "w": "hai",
+          "start": 15.82,
+          "end": 16.1
+        },
+        {
+          "w": "cần",
+          "start": 16.18,
+          "end": 16.34
+        },
+        {
+          "w": "enzyme",
+          "start": 16.34,
+          "end": 16.9
+        },
+        {
+          "w": "ALDH2",
+          "start": 16.9,
+          "end": 18.3
+        },
+        {
+          "w": "dọn",
+          "start": 18.42,
+          "end": 18.62
+        },
+        {
+          "w": "sạch",
+          "start": 18.62,
+          "end": 18.92
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "start": 18.92,
+      "end": 20.56,
+      "text": "chất độc đó thành dạng vô hại.",
+      "words": [
+        {
+          "w": "chất",
+          "start": 18.92,
+          "end": 19.1
+        },
+        {
+          "w": "độc",
+          "start": 19.1,
+          "end": 19.3
+        },
+        {
+          "w": "đó",
+          "start": 19.3,
+          "end": 19.54
+        },
+        {
+          "w": "thành",
+          "start": 19.54,
+          "end": 19.86
+        },
+        {
+          "w": "dạng",
+          "start": 19.86,
+          "end": 20.12
+        },
+        {
+          "w": "vô",
+          "start": 20.12,
+          "end": 20.36
+        },
+        {
+          "w": "hại.",
+          "start": 20.36,
+          "end": 20.56
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "start": 20.64,
+      "end": 21.84,
+      "text": "Nhưng theo Viện Y tế Quốc gia Mỹ,",
+      "words": [
+        {
+          "w": "Nhưng",
+          "start": 20.64,
+          "end": 20.74
+        },
+        {
+          "w": "theo",
+          "start": 20.74,
+          "end": 20.88
+        },
+        {
+          "w": "Viện",
+          "start": 20.88,
+          "end": 21.06
+        },
+        {
+          "w": "Y",
+          "start": 21.06,
+          "end": 21.2
+        },
+        {
+          "w": "tế",
+          "start": 21.2,
+          "end": 21.34
+        },
+        {
+          "w": "Quốc",
+          "start": 21.34,
+          "end": 21.5
+        },
+        {
+          "w": "gia",
+          "start": 21.5,
+          "end": 21.66
+        },
+        {
+          "w": "Mỹ,",
+          "start": 21.66,
+          "end": 21.84
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "start": 22.18,
+      "end": 24.61,
+      "text": "khoảng 36% người Đông Á mang biến",
+      "words": [
+        {
+          "w": "khoảng",
+          "start": 22.18,
+          "end": 22.38
+        },
+        {
+          "w": "36%",
+          "start": 22.38,
+          "end": 22.94
+        },
+        {
+          "w": "người",
+          "start": 23.28,
+          "end": 23.6
+        },
+        {
+          "w": "Đông",
+          "start": 23.6,
+          "end": 23.8
+        },
+        {
+          "w": "Á",
+          "start": 23.8,
+          "end": 24.0
+        },
+        {
+          "w": "mang",
+          "start": 24.0,
+          "end": 24.36
+        },
+        {
+          "w": "biến",
+          "start": 24.36,
+          "end": 24.62
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "start": 24.62,
+      "end": 26.96,
+      "text": "thể gen khiến ALDH2 hoạt động cực",
+      "words": [
+        {
+          "w": "thể",
+          "start": 24.62,
+          "end": 24.82
+        },
+        {
+          "w": "gen",
+          "start": 24.82,
+          "end": 25.06
+        },
+        {
+          "w": "khiến",
+          "start": 25.06,
+          "end": 25.62
+        },
+        {
+          "w": "ALDH2",
+          "start": 25.62,
+          "end": 26.82
+        },
+        {
+          "w": "hoạt",
+          "start": 26.82,
+          "end": 27.08
+        },
+        {
+          "w": "động",
+          "start": 27.08,
+          "end": 27.22
+        },
+        {
+          "w": "cực",
+          "start": 27.22,
+          "end": 27.42
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "start": 26.97,
+      "end": 27.69,
+      "text": "chậm.",
+      "words": [
+        {
+          "w": "chậm.",
+          "start": 27.42,
+          "end": 27.64
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "start": 27.7,
+      "end": 29.51,
+      "text": "Chất độc ứ lại trong máu làm mạch",
+      "words": [
+        {
+          "w": "Chất",
+          "start": 27.7,
+          "end": 27.8
+        },
+        {
+          "w": "độc",
+          "start": 27.8,
+          "end": 28.02
+        },
+        {
+          "w": "ứ",
+          "start": 28.02,
+          "end": 28.24
+        },
+        {
+          "w": "lại",
+          "start": 28.24,
+          "end": 28.46
+        },
+        {
+          "w": "trong",
+          "start": 28.46,
+          "end": 28.64
+        },
+        {
+          "w": "máu",
+          "start": 28.64,
+          "end": 28.92
+        },
+        {
+          "w": "làm",
+          "start": 29.06,
+          "end": 29.32
+        },
+        {
+          "w": "mạch",
+          "start": 29.32,
+          "end": 29.52
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "start": 29.52,
+      "end": 31.05,
+      "text": "máu dưới da giãn rộng, khiến mặt",
+      "words": [
+        {
+          "w": "máu",
+          "start": 29.52,
+          "end": 29.74
+        },
+        {
+          "w": "dưới",
+          "start": 29.74,
+          "end": 29.96
+        },
+        {
+          "w": "da",
+          "start": 29.96,
+          "end": 30.14
+        },
+        {
+          "w": "giãn",
+          "start": 30.14,
+          "end": 30.5
+        },
+        {
+          "w": "rộng,",
+          "start": 30.5,
+          "end": 30.7
+        },
+        {
+          "w": "khiến",
+          "start": 30.76,
+          "end": 30.9
+        },
+        {
+          "w": "mặt",
+          "start": 30.9,
+          "end": 31.06
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "start": 31.06,
+      "end": 32.82,
+      "text": "bạn đỏ bừng, nóng ran và choáng",
+      "words": [
+        {
+          "w": "bạn",
+          "start": 31.06,
+          "end": 31.28
+        },
+        {
+          "w": "đỏ",
+          "start": 31.28,
+          "end": 31.5
+        },
+        {
+          "w": "bừng,",
+          "start": 31.5,
+          "end": 31.78
+        },
+        {
+          "w": "nóng",
+          "start": 31.96,
+          "end": 32.22
+        },
+        {
+          "w": "ran",
+          "start": 32.22,
+          "end": 32.44
+        },
+        {
+          "w": "và",
+          "start": 32.44,
+          "end": 32.64
+        },
+        {
+          "w": "choáng",
+          "start": 32.64,
+          "end": 32.96
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "start": 32.83,
+      "end": 33.55,
+      "text": "váng.",
+      "words": [
+        {
+          "w": "váng.",
+          "start": 32.96,
+          "end": 33.22
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "start": 33.56,
+      "end": 35.43,
+      "text": "Đáng lo nhất: chất độc này gây hại",
+      "words": [
+        {
+          "w": "Đáng",
+          "start": 33.56,
+          "end": 33.84
+        },
+        {
+          "w": "lo",
+          "start": 33.84,
+          "end": 34.08
+        },
+        {
+          "w": "nhất:",
+          "start": 34.08,
+          "end": 34.26
+        },
+        {
+          "w": "chất",
+          "start": 34.36,
+          "end": 34.48
+        },
+        {
+          "w": "độc",
+          "start": 34.48,
+          "end": 34.66
+        },
+        {
+          "w": "này",
+          "start": 34.66,
+          "end": 34.82
+        },
+        {
+          "w": "gây",
+          "start": 34.82,
+          "end": 35.2
+        },
+        {
+          "w": "hại",
+          "start": 35.2,
+          "end": 35.44
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "start": 35.44,
+      "end": 37.27,
+      "text": "tế bào, khiến người đỏ mặt nếu cố",
+      "words": [
+        {
+          "w": "tế",
+          "start": 35.44,
+          "end": 35.64
+        },
+        {
+          "w": "bào,",
+          "start": 35.64,
+          "end": 35.88
+        },
+        {
+          "w": "khiến",
+          "start": 35.98,
+          "end": 36.14
+        },
+        {
+          "w": "người",
+          "start": 36.14,
+          "end": 36.32
+        },
+        {
+          "w": "đỏ",
+          "start": 36.32,
+          "end": 36.58
+        },
+        {
+          "w": "mặt",
+          "start": 36.58,
+          "end": 36.74
+        },
+        {
+          "w": "nếu",
+          "start": 36.74,
+          "end": 37.04
+        },
+        {
+          "w": "cố",
+          "start": 37.04,
+          "end": 37.28
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "start": 37.28,
+      "end": 38.79,
+      "text": "uống thường xuyên có nguy cơ ung",
+      "words": [
+        {
+          "w": "uống",
+          "start": 37.28,
+          "end": 37.52
+        },
+        {
+          "w": "thường",
+          "start": 37.52,
+          "end": 37.74
+        },
+        {
+          "w": "xuyên",
+          "start": 37.74,
+          "end": 38.02
+        },
+        {
+          "w": "có",
+          "start": 38.1,
+          "end": 38.18
+        },
+        {
+          "w": "nguy",
+          "start": 38.18,
+          "end": 38.36
+        },
+        {
+          "w": "cơ",
+          "start": 38.36,
+          "end": 38.6
+        },
+        {
+          "w": "ung",
+          "start": 38.6,
+          "end": 38.8
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "start": 38.8,
+      "end": 40.12,
+      "text": "thư thực quản cao hơn hẳn.",
+      "words": [
+        {
+          "w": "thư",
+          "start": 38.8,
+          "end": 38.98
+        },
+        {
+          "w": "thực",
+          "start": 38.98,
+          "end": 39.18
+        },
+        {
+          "w": "quản",
+          "start": 39.18,
+          "end": 39.4
+        },
+        {
+          "w": "cao",
+          "start": 39.4,
+          "end": 39.78
+        },
+        {
+          "w": "hơn",
+          "start": 39.78,
+          "end": 39.94
+        },
+        {
+          "w": "hẳn.",
+          "start": 39.94,
+          "end": 40.12
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "start": 40.2,
+      "end": 41.81,
+      "text": "Vì do gen nên không thể tập uống",
+      "words": [
+        {
+          "w": "Vì",
+          "start": 40.2,
+          "end": 40.34
+        },
+        {
+          "w": "do",
+          "start": 40.34,
+          "end": 40.48
+        },
+        {
+          "w": "gen",
+          "start": 40.48,
+          "end": 40.68
+        },
+        {
+          "w": "nên",
+          "start": 40.68,
+          "end": 40.9
+        },
+        {
+          "w": "không",
+          "start": 40.9,
+          "end": 41.16
+        },
+        {
+          "w": "thể",
+          "start": 41.16,
+          "end": 41.4
+        },
+        {
+          "w": "tập",
+          "start": 41.4,
+          "end": 41.62
+        },
+        {
+          "w": "uống",
+          "start": 41.62,
+          "end": 41.82
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "start": 41.82,
+      "end": 43.16,
+      "text": "cho quen hay dùng mẹo che đỏ mặt",
+      "words": [
+        {
+          "w": "cho",
+          "start": 41.82,
+          "end": 42.0
+        },
+        {
+          "w": "quen",
+          "start": 42.0,
+          "end": 42.24
+        },
+        {
+          "w": "hay",
+          "start": 42.24,
+          "end": 42.46
+        },
+        {
+          "w": "dùng",
+          "start": 42.46,
+          "end": 42.7
+        },
+        {
+          "w": "mẹo",
+          "start": 42.7,
+          "end": 43.0
+        },
+        {
+          "w": "che",
+          "start": 43.0,
+          "end": 43.2
+        },
+        {
+          "w": "đỏ",
+          "start": 43.2,
+          "end": 43.42
+        },
+        {
+          "w": "mặt",
+          "start": 43.42,
+          "end": 43.6
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "start": 43.17,
+      "end": 43.89,
+      "text": "được đâu.",
+      "words": [
+        {
+          "w": "được",
+          "start": 43.6,
+          "end": 43.72
+        },
+        {
+          "w": "đâu.",
+          "start": 43.72,
+          "end": 43.9
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "start": 43.9,
+      "end": 45.21,
+      "text": "Tiệc cuối năm nay, thấy bạn mình",
+      "words": [
+        {
+          "w": "Tiệc",
+          "start": 43.9,
+          "end": 44.08
+        },
+        {
+          "w": "cuối",
+          "start": 44.08,
+          "end": 44.3
+        },
+        {
+          "w": "năm",
+          "start": 44.3,
+          "end": 44.46
+        },
+        {
+          "w": "nay,",
+          "start": 44.46,
+          "end": 44.64
+        },
+        {
+          "w": "thấy",
+          "start": 44.7,
+          "end": 44.82
+        },
+        {
+          "w": "bạn",
+          "start": 44.82,
+          "end": 45.02
+        },
+        {
+          "w": "mình",
+          "start": 45.02,
+          "end": 45.22
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "start": 45.22,
+      "end": 47.01,
+      "text": "vừa uống đã đỏ mặt, đừng ép thêm",
+      "words": [
+        {
+          "w": "vừa",
+          "start": 45.22,
+          "end": 45.52
+        },
+        {
+          "w": "uống",
+          "start": 45.52,
+          "end": 45.82
+        },
+        {
+          "w": "đã",
+          "start": 45.82,
+          "end": 45.96
+        },
+        {
+          "w": "đỏ",
+          "start": 45.96,
+          "end": 46.16
+        },
+        {
+          "w": "mặt,",
+          "start": 46.16,
+          "end": 46.32
+        },
+        {
+          "w": "đừng",
+          "start": 46.38,
+          "end": 46.54
+        },
+        {
+          "w": "ép",
+          "start": 46.54,
+          "end": 46.78
+        },
+        {
+          "w": "thêm",
+          "start": 46.78,
+          "end": 47.02
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "start": 47.02,
+      "end": 48.55,
+      "text": "ly nữa — đó là còi báo động đang",
+      "words": [
+        {
+          "w": "ly",
+          "start": 47.02,
+          "end": 47.16
+        },
+        {
+          "w": "nữa",
+          "start": 47.16,
+          "end": 47.38
+        },
+        {
+          "w": "—",
+          "start": 47.38,
+          "end": 47.48
+        },
+        {
+          "w": "đó",
+          "start": 47.48,
+          "end": 47.66
+        },
+        {
+          "w": "là",
+          "start": 47.66,
+          "end": 47.82
+        },
+        {
+          "w": "còi",
+          "start": 47.82,
+          "end": 48.12
+        },
+        {
+          "w": "báo",
+          "start": 48.12,
+          "end": 48.26
+        },
+        {
+          "w": "động",
+          "start": 48.26,
+          "end": 48.4
+        },
+        {
+          "w": "đang",
+          "start": 48.4,
+          "end": 48.56
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "start": 48.56,
+      "end": 49.28,
+      "text": "cứu họ!",
+      "words": [
+        {
+          "w": "cứu",
+          "start": 48.56,
+          "end": 48.94
+        },
+        {
+          "w": "họ!",
+          "start": 48.94,
+          "end": 49.12
+        }
+      ]
+    }
+  ],
+  "flat_words": [
+    {
+      "cue_index": 1,
+      "w": "Đi",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "cue_index": 1,
+      "w": "tiệc",
+      "start": 0.26,
+      "end": 0.44
+    },
+    {
+      "cue_index": 1,
+      "w": "tất",
+      "start": 0.44,
+      "end": 0.64
+    },
+    {
+      "cue_index": 1,
+      "w": "niên,",
+      "start": 0.64,
+      "end": 0.86
+    },
+    {
+      "cue_index": 1,
+      "w": "có",
+      "start": 0.94,
+      "end": 1.0
+    },
+    {
+      "cue_index": 1,
+      "w": "người",
+      "start": 1.0,
+      "end": 1.26
+    },
+    {
+      "cue_index": 1,
+      "w": "nhấp",
+      "start": 1.26,
+      "end": 1.6
+    },
+    {
+      "cue_index": 2,
+      "w": "nửa",
+      "start": 1.6,
+      "end": 1.94
+    },
+    {
+      "cue_index": 2,
+      "w": "ly",
+      "start": 1.94,
+      "end": 2.1
+    },
+    {
+      "cue_index": 2,
+      "w": "bia",
+      "start": 2.1,
+      "end": 2.32
+    },
+    {
+      "cue_index": 2,
+      "w": "mặt",
+      "start": 2.46,
+      "end": 2.58
+    },
+    {
+      "cue_index": 2,
+      "w": "đã",
+      "start": 2.58,
+      "end": 2.74
+    },
+    {
+      "cue_index": 2,
+      "w": "đỏ",
+      "start": 2.74,
+      "end": 2.98
+    },
+    {
+      "cue_index": 2,
+      "w": "như",
+      "start": 2.98,
+      "end": 3.26
+    },
+    {
+      "cue_index": 2,
+      "w": "tôm",
+      "start": 3.26,
+      "end": 3.54
+    },
+    {
+      "cue_index": 2,
+      "w": "luộc",
+      "start": 3.54,
+      "end": 3.7
+    },
+    {
+      "cue_index": 3,
+      "w": "—",
+      "start": 3.7,
+      "end": 3.74
+    },
+    {
+      "cue_index": 3,
+      "w": "ai",
+      "start": 3.74,
+      "end": 3.84
+    },
+    {
+      "cue_index": 3,
+      "w": "cũng",
+      "start": 3.84,
+      "end": 4.02
+    },
+    {
+      "cue_index": 3,
+      "w": "trêu",
+      "start": 4.02,
+      "end": 4.26
+    },
+    {
+      "cue_index": 3,
+      "w": "nhóm",
+      "start": 4.26,
+      "end": 4.46
+    },
+    {
+      "cue_index": 3,
+      "w": "máu",
+      "start": 4.46,
+      "end": 4.68
+    },
+    {
+      "cue_index": 3,
+      "w": "tốt,",
+      "start": 4.68,
+      "end": 4.86
+    },
+    {
+      "cue_index": 3,
+      "w": "nhưng",
+      "start": 4.92,
+      "end": 5.04
+    },
+    {
+      "cue_index": 4,
+      "w": "sự",
+      "start": 5.04,
+      "end": 5.24
+    },
+    {
+      "cue_index": 4,
+      "w": "thật",
+      "start": 5.24,
+      "end": 5.46
+    },
+    {
+      "cue_index": 4,
+      "w": "hoàn",
+      "start": 5.46,
+      "end": 5.92
+    },
+    {
+      "cue_index": 4,
+      "w": "toàn",
+      "start": 5.92,
+      "end": 6.22
+    },
+    {
+      "cue_index": 4,
+      "w": "ngược",
+      "start": 6.22,
+      "end": 6.4
+    },
+    {
+      "cue_index": 4,
+      "w": "lại!",
+      "start": 6.4,
+      "end": 6.6
+    },
+    {
+      "cue_index": 5,
+      "w": "Đỏ",
+      "start": 6.66,
+      "end": 6.78
+    },
+    {
+      "cue_index": 5,
+      "w": "mặt",
+      "start": 6.78,
+      "end": 6.98
+    },
+    {
+      "cue_index": 5,
+      "w": "không",
+      "start": 6.98,
+      "end": 7.18
+    },
+    {
+      "cue_index": 5,
+      "w": "phải",
+      "start": 7.18,
+      "end": 7.4
+    },
+    {
+      "cue_index": 5,
+      "w": "máu",
+      "start": 7.4,
+      "end": 7.62
+    },
+    {
+      "cue_index": 5,
+      "w": "tốt,",
+      "start": 7.62,
+      "end": 7.8
+    },
+    {
+      "cue_index": 5,
+      "w": "mà",
+      "start": 7.88,
+      "end": 7.96
+    },
+    {
+      "cue_index": 5,
+      "w": "là",
+      "start": 7.96,
+      "end": 8.12
+    },
+    {
+      "cue_index": 6,
+      "w": "dấu",
+      "start": 8.12,
+      "end": 8.38
+    },
+    {
+      "cue_index": 6,
+      "w": "hiệu",
+      "start": 8.38,
+      "end": 8.62
+    },
+    {
+      "cue_index": 6,
+      "w": "gan",
+      "start": 8.62,
+      "end": 8.86
+    },
+    {
+      "cue_index": 6,
+      "w": "bạn",
+      "start": 8.86,
+      "end": 9.08
+    },
+    {
+      "cue_index": 6,
+      "w": "đang",
+      "start": 9.08,
+      "end": 9.36
+    },
+    {
+      "cue_index": 6,
+      "w": "ứ",
+      "start": 9.36,
+      "end": 9.62
+    },
+    {
+      "cue_index": 6,
+      "w": "đọng",
+      "start": 9.62,
+      "end": 9.82
+    },
+    {
+      "cue_index": 6,
+      "w": "một",
+      "start": 9.82,
+      "end": 10.02
+    },
+    {
+      "cue_index": 7,
+      "w": "chất",
+      "start": 10.02,
+      "end": 10.22
+    },
+    {
+      "cue_index": 7,
+      "w": "độc",
+      "start": 10.22,
+      "end": 10.42
+    },
+    {
+      "cue_index": 7,
+      "w": "cực",
+      "start": 10.42,
+      "end": 10.68
+    },
+    {
+      "cue_index": 7,
+      "w": "mạnh!",
+      "start": 10.68,
+      "end": 10.9
+    },
+    {
+      "cue_index": 8,
+      "w": "Khi",
+      "start": 10.9,
+      "end": 11.06
+    },
+    {
+      "cue_index": 8,
+      "w": "cồn",
+      "start": 11.06,
+      "end": 11.32
+    },
+    {
+      "cue_index": 8,
+      "w": "vào",
+      "start": 11.32,
+      "end": 11.42
+    },
+    {
+      "cue_index": 8,
+      "w": "cơ",
+      "start": 11.42,
+      "end": 11.62
+    },
+    {
+      "cue_index": 8,
+      "w": "thể,",
+      "start": 11.62,
+      "end": 11.76
+    },
+    {
+      "cue_index": 8,
+      "w": "gan",
+      "start": 11.84,
+      "end": 12.02
+    },
+    {
+      "cue_index": 8,
+      "w": "chia",
+      "start": 12.02,
+      "end": 12.24
+    },
+    {
+      "cue_index": 8,
+      "w": "hai",
+      "start": 12.24,
+      "end": 12.48
+    },
+    {
+      "cue_index": 9,
+      "w": "bước:",
+      "start": 12.48,
+      "end": 12.68
+    },
+    {
+      "cue_index": 9,
+      "w": "bước",
+      "start": 12.78,
+      "end": 12.86
+    },
+    {
+      "cue_index": 9,
+      "w": "một",
+      "start": 12.86,
+      "end": 13.02
+    },
+    {
+      "cue_index": 9,
+      "w": "biến",
+      "start": 13.02,
+      "end": 13.26
+    },
+    {
+      "cue_index": 9,
+      "w": "cồn",
+      "start": 13.26,
+      "end": 13.52
+    },
+    {
+      "cue_index": 9,
+      "w": "thành",
+      "start": 13.52,
+      "end": 13.66
+    },
+    {
+      "cue_index": 9,
+      "w": "chất",
+      "start": 13.66,
+      "end": 13.9
+    },
+    {
+      "cue_index": 10,
+      "w": "độc",
+      "start": 13.9,
+      "end": 14.06
+    },
+    {
+      "cue_index": 10,
+      "w": "gây",
+      "start": 14.06,
+      "end": 14.32
+    },
+    {
+      "cue_index": 10,
+      "w": "nóng",
+      "start": 14.32,
+      "end": 14.58
+    },
+    {
+      "cue_index": 10,
+      "w": "mặt,",
+      "start": 14.58,
+      "end": 14.74
+    },
+    {
+      "cue_index": 10,
+      "w": "tim",
+      "start": 14.74,
+      "end": 14.88
+    },
+    {
+      "cue_index": 10,
+      "w": "đập",
+      "start": 14.88,
+      "end": 15.06
+    },
+    {
+      "cue_index": 10,
+      "w": "nhanh.",
+      "start": 15.06,
+      "end": 15.56
+    },
+    {
+      "cue_index": 11,
+      "w": "Bước",
+      "start": 15.56,
+      "end": 15.82
+    },
+    {
+      "cue_index": 11,
+      "w": "hai",
+      "start": 15.82,
+      "end": 16.1
+    },
+    {
+      "cue_index": 11,
+      "w": "cần",
+      "start": 16.18,
+      "end": 16.34
+    },
+    {
+      "cue_index": 11,
+      "w": "enzyme",
+      "start": 16.34,
+      "end": 16.9
+    },
+    {
+      "cue_index": 11,
+      "w": "ALDH2",
+      "start": 16.9,
+      "end": 18.3
+    },
+    {
+      "cue_index": 11,
+      "w": "dọn",
+      "start": 18.42,
+      "end": 18.62
+    },
+    {
+      "cue_index": 11,
+      "w": "sạch",
+      "start": 18.62,
+      "end": 18.92
+    },
+    {
+      "cue_index": 12,
+      "w": "chất",
+      "start": 18.92,
+      "end": 19.1
+    },
+    {
+      "cue_index": 12,
+      "w": "độc",
+      "start": 19.1,
+      "end": 19.3
+    },
+    {
+      "cue_index": 12,
+      "w": "đó",
+      "start": 19.3,
+      "end": 19.54
+    },
+    {
+      "cue_index": 12,
+      "w": "thành",
+      "start": 19.54,
+      "end": 19.86
+    },
+    {
+      "cue_index": 12,
+      "w": "dạng",
+      "start": 19.86,
+      "end": 20.12
+    },
+    {
+      "cue_index": 12,
+      "w": "vô",
+      "start": 20.12,
+      "end": 20.36
+    },
+    {
+      "cue_index": 12,
+      "w": "hại.",
+      "start": 20.36,
+      "end": 20.56
+    },
+    {
+      "cue_index": 13,
+      "w": "Nhưng",
+      "start": 20.64,
+      "end": 20.74
+    },
+    {
+      "cue_index": 13,
+      "w": "theo",
+      "start": 20.74,
+      "end": 20.88
+    },
+    {
+      "cue_index": 13,
+      "w": "Viện",
+      "start": 20.88,
+      "end": 21.06
+    },
+    {
+      "cue_index": 13,
+      "w": "Y",
+      "start": 21.06,
+      "end": 21.2
+    },
+    {
+      "cue_index": 13,
+      "w": "tế",
+      "start": 21.2,
+      "end": 21.34
+    },
+    {
+      "cue_index": 13,
+      "w": "Quốc",
+      "start": 21.34,
+      "end": 21.5
+    },
+    {
+      "cue_index": 13,
+      "w": "gia",
+      "start": 21.5,
+      "end": 21.66
+    },
+    {
+      "cue_index": 13,
+      "w": "Mỹ,",
+      "start": 21.66,
+      "end": 21.84
+    },
+    {
+      "cue_index": 14,
+      "w": "khoảng",
+      "start": 22.18,
+      "end": 22.38
+    },
+    {
+      "cue_index": 14,
+      "w": "36%",
+      "start": 22.38,
+      "end": 22.94
+    },
+    {
+      "cue_index": 14,
+      "w": "người",
+      "start": 23.28,
+      "end": 23.6
+    },
+    {
+      "cue_index": 14,
+      "w": "Đông",
+      "start": 23.6,
+      "end": 23.8
+    },
+    {
+      "cue_index": 14,
+      "w": "Á",
+      "start": 23.8,
+      "end": 24.0
+    },
+    {
+      "cue_index": 14,
+      "w": "mang",
+      "start": 24.0,
+      "end": 24.36
+    },
+    {
+      "cue_index": 14,
+      "w": "biến",
+      "start": 24.36,
+      "end": 24.62
+    },
+    {
+      "cue_index": 15,
+      "w": "thể",
+      "start": 24.62,
+      "end": 24.82
+    },
+    {
+      "cue_index": 15,
+      "w": "gen",
+      "start": 24.82,
+      "end": 25.06
+    },
+    {
+      "cue_index": 15,
+      "w": "khiến",
+      "start": 25.06,
+      "end": 25.62
+    },
+    {
+      "cue_index": 15,
+      "w": "ALDH2",
+      "start": 25.62,
+      "end": 26.82
+    },
+    {
+      "cue_index": 15,
+      "w": "hoạt",
+      "start": 26.82,
+      "end": 27.08
+    },
+    {
+      "cue_index": 15,
+      "w": "động",
+      "start": 27.08,
+      "end": 27.22
+    },
+    {
+      "cue_index": 15,
+      "w": "cực",
+      "start": 27.22,
+      "end": 27.42
+    },
+    {
+      "cue_index": 16,
+      "w": "chậm.",
+      "start": 27.42,
+      "end": 27.64
+    },
+    {
+      "cue_index": 17,
+      "w": "Chất",
+      "start": 27.7,
+      "end": 27.8
+    },
+    {
+      "cue_index": 17,
+      "w": "độc",
+      "start": 27.8,
+      "end": 28.02
+    },
+    {
+      "cue_index": 17,
+      "w": "ứ",
+      "start": 28.02,
+      "end": 28.24
+    },
+    {
+      "cue_index": 17,
+      "w": "lại",
+      "start": 28.24,
+      "end": 28.46
+    },
+    {
+      "cue_index": 17,
+      "w": "trong",
+      "start": 28.46,
+      "end": 28.64
+    },
+    {
+      "cue_index": 17,
+      "w": "máu",
+      "start": 28.64,
+      "end": 28.92
+    },
+    {
+      "cue_index": 17,
+      "w": "làm",
+      "start": 29.06,
+      "end": 29.32
+    },
+    {
+      "cue_index": 17,
+      "w": "mạch",
+      "start": 29.32,
+      "end": 29.52
+    },
+    {
+      "cue_index": 18,
+      "w": "máu",
+      "start": 29.52,
+      "end": 29.74
+    },
+    {
+      "cue_index": 18,
+      "w": "dưới",
+      "start": 29.74,
+      "end": 29.96
+    },
+    {
+      "cue_index": 18,
+      "w": "da",
+      "start": 29.96,
+      "end": 30.14
+    },
+    {
+      "cue_index": 18,
+      "w": "giãn",
+      "start": 30.14,
+      "end": 30.5
+    },
+    {
+      "cue_index": 18,
+      "w": "rộng,",
+      "start": 30.5,
+      "end": 30.7
+    },
+    {
+      "cue_index": 18,
+      "w": "khiến",
+      "start": 30.76,
+      "end": 30.9
+    },
+    {
+      "cue_index": 18,
+      "w": "mặt",
+      "start": 30.9,
+      "end": 31.06
+    },
+    {
+      "cue_index": 19,
+      "w": "bạn",
+      "start": 31.06,
+      "end": 31.28
+    },
+    {
+      "cue_index": 19,
+      "w": "đỏ",
+      "start": 31.28,
+      "end": 31.5
+    },
+    {
+      "cue_index": 19,
+      "w": "bừng,",
+      "start": 31.5,
+      "end": 31.78
+    },
+    {
+      "cue_index": 19,
+      "w": "nóng",
+      "start": 31.96,
+      "end": 32.22
+    },
+    {
+      "cue_index": 19,
+      "w": "ran",
+      "start": 32.22,
+      "end": 32.44
+    },
+    {
+      "cue_index": 19,
+      "w": "và",
+      "start": 32.44,
+      "end": 32.64
+    },
+    {
+      "cue_index": 19,
+      "w": "choáng",
+      "start": 32.64,
+      "end": 32.96
+    },
+    {
+      "cue_index": 20,
+      "w": "váng.",
+      "start": 32.96,
+      "end": 33.22
+    },
+    {
+      "cue_index": 21,
+      "w": "Đáng",
+      "start": 33.56,
+      "end": 33.84
+    },
+    {
+      "cue_index": 21,
+      "w": "lo",
+      "start": 33.84,
+      "end": 34.08
+    },
+    {
+      "cue_index": 21,
+      "w": "nhất:",
+      "start": 34.08,
+      "end": 34.26
+    },
+    {
+      "cue_index": 21,
+      "w": "chất",
+      "start": 34.36,
+      "end": 34.48
+    },
+    {
+      "cue_index": 21,
+      "w": "độc",
+      "start": 34.48,
+      "end": 34.66
+    },
+    {
+      "cue_index": 21,
+      "w": "này",
+      "start": 34.66,
+      "end": 34.82
+    },
+    {
+      "cue_index": 21,
+      "w": "gây",
+      "start": 34.82,
+      "end": 35.2
+    },
+    {
+      "cue_index": 21,
+      "w": "hại",
+      "start": 35.2,
+      "end": 35.44
+    },
+    {
+      "cue_index": 22,
+      "w": "tế",
+      "start": 35.44,
+      "end": 35.64
+    },
+    {
+      "cue_index": 22,
+      "w": "bào,",
+      "start": 35.64,
+      "end": 35.88
+    },
+    {
+      "cue_index": 22,
+      "w": "khiến",
+      "start": 35.98,
+      "end": 36.14
+    },
+    {
+      "cue_index": 22,
+      "w": "người",
+      "start": 36.14,
+      "end": 36.32
+    },
+    {
+      "cue_index": 22,
+      "w": "đỏ",
+      "start": 36.32,
+      "end": 36.58
+    },
+    {
+      "cue_index": 22,
+      "w": "mặt",
+      "start": 36.58,
+      "end": 36.74
+    },
+    {
+      "cue_index": 22,
+      "w": "nếu",
+      "start": 36.74,
+      "end": 37.04
+    },
+    {
+      "cue_index": 22,
+      "w": "cố",
+      "start": 37.04,
+      "end": 37.28
+    },
+    {
+      "cue_index": 23,
+      "w": "uống",
+      "start": 37.28,
+      "end": 37.52
+    },
+    {
+      "cue_index": 23,
+      "w": "thường",
+      "start": 37.52,
+      "end": 37.74
+    },
+    {
+      "cue_index": 23,
+      "w": "xuyên",
+      "start": 37.74,
+      "end": 38.02
+    },
+    {
+      "cue_index": 23,
+      "w": "có",
+      "start": 38.1,
+      "end": 38.18
+    },
+    {
+      "cue_index": 23,
+      "w": "nguy",
+      "start": 38.18,
+      "end": 38.36
+    },
+    {
+      "cue_index": 23,
+      "w": "cơ",
+      "start": 38.36,
+      "end": 38.6
+    },
+    {
+      "cue_index": 23,
+      "w": "ung",
+      "start": 38.6,
+      "end": 38.8
+    },
+    {
+      "cue_index": 24,
+      "w": "thư",
+      "start": 38.8,
+      "end": 38.98
+    },
+    {
+      "cue_index": 24,
+      "w": "thực",
+      "start": 38.98,
+      "end": 39.18
+    },
+    {
+      "cue_index": 24,
+      "w": "quản",
+      "start": 39.18,
+      "end": 39.4
+    },
+    {
+      "cue_index": 24,
+      "w": "cao",
+      "start": 39.4,
+      "end": 39.78
+    },
+    {
+      "cue_index": 24,
+      "w": "hơn",
+      "start": 39.78,
+      "end": 39.94
+    },
+    {
+      "cue_index": 24,
+      "w": "hẳn.",
+      "start": 39.94,
+      "end": 40.12
+    },
+    {
+      "cue_index": 25,
+      "w": "Vì",
+      "start": 40.2,
+      "end": 40.34
+    },
+    {
+      "cue_index": 25,
+      "w": "do",
+      "start": 40.34,
+      "end": 40.48
+    },
+    {
+      "cue_index": 25,
+      "w": "gen",
+      "start": 40.48,
+      "end": 40.68
+    },
+    {
+      "cue_index": 25,
+      "w": "nên",
+      "start": 40.68,
+      "end": 40.9
+    },
+    {
+      "cue_index": 25,
+      "w": "không",
+      "start": 40.9,
+      "end": 41.16
+    },
+    {
+      "cue_index": 25,
+      "w": "thể",
+      "start": 41.16,
+      "end": 41.4
+    },
+    {
+      "cue_index": 25,
+      "w": "tập",
+      "start": 41.4,
+      "end": 41.62
+    },
+    {
+      "cue_index": 25,
+      "w": "uống",
+      "start": 41.62,
+      "end": 41.82
+    },
+    {
+      "cue_index": 26,
+      "w": "cho",
+      "start": 41.82,
+      "end": 42.0
+    },
+    {
+      "cue_index": 26,
+      "w": "quen",
+      "start": 42.0,
+      "end": 42.24
+    },
+    {
+      "cue_index": 26,
+      "w": "hay",
+      "start": 42.24,
+      "end": 42.46
+    },
+    {
+      "cue_index": 26,
+      "w": "dùng",
+      "start": 42.46,
+      "end": 42.7
+    },
+    {
+      "cue_index": 26,
+      "w": "mẹo",
+      "start": 42.7,
+      "end": 43.0
+    },
+    {
+      "cue_index": 26,
+      "w": "che",
+      "start": 43.0,
+      "end": 43.2
+    },
+    {
+      "cue_index": 26,
+      "w": "đỏ",
+      "start": 43.2,
+      "end": 43.42
+    },
+    {
+      "cue_index": 26,
+      "w": "mặt",
+      "start": 43.42,
+      "end": 43.6
+    },
+    {
+      "cue_index": 27,
+      "w": "được",
+      "start": 43.6,
+      "end": 43.72
+    },
+    {
+      "cue_index": 27,
+      "w": "đâu.",
+      "start": 43.72,
+      "end": 43.9
+    },
+    {
+      "cue_index": 28,
+      "w": "Tiệc",
+      "start": 43.9,
+      "end": 44.08
+    },
+    {
+      "cue_index": 28,
+      "w": "cuối",
+      "start": 44.08,
+      "end": 44.3
+    },
+    {
+      "cue_index": 28,
+      "w": "năm",
+      "start": 44.3,
+      "end": 44.46
+    },
+    {
+      "cue_index": 28,
+      "w": "nay,",
+      "start": 44.46,
+      "end": 44.64
+    },
+    {
+      "cue_index": 28,
+      "w": "thấy",
+      "start": 44.7,
+      "end": 44.82
+    },
+    {
+      "cue_index": 28,
+      "w": "bạn",
+      "start": 44.82,
+      "end": 45.02
+    },
+    {
+      "cue_index": 28,
+      "w": "mình",
+      "start": 45.02,
+      "end": 45.22
+    },
+    {
+      "cue_index": 29,
+      "w": "vừa",
+      "start": 45.22,
+      "end": 45.52
+    },
+    {
+      "cue_index": 29,
+      "w": "uống",
+      "start": 45.52,
+      "end": 45.82
+    },
+    {
+      "cue_index": 29,
+      "w": "đã",
+      "start": 45.82,
+      "end": 45.96
+    },
+    {
+      "cue_index": 29,
+      "w": "đỏ",
+      "start": 45.96,
+      "end": 46.16
+    },
+    {
+      "cue_index": 29,
+      "w": "mặt,",
+      "start": 46.16,
+      "end": 46.32
+    },
+    {
+      "cue_index": 29,
+      "w": "đừng",
+      "start": 46.38,
+      "end": 46.54
+    },
+    {
+      "cue_index": 29,
+      "w": "ép",
+      "start": 46.54,
+      "end": 46.78
+    },
+    {
+      "cue_index": 29,
+      "w": "thêm",
+      "start": 46.78,
+      "end": 47.02
+    },
+    {
+      "cue_index": 30,
+      "w": "ly",
+      "start": 47.02,
+      "end": 47.16
+    },
+    {
+      "cue_index": 30,
+      "w": "nữa",
+      "start": 47.16,
+      "end": 47.38
+    },
+    {
+      "cue_index": 30,
+      "w": "—",
+      "start": 47.38,
+      "end": 47.48
+    },
+    {
+      "cue_index": 30,
+      "w": "đó",
+      "start": 47.48,
+      "end": 47.66
+    },
+    {
+      "cue_index": 30,
+      "w": "là",
+      "start": 47.66,
+      "end": 47.82
+    },
+    {
+      "cue_index": 30,
+      "w": "còi",
+      "start": 47.82,
+      "end": 48.12
+    },
+    {
+      "cue_index": 30,
+      "w": "báo",
+      "start": 48.12,
+      "end": 48.26
+    },
+    {
+      "cue_index": 30,
+      "w": "động",
+      "start": 48.26,
+      "end": 48.4
+    },
+    {
+      "cue_index": 30,
+      "w": "đang",
+      "start": 48.4,
+      "end": 48.56
+    },
+    {
+      "cue_index": 31,
+      "w": "cứu",
+      "start": 48.56,
+      "end": 48.94
+    },
+    {
+      "cue_index": 31,
+      "w": "họ!",
+      "start": 48.94,
+      "end": 49.12
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "version": "12.0-V3",
+  "channel": "MB",
+  "name_vi": "Mẹ Bé Mặc Đẹp",
+  "updated_at": "2026-12-21T20:50:03",
+  "episodes_logged": [
+    {
+      "episode": "MB_S023_V96",
+      "date": "2026-12-14",
+      "score_legacy": 9.5,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "MB_S024_V105",
+      "date": "2026-12-15",
+      "score_legacy": 9.7,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "MB_S022_V11",
+      "date": "2026-12-16",
+      "score_legacy": 9.7,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "MB_S025_V11",
+      "date": "2026-12-16",
+      "score_legacy": 9.8,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "MB_S026_V11",
+      "date": "2026-12-16",
+      "score_legacy": 9.7,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "MB_S027_V11",
+      "date": "2026-12-17",
+      "score_legacy": 9.8,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "MB_S028_V11",
+      "date": "2026-12-17",
+      "score_legacy": 9.9,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "MB_S029_V11",
+      "date": "2026-12-17",
+      "score_legacy": 9.8,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "MB_S030_V11",
+      "date": "2026-12-17",
+      "score_legacy": 9.9,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "MB_V123_ZERO_JITTER_LOCK",
+      "date": "2026-12-20",
+      "score": 8.8,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "MB-D1EFB4",
+        "MB-E6AAD0",
+        "MB-FBF5FE"
+      ],
+      "graduated_fixed": [],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "MB-S031",
+      "date": "2026-12-21",
+      "score": 8.5,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "MB-070E08",
+        "MB-5CDDEC",
+        "MB-E939AC"
+      ],
+      "graduated_fixed": [],
+      "source": "v12_record_episode"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "MB-MD_82CB11",
+      "key": "MD_82CB11",
+      "category": "visual",
+      "title": "Giữ trọn chất *Sunlit Kinfolk* sáng sạch",
+      "rule": "Tuyệt đối loại bỏ ảnh có tem ngày, hộp bìa, thương hiệu lạ hay giấy phép `BY-ND`; ưu tiên ánh sáng cửa sổ nắng sớm, kính lúp soi sợi thật & thanh kéo gạt so sánh tức thì *Before/After Slider*.",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ]
+    },
+    {
+      "id": "MB-MD_9D9BE0",
+      "key": "MD_9D9BE0",
+      "category": "pacing",
+      "title": "Gọn thời lượng Short chuẩn vàng `55–62s` (`4,2–4,6 từ/giây`) & nhịp Hybrid `~60%` footage thật + `~40%` mô…",
+      "rule": "Viết gọn quanh `250–265` từ để giữ tốc độ kể tự nhiên `1.00×`, xen kẽ clip quay thật 4K/1080p với 3 mô hình vector sáng ấm `#FAF6F0` (`shadowBlur = 0`, 0 nền tối/neon/thẻ UI AI) và 2 meme reaction Tier-1 + side-note viết tay duyên dáng.",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ]
+    },
+    {
+      "id": "MB-MD_212DA8",
+      "key": "MD_212DA8",
+      "category": "visual",
+      "title": "Kiểm chặt điểm lấy nét dọc (`focalX/focalY`) khi cắt clip ngang 16:9 sang 9:16 & gắn doodle trúng mục tiêu",
+      "rule": "Luôn soi mắt contact sheet từng khung để tránh hậu cảnh lạc đề (ô tô, tia nước che chân) và căn tọa độ mũi tên/vòng tròn vẽ tay chạm đúng chi tiết thực tế (phần đế cao su, bàn chân trần bé).",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ]
+    },
+    {
+      "id": "MB-MD_0CB2F0",
+      "key": "MD_0CB2F0",
+      "category": "visual",
+      "title": "Đồng bộ chiều cao dòng chữ & dấu tick/ký hiệu vẽ tay",
+      "rule": "Khi dùng danh sách 3 dấu tick hoặc nhãn kích thước trên nền giấy sáng, đặt nhãn thoáng giữa lề an toàn và dùng phụ đề **1 dòng duy nhất** (`≤ 34` ký tự) tách biệt hoàn toàn khỏi vùng mô hình.",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ]
+    },
+    {
+      "id": "MB-MD_5D611E",
+      "key": "MD_5D611E",
+      "category": "visual",
+      "title": "Giữ trọn mạch sáng *Sunlit Kinfolk* ngay cả ở Reaction Meme & Mặt nước X-Ray (bài học `MB_S022_V11`)",
+      "rule": "Khi chèn meme nền tối (như `meme_stop_warning`) vào video sáng nắng, luôn lồng trong khung Polaroid trắng bo góc trên nền ảnh thật mờ sáng thay vì cắt toàn màn hình đen tuyền; khi dùng `drawTextBehindSubject`, kiểm tra đỉnh vật thể cutout (`rembg`) để chữ nền luôn thoáng, không bị phao/vật thể che mất chữ giữa.",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ]
+    },
+    {
+      "id": "MB-FBF5FE",
+      "key": null,
+      "category": "tech",
+      "title": "V12.3 Zero-Jitter: Render đồng bộ canvas.toDataURL + intra-only (-g 1 -bf 0)",
+      "rule": "BẮT BUỘC render mọi cảnh <canvas> bằng render_parallel_v12.mjs V12.3 (đọc đồng bộ canvas.toDataURL, cấm Page.captureScreenshot bất đồng bộ & cấm -c:v copy nối chunk B-frame)",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "MB_V123_ZERO_JITTER_LOCK"
+      ]
+    },
+    {
+      "id": "MB-D1EFB4",
+      "key": null,
+      "category": "visual",
+      "title": "V12.3 Zero-Jitter: Bản đồ/giấy nền 2x supersampled offscreen & Fixed-Anchor Typography",
+      "rule": "Pre-render bản đồ/nền giấy lên offscreen canvas 2x (imageSmoothingQuality='high') để zoom/pan mượt 0 rung nét, và khóa tọa độ cố định cho số liệu (cấm số chạy giật đơn vị sang trái/phải)",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "MB_V123_ZERO_JITTER_LOCK"
+      ]
+    },
+    {
+      "id": "MB-E6AAD0",
+      "key": null,
+      "category": "tech",
+      "title": "V12.3 Pre-Delivery Smoothness Audit bắt buộc qua qa_check.py --video",
+      "rule": "Trước khi đóng gói Đợt 5/5 trên cả 10 kênh, bắt buộc vượt cổng V12.3 Zero-Jitter trong qa_check.py --video xác nhận 0 khung hình đứng lặp (frozen duplicate frames) trong các cảnh chuyển động",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "MB_V123_ZERO_JITTER_LOCK"
+      ]
+    },
+    {
+      "id": "MB-070E08",
+      "key": null,
+      "category": "visual",
+      "title": "0:00-0:06.8 clip ao phao ngoai troi mang boi canh phuong Tay, can uu t",
+      "rule": "0:00-0:06.8 clip ao phao ngoai troi mang boi canh phuong Tay, can uu tien them clip gia dinh Chau A/macro trung tinh",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "MB-S031"
+      ]
+    },
+    {
+      "id": "MB-5CDDEC",
+      "key": null,
+      "category": "visual",
+      "title": "0:14.1-0:17.8 anh PHOTO_02 lo ro vung co gay nhung chua co hanh dong b",
+      "rule": "0:14.1-0:17.8 anh PHOTO_02 lo ro vung co gay nhung chua co hanh dong ban tay me cham truc tiep len sau gay be",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "MB-S031"
+      ]
+    },
+    {
+      "id": "MB-E939AC",
+      "key": null,
+      "category": "visual",
+      "title": "0:24.4 va 0:33.4 chuyen hard-cut vao/ra MODEL_01 sach nhung them cross",
+      "rule": "0:24.4 va 0:33.4 chuyen hard-cut vao/ra MODEL_01 sach nhung them cross-dissolve 0.18s se mem mai hon",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "MB-S031"
+      ]
+    }
+  ],
+  "youtube_signals": {}
+}

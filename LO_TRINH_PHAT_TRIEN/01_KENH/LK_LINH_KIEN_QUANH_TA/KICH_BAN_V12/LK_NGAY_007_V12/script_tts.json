@@ -1,0 +1,166 @@
+{
+  "episode": "LK_NGAY_007",
+  "channel": "LK",
+  "format": "short",
+  "title_vi": "GaN là gì mà củ sạc 100W bé bằng nửa cục cũ?",
+  "lines": [
+    {
+      "id": 1,
+      "beat_type": "HOOK",
+      "text_display": "Ngày xưa cục sạc laptop 100W",
+      "text_tts": "Ngày xưa cục sạc lát tốp một trăm oát"
+    },
+    {
+      "id": 2,
+      "beat_type": "HOOK",
+      "text_display": "nặng như cục gạch —",
+      "text_tts": "nặng như cục gạch,"
+    },
+    {
+      "id": 3,
+      "beat_type": "HOOK",
+      "text_display": "giờ củ GaN 100W bỏ gọn túi quần!",
+      "text_tts": "nhưng giờ củ sạc gan một trăm oát bé xíu bỏ gọn túi quần!"
+    },
+    {
+      "id": 4,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "Bên trong nó giấu vật liệu gì?",
+      "text_tts": "Bên trong nó giấu vật liệu gì?"
+    },
+    {
+      "id": 5,
+      "beat_type": "NORMAL",
+      "text_display": "Muốn hiểu bí mật này,",
+      "text_tts": "Muốn hiểu bí mật này,"
+    },
+    {
+      "id": 6,
+      "beat_type": "NORMAL",
+      "text_display": "hãy tưởng tượng nạp điện như múc nước.",
+      "text_tts": "hãy tưởng tượng việc nạp điện như múc nước từ bể."
+    },
+    {
+      "id": 7,
+      "beat_type": "NORMAL",
+      "text_display": "Củ cũ dùng chip Silicon đóng chậm.",
+      "text_tts": "Củ sạc cũ dùng chip si-li-công đóng ngắt chậm rãi."
+    },
+    {
+      "id": 8,
+      "beat_type": "NORMAL",
+      "text_display": "Múc chậm thì phải vác xô cực to —",
+      "text_tts": "Múc chậm thì phải vác cái xô cực to,"
+    },
+    {
+      "id": 9,
+      "beat_type": "NORMAL",
+      "text_display": "đó là cuộn biến áp đồng khổng lồ",
+      "text_tts": "đó chính là cuộn biến áp đồng và tụ điện khổng lồ"
+    },
+    {
+      "id": 10,
+      "beat_type": "NORMAL",
+      "text_display": "bên trong cục gạch ngày xưa!",
+      "text_tts": "bên trong cục gạch ngày xưa!"
+    },
+    {
+      "id": 11,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "Khoan đã, chip GaN đổi gì?",
+      "text_tts": "Khoan đã, vậy chip gan thay đổi cuộc chơi kiểu gì?"
+    },
+    {
+      "id": 12,
+      "beat_type": "REVEAL",
+      "text_display": "GaN là Gallium Nitride,",
+      "text_tts": "Gan là viết tắt của ga-li-um ni-trai,"
+    },
+    {
+      "id": 13,
+      "beat_type": "REVEAL",
+      "text_display": "vùng cấm rộng tới 3,4 eV —",
+      "text_tts": "vật liệu bán dẫn có độ rộng vùng cấm lên tới ba phẩy bốn e vôn,"
+    },
+    {
+      "id": 14,
+      "beat_type": "REVEAL",
+      "text_display": "rộng gấp ba lần Silicon.",
+      "text_tts": "rộng gấp ba lần si-li-công."
+    },
+    {
+      "id": 15,
+      "beat_type": "NORMAL",
+      "text_display": "Nhờ đó con chip tí hon này",
+      "text_tts": "Nhờ đó, con chip tí hon này"
+    },
+    {
+      "id": 16,
+      "beat_type": "NORMAL",
+      "text_display": "chịu áp cao và đóng ngắt cực nhanh.",
+      "text_tts": "chịu điện áp cao hơn và đóng ngắt nhanh gấp nhiều lần."
+    },
+    {
+      "id": 17,
+      "beat_type": "REVEAL",
+      "text_display": "Múc siêu tốc chỉ cần cốc bé xíu",
+      "text_tts": "Múc nước siêu tốc thì chỉ cần cái cốc bé xíu"
+    },
+    {
+      "id": 18,
+      "beat_type": "REVEAL",
+      "text_display": "vẫn đổ đầy đúng 100W!",
+      "text_tts": "vẫn đổ đầy một trăm oát!"
+    },
+    {
+      "id": 19,
+      "beat_type": "REVEAL",
+      "text_display": "Sự thật là khi tần số tăng vọt,",
+      "text_tts": "Sự thật là khi tần số đóng ngắt tăng vọt,"
+    },
+    {
+      "id": 20,
+      "beat_type": "REVEAL",
+      "text_display": "biến áp đồng thu nhỏ hơn một nửa.",
+      "text_tts": "kích thước cuộn biến áp đồng được thu nhỏ đi hơn một nửa."
+    },
+    {
+      "id": 21,
+      "beat_type": "NORMAL",
+      "text_display": "Ít nhiệt thừa giúp hiệu suất",
+      "text_tts": "Ít điện năng bị đốt thành nhiệt thừa giúp hiệu suất"
+    },
+    {
+      "id": 22,
+      "beat_type": "NORMAL",
+      "text_display": "nhảy lên tới 93 đến 95%.",
+      "text_tts": "nhảy lên chín mươi ba đến chín mươi lăm phần trăm."
+    },
+    {
+      "id": 23,
+      "beat_type": "NORMAL",
+      "text_display": "Một củ sạc tí hon gánh trọn",
+      "text_tts": "Nhờ vậy, một củ sạc tí hon gánh trọn"
+    },
+    {
+      "id": 24,
+      "beat_type": "NORMAL",
+      "text_display": "cả laptop lẫn điện thoại USB-C.",
+      "text_tts": "cả lát tốp lẫn điện thoại qua cổng u ét bê xê."
+    },
+    {
+      "id": 25,
+      "beat_type": "OUTRO",
+      "text_display": "Một bước nhảy vật liệu bán dẫn",
+      "text_tts": "Một bước nhảy từ vật liệu bán dẫn"
+    },
+    {
+      "id": 26,
+      "beat_type": "OUTRO",
+      "text_display": "đã giải phóng balo khỏi cục nửa ký!",
+      "text_tts": "đã giải phóng cái ba lô của bạn khỏi cục sạc nửa ký!"
+    }
+  ]
+}

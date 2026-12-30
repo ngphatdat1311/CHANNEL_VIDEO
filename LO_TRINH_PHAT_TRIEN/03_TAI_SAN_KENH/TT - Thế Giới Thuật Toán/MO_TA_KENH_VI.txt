@@ -1,0 +1,3 @@
+Thế Giới Thuật Toán — trực quan hóa tư duy thuật toán, cấu trúc dữ liệu và trí tuệ nhân tạo đang âm thầm chạy phía sau màn hình mỗi ngày. Không cần biết lập trình, chỉ cần tò mò.
+• Video Shorts mới: T2, T4, T6 lúc 19:45 · Video dài chuyên sâu: Chủ Nhật tuần lẻ lúc 19:30.
+Lưu ý: Nội dung nhằm trực quan hóa tư duy thuật toán & khoa học máy tính, không hướng dẫn tấn công mạng hay khai thác lỗ hổng bảo mật.

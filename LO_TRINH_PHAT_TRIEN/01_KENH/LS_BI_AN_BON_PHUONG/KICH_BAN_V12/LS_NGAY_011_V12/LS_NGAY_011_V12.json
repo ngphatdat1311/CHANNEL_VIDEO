@@ -1,0 +1,92 @@
+{
+  "episode": "LS_NGAY_011",
+  "channel": "LS",
+  "format": "short",
+  "version": "12.3",
+  "voice_gender": "male",
+  "voice_name": "Puck",
+  "style_preset": "CLEAN_REAL_FOOTAGE_V12_3_ZERO_JITTER",
+  "cut_off_date": "20/12/2026",
+  "ls_truth_label": "CHƯA CÓ LỜI GIẢI",
+  "yellow_hook_card": [
+    "CƯỚP MÁY BAY 1971",
+    "NHẢY DÙ CÙNG 200.000$?!"
+  ],
+  "title_options": [
+    "Năm 1971: Kẻ cướp máy bay nhảy dù cùng 200.000 đô rồi bốc hơi",
+    "D.B. Cooper 1971: Vụ không tặc duy nhất khiến FBI bó tay!",
+    "200.000 đô nhảy khỏi Boeing 727: 55 năm FBI vẫn không tìm ra!"
+  ],
+  "title_selected": "Năm 1971: Kẻ cướp máy bay nhảy dù cùng 200.000 đô rồi bốc hơi",
+  "ending_type": "Mic-Drop Punchline",
+  "edit_archetype": 1,
+  "bgm_tone": "serious",
+  "lead_in_s": 0.14,
+  "lines": [
+    {
+      "scene_id": "B01",
+      "paragraph": 1,
+      "beat_type": "HOOK",
+      "text_display": "Một người đàn ông mặc vest lịch sự lên máy bay, đòi 200.000 đô tiền mặt rồi nhảy dù thẳng vào cơn bão đêm — 55 năm sau FBI vẫn bó tay!",
+      "text_tts": "Một người đàn ông mặc vét lịch sự lên máy bay, đòi hai trăm nghìn đô tiền mặt rồi nhảy dù thẳng vào cơn bão đêm, năm mươi lăm năm sau ép bi ai vẫn bó tay!"
+    },
+    {
+      "scene_id": "B02",
+      "paragraph": 1,
+      "beat_type": "SETUP",
+      "text_display": "Đây là vụ án nổi tiếng nhất lịch sử hàng không Mỹ, đến nay vẫn chưa có lời giải.",
+      "text_tts": "Đây là vụ án nổi tiếng nhất lịch sử hàng không Mỹ, đến nay vẫn chưa có lời giải."
+    },
+    {
+      "scene_id": "B03",
+      "paragraph": 1,
+      "beat_type": "DATA_BOMB",
+      "text_display": "Tối 24 tháng 11 năm 1971, kẻ tự xưng Dan Cooper đưa mảnh giấy báo có bom trên chiếc Boeing 727 bay từ Portland đi Seattle.",
+      "text_tts": "Tối hai mươi tư tháng mười một năm một nghìn chín trăm bảy mươi mốt, kẻ tự xưng Đan Cúp pơ đưa mảnh giấy báo có bom trên chiếc Bô inh bảy hai bảy bay từ Pót len đi Xi át tồ."
+    },
+    {
+      "scene_id": "B04",
+      "paragraph": 2,
+      "beat_type": "EXPLAIN",
+      "text_display": "Hắn nhận đủ 200.000 đô toàn tờ 20 đô và 4 chiếc dù, thả hết hành khách rồi buộc phi công bay thấp về hướng Mexico.",
+      "text_tts": "Hắn nhận đủ hai trăm nghìn đô toàn tờ hai mươi đô và bốn chiếc dù, thả hết hành khách rồi buộc phi công bay thấp về hướng Mê hi cô."
+    },
+    {
+      "scene_id": "B05",
+      "paragraph": 2,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "Hắn cố tình chọn Boeing 727 vì dòng này có cầu thang đuôi mở được ngay giữa trời!",
+      "text_tts": "Hắn cố tình chọn Bô inh bảy hai bảy, vì dòng này có cầu thang đuôi mở được ngay giữa trời!"
+    },
+    {
+      "scene_id": "B06",
+      "paragraph": 2,
+      "beat_type": "PAYOFF",
+      "text_display": "Giữa trời mưa bão âm 7 độ, hắn hạ cầu thang rồi lao xuống rừng thông Tây Bắc Mỹ và bốc hơi hoàn toàn.",
+      "text_tts": "Giữa trời mưa bão âm bảy độ, hắn hạ cầu thang rồi lao xuống rừng thông Tây Bắc Mỹ và bốc hơi hoàn toàn."
+    },
+    {
+      "scene_id": "B07",
+      "paragraph": 3,
+      "beat_type": "REHOOK",
+      "bgm_cut": true,
+      "text_display": "Khoan đã — 9 năm sau, một cậu bé 8 tuổi đào cát bên sông tìm thấy đúng 5.800 đô khớp số seri tiền chuộc.",
+      "text_tts": "Khoan đã, chín năm sau, một cậu bé tám tuổi đào cát bên sông tìm thấy đúng năm nghìn tám trăm đô khớp số sê ri tiền chuộc."
+    },
+    {
+      "scene_id": "B08",
+      "paragraph": 3,
+      "beat_type": "ESCALATE",
+      "text_display": "Nhưng kỳ lạ là, suốt 45 năm truy lùng, chẳng ai tìm thấy thi thể hay mảnh dù nào.",
+      "text_tts": "Nhưng kỳ lạ là, suốt bốn mươi lăm năm truy lùng, chẳng ai tìm thấy thi thể hay mảnh dù nào."
+    },
+    {
+      "scene_id": "B09",
+      "paragraph": 3,
+      "beat_type": "ENDING",
+      "text_display": "Năm 2016, FBI chính thức đóng hồ sơ — người đàn ông lịch sự đó vẫn là bóng ma duy nhất qua mặt được cả nước Mỹ.",
+      "text_tts": "Năm hai nghìn không trăm mười sáu, ép bi ai chính thức đóng hồ sơ, người đàn ông lịch sự đó vẫn là bóng ma duy nhất qua mặt được cả nước Mỹ."
+    }
+  ]
+}

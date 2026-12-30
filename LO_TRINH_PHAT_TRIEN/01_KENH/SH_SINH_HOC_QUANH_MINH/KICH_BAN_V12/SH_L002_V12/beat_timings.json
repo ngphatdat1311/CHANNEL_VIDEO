@@ -1,0 +1,346 @@
+[
+  {
+    "id": "B01",
+    "chapter": "CH1_HOOK",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 0.2,
+    "end": 12.19
+  },
+  {
+    "id": "B02",
+    "chapter": "CH1_HOOK",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": true,
+    "start": 12.19,
+    "end": 21.83
+  },
+  {
+    "id": "B03",
+    "chapter": "CH1_TEST1",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 21.83,
+    "end": 37.228
+  },
+  {
+    "id": "B04",
+    "chapter": "CH1_MAP",
+    "beat_type": "MODEL_M01_3_DEFENSE_MAP",
+    "bgm_cut": false,
+    "start": 37.548,
+    "end": 54.638
+  },
+  {
+    "id": "B05",
+    "chapter": "CH1_REHOOK1",
+    "beat_type": "MODEL_M01_3_DEFENSE_MAP",
+    "bgm_cut": false,
+    "start": 54.638,
+    "end": 70.588
+  },
+  {
+    "id": "B06",
+    "chapter": "CH2_T1_NOSE",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 70.908,
+    "end": 84.498
+  },
+  {
+    "id": "B07",
+    "chapter": "CH2_T1_CILIA",
+    "beat_type": "MODEL_M02_CILIA_SWEEP_400X",
+    "bgm_cut": false,
+    "start": 84.498,
+    "end": 100.478
+  },
+  {
+    "id": "B08",
+    "chapter": "CH2_T1_CILIA",
+    "beat_type": "MODEL_M02_CILIA_SWEEP_400X",
+    "bgm_cut": false,
+    "start": 100.478,
+    "end": 114.758
+  },
+  {
+    "id": "B09",
+    "chapter": "CH2_COLD_MYSTERY",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": true,
+    "start": 115.078,
+    "end": 128.708
+  },
+  {
+    "id": "B10",
+    "chapter": "CH2_HARVARD_STUDY",
+    "beat_type": "MODEL_M03_COLD_NOSE_42PCT",
+    "bgm_cut": false,
+    "start": 128.708,
+    "end": 144.108
+  },
+  {
+    "id": "B11",
+    "chapter": "CH2_HARVARD_STUDY",
+    "beat_type": "MODEL_M03_COLD_NOSE_42PCT",
+    "bgm_cut": false,
+    "start": 144.108,
+    "end": 158.862
+  },
+  {
+    "id": "B12",
+    "chapter": "CH2_DRY_AIR",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 159.182,
+    "end": 171.732
+  },
+  {
+    "id": "B13",
+    "chapter": "CH2_HIJACK",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 171.732,
+    "end": 185.332
+  },
+  {
+    "id": "B14",
+    "chapter": "CH2_REHOOK2",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 185.332,
+    "end": 199.353
+  },
+  {
+    "id": "B15",
+    "chapter": "CH3_INTERFERON",
+    "beat_type": "MODEL_M04_MACROPHAGE_BATTLE",
+    "bgm_cut": false,
+    "start": 199.673,
+    "end": 214.723
+  },
+  {
+    "id": "B16",
+    "chapter": "CH3_INTERFERON",
+    "beat_type": "MODEL_M04_MACROPHAGE_BATTLE",
+    "bgm_cut": false,
+    "start": 214.723,
+    "end": 228.603
+  },
+  {
+    "id": "B17",
+    "chapter": "CH3_MACROPHAGE",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 228.603,
+    "end": 244.038
+  },
+  {
+    "id": "B18",
+    "chapter": "CH3_NEUTROPHIL",
+    "beat_type": "MODEL_M04_MACROPHAGE_BATTLE",
+    "bgm_cut": false,
+    "start": 244.358,
+    "end": 259.868
+  },
+  {
+    "id": "B19",
+    "chapter": "CH3_BATTLE_SYMPTOMS",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 259.868,
+    "end": 276.628
+  },
+  {
+    "id": "B20",
+    "chapter": "CH3_STUFFY_NOSE",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": true,
+    "start": 276.628,
+    "end": 292.282
+  },
+  {
+    "id": "B21",
+    "chapter": "CH3_TEST2",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 292.602,
+    "end": 310.212
+  },
+  {
+    "id": "B22",
+    "chapter": "CH3_FEVER",
+    "beat_type": "MODEL_M05_FEVER_385C_GAUGE",
+    "bgm_cut": false,
+    "start": 310.212,
+    "end": 323.772
+  },
+  {
+    "id": "B23",
+    "chapter": "CH3_FEVER_SCIENCE",
+    "beat_type": "MODEL_M05_FEVER_385C_GAUGE",
+    "bgm_cut": false,
+    "start": 323.772,
+    "end": 343.663
+  },
+  {
+    "id": "B24",
+    "chapter": "CH3_FEVER_NOTE",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 343.983,
+    "end": 359.613
+  },
+  {
+    "id": "B25",
+    "chapter": "CH3_REHOOK3",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 359.613,
+    "end": 375.692
+  },
+  {
+    "id": "B26",
+    "chapter": "CH4_DENDRITIC",
+    "beat_type": "MODEL_M06_T_B_ANTIBODY_LOCK",
+    "bgm_cut": false,
+    "start": 376.012,
+    "end": 393.142
+  },
+  {
+    "id": "B27",
+    "chapter": "CH4_T_CELLS",
+    "beat_type": "MODEL_M06_T_B_ANTIBODY_LOCK",
+    "bgm_cut": false,
+    "start": 393.142,
+    "end": 407.302
+  },
+  {
+    "id": "B28",
+    "chapter": "CH4_KILLER_T",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 407.302,
+    "end": 428.007
+  },
+  {
+    "id": "B29",
+    "chapter": "CH4_B_CELLS",
+    "beat_type": "MODEL_M06_T_B_ANTIBODY_LOCK",
+    "bgm_cut": false,
+    "start": 428.327,
+    "end": 444.757
+  },
+  {
+    "id": "B30",
+    "chapter": "CH4_ANTIBODY_LOCK",
+    "beat_type": "MODEL_M06_T_B_ANTIBODY_LOCK",
+    "bgm_cut": false,
+    "start": 444.757,
+    "end": 456.797
+  },
+  {
+    "id": "B31",
+    "chapter": "CH4_MEMORY",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 456.797,
+    "end": 472.545
+  },
+  {
+    "id": "B32",
+    "chapter": "CH4_WHY_FLU_MUTATES",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": true,
+    "start": 472.865,
+    "end": 488.355
+  },
+  {
+    "id": "B33",
+    "chapter": "CH4_REHOOK4",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 488.355,
+    "end": 504.051
+  },
+  {
+    "id": "B34",
+    "chapter": "CH5_TEST3",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 504.371,
+    "end": 518.721
+  },
+  {
+    "id": "B35",
+    "chapter": "CH5_ANTIBIOTIC_MYTH",
+    "beat_type": "MODEL_M07_ANTIBIOTIC_VS_VIRUS",
+    "bgm_cut": false,
+    "start": 518.721,
+    "end": 529.661
+  },
+  {
+    "id": "B36",
+    "chapter": "CH5_ANTIBIOTIC_MYTH",
+    "beat_type": "MODEL_M07_ANTIBIOTIC_VS_VIRUS",
+    "bgm_cut": false,
+    "start": 529.661,
+    "end": 543.815
+  },
+  {
+    "id": "B37",
+    "chapter": "CH5_PILLAR_1_2",
+    "beat_type": "MODEL_M08_4_PILLARS_RECOVERY",
+    "bgm_cut": false,
+    "start": 544.135,
+    "end": 559.725
+  },
+  {
+    "id": "B38",
+    "chapter": "CH5_PILLAR_2_3",
+    "beat_type": "MODEL_M08_4_PILLARS_RECOVERY",
+    "bgm_cut": false,
+    "start": 559.725,
+    "end": 577.585
+  },
+  {
+    "id": "B39",
+    "chapter": "CH5_PILLAR_4",
+    "beat_type": "MODEL_M08_4_PILLARS_RECOVERY",
+    "bgm_cut": false,
+    "start": 577.585,
+    "end": 592.782
+  },
+  {
+    "id": "B40",
+    "chapter": "CH5_YMYL_SAFETY",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 593.102,
+    "end": 608.131
+  },
+  {
+    "id": "B41",
+    "chapter": "CH6_CLOSING",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 608.451,
+    "end": 623.021
+  },
+  {
+    "id": "B42",
+    "chapter": "CH6_BINGE_BRIDGE",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 623.021,
+    "end": 637.121
+  },
+  {
+    "id": "B43",
+    "chapter": "CH6_DEBATE",
+    "beat_type": "REAL_FOOTAGE",
+    "bgm_cut": false,
+    "start": 637.121,
+    "end": 648.371
+  }
+]

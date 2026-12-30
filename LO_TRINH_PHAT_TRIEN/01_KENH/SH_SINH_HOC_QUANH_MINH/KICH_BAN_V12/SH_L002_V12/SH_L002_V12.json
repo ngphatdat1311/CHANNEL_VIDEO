@@ -1,0 +1,454 @@
+{
+  "episode": "SH_L002",
+  "channel": "SH",
+  "format": "long",
+  "version": "12.3",
+  "voice_gender": "female",
+  "voice_name": "Aoede",
+  "style_preset": "CLEAN_REAL_FOOTAGE_V12_3_LONG",
+  "title_options": [
+    "24 giờ bên trong hệ miễn dịch khi virus cúm tấn công cơ thể bạn",
+    "Chuyện gì xảy ra trong cơ thể bạn suốt 24 giờ sau 1 cái hắt hơi mùa lạnh?",
+    "Hành trình 24 giờ của hàng tỷ tế bào miễn dịch: Vì sao trời lạnh dễ cúm hơn?",
+    "Sự thật về cơn sốt 38,5°C và lý do kháng sinh vô tác dụng với virus cúm"
+  ],
+  "title_selected": "24 giờ bên trong hệ miễn dịch khi virus cúm tấn công cơ thể bạn",
+  "ending_type": "Long Binge Bridge",
+  "edit_archetype": 3,
+  "edit_archetype_name": "Zoom-Inside X-Ray Journey",
+  "bgm_tone": "neutral",
+  "lead_in_s": 0.2,
+  "total_words": 2966,
+  "lines": [
+    {
+      "scene_id": "B01",
+      "paragraph": 1,
+      "chapter": "CH1_HOOK",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Một sáng tháng mười hai se lạnh ở Việt Nam, bạn bước ra khỏi cửa đón làn gió đông hanh khô. Người đi phía trước bất chợt hắt hơi thật lớn. Trong tích tắc, một giọt bắn siêu nhỏ mang hàng nghìn hạt virus cúm đáp thẳng xuống niêm mạc mũi bạn.",
+      "text_tts": "Một sáng tháng mười hai se lạnh ở Việt Nam, bạn bước ra khỏi cửa đón làn gió đông hanh khô. Người đi phía trước bất chợt hắt hơi thật lớn. Trong tích tắc, một giọt bắn siêu nhỏ mang hàng nghìn hạt vi rút cúm đáp thẳng xuống niêm mạc mũi bạn.",
+      "visual_note": "Cận cảnh phố sáng mùa đông Việt Nam/châu Á có sương nhẹ + dòng người đi làm buổi sáng"
+    },
+    {
+      "scene_id": "B02",
+      "paragraph": 1,
+      "chapter": "CH1_HOOK",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": true,
+      "text_display": "Bên ngoài, bạn chẳng thấy điều gì khác lạ cả. Bạn vẫn đi làm, vẫn nhâm nhi ly cà phê nóng, vẫn cười nói như mọi ngày. Nhưng ngay giây phút đó, bên trong cơ thể bạn đã nổ ra một cuộc chiến quy mô hàng tỷ tế bào!",
+      "text_tts": "Bên ngoài, bạn chẳng thấy điều gì khác lạ cả. Bạn vẫn đi làm, vẫn nhâm nhi ly cà phê nóng, vẫn cười nói như mọi ngày. Nhưng ngay giây phút đó, bên trong cơ thể bạn đã nổ ra một cuộc chiến quy mô hàng tỷ tế bào!",
+      "visual_note": "Cận cảnh ly cà phê sáng ấm áp đối lập hạt sương li ti trong nắng — BGM_CUT #1"
+    },
+    {
+      "scene_id": "B03",
+      "paragraph": 1,
+      "chapter": "CH1_TEST1",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Khoan đã, trước khi chui sâu vào chiến trường này, mình rủ bạn thử ngay bài kiểm tra hai giây nhé. Hãy hít sâu một hơi qua mũi lúc này: hai... một... Bạn thấy luồng khí mát trượt dọc sống mũi xuống cổ họng đúng không? Đoạn đường ngắn chưa đầy một gang tay đó chính là cửa ngõ tuyến đầu đang chặn hàng triệu kẻ xâm nhập mỗi ngày.",
+      "text_tts": "Khoan đã, trước khi chui sâu vào chiến trường này, mình rủ bạn thử ngay bài kiểm tra hai giây nhé. Hãy hít sâu một hơi qua mũi lúc này: hai... một... Bạn thấy luồng khí mát trượt dọc sống mũi xuống cổ họng đúng không? Đoạn đường ngắn chưa đầy một gang tay đó chính là cửa ngõ tuyến đầu đang chặn hàng triệu kẻ xâm nhập mỗi ngày.",
+      "visual_note": "Bài test tương tác #1 (đếm 2 -> 1 tối giản) + cận cảnh người hít thở sáng sớm"
+    },
+    {
+      "scene_id": "B04",
+      "paragraph": 2,
+      "chapter": "CH1_MAP",
+      "beat_type": "MODEL_M01_3_DEFENSE_MAP",
+      "bgm_cut": false,
+      "text_display": "Suốt hai mươi bốn giờ tới, mình sẽ đưa bạn đi dọc chiếc đồng hồ sinh học từ phút thứ nhất tới giờ thứ hai mươi bốn. Bạn sẽ tận mắt thấy ba tuyến phòng thủ tinh vi nhất hành tinh phối hợp ra sao. Tuyến một là bức tường thành cơ học ngay trong khoang mũi và khí quản. Tuyến hai là đội phản ứng nhanh lao tới chiến trường chỉ sau vài phút.",
+      "text_tts": "Suốt hai mươi bốn giờ tới, mình sẽ đưa bạn đi dọc chiếc đồng hồ sinh học từ phút thứ nhất tới giờ thứ hai mươi bốn. Bạn sẽ tận mắt thấy ba tuyến phòng thủ tinh vi nhất hành tinh phối hợp ra sao. Tuyến một là bức tường thành cơ học ngay trong khoang mũi và khí quản. Tuyến hai là đội phản ứng nhanh lao tới chiến trường chỉ sau vài phút.",
+      "visual_note": "M01_3_DEFENSE_MAP (16:9 nền kem #EAE3D2): Bản đồ 3 tuyến phòng thủ & đồng hồ hành trình 24 giờ mượt 30fps"
+    },
+    {
+      "scene_id": "B05",
+      "paragraph": 2,
+      "chapter": "CH1_REHOOK1",
+      "beat_type": "MODEL_M01_3_DEFENSE_MAP",
+      "bgm_cut": false,
+      "text_display": "Còn tuyến ba mới thật sự là màn lật kèo ngoạn mục: đội đặc nhiệm tự đúc vũ khí riêng cho từng chủng virus. Đừng vội nghĩ cứ sốt hay nghẹt mũi là cơ thể đang yếu đi nhé! Một lát nữa bạn sẽ bất ngờ khi biết cơn sốt ba mươi tám độ rưỡi lại là đòn phản công cực đỉnh của chính bạn. Bắt đầu từ phút thứ nhất thôi!",
+      "text_tts": "Còn tuyến ba mới thật sự là màn lật kèo ngoạn mục: đội đặc nhiệm tự đúc vũ khí riêng cho từng chủng vi rút. Đừng vội nghĩ cứ sốt hay nghẹt mũi là cơ thể đang yếu đi nhé! Một lát nữa bạn sẽ bất ngờ khi biết cơn sốt ba mươi tám độ rưỡi lại là đòn phản công cực đỉnh của chính bạn. Bắt đầu từ phút thứ nhất thôi!",
+      "visual_note": "M01_3_DEFENSE_MAP zoom vào Tuyến 1 (Re-Hook #1 tại ~0:50)"
+    },
+    {
+      "scene_id": "B06",
+      "paragraph": 3,
+      "chapter": "CH2_T1_NOSE",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Phút thứ nhất sau cái hắt hơi. Khoang mũi nhìn ngoài tưởng chỉ là cái ống thở rỗng tuếch. Nhưng phóng đại bốn trăm lần, nó lại là một mê cung ẩm ướt phủ đầy bẫy keo. Lớp chất nhầy trong suốt lót kín đường thở không phải thứ phiền toái đâu. Mà là tấm lưới siêu dính tóm gọn bụi mịn và virus ngay từ cổng vào.",
+      "text_tts": "Phút thứ nhất sau cái hắt hơi. Khoang mũi nhìn ngoài tưởng chỉ là cái ống thở rỗng tuếch. Nhưng phóng đại bốn trăm lần, nó lại là một mê cung ẩm ướt phủ đầy bẫy keo. Lớp chất nhầy trong suốt lót kín đường thở không phải thứ phiền toái đâu. Mà là tấm lưới siêu dính tóm gọn bụi mịn và vi rút ngay từ cổng vào.",
+      "visual_note": "Chuyển cảnh vào không gian kính hiển vi sáng sạch & hơi ẩm không khí"
+    },
+    {
+      "scene_id": "B07",
+      "paragraph": 3,
+      "chapter": "CH2_T1_CILIA",
+      "beat_type": "MODEL_M02_CILIA_SWEEP_400X",
+      "bgm_cut": false,
+      "text_display": "Ngay dưới lớp keo dính đó là cảnh tượng khiến ai xem lần đầu cũng phải tròn mắt: hàng tỷ sợi lông chuyển siêu nhỏ, gọi là cilia. Chúng xếp san sát như một cánh đồng lúa rì rào dưới gió. Điều khó tin là cả rừng chổi li ti này đập đồng bộ từ mười đến mười lăm nhịp mỗi giây, tức gần một nghìn nhịp mỗi phút!",
+      "text_tts": "Ngay dưới lớp keo dính đó là cảnh tượng khiến ai xem lần đầu cũng phải tròn mắt: hàng tỷ sợi lông chuyển siêu nhỏ, gọi là xi li a. Chúng xếp san sát như một cánh đồng lúa rì rào dưới gió. Điều khó tin là cả rừng chổi li ti này đập đồng bộ từ mười đến mười lăm nhịp mỗi giây, tức gần một nghìn nhịp mỗi phút!",
+      "visual_note": "M02_CILIA_SWEEP_400X: Thị kính 400x mô phỏng rừng lông chuyển đập sóng mượt 30fps đẩy chất nhầy + ảnh SEM thật"
+    },
+    {
+      "scene_id": "B08",
+      "paragraph": 3,
+      "chapter": "CH2_T1_CILIA",
+      "beat_type": "MODEL_M02_CILIA_SWEEP_400X",
+      "bgm_cut": false,
+      "text_display": "Nhờ nhịp quét bền bỉ suốt ngày đêm đó, lớp chất nhầy chứa đầy virus bị đẩy ngược từ phổi lên họng. Sau đó mọi thứ trôi thẳng xuống dạ dày. Tại đây, bể axit cực mạnh sẽ hòa tan gọn gàng phần lớn kẻ xâm nhập trước khi bạn kịp ho một tiếng. Đáng lẽ hầu hết cuộc tấn công đều dừng êm đẹp ngay tại tuyến một.",
+      "text_tts": "Nhờ nhịp quét bền bỉ suốt ngày đêm đó, lớp chất nhầy chứa đầy vi rút bị đẩy ngược từ phổi lên họng. Sau đó mọi thứ trôi thẳng xuống dạ dày. Tại đây, bể axit cực mạnh sẽ hòa tan gọn gàng phần lớn kẻ xâm nhập trước khi bạn kịp ho một tiếng. Đáng lẽ hầu hết cuộc tấn công đều dừng êm đẹp ngay tại tuyến một.",
+      "visual_note": "M02_CILIA_SWEEP_400X: Hạt virus bị cuốn trôi trên băng chuyền nhầy ra khỏi khí quản"
+    },
+    {
+      "scene_id": "B09",
+      "paragraph": 4,
+      "chapter": "CH2_COLD_MYSTERY",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": true,
+      "text_display": "Vậy câu hỏi hóc búa là: nếu tuyến một lợi hại tới vậy, sao cứ trời lạnh cuối năm người Việt mình lại dính cúm rần rần? Gió mùa đông bắc về hay ngồi điều hòa khô một chút là hắt hơi, rát họng ngay. Trước kia ai cũng đoán chắc do trời lạnh mọi người đóng kín cửa ở trong nhà nên dễ lây nhau hơn.",
+      "text_tts": "Vậy câu hỏi hóc búa là: nếu tuyến một lợi hại tới vậy, sao cứ trời lạnh cuối năm người Việt mình lại dính cúm rần rần? Gió mùa đông bắc về hay ngồi điều hòa khô một chút là hắt hơi, rát họng ngay. Trước kia ai cũng đoán chắc do trời lạnh mọi người đóng kín cửa ở trong nhà nên dễ lây nhau hơn.",
+      "visual_note": "Clip thật sáng mùa đông gió lạnh / người mặc áo ấm ngoài trời — BGM_CUT #2"
+    },
+    {
+      "scene_id": "B10",
+      "paragraph": 4,
+      "chapter": "CH2_HARVARD_STUDY",
+      "beat_type": "MODEL_M03_COLD_NOSE_42PCT",
+      "bgm_cut": false,
+      "text_display": "Đoán vậy mới trúng có một nửa thôi! Cuối năm hai nghìn hai mươi hai, nhóm nghiên cứu tại Trường Y Harvard đã tìm ra mảnh ghép chấn động. Ngay khi tế bào mũi phát hiện virus, chúng lập tức phóng ra hàng tỷ túi siêu nhỏ gọi là túi ngoại bào. Cả đàn túi này lao lên như đàn ong cảm tử, ôm chặt lấy virus để vô hiệu hóa chúng giữa đường.",
+      "text_tts": "Đoán vậy mới trúng có một nửa thôi! Cuối năm hai nghìn hai mươi hai, nhóm nghiên cứu tại Trường Y ha vớt đã tìm ra mảnh ghép chấn động. Ngay khi tế bào mũi phát hiện vi rút, chúng lập tức phóng ra hàng tỷ túi siêu nhỏ gọi là túi ngoại bào. Cả đàn túi này lao lên như đàn ong cảm tử, ôm chặt lấy vi rút để vô hiệu hóa chúng giữa đường.",
+      "visual_note": "M03_COLD_NOSE_42PCT (16:9 nền kem #EAE3D2): Sơ đồ đàn túi ngoại bào mũi đánh chặn virus cúm"
+    },
+    {
+      "scene_id": "B11",
+      "paragraph": 4,
+      "chapter": "CH2_HARVARD_STUDY",
+      "beat_type": "MODEL_M03_COLD_NOSE_42PCT",
+      "bgm_cut": false,
+      "text_display": "Nhưng cú sốc nằm ngay ở thí nghiệm nhiệt độ! Các nhà khoa học chỉ cần hạ nhiệt độ khoang mũi xuống năm độ xê, đúng bằng mức mũi lạnh khi bạn ra đường mùa đông. Lập tức, lượng túi bảo vệ phóng ra tụt mạnh tới gần bốn mươi hai phần trăm! Không chỉ ít đi, hỏa lực diệt virus bên trong các túi còn lại cũng yếu hẳn.",
+      "text_tts": "Nhưng cú sốc nằm ngay ở thí nghiệm nhiệt độ! Các nhà khoa học chỉ cần hạ nhiệt độ khoang mũi xuống năm độ xê, đúng bằng mức mũi lạnh khi bạn ra đường mùa đông. Lập tức, lượng túi bảo vệ phóng ra tụt mạnh tới gần bốn mươi hai phần trăm! Không chỉ ít đi, hỏa lực diệt vi rút bên trong các túi còn lại cũng yếu hẳn.",
+      "visual_note": "M03_COLD_NOSE_42PCT: Cột đối chiếu nhiệt độ ấm 100% vs hạ 5°C tụt xuống 58% (-42% mất hỏa lực)"
+    },
+    {
+      "scene_id": "B12",
+      "paragraph": 5,
+      "chapter": "CH2_DRY_AIR",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Cộng thêm gió đông hanh khô làm lớp chất nhầy đặc quánh lại. Rừng chổi lông chuyển bị kẹt cứng, quét chậm hẳn nhịp. Chính khe hở mùa lạnh này giúp một nhóm nhỏ virus cúm lọt qua hàng rào đầu tiên. Giờ thứ nhất trôi qua: vài hạt virus đã áp sát bề mặt tế bào đường hô hấp của bạn.",
+      "text_tts": "Cộng thêm gió đông hanh khô làm lớp chất nhầy đặc quánh lại. Rừng chổi lông chuyển bị kẹt cứng, quét chậm hẳn nhịp. Chính khe hở mùa lạnh này giúp một nhóm nhỏ vi rút cúm lọt qua hàng rào đầu tiên. Giờ thứ nhất trôi qua: vài hạt vi rút đã áp sát bề mặt tế bào đường hô hấp của bạn.",
+      "visual_note": "Clip thật cận cảnh hơi sương / không khí khô lạnh mùa đông"
+    },
+    {
+      "scene_id": "B13",
+      "paragraph": 5,
+      "chapter": "CH2_HIJACK",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Lúc này virus cúm lộ nguyên hình một tên trộm bậc thầy. Nó không phải sinh vật sống độc lập mà chỉ là gói mã di truyền gắn đầy gai protein sắc nhọn. Chiếc gai đó y hệt chìa khóa vạn năng. Nó cắm phập vào ổ khóa màng tế bào khỏe mạnh, lừa tế bào mở cửa rồi cướp luôn quyền điều khiển cả nhà máy bên trong.",
+      "text_tts": "Lúc này vi rút cúm lộ nguyên hình một tên trộm bậc thầy. Nó không phải sinh vật sống độc lập mà chỉ là gói mã di truyền gắn đầy gai prô tê in sắc nhọn. Chiếc gai đó y hệt chìa khóa vạn năng. Nó cắm phập vào ổ khóa màng tế bào khỏe mạnh, lừa tế bào mở cửa rồi cướp luôn quyền điều khiển cả nhà máy bên trong.",
+      "visual_note": "Ảnh hiển vi SEM virus & tế bào thật (Public Domain NIAID/NIH) zoom mượt 30fps"
+    },
+    {
+      "scene_id": "B14",
+      "paragraph": 5,
+      "chapter": "CH2_REHOOK2",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Chỉ sau vài giờ, một tế bào bị chiếm giữ có thể đúc ra hàng nghìn bản sao virus mới rồi vỡ tung. Nếu cứ nhân đôi theo cấp số nhân thế này, hai lá phổi sẽ thất thủ trước sáng mai. Điều gì đã chặn đứng thảm họa đó? Đúng giờ thứ hai, tuyến phòng thủ thứ hai chính thức bấm nút báo động đỏ!",
+      "text_tts": "Chỉ sau vài giờ, một tế bào bị chiếm giữ có thể đúc ra hàng nghìn bản sao vi rút mới rồi vỡ tung. Nếu cứ nhân đôi theo cấp số nhân thế này, hai lá phổi sẽ thất thủ trước sáng mai. Điều gì đã chặn đứng thảm họa đó? Đúng giờ thứ hai, tuyến phòng thủ thứ hai chính thức bấm nút báo động đỏ!",
+      "visual_note": "Chuyển cảnh dồn dập vào ánh sáng ấm cảnh báo (Re-Hook #2 tại ~3:10)"
+    },
+    {
+      "scene_id": "B15",
+      "paragraph": 6,
+      "chapter": "CH3_INTERFERON",
+      "beat_type": "MODEL_M04_MACROPHAGE_BATTLE",
+      "bgm_cut": false,
+      "text_display": "Giờ thứ hai đến giờ thứ tư. Tế bào đường thở bị cướp quyền biết mình khó qua khỏi. Nhưng trước khi gục ngã, nó kịp làm một việc cực kỳ quả cảm: phát tán hàng loạt tín hiệu cấp cứu mang tên Interferon ra xung quanh. Bạn cứ hình dung Interferon như tiếng còi báo cháy vang rền khắp khu phố.",
+      "text_tts": "Giờ thứ hai đến giờ thứ tư. Tế bào đường thở bị cướp quyền biết mình khó qua khỏi. Nhưng trước khi gục ngã, nó kịp làm một việc cực kỳ quả cảm: phát tán hàng loạt tín hiệu cấp cứu mang tên in tơ phơ ron ra xung quanh. Bạn cứ hình dung in tơ phơ ron như tiếng còi báo cháy vang rền khắp khu phố.",
+      "visual_note": "M04_MACROPHAGE_BATTLE (16:9 nền kem #EAE3D2): Sóng tín hiệu Interferon lan tỏa từ tế bào bị nhiễm"
+    },
+    {
+      "scene_id": "B16",
+      "paragraph": 6,
+      "chapter": "CH3_INTERFERON",
+      "beat_type": "MODEL_M04_MACROPHAGE_BATTLE",
+      "bgm_cut": false,
+      "text_display": "Nghe tiếng còi báo động đó, các tế bào hàng xóm lập tức đóng sập cửa sổ. Chúng tạm ngưng dây chuyền sản xuất protein để virus có lẻn vào cũng tay trắng. Cùng lúc, đội tuần tra khổng lồ mang tên Đại thực bào — những người khổng lồ ăn tạp — lập tức nhận tin và trườn tới chiến trường.",
+      "text_tts": "Nghe tiếng còi báo động đó, các tế bào hàng xóm lập tức đóng sập cửa sổ. Chúng tạm ngưng dây chuyền sản xuất prô tê in để vi rút có lẻn vào cũng tay trắng. Cùng lúc, đội tuần tra khổng lồ mang tên Đại thực bào — những người khổng lồ ăn tạp — lập tức nhận tin và trườn tới chiến trường.",
+      "visual_note": "M04_MACROPHAGE_BATTLE: Đại thực bào vươn chân giả bao vây và nuốt gọn hạt virus cúm mượt 30fps"
+    },
+    {
+      "scene_id": "B17",
+      "paragraph": 6,
+      "chapter": "CH3_MACROPHAGE",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Dưới kính hiển vi điện tử thật của Viện Y tế Quốc gia Mỹ, đại thực bào trông mềm mại nhưng siêu dũng mãnh. Một mình nó vươn các cánh tay màng tế bào ra ôm trọn hàng trăm hạt virus cùng mảnh vỡ tế bào chết. Chúng nuốt gọn và tiêu hóa sạch sẽ trong một ca trực. Nhưng trận chiến mới chỉ vào hiệp một thôi.",
+      "text_tts": "Dưới kính hiển vi điện tử thật của Viện Y tế Quốc gia Mỹ, đại thực bào trông mềm mại nhưng siêu dũng mãnh. Một mình nó vươn các cánh tay màng tế bào ra ôm trọn hàng trăm hạt vi rút cùng mảnh vỡ tế bào chết. Chúng nuốt gọn và tiêu hóa sạch sẽ trong một ca trực. Nhưng trận chiến mới chỉ vào hiệp một thôi.",
+      "visual_note": "Ảnh hiển vi SEM đại thực bào thật (Public Domain NCI/NIH) + cận cảnh mô học sạch"
+    },
+    {
+      "scene_id": "B18",
+      "paragraph": 7,
+      "chapter": "CH3_NEUTROPHIL",
+      "beat_type": "MODEL_M04_MACROPHAGE_BATTLE",
+      "bgm_cut": false,
+      "text_display": "Thấy quân địch nhân bản quá nhanh, đại thực bào liền gọi viện binh hạng nặng từ trong mạch máu. Đó là đội Bạch cầu trung tính. Nếu đại thực bào giống cảnh sát tuần tra, bạch cầu trung tính đúng chuẩn lính cảm tử đặc nhiệm. Hàng triệu chiến binh bạch cầu trung tính đổ bộ tới mũi họng bạn chỉ trong vài giờ.",
+      "text_tts": "Thấy quân địch nhân bản quá nhanh, đại thực bào liền gọi viện binh hạng nặng từ trong mạch máu. Đó là đội Bạch cầu trung tính. Nếu đại thực bào giống cảnh sát tuần tra, bạch cầu trung tính đúng chuẩn lính cảm tử đặc nhiệm. Hàng triệu chiến binh bạch cầu trung tính đổ bộ tới mũi họng bạn chỉ trong vài giờ.",
+      "visual_note": "M04_MACROPHAGE_BATTLE: Làn sóng bạch cầu trung tính tràn qua thành mạch vào chiến trường mô hô hấp"
+    },
+    {
+      "scene_id": "B19",
+      "paragraph": 7,
+      "chapter": "CH3_BATTLE_SYMPTOMS",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Đội quân này đánh quyết liệt tới mức phun ra chất oxy hóa diệt virus và sẵn sàng hy sinh để giăng lưới bắt gọn kẻ thù. Nhưng giao tranh dữ dội giữa khu dân cư chắc chắn có va chạm. Mạch máu quanh đó giãn rộng để mở đường cho thêm bạch cầu tiến vào, kéo theo dịch mô tràn ra làm niêm mạc sưng tấy.",
+      "text_tts": "Đội quân này đánh quyết liệt tới mức phun ra chất oxy hóa diệt vi rút và sẵn sàng hy sinh để giăng lưới bắt gọn kẻ thù. Nhưng giao tranh dữ dội giữa khu dân cư chắc chắn có va chạm. Mạch máu quanh đó giãn rộng để mở đường cho thêm bạch cầu tiến vào, kéo theo dịch mô tràn ra làm niêm mạc sưng tấy.",
+      "visual_note": "Clip thật người xì mũi / cảm thấy rát họng uống ngụm nước ấm trong ánh sáng tự nhiên"
+    },
+    {
+      "scene_id": "B20",
+      "paragraph": 7,
+      "chapter": "CH3_STUFFY_NOSE",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": true,
+      "text_display": "Đúng giờ thứ sáu, bạn bắt đầu thấy mũi hơi nghẹt, cổ họng rát nhẹ và người gai gai lạnh. Khoan đã! Nhiều người hay nghĩ nghẹt mũi hay đau họng là do virus cúm gặm nát cổ họng mình. Sự thật lại ngược hẳn: phần lớn cảm giác khó chịu đó chính là dấu vết cho thấy quân đội miễn dịch đang phản công cực gắt!",
+      "text_tts": "Đúng giờ thứ sáu, bạn bắt đầu thấy mũi hơi nghẹt, cổ họng rát nhẹ và người gai gai lạnh. Khoan đã! Nhiều người hay nghĩ nghẹt mũi hay đau họng là do vi rút cúm gặm nát cổ họng mình. Sự thật lại ngược hẳn: phần lớn cảm giác khó chịu đó chính là dấu vết cho thấy quân đội miễn dịch đang phản công cực gắt!",
+      "visual_note": "Cận cảnh tách trà gừng ấm bốc khói + gương mặt nghỉ ngơi — BGM_CUT #3"
+    },
+    {
+      "scene_id": "B21",
+      "paragraph": 8,
+      "chapter": "CH3_TEST2",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Nào, làm tiếp bài kiểm tra tương tác số hai trong hai giây nhé. Bạn đặt nhẹ hai đầu ngón tay lên vùng dưới quai hàm hoặc hai bên cổ lúc này đi. Bình thường chỗ đó mềm êm lắm. Nhưng mỗi lần cảm cúm hay viêm họng, bạn hay sờ thấy vài cục nhỏ hơi cộm đúng không? Đó chính là các hạch bạch huyết — căn cứ quân sự đang họp khẩn của hàng triệu tế bào miễn dịch đấy!",
+      "text_tts": "Nào, làm tiếp bài kiểm tra tương tác số hai trong hai giây nhé. Bạn đặt nhẹ hai đầu ngón tay lên vùng dưới quai hàm hoặc hai bên cổ lúc này đi. Bình thường chỗ đó mềm êm lắm. Nhưng mỗi lần cảm cúm hay viêm họng, bạn hay sờ thấy vài cục nhỏ hơi cộm đúng không? Đó chính là các hạch bạch huyết — căn cứ quân sự đang họp khẩn của hàng triệu tế bào miễn dịch đấy!",
+      "visual_note": "Bài test tương tác #2: Cận cảnh bàn tay đặt nhẹ lên vùng cổ/dưới hàm kiểm tra hạch bạch huyết"
+    },
+    {
+      "scene_id": "B22",
+      "paragraph": 8,
+      "chapter": "CH3_FEVER",
+      "beat_type": "MODEL_M05_FEVER_385C_GAUGE",
+      "bgm_cut": false,
+      "text_display": "Tới giờ thứ tám, vùng dưới đồi trong não bộ ra một mệnh lệnh cực kỳ táo bạo. Cơ thể chủ động vặn núm chỉnh nhiệt độ từ ba mươi bảy độ xê lên ba mươi tám độ rưỡi, thậm chí ba mươi chín độ. Bạn bỗng thấy ớn lạnh, run nhẹ và chỉ muốn trùm kín chăn. Cơn sốt đã chính thức nhập cuộc!",
+      "text_tts": "Tới giờ thứ tám, vùng dưới đồi trong não bộ ra một mệnh lệnh cực kỳ táo bạo. Cơ thể chủ động vặn núm chỉnh nhiệt độ từ ba mươi bảy độ xê lên ba mươi tám độ rưỡi, thậm chí ba mươi chín độ. Bạn bỗng thấy ớn lạnh, run nhẹ và chỉ muốn trùm kín chăn. Cơn sốt đã chính thức nhập cuộc!",
+      "visual_note": "M05_FEVER_385C_GAUGE (16:9 nền kem #EAE3D2): Nhiệt kế 2.5D dâng mượt từ 37,0°C lên 38,5°C"
+    },
+    {
+      "scene_id": "B23",
+      "paragraph": 8,
+      "chapter": "CH3_FEVER_SCIENCE",
+      "beat_type": "MODEL_M05_FEVER_385C_GAUGE",
+      "bgm_cut": false,
+      "text_display": "Vì sao hơn sáu trăm triệu năm tiến hóa vẫn giữ lại cơn sốt dù nó tốn cực nhiều năng lượng? Theo bài tổng quan trên tạp chí Nature Reviews Immunology của giáo sư Sharon Evans, sốt giống như nút tăng tốc chiến đấu. Ở mức ba mươi tám độ rưỡi, nhiều chủng virus nhân bản chậm hẳn lại. Ngược lại, bạch cầu lại di chuyển nhanh hơn, giao tiếp nhạy hơn và định vị hạch bạch huyết chuẩn hơn hẳn.",
+      "text_tts": "Vì sao hơn sáu trăm triệu năm tiến hóa vẫn giữ lại cơn sốt dù nó tốn cực nhiều năng lượng? Theo bài tổng quan trên tạp chí nây chờ rì viu im miu nô lô gi của giáo sư sa rơn e vân. Sốt giống như nút tăng tốc chiến đấu. Ở mức ba mươi tám độ rưỡi, nhiều chủng vi rút nhân bản chậm hẳn lại. Ngược lại, bạch cầu lại di chuyển nhanh hơn, giao tiếp nhạy hơn và định vị hạch bạch huyết chuẩn hơn hẳn.",
+      "visual_note": "M05_FEVER_385C_GAUGE: Đối chiếu tốc độ nhân bản virus giảm xuống vs tốc độ bạch cầu tăng vọt ở 38,5°C"
+    },
+    {
+      "scene_id": "B24",
+      "paragraph": 9,
+      "chapter": "CH3_FEVER_NOTE",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Nói vậy không có nghĩa là chúng ta cứ mặc kệ sốt quá cao đâu nhé. Sốt nhẹ đến vừa mà vẫn tỉnh táo là dấu hiệu miễn dịch đang làm tốt nhiệm vụ. Còn khi sốt cao gây mệt lả, đau nhức nhiều, hoặc ở trẻ nhỏ và người lớn tuổi. Hạ sốt đúng hướng dẫn y tế vẫn luôn cần thiết để bảo vệ an toàn.",
+      "text_tts": "Nói vậy không có nghĩa là chúng ta cứ mặc kệ sốt quá cao đâu nhé. Sốt nhẹ đến vừa mà vẫn tỉnh táo là dấu hiệu miễn dịch đang làm tốt nhiệm vụ. Còn khi sốt cao gây mệt lả, đau nhức nhiều, hoặc ở trẻ nhỏ và người lớn tuổi. Hạ sốt đúng hướng dẫn y tế vẫn luôn cần thiết để bảo vệ an toàn.",
+      "visual_note": "Clip thật nhiệt kế đo trán / bàn tay đắp khăn ấm chăm sóc nhẹ nhàng trong ánh sáng dịu"
+    },
+    {
+      "scene_id": "B25",
+      "paragraph": 9,
+      "chapter": "CH3_REHOOK3",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Dù tuyến hai đánh rất hăng, đội phản ứng nhanh vẫn có một điểm yếu lớn. Chúng đánh kiểu diện rộng chứ chưa có vũ khí khóa riêng từng chủng cúm. Nếu cứ đánh giằng co mãi thế này, cơ thể sẽ kiệt sức mất. May thay, ngay từ giờ thứ tám, một nhân vật thầm lặng đã rời chiến trường để gọi lực lượng tinh nhuệ nhất vào cuộc!",
+      "text_tts": "Dù tuyến hai đánh rất hăng, đội phản ứng nhanh vẫn có một điểm yếu lớn. Chúng đánh kiểu diện rộng chứ chưa có vũ khí khóa riêng từng chủng cúm. Nếu cứ đánh giằng co mãi thế này, cơ thể sẽ kiệt sức mất. May thay, ngay từ giờ thứ tám, một nhân vật thầm lặng đã rời chiến trường để gọi lực lượng tinh nhuệ nhất vào cuộc!",
+      "visual_note": "Chuyển cảnh từ ánh sáng phòng sang đồ họa vi mô (Re-Hook #3 tại ~5:55)"
+    },
+    {
+      "scene_id": "B26",
+      "paragraph": 10,
+      "chapter": "CH4_DENDRITIC",
+      "beat_type": "MODEL_M06_T_B_ANTIBODY_LOCK",
+      "bgm_cut": false,
+      "text_display": "Giờ thứ tám đến giờ thứ mười hai. Nhân vật bí mật vừa nhắc tên chính là Tế bào tua — trinh sát tình báo của hệ miễn dịch. Thay vì đánh tới kiệt sức, tế bào tua làm một việc cực thông minh. Nó xé lấy vài mảnh protein đặc trưng trên vỏ virus. Gắn lên thân mình như tấm ảnh truy nã rồi phóng thẳng qua mạch bạch huyết về tổng hành dinh.",
+      "text_tts": "Giờ thứ tám đến giờ thứ mười hai. Nhân vật bí mật vừa nhắc tên chính là Tế bào tua — trinh sát tình báo của hệ miễn dịch. Thay vì đánh tới kiệt sức, tế bào tua làm một việc cực thông minh. Nó xé lấy vài mảnh prô tê in đặc trưng trên vỏ vi rút. Gắn lên thân mình như tấm ảnh truy nã rồi phóng thẳng qua mạch bạch huyết về tổng hành dinh.",
+      "visual_note": "M06_T_B_ANTIBODY_LOCK (16:9 nền kem #EAE3D2): Tế bào tua mang mảnh kháng nguyên di chuyển vào hạch bạch huyết"
+    },
+    {
+      "scene_id": "B27",
+      "paragraph": 10,
+      "chapter": "CH4_T_CELLS",
+      "beat_type": "MODEL_M06_T_B_ANTIBODY_LOCK",
+      "bgm_cut": false,
+      "text_display": "Tại hạch bạch huyết, tế bào tua đi rà từng hàng triệu chiến binh tinh nhuệ đang ngủ yên. Nó tìm đúng một tế bào duy nhất có ổ khóa khớp tuyệt đối với tấm ảnh truy nã lần này. Vừa khớp lệnh, phép màu sinh học bùng nổ: chiến binh đặc nhiệm đó lập tức nhân bản thần tốc thành cả sư đoàn hàng triệu bản sao giống hệt nhau!",
+      "text_tts": "Tại hạch bạch huyết, tế bào tua đi rà từng hàng triệu chiến binh tinh nhuệ đang ngủ yên. Nó tìm đúng một tế bào duy nhất có ổ khóa khớp tuyệt đối với tấm ảnh truy nã lần này. Vừa khớp lệnh, phép màu sinh học bùng nổ: chiến binh đặc nhiệm đó lập tức nhân bản thần tốc thành cả sư đoàn hàng triệu bản sao giống hệt nhau!",
+      "visual_note": "M06_T_B_ANTIBODY_LOCK: Khớp lệnh chính xác & kích hoạt nhân bản sư đoàn Tế bào T và B"
+    },
+    {
+      "scene_id": "B28",
+      "paragraph": 10,
+      "chapter": "CH4_KILLER_T",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Sư đoàn tuyến ba chia làm hai mũi giáp công ăn ý tuyệt đối. Mũi tiên phong là đội sát thủ Tế bào T độc. Bạn nhớ những tế bào đường thở bị virus lẻn vào làm nhà máy đúc virus ở chương hai không? Kháng thể ngoài máu không chui vào trong tế bào đó được. Nhưng Tế bào T độc soi ra ngay căn nhà nào đang giấu gián điệp và ra lệnh tế bào nhiễm tự hủy gọn gàng. Cắt đứt nguồn đẻ virus tận gốc!",
+      "text_tts": "Sư đoàn tuyến ba chia làm hai mũi giáp công ăn ý tuyệt đối. Mũi tiên phong là đội sát thủ Tế bào T độc. Bạn nhớ những tế bào đường thở bị vi rút lẻn vào làm nhà máy đúc vi rút ở chương hai không? Kháng thể ngoài máu không chui vào trong tế bào đó được. Nhưng Tế bào T độc soi ra ngay căn nhà nào đang giấu gián điệp và ra lệnh tế bào nhiễm tự hủy gọn gàng. Cắt đứt nguồn đẻ vi rút tận gốc!",
+      "visual_note": "Ảnh hiển vi SEM tế bào T tấn công mục tiêu thật (Public Domain NCI/NIH) + mạch chuyển cảnh sáng"
+    },
+    {
+      "scene_id": "B29",
+      "paragraph": 11,
+      "chapter": "CH4_B_CELLS",
+      "beat_type": "MODEL_M06_T_B_ANTIBODY_LOCK",
+      "bgm_cut": false,
+      "text_display": "Song song với đó, mũi tấn công còn lại chính là nhà máy Tế bào B. Khi được Tế bào T hỗ trợ kích hoạt, mỗi tế bào B biến thành xưởng vũ khí siêu hạng. Nó có thể bắn ra hàng nghìn phân tử Kháng thể hình chữ Y mỗi giây! Hàng triệu chiếc khóa chữ Y đổ ào vào máu và dịch đường thở như cơn mưa tên dẫn đường bằng laser.",
+      "text_tts": "Song song với đó, mũi tấn công còn lại chính là nhà máy Tế bào B. Khi được Tế bào T hỗ trợ kích hoạt, mỗi tế bào B biến thành xưởng vũ khí siêu hạng. Nó có thể bắn ra hàng nghìn phân tử Kháng thể hình chữ Y mỗi giây! Hàng triệu chiếc khóa chữ Y đổ ào vào máu và dịch đường thở như cơn mưa tên dẫn đường bằng la de.",
+      "visual_note": "M06_T_B_ANTIBODY_LOCK: Nhà máy Tế bào B phóng mưa kháng thể hình chữ Y khớp chặt vào gai virus cúm"
+    },
+    {
+      "scene_id": "B30",
+      "paragraph": 11,
+      "chapter": "CH4_ANTIBODY_LOCK",
+      "beat_type": "MODEL_M06_T_B_ANTIBODY_LOCK",
+      "bgm_cut": false,
+      "text_display": "Mỗi kháng thể chữ Y bám chặt vào đúng gai chìa khóa của virus cúm. Chúng bịt kín hoàn toàn khiến virus hết đường bám vào tế bào lành. Chưa hết, kháng thể còn gom nhiều hạt virus dính lại thành từng cụm lớn như cắm sẵn cờ báo hiệu. Đại thực bào chỉ việc đi qua dọn sạch gọn trong một nốt nhạc.",
+      "text_tts": "Mỗi kháng thể chữ Y bám chặt vào đúng gai chìa khóa của vi rút cúm. Chúng bịt kín hoàn toàn khiến vi rút hết đường bám vào tế bào lành. Chưa hết, kháng thể còn gom nhiều hạt vi rút dính lại thành từng cụm lớn như cắm sẵn cờ báo hiệu. Đại thực bào chỉ việc đi qua dọn sạch gọn trong một nốt nhạc.",
+      "visual_note": "M06_T_B_ANTIBODY_LOCK: Virus bị khóa kín gai, gom cụm và bị đại thực bào dọn sạch"
+    },
+    {
+      "scene_id": "B31",
+      "paragraph": 11,
+      "chapter": "CH4_MEMORY",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Giờ thứ mười tám đến giờ thứ hai mươi. Với ca cúm lần đầu, tuyến ba cần thêm vài ngày để đạt đỉnh hỏa lực, nhưng thế thắng đã được chốt gọn trong hai mươi bốn giờ vàng này. Điều đẹp đẽ nhất xảy ra khi chiến trường lắng xuống: đa số binh sĩ rút lui. Để tránh viêm thừa, còn một nhóm tinh hoa hóa thành Tế bào nhớ sống bền bỉ nhiều năm liền.",
+      "text_tts": "Giờ thứ mười tám đến giờ thứ hai mươi. Với ca cúm lần đầu, tuyến ba cần thêm vài ngày để đạt đỉnh hỏa lực, nhưng thế thắng đã được chốt gọn trong hai mươi bốn giờ vàng này. Điều đẹp đẽ nhất xảy ra khi chiến trường lắng xuống: đa số binh sĩ rút lui. Để tránh viêm thừa, còn một nhóm tinh hoa hóa thành Tế bào nhớ sống bền bỉ nhiều năm liền.",
+      "visual_note": "Clip thật ánh nắng bình minh chiếu qua cửa sổ phòng sạch sẽ, yên bình"
+    },
+    {
+      "scene_id": "B32",
+      "paragraph": 12,
+      "chapter": "CH4_WHY_FLU_MUTATES",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": true,
+      "text_display": "Khoan đã, nghe tới đây hẳn bạn thắc mắc ngay đúng không? Nếu có Tế bào nhớ xịn thế, sao bị thủy đậu một lần là yên tâm cả đời, còn cúm mùa năm nào cũng bị lại? Bí mật nằm ở trò ngụy trang cực láu cá của virus cúm: mã di truyền của nó sao chép rất hay lỗi nhỏ. Nên bộ áo gai bên ngoài cứ vài tháng lại đổi kiểu một chút.",
+      "text_tts": "Khoan đã, nghe tới đây hẳn bạn thắc mắc ngay đúng không? Nếu có Tế bào nhớ xịn thế, sao bị thủy đậu một lần là yên tâm cả đời, còn cúm mùa năm nào cũng bị lại? Bí mật nằm ở trò ngụy trang cực láu cá của vi rút cúm: mã di truyền của nó sao chép rất hay lỗi nhỏ. Nên bộ áo gai bên ngoài cứ vài tháng lại đổi kiểu một chút.",
+      "visual_note": "Cận cảnh kính hiển vi/phòng lab sáng rõ — BGM_CUT #4"
+    },
+    {
+      "scene_id": "B33",
+      "paragraph": 12,
+      "chapter": "CH4_REHOOK4",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Khoa học gọi đó là hiện tượng trôi dạt kháng nguyên. Mùa lạnh năm sau, virus cúm mặc chiếc áo khoác mới tinh quay lại. Tế bào nhớ năm ngoái nhìn thoáng qua tưởng người lạ nên lại phải khởi động quy trình đúc khóa mới từ đầu. Cũng vì thế mà rất nhiều người Việt đang mắc một sai lầm kinh điển mỗi lần chớm hắt hơi. Đó chính là điều mình sắp bóc trần ở chương năm!",
+      "text_tts": "Khoa học gọi đó là hiện tượng trôi dạt kháng nguyên. Mùa lạnh năm sau, vi rút cúm mặc chiếc áo khoác mới tinh quay lại. Tế bào nhớ năm ngoái nhìn thoáng qua tưởng người lạ nên lại phải khởi động quy trình đúc khóa mới từ đầu. Cũng vì thế mà rất nhiều người Việt đang mắc một sai lầm kinh điển mỗi lần chớm hắt hơi. Đó chính là điều mình sắp bóc trần ở chương năm!",
+      "visual_note": "Cận cảnh phố Việt Nam chiều se lạnh & ly nước ấm (Re-Hook #4 tại ~8:20)"
+    },
+    {
+      "scene_id": "B34",
+      "paragraph": 13,
+      "chapter": "CH5_TEST3",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Giờ thứ hai mươi đến giờ thứ hai mươi bốn. Làm nhanh bài kiểm tra tự soi cuối cùng cùng mình nhé. Lần gần nhất bạn hắt hơi, sổ mũi, sốt nhẹ vì cảm cúm, bạn làm gì đầu tiên? Bạn đi nghỉ ngơi uống nước ấm, hay chạy ngay ra tiệm mua liều thuốc có kèm vài viên kháng sinh uống cho nhanh khỏi?",
+      "text_tts": "Giờ thứ hai mươi đến giờ thứ hai mươi bốn. Làm nhanh bài kiểm tra tự soi cuối cùng cùng mình nhé. Lần gần nhất bạn hắt hơi, sổ mũi, sốt nhẹ vì cảm cúm, bạn làm gì đầu tiên? Bạn đi nghỉ ngơi uống nước ấm, hay chạy ngay ra tiệm mua liều thuốc có kèm vài viên kháng sinh uống cho nhanh khỏi?",
+      "visual_note": "Bài test tương tác #3: Clip thật bàn tay cầm ly nước ấm vs khung cảnh nghỉ ngơi sạch không logo"
+    },
+    {
+      "scene_id": "B35",
+      "paragraph": 13,
+      "chapter": "CH5_ANTIBIOTIC_MYTH",
+      "beat_type": "MODEL_M07_ANTIBIOTIC_VS_VIRUS",
+      "bgm_cut": false,
+      "text_display": "Nếu bạn từng tự mua kháng sinh trị cúm, hãy nhớ thật kỹ sự thật sinh học này. Trung tâm Kiểm soát Dịch bệnh Hoa Kỳ và Tổ chức Y tế Thế giới đều khẳng định rõ ràng: kháng sinh chỉ diệt được vi khuẩn. Hoàn toàn vô tác dụng với virus cúm!",
+      "text_tts": "Nếu bạn từng tự mua kháng sinh trị cúm, hãy nhớ thật kỹ sự thật sinh học này. Trung tâm Kiểm soát Dịch bệnh Hoa Kỳ và Tổ chức Y tế Thế giới đều khẳng định rõ ràng: kháng sinh chỉ diệt được vi khuẩn. Hoàn toàn vô tác dụng với vi rút cúm!",
+      "visual_note": "M07_ANTIBIOTIC_VS_VIRUS (16:9 nền kem #EAE3D2): Bảng so sánh chia đôi Vi khuẩn vs Virus cúm"
+    },
+    {
+      "scene_id": "B36",
+      "paragraph": 13,
+      "chapter": "CH5_ANTIBIOTIC_MYTH",
+      "beat_type": "MODEL_M07_ANTIBIOTIC_VS_VIRUS",
+      "bgm_cut": false,
+      "text_display": "Kháng sinh được thiết kế để phá thành tế bào hoặc khóa bộ máy trao đổi chất của vi khuẩn sống. Virus cúm lại chẳng có thành tế bào kiểu đó. Uống kháng sinh trị cúm chẳng khác nào cầm chìa khóa xe máy đi mở cửa nhà: vừa không khỏi bệnh. Vừa giết nhầm lợi khuẩn đường ruột và luyện vi khuẩn xấu ngày càng nhờn thuốc.",
+      "text_tts": "Kháng sinh được thiết kế để phá thành tế bào hoặc khóa bộ máy trao đổi chất của vi khuẩn sống. Virus cúm lại chẳng có thành tế bào kiểu đó. Uống kháng sinh trị cúm chẳng khác nào cầm chìa khóa xe máy đi mở cửa nhà: vừa không khỏi bệnh. Vừa giết nhầm lợi khuẩn đường ruột và luyện vi khuẩn xấu ngày càng nhờn thuốc.",
+      "visual_note": "M07_ANTIBIOTIC_VS_VIRUS: Viên kháng sinh không tìm thấy đích bám trên vỏ virus cúm (dấu X đỏ rõ nét)"
+    },
+    {
+      "scene_id": "B37",
+      "paragraph": 14,
+      "chapter": "CH5_PILLAR_1_2",
+      "beat_type": "MODEL_M08_4_PILLARS_RECOVERY",
+      "bgm_cut": false,
+      "text_display": "Vậy trong suốt hai mươi bốn giờ hệ miễn dịch gồng mình chiến đấu, bạn nên làm gì để tiếp sức đúng chuẩn khoa học? Có đúng bốn thói quen vàng siêu dễ làm. Đầu tiên hãy ngủ đủ bảy đến tám tiếng mỗi đêm. Khi bạn ngủ sâu, hệ miễn dịch tăng cường tiết tín hiệu liên lạc và giúp Tế bào T ghi nhớ mầm bệnh sắc bén hơn hẳn.",
+      "text_tts": "Vậy trong suốt hai mươi bốn giờ hệ miễn dịch gồng mình chiến đấu, bạn nên làm gì để tiếp sức đúng chuẩn khoa học? Có đúng bốn thói quen vàng siêu dễ làm. Đầu tiên hãy ngủ đủ bảy đến tám tiếng mỗi đêm. Khi bạn ngủ sâu, hệ miễn dịch tăng cường tiết tín hiệu liên lạc và giúp Tế bào T ghi nhớ mầm bệnh sắc bén hơn hẳn.",
+      "visual_note": "M08_4_PILLARS_RECOVERY (16:9 nền kem #EAE3D2): 4 trụ cột khoa học sáng rõ mở khóa #1 Ngủ đủ 7–8h"
+    },
+    {
+      "scene_id": "B38",
+      "paragraph": 14,
+      "chapter": "CH5_PILLAR_2_3",
+      "beat_type": "MODEL_M08_4_PILLARS_RECOVERY",
+      "bgm_cut": false,
+      "text_display": "Tiếp theo là giữ ấm mũi cổ, rửa mũi bằng nước muối sinh lý và giữ độ ẩm phòng quanh bốn mươi đến sáu mươi phần trăm. Nhớ nghiên cứu Harvard lúc nãy chứ? Chỉ cần giữ khoang mũi ấm áp thôi, tuyến một đã giữ trọn gần gấp đôi hỏa lực diệt virus rồi. Thêm một việc nhỏ mà có võ nữa là uống đủ nước ấm để lớp chất nhầy luôn loãng mượt, giúp rừng lông chuyển quét sạch mầm bệnh ra ngoài.",
+      "text_tts": "Tiếp theo là giữ ấm mũi cổ, rửa mũi bằng nước muối sinh lý và giữ độ ẩm phòng quanh bốn mươi đến sáu mươi phần trăm. Nhớ nghiên cứu ha vớt lúc nãy chứ? Chỉ cần giữ khoang mũi ấm áp thôi, tuyến một đã giữ trọn gần gấp đôi hỏa lực diệt vi rút rồi. Thêm một việc nhỏ mà có võ nữa là uống đủ nước ấm để lớp chất nhầy luôn loãng mượt, giúp rừng lông chuyển quét sạch mầm bệnh ra ngoài.",
+      "visual_note": "M08_4_PILLARS_RECOVERY: Mở khóa #2 Giữ ấm mũi & độ ẩm 40-60% và #3 Uống đủ nước ấm"
+    },
+    {
+      "scene_id": "B39",
+      "paragraph": 14,
+      "chapter": "CH5_PILLAR_4",
+      "beat_type": "MODEL_M08_4_PILLARS_RECOVERY",
+      "bgm_cut": false,
+      "text_display": "Và cuối cùng là tiêm vắc-xin cúm mùa hàng năm theo khuyến nghị y tế. Bạn cứ hiểu vắc-xin như gửi trước bộ ảnh truy nã mới nhất của chủng virus năm nay cho tuyến ba tập dượt lúc bình yên. Nhờ vậy, nếu virus thật ghé thăm giữa mùa lạnh, đội đặc nhiệm đã sẵn sàng khóa chặt cửa ngay từ phút đầu tiên.",
+      "text_tts": "Và cuối cùng là tiêm vắc xin cúm mùa hàng năm theo khuyến nghị y tế. Bạn cứ hiểu vắc xin như gửi trước bộ ảnh truy nã mới nhất của chủng vi rút năm nay cho tuyến ba tập dượt lúc bình yên. Nhờ vậy, nếu vi rút thật ghé thăm giữa mùa lạnh, đội đặc nhiệm đã sẵn sàng khóa chặt cửa ngay từ phút đầu tiên.",
+      "visual_note": "M08_4_PILLARS_RECOVERY: Mở khóa #4 Vắc-xin cúm mùa cập nhật hồ sơ truy nã"
+    },
+    {
+      "scene_id": "B40",
+      "paragraph": 15,
+      "chapter": "CH5_YMYL_SAFETY",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Một lưu ý an toàn quan trọng trước khi khép lại nhé. Video này chia sẻ kiến thức sinh học phổ thông giúp bạn hiểu cơ thể mình hơn, không thay thế tư vấn y khoa. Nếu sốt cao kéo dài không hạ, khó thở, đau ngực, hoặc rơi vào trẻ nhỏ. Mẹ bầu và người có bệnh nền, bạn cần đi khám bác sĩ sớm để loại trừ bội nhiễm vi khuẩn.",
+      "text_tts": "Một lưu ý an toàn quan trọng trước khi khép lại nhé. Video này chia sẻ kiến thức sinh học phổ thông giúp bạn hiểu cơ thể mình hơn, không thay thế tư vấn y khoa. Nếu sốt cao kéo dài không hạ, khó thở, đau ngực, hoặc rơi vào trẻ nhỏ. Mẹ bầu và người có bệnh nền, bạn cần đi khám bác sĩ sớm để loại trừ bội nhiễm vi khuẩn.",
+      "visual_note": "Clip thật khung cảnh chăm sóc sức khỏe sáng ấm văn minh"
+    },
+    {
+      "scene_id": "B41",
+      "paragraph": 16,
+      "chapter": "CH6_CLOSING",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Hai mươi bốn giờ đã khép lại. Từ một cái hắt hơi tưởng chừng vô tình giữa sáng đông lạnh giá, hàng tỷ sợi lông chuyển. Đại thực bào, bạch cầu trung tính cùng đội đặc nhiệm T và B đã phối hợp không lệch một nhịp. Cả cỗ máy kỳ diệu ấy âm thầm giữ sự sống cho bạn từng giây mà chẳng đòi một lời cảm ơn.",
+      "text_tts": "Hai mươi bốn giờ đã khép lại. Từ một cái hắt hơi tưởng chừng vô tình giữa sáng đông lạnh giá, hàng tỷ sợi lông chuyển. Đại thực bào, bạch cầu trung tính cùng đội đặc nhiệm T và B đã phối hợp không lệch một nhịp. Cả cỗ máy kỳ diệu ấy âm thầm giữ sự sống cho bạn từng giây mà chẳng đòi một lời cảm ơn.",
+      "visual_note": "Clip thật nắng sáng trong lành tràn qua tán lá xanh / ly trà ấm buổi sáng bình yên"
+    },
+    {
+      "scene_id": "B42",
+      "paragraph": 16,
+      "chapter": "CH6_BINGE_BRIDGE",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Thế nhưng bạn có biết hơn bảy mươi phần trăm lực lượng của hệ miễn dịch lại chẳng nằm ở phổi hay cổ họng không? Chúng đóng quân ngay trong bụng bạn đấy! Ở tập dài tiếp theo, chúng ta sẽ khám phá bộ não thứ hai trong đường ruột. Nơi một trăm nghìn tỷ vi khuẩn đang âm thầm điều khiển cả miễn dịch lẫn tâm trạng của bạn mỗi ngày.",
+      "text_tts": "Thế nhưng bạn có biết hơn bảy mươi phần trăm lực lượng của hệ miễn dịch lại chẳng nằm ở phổi hay cổ họng không? Chúng đóng quân ngay trong bụng bạn đấy! Ở tập dài tiếp theo, chúng ta sẽ khám phá bộ não thứ hai trong đường ruột. Nơi một trăm nghìn tỷ vi khuẩn đang âm thầm điều khiển cả miễn dịch lẫn tâm trạng của bạn mỗi ngày.",
+      "visual_note": "End Screen sạch có 2 khung trống chuẩn YouTube (OUTRO_NO_LOGO) gợi mở tập Long tiếp theo SH-L003"
+    },
+    {
+      "scene_id": "B43",
+      "paragraph": 16,
+      "chapter": "CH6_DEBATE",
+      "beat_type": "REAL_FOOTAGE",
+      "bgm_cut": false,
+      "text_display": "Còn trước khi chào tạm biệt hôm nay, mùa lạnh này bạn hay bị rát họng trước hay nghẹt mũi hắt hơi trước? Chia sẻ trải nghiệm của bạn bên dưới để cùng trao đổi thêm nhé. Chúc bạn luôn giữ ấm và thật nhiều sức khỏe trong mùa đông này!",
+      "text_tts": "Còn trước khi chào tạm biệt hôm nay, mùa lạnh này bạn hay bị rát họng trước hay nghẹt mũi hắt hơi trước? Chia sẻ trải nghiệm của bạn bên dưới để cùng trao đổi thêm nhé. Chúc bạn luôn giữ ấm và thật nhiều sức khỏe trong mùa đông này!",
+      "visual_note": "Khung kết thiên nhiên sáng ấm sạch tuyệt đối — ZERO logo kênh (OUTRO_NO_LOGO)"
+    }
+  ]
+}

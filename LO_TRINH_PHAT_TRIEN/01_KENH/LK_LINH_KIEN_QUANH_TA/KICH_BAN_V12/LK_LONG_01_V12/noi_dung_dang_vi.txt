@@ -1,0 +1,61 @@
+## TIÊU ĐỀ ĐỀ XUẤT TỐT NHẤT (AI CHỌN SẴN)
+Mổ bụng 5 linh kiện cứu mạng trong tủ điện nhà bạn!
+
+## PHƯƠNG ÁN TIÊU ĐỀ THAM KHẢO
+Phương án 2: Nút "T" trên aptomat: 90% gia đình chưa từng bấm thử!
+Phương án 3: Đừng bẻ chân thứ 3! 5 linh kiện đứng gác 24/7 trong nhà
+Phương án 4: Vì sao aptomat tổng KHÔNG cứu bạn khi bị điện giật?
+
+## MÔ TẢ VIDEO
+Một cú rò điện bình nóng lạnh hay máy giặt chỉ mất 0,2 giây để gây nguy hiểm tính mạng — nhưng chiếc aptomat thường (MCB) phổ biến nhất trong nhà Việt thực chất chỉ bảo vệ sợi dây đồng chứ KHÔNG hề chống giật cho con người!
+
+Trong tập phân tích kỹ thuật chuyên sâu này, Linh Kiện Quanh Ta cùng bạn giải phẫu 5 tầng linh kiện bảo vệ âm thầm đứng gác 24/7 trong ngôi nhà bạn, kèm quy trình 2 phút tự kiểm tra bên ngoài vỏ nhựa an toàn dịp cuối năm.
+
+⚠️ LƯU Ý AN TOÀN: Tuyệt đối KHÔNG tự ý tháo mở nắp tủ điện, ổ cắm hay chạm tay vào dây điện 220V tại nhà. Mọi phân tích cấu tạo đều thực hiện trên thiết bị đã ngắt điện hoàn toàn; khi cần lắp đặt hay sửa chữa hãy liên hệ thợ điện có chuyên môn.
+
+⏱️ MỐC NỘI DUNG (CHAPTERS):
+00:00 Nút bấm "T" trên tủ điện & sự thật về aptomat tổng
+00:48 Vệ sĩ #1: MCB — Thanh lưỡng kim, cuộn điện từ 0,01s & buồng dập hồ quang
+03:12 Cú lật rùng mình: 50 mA vs 16.000 mA (vì sao MCB không cứu người!)
+04:01 Vệ sĩ #2: RCCB / RCBO 30 mA — Lõi biến dòng xuyến, cắt < 40 ms & bí mật nút "T"
+06:30 Vệ sĩ #3: Dây nối đất (PE) & hiểm họa "bẻ chân thứ 3" trên phích cắm
+08:30 Vệ sĩ #4 & #5: Cầu chì nhiệt (TCO) cảm tử & thanh đồng nguyên khối trong ổ cắm
+10:38 Checklist 2 phút tự kiểm tra bên ngoài tủ điện & ổ cắm an toàn
+
+📚 NGUỒN KHOA HỌC & TIÊU CHUẨN THAM CHIẾU:
+- Tiêu chuẩn MCB (IEC 60898-1): https://en.wikipedia.org/wiki/Circuit_breaker
+- Tiêu chuẩn RCCB / RCBO chống giật (IEC 61008-1): https://en.wikipedia.org/wiki/Residual-current_device
+- Sinh lý điện giật trên cơ thể người (IEC 60479-1): https://en.wikipedia.org/wiki/Electrical_injury
+- Hệ thống nối đất bảo vệ PE: https://en.wikipedia.org/wiki/Ground_(electricity)
+- Cấu tạo cầu chì nhiệt (Thermal Cutoff): https://en.wikipedia.org/wiki/Thermal_cutoff
+- Định luật tỏa nhiệt Joule & điện trở tiếp xúc: https://en.wikipedia.org/wiki/Joule_heating
+
+🎬 GHI NGUỒN TƯ LIỆU & ÂM NHẠC (CC BY / CC BY-SA):
+- `cutout_rccb_test.png`: Raimond Spekking (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Moeller_Xpole_PXF-40-4-003-A-2288.jpg
+- `real_02_vu_meters.mp4`: Imageuploader2614 (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Vu_meters.webm
+- `real_03_induction_redhot.mp4`: Phiarc (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Bilz_ISG_2200_heating_a_10mm_HSS_drill.webm
+- `real_04_dip_switch.mp4`: Maximilian Schönherr (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:DIP_Switch.webm
+- `real_05_candle_slowmo.mp4`: Giles Laurent (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:028_Lighting_and_blowing_of_a_candle_(normal_speed)_Video_by_Giles_Laurent.webm
+- `real_06_fire_flame.mp4`: Brützlschnätz (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Feuer.webm
+- `real_09_timer_motor.mp4`: Maximilian Schönherr (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Crouzet_82432_Timer_Motor.webm
+- `real_10_boiler_steam.mp4`: Qviri (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Condensing_heater_water_vapour_vent_plume.webm
+- `real_11_arduino_hbridge.mp4`: Giacomo Alessandroni (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:H-bridge_with_Arduino.webm
+- `wm_01_rccb_front_test.jpg`: Raimond Spekking (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Moeller_Xpole_PXF-40-4-003-A-2288.jpg
+- `wm_02_rccb_inside_toroid.jpg`: Raimond Spekking (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Moeller_Xpole_PXF-40-4-003-A_-_case_removed-2371.jpg
+- `wm_03_mcb_panel_hager.jpg`: CommonsHelper2 Bot (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:ModernConsumerUnitHager.JPG
+- `wm_04_mcb_four_breakers.jpg`: Bidgee (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Four_1_pole_circuit_breakers_fitted_in_a_meter_box.jpg
+- `wm_06_mcb_arc_chute_open.jpg`: Dmitry G (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Arc_chute_from_MCB.JPG
+- `wm_07_thermal_fuse_tco.jpg`: Raimond Spekking (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Ambiano_thermal_coffee_machine_-_Resistance_heating_element_-_Microtemp_G4A00-48116.jpg
+- `wm_10_pe_ground_rod.jpg`: F1jmm (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:HomeEarthRodAustralia1.jpg
+- `wm_11_plug_3pin_asian.jpg`: 水水 (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:China%27s_3-pin_sockets.jpg
+- `wm_13_multimeter_digital.jpg`: Jacek Halicki (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:2017_Cyfrowy_miernik_uniwersalny.jpg
+- `wm_15_power_strip_overload.jpg`: Fredquint (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Australian_10_A_Power_Board_with_Overload_Protection.jpg
+- `bgm_tech_cipher.mp3`: Kevin MacLeod ("Cipher") (CC BY 4.0) — https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cipher2.mp3
+
+#LinhKienQuanhTa #AnToanDien #AptomatChongGiat #RCBO #MoBungLinhKien
+
+## BÌNH LUẬN GHIM
+Bạn vừa mở cửa tủ điện nhà mình ra kiểm tra chưa — nhánh bình nóng lạnh nhà bạn đang gắn aptomat thường (chỉ có cần gạt) hay đã có chiếc chống giật mang nút chữ "T" rồi? Chia sẻ bên dưới để mọi người cùng chú ý an toàn điện cuối năm nhé!
+
+## THẺ TAGS
+linh kiện quanh ta, an toàn điện gia đình, aptomat chống giật, rccb là gì, rcbo là gì, mcb là gì, nút test trên aptomat, dây tiếp địa, bẻ chân thứ 3 phích cắm, cầu chì nhiệt, ổ cắm điện chống cháy, mổ bụng linh kiện

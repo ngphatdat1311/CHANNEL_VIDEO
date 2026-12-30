@@ -1,0 +1,32 @@
+# NỘI DUNG ĐĂNG YOUTUBE SHORTS — LK_NGAY_006 (Chuẩn V5.1 / V12.0 · BUILD_AUDIENCE)
+
+## TIÊU ĐỀ ĐỀ XUẤT TỐT NHẤT (AI CHỌN SẴN)
+Mổ bụng củ sạc 50K vs 500K: rùng mình bên trong!
+
+## PHƯƠNG ÁN TIÊU ĐỀ THAM KHẢO
+Phương án 2: Củ sạc 50K vs 500K: khác nhau ở đúng rãnh 5mm này!
+Phương án 3: Đừng cắm củ sạc 50K qua đêm trước khi thấy mạch này!
+Phương án 4: Tại sao 99% củ sạc nhái trượt bài kiểm tra cách điện?
+
+## MÔ TẢ VIDEO
+Cùng in chữ sạc nhanh 65W, vỏ ngoài giống hệt nhau — nhưng bên trong củ sạc 50 nghìn và củ sạc chuẩn 500 nghìn lại khác nhau một trời một vực!
+Video giải mã 3 lớp bảo vệ sống còn trong bộ nguồn chuyển mạch theo tiêu chuẩn an toàn quốc tế IEC 62368-1: cầu chì nhiệt chống quá tải, tụ lọc nhiễu giữ dòng phẳng và rãnh cách ly điện áp cao (5–6 mm) ngăn dòng điện lưới 220V phóng sang đầu USB 5–20V.
+
+⚠️ Lưu ý an toàn: Video mang tính chất minh họa kiến thức kỹ thuật điện tử — tuyệt đối không tự tháo, cạy vỏ củ sạc hoặc thiết bị điện lưới 220V tại nhà.
+
+Nguồn tham khảo kỹ thuật:
+- Ken Shirriff (Righto.com): https://www.righto.com/2014/05/ipad-charger-teardown-inside-apples.html
+- Texas Instruments IEC 62368-1 (SLYT798): https://www.ti.com/lit/an/slyt798/slyt798.pdf
+- Nghiên cứu kiểm định cách điện UL & CTSI (400 mẫu củ sạc nhái): https://www.businessinsider.com/99-percent-of-fake-apple-chargers-fail-safety-test-2016-11
+
+Ghi công tư liệu (Credits):
+- Ảnh bo mạch nguồn (PCB): "Washing machine power module failed auxiliary PSU" — tác giả Phiarc, Wikimedia Commons (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Washing_machine_power_module_failed_auxiliary_PSU.jpg
+- Nhạc nền: Kevin MacLeod ("Laserpack") (CC BY 4.0) — https://incompetech.com/music/royalty-free/mp3-royaltyfree/Laserpack.mp3
+
+#LinhKienQuanhTa #CuSacNhanh #AnToanDien #KyThuatDienTu #Shorts
+
+## TỪ KHÓA / TAGS
+mổ bụng củ sạc, củ sạc 50k vs 500k, củ sạc nhái, an toàn điện, linh kiện điện tử, cách ly 220v, củ sạc nhanh 65w, sạc GaN, linh kiện quanh ta, shorts công nghệ
+
+## BÌNH LUẬN GHIM
+Bạn đang trung thành với củ sạc theo máy hay đã chuyển sang dùng củ sạc GaN rời rồi? Chia sẻ trải nghiệm thực tế của bạn (độ nóng, độ bền) bên dưới để mọi người cùng tham khảo nhé!

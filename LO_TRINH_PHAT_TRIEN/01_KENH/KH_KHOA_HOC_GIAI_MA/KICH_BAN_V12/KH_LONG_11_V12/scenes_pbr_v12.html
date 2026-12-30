@@ -1,0 +1,1793 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<title>KH_LONG_11_V12 — Studio Photoreal PBR Lab Models (1920x1080)</title>
+<style>
+  @font-face {
+    font-family: 'BeVietnamPro';
+    src: url('file:///run/media/nguyendat/UBUNTU%2024_0/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/BeVietnamPro-Regular.ttf');
+    font-weight: 400;
+  }
+  @font-face {
+    font-family: 'BeVietnamPro';
+    src: url('file:///run/media/nguyendat/UBUNTU%2024_0/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/BeVietnamPro-SemiBold.ttf');
+    font-weight: 600;
+  }
+  @font-face {
+    font-family: 'BeVietnamPro';
+    src: url('file:///run/media/nguyendat/UBUNTU%2024_0/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/BeVietnamPro-Bold.ttf');
+    font-weight: 700;
+  }
+  @font-face {
+    font-family: 'BeVietnamPro';
+    src: url('file:///run/media/nguyendat/UBUNTU%2024_0/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/BeVietnamPro-ExtraBold.ttf');
+    font-weight: 800;
+  }
+  @font-face {
+    font-family: 'PatrickHand';
+    src: url('file:///run/media/nguyendat/UBUNTU%2024_0/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/PatrickHand-Regular.ttf');
+    font-weight: 400;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: #F4F5F7; }
+  canvas { display: block; width: 1920px; height: 1080px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script src="file:///run/media/nguyendat/UBUNTU%2024_0/LO_TRINH_PHAT_TRIEN/02_HE_THONG/tools/photoreal_model_kit_v106.js"></script>
+<script>
+(async function () {
+  const canvas = document.getElementById('c');
+  const ctx = canvas.getContext('2d');
+  const W = 1920, H = 1080;
+  const P = window.PhotoModelV106;
+  const qs = new URLSearchParams(location.search);
+  const SCENE_ID = (qs.get('scene') || 'M01').toUpperCase();
+  const DUR_OVERRIDE = parseFloat(qs.get('dur') || '0');
+
+  const SCENE_DURS = {
+    S01: 7.58, M01: 21.23, S02: 13.85, M02: 27.81,
+    M04: 40.61, M03: 25.95, M05: 42.70, M06: 28.07,
+    M07: 31.84, M07B: 15.64, S04: 8.95, M08: 27.74, S05: 18.67
+  };
+
+  // Preload all real curated images into RAM BEFORE assigning window.renderFrame
+  const IMG_URLS = {
+    pho: 'file:///tmp/kh_long_11_v12/media/curated/u_pho_01.jpg',
+    ramen: 'file:///tmp/kh_long_11_v12/media/curated/u_ramen_01.jpg',
+    phin_cut: 'file:///tmp/kh_long_11_v12/media/cutouts/cutout_phin_color.png',
+    pho_cut: 'file:///tmp/kh_long_11_v12/media/cutouts/cutout_pho_bowl.png',
+    barrel: 'file:///tmp/kh_long_11_v12/media/curated/u_barrel_01.jpg',
+    rice: 'file:///tmp/kh_long_11_v12/media/curated/u_rice_01.jpg',
+    coffee: 'file:///tmp/kh_long_11_v12/media/curated/wm_phin_01.jpg',
+  };
+  const IMGS = {};
+  await Promise.all([
+    document.fonts.ready,
+    ...Object.entries(IMG_URLS).map(([k, url]) => new Promise((res) => {
+      const im = new Image();
+      im.onload = () => { IMGS[k] = im; res(); };
+      im.onerror = () => { IMGS[k] = null; res(); };
+      im.src = url;
+    }))
+  ]);
+
+  // ---------- PALETTE (KH Light Editorial Lab PBR — ZERO Dark Navy AI Theme, ZERO HUD Pill) ----------
+  const INK = '#16212E';
+  const INK_SUB = '#4A5A6C';
+  const PAPER_TOP = '#F7F5F0';
+  const PAPER_BOT = '#EAEFF4';
+  const CARD_BG = '#FFFFFF';
+  const BORDER = 'rgba(22,33,46,0.12)';
+  const RED = '#C82D26';
+  const RED_SOFT = '#FCECEB';
+  const AMBER = '#C87812';
+  const AMBER_SOFT = '#FDF3E3';
+  const TEAL = '#0E7C6B';
+  const TEAL_SOFT = '#E6F5F2';
+  const BLUE = '#1B5E9E';
+  const BLUE_SOFT = '#EAF2FA';
+  const GREEN = '#1F7A3E';
+
+  const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const easeOut = (t) => 1 - Math.pow(1 - clamp(t), 3);
+  const easeInOut = (t) => { t = clamp(t); return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+
+  function roundRect(x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+
+  function drawLabPaper(tint = 'neutral') {
+    const tops = { neutral: '#F6F4EE', warm: '#F8F4EC', cool: '#F2F5F8' };
+    const bots = { neutral: '#E9EEF3', warm: '#EFE7DA', cool: '#E4EBF2' };
+    P.drawStudioBackdrop(ctx, W, H, { bgTop: tops[tint] || PAPER_TOP, bgBot: bots[tint] || PAPER_BOT });
+    // Subtle blueprint lab graph lines (ultra light)
+    ctx.save();
+    ctx.strokeStyle = 'rgba(22,33,46,0.045)';
+    ctx.lineWidth = 1;
+    for (let x = 60; x < W; x += 60) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
+    for (let y = 60; y < H; y += 60) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
+    ctx.restore();
+  }
+
+  // Editorial left-aligned header (NEVER a centered HUD pill!)
+  function drawEditorialHeader(chapterLabel, mainTitle, subtitle = '', accent = BLUE) {
+    ctx.save();
+    // Vertical accent bar on left
+    ctx.fillStyle = accent;
+    roundRect(76, 48, 8, 92, 4);
+    ctx.fill();
+    ctx.font = '700 21px BeVietnamPro';
+    ctx.fillStyle = accent;
+    ctx.fillText(chapterLabel.toUpperCase(), 102, 74);
+    ctx.font = '800 44px BeVietnamPro';
+    ctx.fillStyle = INK;
+    ctx.fillText(mainTitle, 102, 124);
+    if (subtitle) {
+      ctx.font = '600 22px BeVietnamPro';
+      ctx.fillStyle = INK_SUB;
+      ctx.fillText(subtitle, 102, 158);
+    }
+    ctx.restore();
+  }
+
+  function drawHandNote(text, x, y, angle = -0.025, color = '#9E2A2B') {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(angle);
+    ctx.font = '400 30px PatrickHand';
+    ctx.fillStyle = color;
+    ctx.fillText(text, 0, 0);
+    ctx.restore();
+  }
+
+  function drawLabCard(x, y, w, h, opts = {}) {
+    const { fill = CARD_BG, stroke = BORDER, r = 20, shadow = true } = opts;
+    ctx.save();
+    if (shadow) {
+      ctx.shadowColor = 'rgba(18,32,48,0.10)';
+      ctx.shadowBlur = 24;
+      ctx.shadowOffsetY = 10;
+    }
+    ctx.fillStyle = fill;
+    roundRect(x, y, w, h, r);
+    ctx.fill();
+    ctx.shadowColor = 'transparent';
+    ctx.lineWidth = 1.6;
+    ctx.strokeStyle = stroke;
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  function drawCoverImg(img, x, y, w, h) {
+    if (!img) return;
+    const ir = img.width / img.height, tr = w / h;
+    let sw = img.width, sh = img.height, sx = 0, sy = 0;
+    if (ir > tr) { sw = img.height * tr; sx = (img.width - sw) / 2; }
+    else { sh = img.width / tr; sy = (img.height - sh) / 2; }
+    ctx.drawImage(img, sx, sy, sw, sh, x, y, w, h);
+  }
+
+  function drawSphere3D(cx, cy, r, cLight, cMid, cDark) {
+    const g = ctx.createRadialGradient(cx - r * 0.32, cy - r * 0.34, r * 0.08, cx, cy, r);
+    g.addColorStop(0, cLight);
+    g.addColorStop(0.52, cMid);
+    g.addColorStop(1, cDark);
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, 0, Math.PI * 2);
+    ctx.fill();
+    // Crisp specular highlight
+    ctx.fillStyle = 'rgba(255,255,255,0.55)';
+    ctx.beginPath();
+    ctx.ellipse(cx - r * 0.30, cy - r * 0.34, r * 0.24, r * 0.14, -0.5, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  // =========================================================================
+  // S01 — BẢN ĐỒ ẨM THỰC KHOA HỌC 3 MIỀN VIỆT NAM (B02 · 7.58s)
+  // =========================================================================
+  function renderS01(t, dur) {
+    drawLabPaper('warm');
+    drawEditorialHeader('BẢN ĐỒ PHÒNG THÍ NGHIỆM BẾP VIỆT', '4 kiệt tác vật lý & hóa sinh dọc chữ S', 'Từ nồi phở Hà Nội đến nhà thùng Phú Quốc — sai 1 thông số là biến đổi món ăn', AMBER);
+
+    // Subtle ocean watercolor wash on map frame
+    drawLabCard(80, 195, 1760, 825, { fill: '#EBF3F8', stroke: 'rgba(27,94,158,0.18)', r: 24 });
+    ctx.save();
+    roundRect(80, 195, 1760, 825, 24);
+    ctx.clip();
+
+    // Latitude / longitude hairlines
+    ctx.strokeStyle = 'rgba(27,94,158,0.09)';
+    ctx.lineWidth = 1;
+    for (let x = 160; x < 1840; x += 120) { ctx.beginPath(); ctx.moveTo(x, 195); ctx.lineTo(x, 1020); ctx.stroke(); }
+    for (let y = 260; y < 1020; y += 110) { ctx.beginPath(); ctx.moveTo(80, y); ctx.lineTo(1840, y); ctx.stroke(); }
+
+    // Vietnam S-shape accurate stylized silhouette centered at x ~ 940
+    const vnPts = [
+      [885,238],[945,234],[995,260],[1032,295],[1005,332],[962,350],[952,388],[965,428],
+      [996,472],[1035,512],[1066,558],[1088,610],[1092,664],[1072,718],[1038,762],[994,805],
+      [964,845],[930,892],[895,942],[875,934],[888,885],[872,852],[900,816],[942,784],
+      [978,742],[1006,695],[1018,642],[1012,590],[985,545],[944,492],[914,445],[900,392],
+      [872,348],[842,310],[848,268]
+    ];
+    ctx.save();
+    ctx.shadowColor = 'rgba(22,33,46,0.18)';
+    ctx.shadowBlur = 18;
+    ctx.shadowOffsetY = 8;
+    const mg = ctx.createLinearGradient(850, 230, 1080, 940);
+    mg.addColorStop(0, '#D9E5C8');
+    mg.addColorStop(0.5, '#E4D8B4');
+    mg.addColorStop(1, '#D3E4C5');
+    ctx.fillStyle = mg;
+    ctx.beginPath();
+    vnPts.forEach(([x, y], i) => i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y));
+    ctx.closePath();
+    ctx.fill();
+    ctx.shadowColor = 'transparent';
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = '#536D4B';
+    ctx.stroke();
+
+    // Phu Quoc island
+    ctx.fillStyle = '#D3E4C5';
+    ctx.beginPath(); ctx.ellipse(836, 875, 11, 18, -0.25, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+
+    // Hoang Sa & Truong Sa archipelagos (sovereignty accurate, clear of cards)
+    ctx.fillStyle = '#6B8260';
+    [[1160,515],[1176,524],[1168,536],[1184,530]].forEach(([x,y]) => { ctx.beginPath(); ctx.arc(x,y,4,0,Math.PI*2); ctx.fill(); });
+    [[1185,785],[1202,798],[1194,814],[1212,808],[1178,805]].forEach(([x,y]) => { ctx.beginPath(); ctx.arc(x,y,4,0,Math.PI*2); ctx.fill(); });
+    ctx.font = '600 17px BeVietnamPro';
+    ctx.fillStyle = '#3B5C78';
+    ctx.fillText('QĐ. Hoàng Sa (VN)', 1112, 562);
+    ctx.fillText('QĐ. Trường Sa (VN)', 1134, 840);
+    ctx.restore();
+
+    // Animated flight paths connecting 3 culinary science hubs
+    const hubs = [
+      { id: 1, name: 'HÀ NỘI · MIỀN BẮC', x: 946, y: 312, cardX: 120, cardY: 255, accent: RED,
+        title: '1. Phở Bò (85–90°C) & 3. Bánh Chưng',
+        fact: 'Tránh nhũ tương hóa ở 100°C · Bảo vệ diệp lục & 98% Amylopectin', reveal: 0.10 },
+      { id: 2, name: 'TÂY NGUYÊN · ĐẮK LẮK', x: 1030, y: 718, cardX: 1275, cardY: 255, accent: AMBER,
+        title: '4. Cà Phê Phin Nhôm (92–94°C)',
+        fact: 'Nhôm dẫn nhiệt 205 W/m·K (gấp 13× Inox) · Xả khí CO₂ 45 giây', reveal: 0.36 },
+      { id: 3, name: 'ĐẢO PHÚ QUỐC · KIÊN GIANG', x: 836, y: 875, cardX: 120, cardY: 660, accent: TEAL,
+        title: '2. Nước Mắm Nhà Thùng (25% NaCl)',
+        fact: 'Áp suất thẩm thấu khóa khuẩn thối · Enzym Protease ủ 12 tháng', reveal: 0.62 },
+    ];
+
+    // Draw connecting dashed survey curves
+    const pathP = easeOut(t / (dur * 0.72));
+    ctx.save();
+    ctx.strokeStyle = 'rgba(200,45,38,0.55)';
+    ctx.lineWidth = 3.5;
+    ctx.setLineDash([10, 8]);
+    ctx.beginPath();
+    ctx.moveTo(hubs[0].x, hubs[0].y);
+    ctx.quadraticCurveTo(1060, 500, lerp(hubs[0].x, hubs[1].x, clamp(pathP * 1.5)), lerp(hubs[0].y, hubs[1].y, clamp(pathP * 1.5)));
+    ctx.stroke();
+    if (pathP > 0.5) {
+      const p2 = clamp((pathP - 0.5) * 2);
+      ctx.beginPath();
+      ctx.moveTo(hubs[1].x, hubs[1].y);
+      ctx.quadraticCurveTo(930, 830, lerp(hubs[1].x, hubs[2].x, p2), lerp(hubs[1].y, hubs[2].y, p2));
+      ctx.stroke();
+    }
+    ctx.restore();
+
+    hubs.forEach((h) => {
+      const p = easeOut((t / dur - h.reveal) / 0.22);
+      if (p <= 0) return;
+      // Leader line
+      const anchorX = h.cardX < 900 ? h.cardX + 540 : h.cardX;
+      const anchorY = h.cardY + 90;
+      ctx.save();
+      ctx.strokeStyle = h.accent;
+      ctx.lineWidth = 2.6;
+      ctx.beginPath();
+      ctx.moveTo(h.x, h.y);
+      ctx.lineTo(lerp(h.x, anchorX, p), lerp(h.y, anchorY, p));
+      ctx.stroke();
+      ctx.restore();
+
+      // PBR Brass Pin with pulsing ring
+      const pulse = 1 + 0.25 * Math.sin(t * 5 + h.id);
+      ctx.strokeStyle = h.accent;
+      ctx.lineWidth = 2.5;
+      ctx.globalAlpha = 0.45 * p;
+      ctx.beginPath(); ctx.arc(h.x, h.y, 18 * pulse, 0, Math.PI * 2); ctx.stroke();
+      ctx.globalAlpha = p;
+      P.drawHexBolt(ctx, h.x, h.y, 12, 'brass');
+      drawSphere3D(h.x, h.y, 8, '#FFF', h.accent, '#501010');
+
+      // Info Card
+      ctx.save();
+      ctx.globalAlpha = p;
+      const oy = (1 - p) * 24;
+      drawLabCard(h.cardX, h.cardY + oy, 540, 188, { stroke: h.accent, r: 18 });
+      ctx.fillStyle = h.accent;
+      roundRect(h.cardX + 20, h.cardY + oy + 20, 290, 32, 8);
+      ctx.fill();
+      ctx.font = '700 17px BeVietnamPro';
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillText(h.name, h.cardX + 34, h.cardY + oy + 42);
+
+      ctx.font = '800 25px BeVietnamPro';
+      ctx.fillStyle = INK;
+      ctx.fillText(h.title, h.cardX + 22, h.cardY + oy + 92);
+
+      ctx.font = '600 19px BeVietnamPro';
+      ctx.fillStyle = INK_SUB;
+      // Wrap fact into 2 lines
+      const words = h.fact.split(' ');
+      let l1 = '', l2 = '';
+      words.forEach(w => { if ((l1 + ' ' + w).length < 44) l1 += (l1 ? ' ' : '') + w; else l2 += (l2 ? ' ' : '') + w; });
+      ctx.fillText(l1, h.cardX + 22, h.cardY + oy + 132);
+      if (l2) ctx.fillText(l2, h.cardX + 22, h.cardY + oy + 160);
+      ctx.restore();
+    });
+
+    drawHandNote('← 4 bí mật nhiệt độ & hóa sinh truyền đời!', 1290, 965, -0.02, '#1B5E9E');
+    ctx.restore();
+  }
+
+  // =========================================================================
+  // M01 — X-RAY CẮT LỚP NỒI PHỞ: 100°C ĐỐI LƯU XOÁY VS 88°C LĂN TĂN + KÍNH LÚP
+  // =========================================================================
+  function renderM01(t, dur) {
+    drawLabPaper('cool');
+    drawEditorialHeader('CHƯƠNG 1 · VẬT LÝ NƯỚC DÙNG PHỞ', 'X-Ray cắt lớp: Vì sao sôi 100°C làm đục nồi phở?', 'Trái: Đối lưu xoáy nghiền mỡ thành nhũ tương trắng đục · Phải: Hầm 85–90°C giữ nước trong vắt', RED);
+
+    // Two cutaway stainless steel pot stations side by side
+    const pots = [
+      { x: 110, title: 'SÔI SÙNG SỤC · 100°C', badge: 'SAI — ĐỤC NHƯ NƯỚC VO GẠO', accent: RED, temp01: 0.94, boil: 1.0, cloudy: 1.0, val: '100°C' },
+      { x: 990, title: 'SÔI LĂN TĂN · 85–90°C', badge: 'CHUẨN PHỞ — TRONG VEO', accent: TEAL, temp01: 0.68, boil: 0.16, cloudy: 0.0, val: '88°C' },
+    ];
+
+    pots.forEach((pot, idx) => {
+      const px = pot.x, py = 205, pw = 820, ph = 795;
+      drawLabCard(px, py, pw, ph, { stroke: idx === 0 ? 'rgba(200,45,38,0.28)' : 'rgba(14,124,107,0.28)', r: 22 });
+
+      // Header strip inside card
+      ctx.fillStyle = idx === 0 ? RED_SOFT : TEAL_SOFT;
+      roundRect(px + 20, py + 20, pw - 40, 62, 12);
+      ctx.fill();
+      ctx.font = '800 26px BeVietnamPro';
+      ctx.fillStyle = pot.accent;
+      ctx.fillText(pot.title, px + 40, py + 60);
+      ctx.font = '700 20px BeVietnamPro';
+      ctx.fillStyle = INK;
+      ctx.fillText(pot.badge, px + 365, py + 58);
+
+      // Cutaway stainless steel pot body
+      const bx = px + 60, by = py + 120, bw = 470, bh = 460;
+      P.drawCutawayPanel(ctx, bx, by, bw, bh, {
+        radius: 26,
+        frameColor: '#7B8794',
+        innerBg: idx === 0 ? '#EAE3D2' : '#FBF4E1',
+        drawInside: (c, ix, iy, iw, ih) => {
+          // Liquid fill
+          const liqTop = iy + 68;
+          const liqH = ih - 68;
+          const lg = c.createLinearGradient(ix, liqTop, ix, iy + ih);
+          if (idx === 0) {
+            // Milky emulsified opaque broth
+            lg.addColorStop(0, '#E8DFCA');
+            lg.addColorStop(0.5, '#DCD1B6');
+            lg.addColorStop(1, '#CBBFA1');
+          } else {
+            // Crystal-clear golden amber pho broth
+            lg.addColorStop(0, 'rgba(243,205,120,0.45)');
+            lg.addColorStop(0.5, 'rgba(232,182,84,0.58)');
+            lg.addColorStop(1, 'rgba(205,148,54,0.68)');
+          }
+          c.fillStyle = lg;
+          c.fillRect(ix, liqTop, iw, liqH);
+
+          // Marrow bones resting at bottom
+          for (let b = 0; b < 3; b++) {
+            const boneX = ix + 110 + b * 125;
+            const boneY = iy + ih - 52 + (b % 2) * 10;
+            c.save();
+            c.translate(boneX, boneY);
+            c.rotate((b - 1) * 0.25);
+            const bg = c.createLinearGradient(-46, -18, 46, 18);
+            bg.addColorStop(0, '#F6F0E4'); bg.addColorStop(1, '#D6C7AE');
+            c.fillStyle = bg;
+            c.beginPath(); c.ellipse(0, 0, 52, 22, 0, 0, Math.PI * 2); c.fill();
+            c.fillStyle = '#9C5C48';
+            c.beginPath(); c.ellipse(0, 0, 20, 9, 0, 0, Math.PI * 2); c.fill();
+            c.restore();
+          }
+
+          if (idx === 0) {
+            // Violent convection arrows + chaotic micro fat droplets
+            c.save();
+            c.strokeStyle = 'rgba(200,45,38,0.42)';
+            c.lineWidth = 4;
+            for (let k = 0; k < 2; k++) {
+              const cx = ix + (k === 0 ? iw * 0.30 : iw * 0.70);
+              const cy = liqTop + liqH * 0.48;
+              const ang = t * 4.5 * (k === 0 ? 1 : -1);
+              c.beginPath();
+              c.arc(cx, cy, 85, ang, ang + Math.PI * 1.35);
+              c.stroke();
+            }
+            c.restore();
+
+            // Rising turbulent boiling bubbles
+            for (let i = 0; i < 42; i++) {
+              const seed = P.hash1(i * 19.3);
+              const prog = (t * (0.95 + seed * 0.8) + seed * 5) % 1;
+              const bx2 = ix + 25 + P.hash1(i * 7.1) * (iw - 50) + Math.sin(t * 7 + i) * 12;
+              const by2 = iy + ih - 20 - prog * (liqH - 12);
+              const br = 5 + P.hash1(i * 3.7) * 11;
+              c.strokeStyle = 'rgba(255,255,255,0.85)';
+              c.lineWidth = 2;
+              c.fillStyle = 'rgba(255,255,255,0.35)';
+              c.beginPath(); c.arc(bx2, by2, br, 0, Math.PI * 2); c.fill(); c.stroke();
+            }
+            // Hundreds of suspended micro fat droplets scattering light
+            for (let i = 0; i < 85; i++) {
+              const fx = ix + 18 + P.hash1(i * 31.7) * (iw - 36) + Math.sin(t * 5 + i) * 18;
+              const fy = liqTop + 18 + P.hash1(i * 53.1) * (liqH - 70) + Math.cos(t * 4.2 + i) * 16;
+              c.fillStyle = 'rgba(255,248,225,0.88)';
+              c.beginPath(); c.arc(fx, fy, 3.8, 0, Math.PI * 2); c.fill();
+              c.strokeStyle = 'rgba(180,120,40,0.55)';
+              c.lineWidth = 1;
+              c.stroke();
+            }
+          } else {
+            // Calm shimmering surface + cohesive yellow fat layer floating cleanly on top for skimming
+            c.fillStyle = 'rgba(240,185,52,0.82)';
+            c.fillRect(ix, liqTop, iw, 16);
+            // Gentle tiny simmer bubbles
+            for (let i = 0; i < 12; i++) {
+              const seed = P.hash1(i * 23.1);
+              const prog = (t * 0.28 + seed * 4) % 1;
+              const bx2 = ix + 55 + seed * (iw - 110);
+              const by2 = iy + ih - 35 - prog * (liqH - 35);
+              c.fillStyle = 'rgba(255,255,255,0.6)';
+              c.beginPath(); c.arc(bx2, by2, 3.2, 0, Math.PI * 2); c.fill();
+            }
+            // Light rays passing straight through clear broth
+            c.save();
+            c.strokeStyle = 'rgba(255,255,255,0.45)';
+            c.lineWidth = 3;
+            for (let r = 0; r < 4; r++) {
+              const rx = ix + 75 + r * 105;
+              c.beginPath(); c.moveTo(rx, liqTop + 22); c.lineTo(rx + 28, iy + ih - 70); c.stroke();
+            }
+            c.restore();
+          }
+
+          // Surface wave
+          P.drawRealisticWaterSurface(c, ix, liqTop - 6, iw, 22, t * (idx === 0 ? 4.5 : 0.9), {
+            color: idx === 0 ? 'rgba(255,250,235,0.85)' : 'rgba(246,195,72,0.75)',
+            amp: idx === 0 ? 9 : 2
+          });
+        }
+      });
+
+      // Pot rim brushed steel bar
+      P.drawBrushedMetalCylinder(ctx, bx - 16, by, bx + bw + 16, by, 18, { metal: 'steel' });
+
+      // Gas burner + volumetric flame underneath
+      const burnY = by + bh + 44;
+      P.drawBrushedMetalCylinder(ctx, bx + 65, burnY, bx + bw - 65, burnY, 16, { metal: 'dark' });
+      const nFlames = idx === 0 ? 7 : 5;
+      for (let f = 0; f < nFlames; f++) {
+        const fx = bx + 95 + f * ((bw - 190) / (nFlames - 1));
+        P.drawVolumetricFlame(ctx, fx, burnY - 6, -Math.PI / 2, idx === 0 ? 58 : 24, idx === 0 ? 22 : 12, t * 2 + f);
+      }
+
+      // Analog thermometer gauge on right side of card
+      const gx = px + 680, gy = py + 250;
+      P.drawAnalogPressureGauge(ctx, gx, gy, 102, pot.temp01 + Math.sin(t * (idx === 0 ? 12 : 1.5)) * (idx === 0 ? 0.025 : 0.005), {
+        unit: '°C', maxVal: 110, label: 'NHIỆT ĐỘ'
+      });
+
+      // Big readout + physical verdict box
+      drawLabCard(px + 560, py + 388, 232, 182, { fill: idx === 0 ? RED_SOFT : TEAL_SOFT, stroke: pot.accent, r: 16, shadow: false });
+      ctx.font = '800 44px BeVietnamPro';
+      ctx.fillStyle = pot.accent;
+      ctx.fillText(pot.val, px + 595, py + 448);
+      ctx.font = '700 18px BeVietnamPro';
+      ctx.fillStyle = INK;
+      if (idx === 0) {
+        ctx.fillText('• Đối lưu xoáy mạnh', px + 576, py + 488);
+        ctx.fillText('• Đánh vỡ váng mỡ', px + 576, py + 518);
+        ctx.fillText('• Nhũ tương hóa đục', px + 576, py + 548);
+      } else {
+        ctx.fillText('• Nước êm không xoáy', px + 576, py + 488);
+        ctx.fillText('• Mỡ nổi gọn để hớt', px + 576, py + 518);
+        ctx.fillText('• Ánh sáng xuyên suốt', px + 576, py + 548);
+      }
+
+      // Bottom caption inside card
+      ctx.font = '600 20px BeVietnamPro';
+      ctx.fillStyle = INK_SUB;
+      ctx.fillText(idx === 0 ? 'Bọt khí lớn đập vỡ giọt mỡ như máy xay sinh tố bật số cao' : 'Vùng nhiệt 85–90°C đủ mềm xương nhưng giữ nguyên độ trong suốt', px + 42, py + ph - 32);
+    });
+
+    // Phase 2 (B09, second half): X-Ray Magnifying Loupe 1.85x centered cleanly over left pot (zero overlap with 100°C box!)
+    const loupeP = easeOut((t - dur * 0.48) / 1.4);
+    if (loupeP > 0.01) {
+      const lx = 405, ly = 545, lr = 192 * loupeP;
+      ctx.save();
+      ctx.shadowColor = 'rgba(15,25,40,0.34)';
+      ctx.shadowBlur = 35;
+      ctx.shadowOffsetY = 14;
+      ctx.beginPath(); ctx.arc(lx, ly, lr, 0, Math.PI * 2);
+      ctx.fillStyle = '#FAF5E8';
+      ctx.fill();
+      ctx.shadowColor = 'transparent';
+      ctx.clip();
+
+      const drops = [
+        [-60, -45, 38], [52, -52, 32], [4, 24, 46], [-72, 46, 26], [80, 32, 28]
+      ];
+      ctx.strokeStyle = 'rgba(255,210,80,0.85)';
+      ctx.lineWidth = 3;
+      drops.forEach(([dx, dy, dr], di) => {
+        const cx = lx + dx + Math.sin(t * 2.5 + di) * 6;
+        const cy = ly + dy + Math.cos(t * 2.1 + di) * 6;
+        for (let a = 0; a < 3; a++) {
+          const ang = a * 2.1 + di + t * 0.4;
+          ctx.beginPath();
+          ctx.moveTo(cx + Math.cos(ang) * (dr + 8), cy + Math.sin(ang) * (dr + 8));
+          ctx.lineTo(cx + Math.cos(ang) * (dr + 32), cy + Math.sin(ang) * (dr + 32));
+          ctx.stroke();
+        }
+        drawSphere3D(cx, cy, dr, '#FFF4B8', '#E5B13A', '#A87412');
+        const nBeads = 14;
+        for (let b = 0; b < nBeads; b++) {
+          const ba = (b / nBeads) * Math.PI * 2 + t * 0.8;
+          const bx2 = cx + Math.cos(ba) * (dr + 5);
+          const by2 = cy + Math.sin(ba) * (dr + 5);
+          ctx.fillStyle = BLUE;
+          ctx.beginPath(); ctx.arc(bx2, by2, 4.8, 0, Math.PI * 2); ctx.fill();
+        }
+      });
+
+      // Clean centered caption inside loupe well clear of bezel
+      ctx.fillStyle = 'rgba(22,33,46,0.90)';
+      roundRect(lx - 134, ly + lr - 68, 268, 36, 9);
+      ctx.fill();
+      ctx.font = '700 15px BeVietnamPro';
+      ctx.fillStyle = '#FFFFFF';
+      ctx.textAlign = 'center';
+      ctx.fillText('SOI 1,85× · MỠ BỌC PROTEIN', lx, ly + lr - 44);
+      ctx.textAlign = 'left';
+      ctx.restore();
+
+      // Brushed metal loupe bezel ring
+      ctx.save();
+      ctx.lineWidth = 14;
+      ctx.strokeStyle = '#364656';
+      ctx.beginPath(); ctx.arc(lx, ly, lr, 0, Math.PI * 2); ctx.stroke();
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = '#D5DFE8';
+      ctx.beginPath(); ctx.arc(lx, ly, lr - 4, 0, Math.PI * 2); ctx.stroke();
+      ctx.restore();
+    }
+  }
+
+  // =========================================================================
+  // S02 — BEFORE/AFTER SLIDER: PHỞ VIỆT TRONG VEO VS RAMEN TONKOTSU (B10 · 13.85s)
+  // =========================================================================
+  function renderS02(t, dur) {
+    drawLabPaper('warm');
+    drawEditorialHeader('SO SÁNH THỰC NGHIỆM · CÙNG HẦM XƯƠNG, KHÁC NHIỆT ĐỘ', 'Phở Việt trong veo vs Ramen Tonkotsu đục sữa', 'Thanh trượt vật lý chứng minh 1 hiện tượng nhũ tương hóa tạo ra 2 trường phái ẩm thực', AMBER);
+
+    const fx = 100, fy = 200, fw = 1720, fh = 690;
+    drawLabCard(fx - 12, fy - 12, fw + 24, fh + 24, { fill: '#FFFFFF', r: 24 });
+
+    // Smooth slider oscillation showcasing both sides cleanly
+    const phase = clamp(t / dur);
+    const split01 = 0.50 + 0.24 * Math.sin(phase * Math.PI * 2.1 - 0.5);
+    const splitX = fx + fw * split01;
+
+    // Left: Pho (real photo)
+    ctx.save();
+    roundRect(fx, fy, fw, fh, 18);
+    ctx.clip();
+    drawCoverImg(IMGS.ramen, fx, fy, fw, fh); // Right side base: Tonkotsu
+    ctx.save();
+    ctx.beginPath(); ctx.rect(fx, fy, splitX - fx, fh); ctx.clip();
+    drawCoverImg(IMGS.pho, fx, fy, fw, fh);   // Left side: Pho
+    ctx.restore();
+
+    // Subtle dark gradient at bottom corners for crisp white card legibility
+    const bg = ctx.createLinearGradient(0, fy + fh - 210, 0, fy + fh);
+    bg.addColorStop(0, 'rgba(15,22,30,0)');
+    bg.addColorStop(1, 'rgba(15,22,30,0.78)');
+    ctx.fillStyle = bg;
+    ctx.fillRect(fx, fy + fh - 210, fw, 210);
+
+    // Left & Right spec badges
+    ctx.fillStyle = TEAL;
+    roundRect(fx + 32, fy + 28, 360, 56, 12); ctx.fill();
+    ctx.font = '800 26px BeVietnamPro'; ctx.fillStyle = '#FFFFFF';
+    ctx.fillText('PHỞ VIỆT NAM · 85–90°C', fx + 54, fy + 65);
+
+    ctx.fillStyle = AMBER;
+    roundRect(fx + fw - 420, fy + 28, 388, 56, 12); ctx.fill();
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillText('RAMEN TONKOTSU · 100°C', fx + fw - 398, fy + 65);
+
+    // Bottom scientific comparison notes
+    ctx.font = '700 26px BeVietnamPro'; ctx.fillStyle = '#FFFFFF';
+    ctx.fillText('Hầm lăn tăn · KHÔNG nhũ tương · Nước thanh trong vắt', fx + 36, fy + fh - 38);
+    ctx.textAlign = 'right';
+    ctx.fillText('Đun sôi mạnh · CỐ TÌNH nhũ tương · Béo ngậy trắng sữa', fx + fw - 36, fy + fh - 38);
+    ctx.textAlign = 'left';
+
+    // Brushed metal vertical slider bar + circular handle
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(splitX - 3, fy, 6, fh);
+    ctx.shadowColor = 'rgba(0,0,0,0.35)'; ctx.shadowBlur = 16;
+    drawSphere3D(splitX, fy + fh / 2, 34, '#FFFFFF', '#DCE4EC', '#8B9AA8');
+    ctx.shadowColor = 'transparent';
+    ctx.font = '800 26px BeVietnamPro'; ctx.fillStyle = INK; ctx.textAlign = 'center';
+    ctx.fillText('◀ ▶', splitX, fy + fh / 2 + 9);
+    ctx.textAlign = 'left';
+    ctx.restore();
+
+    drawHandNote('Cùng là xương & nước — nhưng chỉ lệch 12°C là đổi hẳn cấu trúc ánh sáng!', 460, 965, -0.01, INK);
+  }
+
+  // =========================================================================
+  // M02 — X-RAY THỦY PHÂN COLLAGEN -> GELATIN Ở 85–90°C (B12–B13 · 27.81s)
+  // =========================================================================
+  function renderM02(t, dur) {
+    drawLabPaper('cool');
+    drawEditorialHeader('CHƯƠNG 1 · HÓA SINH NƯỚC DÙNG NGỌT SÁNH', 'Thủy phân Collagen → Gelatin ở cửa sổ 85–90°C', 'Nhiệt vừa đủ tháo chuỗi xoắn ba Collagen trong gân & khớp xương mà không đánh đục nước dùng', BLUE);
+
+    // Left column: Bone cutaway + Analog Thermometer locked at 88°C
+    drawLabCard(80, 198, 520, 810, { stroke: 'rgba(27,94,158,0.22)', r: 22 });
+    ctx.font = '800 24px BeVietnamPro'; ctx.fillStyle = BLUE;
+    ctx.fillText('1. XƯƠNG ỐNG & GÂN BÒ', 112, 248);
+
+    // PBR Cross-section beef marrow bone
+    const bcx = 340, bcy = 445;
+    ctx.save();
+    ctx.shadowColor = 'rgba(20,30,45,0.16)'; ctx.shadowBlur = 22; ctx.shadowOffsetY = 10;
+    const boneG = ctx.createRadialGradient(bcx - 30, bcy - 30, 20, bcx, bcy, 150);
+    boneG.addColorStop(0, '#FDF9F0'); boneG.addColorStop(0.75, '#E8DAC2'); boneG.addColorStop(1, '#CBB798');
+    ctx.fillStyle = boneG;
+    ctx.beginPath(); ctx.ellipse(bcx, bcy, 152, 118, -0.15, 0, Math.PI * 2); ctx.fill();
+    ctx.shadowColor = 'transparent';
+    ctx.lineWidth = 6; ctx.strokeStyle = '#B8A07C'; ctx.stroke();
+    // Marrow core
+    const marG = ctx.createRadialGradient(bcx - 10, bcy - 10, 8, bcx, bcy, 72);
+    marG.addColorStop(0, '#D47B6A'); marG.addColorStop(1, '#8D3D31');
+    ctx.fillStyle = marG;
+    ctx.beginPath(); ctx.ellipse(bcx, bcy, 72, 52, -0.15, 0, Math.PI * 2); ctx.fill();
+    // Connective collagen sheath glowing gold around bone edge
+    ctx.strokeStyle = AMBER; ctx.lineWidth = 4.5; ctx.setLineDash([8, 6]);
+    ctx.beginPath(); ctx.ellipse(bcx, bcy, 166, 130, -0.15, 0, Math.PI * 2); ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.restore();
+
+    ctx.font = '700 19px BeVietnamPro'; ctx.fillStyle = AMBER;
+    ctx.fillText('Sợi Collagen dày đặc ở gân & sụn khớp', 142, 610);
+
+    // PBR Thermometer Gauge locked cleanly in 85-90°C green sweet spot
+    P.drawAnalogPressureGauge(ctx, 340, 795, 118, 0.72 + Math.sin(t * 1.4) * 0.015, {
+      unit: '°C', maxVal: 120, label: '85–90°C CHUẨN'
+    });
+    ctx.font = '800 22px BeVietnamPro'; ctx.fillStyle = TEAL; ctx.textAlign = 'center';
+    ctx.fillText('DUY TRÌ 10–12 TIẾNG', 340, 962);
+    ctx.textAlign = 'left';
+
+    // Right panel: 3D Triple Helix Collagen unwinding -> Gelatin strands + Stainless Spoon Coating
+    drawLabCard(640, 198, 1200, 810, { stroke: 'rgba(14,124,107,0.22)', r: 22 });
+    const prog = easeInOut(clamp((t - 1.5) / (dur * 0.58)));
+
+    ctx.font = '800 26px BeVietnamPro'; ctx.fillStyle = INK;
+    ctx.fillText('2. MÔ HÌNH PHÂN TỬ: CHUỖI XOẮN BA COLLAGEN → GELATIN HÒA TAN', 680, 250);
+
+    // Draw 3 intertwined 3D strands that progressively unwind from left (tight helix) to right (free gelatin ribbons)
+    const sx0 = 695, sx1 = 1775, cy = 475;
+    const strandColors = [
+      ['#368CE7', '#1B5E9E'],
+      ['#F2A83B', '#C87812'],
+      ['#2EB89A', '#0E7C6B']
+    ];
+    for (let s = 0; s < 3; s++) {
+      const phaseOffset = (s * Math.PI * 2) / 3;
+      ctx.save();
+      ctx.lineCap = 'round';
+      ctx.lineWidth = 14;
+      ctx.strokeStyle = strandColors[s][1];
+      ctx.beginPath();
+      for (let i = 0; i <= 140; i++) {
+        const u = i / 140;
+        const x = lerp(sx0, sx1, u);
+        // Unwind threshold moves left -> right with prog
+        const unwind = clamp((u - (0.68 - prog * 0.42)) / 0.25);
+        const amp = lerp(42, 108, unwind);
+        const freq = lerp(22, 6, unwind);
+        const spreadY = (s - 1) * 78 * unwind;
+        const y = cy + spreadY + Math.sin(u * freq - t * 2.6 + phaseOffset) * amp * (1 - unwind * 0.55);
+        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+
+      // Inner specular highlight along ribbon
+      ctx.lineWidth = 4.5;
+      ctx.strokeStyle = strandColors[s][0];
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    // Hydrogen bond ticks breaking in the middle
+    const breakX = lerp(sx0 + 260, sx1 - 320, prog);
+    ctx.save();
+    ctx.fillStyle = RED_SOFT;
+    ctx.strokeStyle = RED;
+    ctx.lineWidth = 2.5;
+    roundRect(breakX - 155, 292, 310, 56, 12); ctx.fill(); ctx.stroke();
+    ctx.font = '800 20px BeVietnamPro'; ctx.fillStyle = RED; ctx.textAlign = 'center';
+    ctx.fillText('NHIỆT 88°C THÁO XOẮN', breakX, 327);
+    ctx.textAlign = 'left';
+    ctx.restore();
+
+    // Bottom Half of Right Panel: Phase-2 Spoon Gloss & Broth Texture Comparison
+    const spoonP = easeOut((t - dur * 0.45) / 2.2);
+    drawLabCard(680, 680, 1120, 290, { fill: '#FBF7EE', stroke: 'rgba(200,120,18,0.28)', r: 18, shadow: false });
+    ctx.font = '800 24px BeVietnamPro'; ctx.fillStyle = AMBER;
+    ctx.fillText('3. KẾT QUẢ TRONG TÔ PHỞ: ĐỘ SÁNH NHẸ & NGỌT HẬU TỰ NHIÊN', 715, 728);
+
+    // Brushed steel spoon dipping into golden clear gelatin broth
+    ctx.save();
+    ctx.globalAlpha = 0.35 + 0.65 * spoonP;
+    const spX = 875, spY = 855;
+    P.drawBrushedMetalCylinder(ctx, spX + 70, spY - 35, spX + 290, spY - 68, 16, { metal: 'steel' });
+    const bowlG = ctx.createRadialGradient(spX - 20, spY - 10, 10, spX, spY, 92);
+    bowlG.addColorStop(0, '#FFFFFF'); bowlG.addColorStop(0.6, '#C8D3DC'); bowlG.addColorStop(1, '#758594');
+    ctx.fillStyle = bowlG;
+    ctx.beginPath(); ctx.ellipse(spX, spY, 92, 46, -0.12, 0, Math.PI * 2); ctx.fill();
+    // Golden translucent gelatin glaze clinging to spoon edge + falling slow drop
+    ctx.fillStyle = 'rgba(232,175,65,0.68)';
+    ctx.beginPath(); ctx.ellipse(spX, spY + 4, 78, 34, -0.12, 0, Math.PI * 2); ctx.fill();
+    const dropY = spY + 46 + ((t * 48) % 68);
+    drawSphere3D(spX - 18, dropY, 10, '#FFF5C4', '#E4A832', '#9A630E');
+    ctx.restore();
+
+    // 3 concise takeaway bullets next to spoon
+    ctx.font = '700 22px BeVietnamPro'; ctx.fillStyle = INK;
+    ctx.fillText('• Collagen cứng tách thành sợi Gelatin mượt', 1210, 795);
+    ctx.fillText('• Tạo độ sánh nhẹ bám thành thìa, béo mà không ngấy', 1210, 845);
+    ctx.fillText('• Nước vẫn trong vắt nhờ không sôi 100°C', 1210, 895);
+    drawHandNote('→ Vị ngọt đậm tự nhiên không cần lạm dụng bột ngọt!', 1210, 945, -0.012, TEAL);
+  }
+
+  // =========================================================================
+  // M04 — X-RAY VI MÔ 25% NaCl: ÁP SUẤT THẨM THẤU + ENZYM PROTEASE + BIỂU ĐỒ 12 THÁNG
+  // =========================================================================
+  function renderM04(t, dur) {
+    drawLabPaper('cool');
+    drawEditorialHeader('CHƯƠNG 2 · HÓA SINH NHÀ THÙNG PHÚ QUỐC', 'Phép màu 25% muối: Khóa vi khuẩn thối, mở khóa Enzym Umami', 'Bên trong thùng gỗ 12 tháng: Áp suất thẩm thấu & chiếc kéo sinh học Protease hoạt động song song', TEAL);
+
+    const p1 = clamp(t / (dur * 0.34));             // B22: Osmosis shrinks bacteria
+    const p2 = clamp((t - dur * 0.32) / (dur * 0.34)); // B23: Protease cuts protein -> Glutamate
+    const p3 = clamp((t - dur * 0.64) / (dur * 0.32)); // B24: 12-month growth chart
+
+    // Left Half: Microscope Petri Dish (Phase 1 -> Phase 2)
+    drawLabCard(80, 198, 860, 810, { stroke: 'rgba(14,124,107,0.25)', r: 22 });
+    const dcx = 510, dcy = 560, dr = 290;
+
+    // Petri dish glass base
+    ctx.save();
+    ctx.shadowColor = 'rgba(18,34,50,0.14)'; ctx.shadowBlur = 24;
+    const pg = ctx.createRadialGradient(dcx - 80, dcy - 80, 30, dcx, dcy, dr);
+    pg.addColorStop(0, '#FFFFFF'); pg.addColorStop(0.82, '#EBF3F7'); pg.addColorStop(1, '#CBDCE6');
+    ctx.fillStyle = pg;
+    ctx.beginPath(); ctx.arc(dcx, dcy, dr, 0, Math.PI * 2); ctx.fill();
+    ctx.shadowColor = 'transparent';
+    ctx.lineWidth = 10; ctx.strokeStyle = '#9BB0C1'; ctx.stroke();
+    ctx.clip();
+
+    // Cubic NaCl salt crystals floating densely around perimeter
+    for (let i = 0; i < 36; i++) {
+      const ang = (i / 36) * Math.PI * 2 + t * 0.08;
+      const dist = 175 + P.hash1(i * 13.7) * 95;
+      const sx = dcx + Math.cos(ang) * dist;
+      const sy = dcy + Math.sin(ang) * dist;
+      ctx.save();
+      ctx.translate(sx, sy); ctx.rotate(ang + i);
+      ctx.fillStyle = 'rgba(255,255,255,0.92)';
+      ctx.strokeStyle = '#7AA0BA';
+      ctx.lineWidth = 2;
+      ctx.fillRect(-11, -11, 22, 22);
+      ctx.strokeRect(-11, -11, 22, 22);
+      ctx.restore();
+    }
+
+    // Center Bacteria cell shrinking under 25% NaCl osmotic pressure
+    const shrink = easeInOut(clamp(p1 * 1.15));
+    const bw = lerp(115, 62, shrink);
+    const bh = lerp(58, 28, shrink);
+    ctx.save();
+    ctx.translate(dcx, dcy);
+    ctx.fillStyle = shrink > 0.65 ? '#A8948E' : '#C84B31';
+    ctx.strokeStyle = '#5E2419';
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    for (let a = 0; a <= 40; a++) {
+      const th = (a / 40) * Math.PI * 2;
+      const crinkle = shrink * 7 * Math.sin(th * 9);
+      const x = Math.cos(th) * (bw + crinkle);
+      const y = Math.sin(th) * (bh + crinkle * 0.6);
+      if (a === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.closePath(); ctx.fill(); ctx.stroke();
+
+    // H2O molecules streaming OUT of cell membrane
+    for (let w = 0; w < 10; w++) {
+      const ang = (w / 10) * Math.PI * 2;
+      const travel = ((t * 0.9 + w * 0.13) % 1);
+      const wx = Math.cos(ang) * (bw + 16 + travel * 95);
+      const wy = Math.sin(ang) * (bh + 14 + travel * 80);
+      drawSphere3D(wx, wy, 9, '#E6F7FF', '#35A2E8', '#155C94');
+    }
+    ctx.restore();
+
+    // Label inside dish
+    ctx.font = '800 22px BeVietnamPro';
+    ctx.fillStyle = shrink > 0.6 ? TEAL : RED;
+    ctx.textAlign = 'center';
+    ctx.fillText(shrink > 0.6 ? 'VI KHUẨN THỐI MẤT NƯỚC · BẤT HOẠT!' : 'ÁP SUẤT THẨM THẤU 25% NaCl RÚT NƯỚC H₂O', dcx, dcy + 145);
+    ctx.textAlign = 'left';
+    ctx.restore();
+
+    ctx.font = '800 24px BeVietnamPro'; ctx.fillStyle = TEAL;
+    ctx.fillText('1. KHÓA KHUẨN THỐI (CLOSTRIDIUM / PSEUDOMONAS)', 116, 246);
+    ctx.font = '600 20px BeVietnamPro'; ctx.fillStyle = INK_SUB;
+    ctx.fillText('Nồng độ muối bão hòa ~25% hút sạch nước khỏi tế bào vi khuẩn gây hư hỏng', 116, 940);
+    drawHandNote('→ Cá không thối suốt 12 tháng không cần chất bảo quản!', 116, 982, -0.01, TEAL);
+
+    // Right Half TOP: Enzym Protease Biological Scissors cutting Protein -> Peptide -> Glutamate
+    drawLabCard(980, 198, 860, 390, { stroke: 'rgba(200,120,18,0.28)', r: 22 });
+    ctx.font = '800 24px BeVietnamPro'; ctx.fillStyle = AMBER;
+    ctx.fillText('2. KÉO SINH HỌC: ENZYM PROTEASE (PEPSIN / TRYPSIN)', 1016, 246);
+
+    const cutProg = easeInOut(p2);
+    // Protein bead chain being snipped into free glowing Glutamic Acid beads
+    const nBeads = 12;
+    for (let i = 0; i < nBeads; i++) {
+      const isCut = (i / nBeads) < cutProg;
+      const bx = 1045 + i * 62 + (isCut ? (i % 3) * 8 : 0);
+      const by = 368 + (isCut ? Math.sin(t * 2.5 + i * 1.3) * 48 : Math.sin(i * 0.8) * 14);
+      if (!isCut && i < nBeads - 1) {
+        ctx.strokeStyle = '#6C7D8E'; ctx.lineWidth = 6;
+        ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(1045 + (i + 1) * 62, 368 + Math.sin((i + 1) * 0.8) * 14); ctx.stroke();
+      }
+      if (isCut) {
+        drawSphere3D(bx, by, 19, '#FFF4C2', '#E89B22', '#9C5809');
+      } else {
+        drawSphere3D(bx, by, 18, '#E0EEFF', '#3A7CC4', '#1A457A');
+      }
+    }
+    // Animated Protease enzyme Pac-Man / caliper cutting along chain
+    const enzX = lerp(1045, 1730, cutProg);
+    const jaw = 0.25 + 0.22 * Math.abs(Math.sin(t * 8));
+    ctx.save();
+    ctx.translate(enzX, 368);
+    ctx.fillStyle = TEAL;
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.arc(0, 0, 34, jaw, Math.PI * 2 - jaw); ctx.closePath(); ctx.fill();
+    ctx.restore();
+
+    ctx.font = '700 20px BeVietnamPro'; ctx.fillStyle = INK;
+    ctx.fillText('Chuỗi Protein cá cơm  ──[Protease]──▶  Peptide  ──▶  Axit Glutamic (Vị Umami)', 1016, 512);
+    ctx.font = '600 18px BeVietnamPro'; ctx.fillStyle = INK_SUB;
+    ctx.fillText('Enzym tự nhiên từ ruột cá cơm chịu mặn tốt, thủy phân chậm suốt cả năm', 1016, 552);
+
+    // Right Half BOTTOM: 12-Month Umami Amino Acid Curve (TCVN 5107)
+    drawLabCard(980, 618, 860, 390, { stroke: 'rgba(27,94,158,0.24)', r: 22 });
+    ctx.font = '800 24px BeVietnamPro'; ctx.fillStyle = BLUE;
+    ctx.fillText('3. BIỂU ĐỒ TĂNG ĐẠM AXIT AMIN TỰ DO (12 THÁNG)', 1016, 666);
+
+    const gx0 = 1055, gy0 = 935, gw = 730, gh = 225;
+    ctx.strokeStyle = '#90A2B4'; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.moveTo(gx0, gy0 - gh); ctx.lineTo(gx0, gy0); ctx.lineTo(gx0 + gw, gy0); ctx.stroke();
+
+    // Month ticks
+    ctx.font = '600 17px BeVietnamPro'; ctx.fillStyle = INK_SUB;
+    [1, 3, 6, 9, 12].forEach((m) => {
+      const mx = gx0 + ((m - 1) / 11) * gw;
+      ctx.fillText(`Th.${m}`, mx - 18, gy0 + 28);
+      ctx.strokeStyle = 'rgba(22,33,46,0.08)'; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(mx, gy0); ctx.lineTo(mx, gy0 - gh); ctx.stroke();
+    });
+
+    // Smooth logistic growth curve revealed with p3 (already partially visible early, full sweep in phase 3)
+    const chartP = Math.max(0.25, easeOut(p3));
+    ctx.save();
+    ctx.strokeStyle = AMBER; ctx.lineWidth = 6; ctx.lineCap = 'round';
+    ctx.beginPath();
+    const steps = Math.floor(80 * chartP);
+    for (let i = 0; i <= steps; i++) {
+      const u = i / 80;
+      const yNorm = 1 - Math.exp(-3.4 * u);
+      const px2 = gx0 + u * gw;
+      const py2 = gy0 - yNorm * (gh - 26);
+      if (i === 0) ctx.moveTo(px2, py2); else ctx.lineTo(px2, py2);
+    }
+    ctx.stroke();
+
+    // Endpoint marker & TCVN 5107 callout
+    if (chartP > 0.85) {
+      const ex = gx0 + gw, ey = gy0 - (1 - Math.exp(-3.4)) * (gh - 26);
+      drawSphere3D(ex, ey, 11, '#FFF', AMBER, '#7D4204');
+      ctx.fillStyle = AMBER_SOFT; ctx.strokeStyle = AMBER; ctx.lineWidth = 2;
+      roundRect(ex - 295, ey - 58, 280, 48, 10); ctx.fill(); ctx.stroke();
+      ctx.font = '800 19px BeVietnamPro'; ctx.fillStyle = AMBER;
+      ctx.fillText('ĐẠM TỰ NHIÊN · TCVN 5107', ex - 278, ey - 28);
+    }
+    ctx.restore();
+  }
+
+  // =========================================================================
+  // M03 — X-RAY MẶT CẮT THÙNG GỖ BỜI LỜI PHÚ QUỐC & TUẦN HOÀN NƯỚC BỔI (B26–B27)
+  // =========================================================================
+  function renderM03(t, dur) {
+    drawLabPaper('warm');
+    drawEditorialHeader('CHƯƠNG 2 · KIẾN TRÚC LÒ PHẢN ỨNG SINH HỌC', 'X-Ray mặt cắt thùng gỗ Bời Lời Phú Quốc (12–15 tấn)', 'Cơ chế lọc tự nhiên 4 tầng và kéo rút nước bổi tuần hoàn giúp hòa đều muối & enzym', AMBER);
+
+    // Main barrel stage on left-center
+    drawLabCard(80, 198, 1060, 810, { fill: '#FBF8F2', stroke: 'rgba(138,88,36,0.28)', r: 22 });
+    const vx = 255, vy = 265, vw = 540, vh = 650;
+
+    // Exterior wooden barrel staves + woven rattan hoops
+    ctx.save();
+    ctx.shadowColor = 'rgba(40,25,10,0.22)'; ctx.shadowBlur = 28; ctx.shadowOffsetY = 12;
+    const woodG = ctx.createLinearGradient(vx, vy, vx + vw, vy);
+    woodG.addColorStop(0, '#6B4226'); woodG.addColorStop(0.22, '#9C663F');
+    woodG.addColorStop(0.5, '#B0794E'); woodG.addColorStop(0.82, '#875330'); woodG.addColorStop(1, '#5A341B');
+    ctx.fillStyle = woodG;
+    roundRect(vx - 26, vy, vw + 52, vh, 28);
+    ctx.fill();
+    ctx.shadowColor = 'transparent';
+
+    // Cutaway interior cavity
+    const ix = vx + 20, iy = vy + 24, iw = vw - 40, ih = vh - 48;
+    roundRect(ix, iy, iw, ih, 16);
+    ctx.fillStyle = '#3B2516';
+    ctx.fill();
+    ctx.save();
+    ctx.clip();
+
+    // 4 Interior Layers from top to bottom:
+    // Layer 1: Heavy stone weights & bamboo press lattice (top 18%)
+    ctx.fillStyle = '#EFE6D8'; ctx.fillRect(ix, iy, iw, 118);
+    for (let st = 0; st < 4; st++) {
+      const sx = ix + 65 + st * 122, sy = iy + 62;
+      drawSphere3D(sx, sy, 36, '#B8BDC4', '#7C858F', '#4A525B');
+    }
+    ctx.fillStyle = '#A67C46'; ctx.fillRect(ix, iy + 96, iw, 22); // bamboo press plank
+
+    // Layer 2: 12-15 tons Anchovy + Salt mash (Chượp 3:1, middle 56%)
+    const mashTop = iy + 118, mashH = 336;
+    const mG = ctx.createLinearGradient(ix, mashTop, ix, mashTop + mashH);
+    mG.addColorStop(0, '#A8622A'); mG.addColorStop(0.5, '#8A481A'); mG.addColorStop(1, '#683010');
+    ctx.fillStyle = mG; ctx.fillRect(ix, mashTop, iw, mashH);
+    // Subtle anchovy silhouettes + glistening salt grains inside mash
+    for (let f = 0; f < 46; f++) {
+      const fx = ix + 24 + P.hash1(f * 17.3) * (iw - 48);
+      const fy = mashTop + 18 + P.hash1(f * 41.9) * (mashH - 36);
+      ctx.fillStyle = f % 3 === 0 ? 'rgba(255,255,255,0.45)' : 'rgba(235,195,140,0.34)';
+      ctx.beginPath(); ctx.ellipse(fx, fy, f % 3 === 0 ? 4 : 18, f % 3 === 0 ? 4 : 5, P.hash1(f * 5.7) * 0.6 - 0.3, 0, Math.PI * 2); ctx.fill();
+    }
+
+    // Layer 3: Natural biological filter bed (straw / sea shells / chổi rành, 14%)
+    const filTop = mashTop + mashH, filH = 82;
+    ctx.fillStyle = '#C9A86A'; ctx.fillRect(ix, filTop, iw, filH);
+    for (let s = 0; s < 32; s++) {
+      ctx.strokeStyle = 'rgba(110,75,30,0.55)'; ctx.lineWidth = 3;
+      const sx = ix + P.hash1(s * 29.1) * iw, sy = filTop + P.hash1(s * 11.7) * filH;
+      ctx.beginPath(); ctx.moveTo(sx - 20, sy - 6); ctx.lineTo(sx + 20, sy + 6); ctx.stroke();
+    }
+
+    // Layer 4: Clear Amber First-Press Fish Sauce Reservoir at bottom (12%)
+    const resTop = filTop + filH, resH = ih - (resTop - iy);
+    const ambG = ctx.createLinearGradient(ix, resTop, ix, iy + ih);
+    ambG.addColorStop(0, '#D97B1C'); ambG.addColorStop(1, '#9E3E08');
+    ctx.fillStyle = ambG; ctx.fillRect(ix, resTop, iw, resH);
+    ctx.restore();
+
+    // Woven rattan hoops across exterior edges
+    [vy + 90, vy + 260, vy + 455, vy + 590].forEach((hy) => {
+      P.drawBrushedMetalCylinder(ctx, vx - 30, hy, vx + 16, hy, 18, { metal: 'brass' });
+      P.drawBrushedMetalCylinder(ctx, vx + vw - 16, hy, vx + vw + 30, hy, 18, { metal: 'brass' });
+    });
+
+    // External circulation pipe & valve (Kéo rút tuần hoàn nước bổi — B27 animated flow!)
+    const pipeX = vx + vw + 120;
+    const valY = iy + ih - 28;
+    const topY = vy + 18;
+    ctx.strokeStyle = '#B8722B'; ctx.lineWidth = 22; ctx.lineJoin = 'round';
+    ctx.beginPath();
+    ctx.moveTo(vx + vw - 10, valY);
+    ctx.lineTo(pipeX, valY);
+    ctx.lineTo(pipeX, topY);
+    ctx.lineTo(vx + vw * 0.52, topY);
+    ctx.lineTo(vx + vw * 0.52, iy + 36);
+    ctx.stroke();
+
+    // Inner bright flowing amber liquid pulses along circulation loop
+    ctx.strokeStyle = '#FFC247'; ctx.lineWidth = 10; ctx.setLineDash([28, 22]);
+    ctx.lineDashOffset = -t * 145;
+    ctx.beginPath();
+    ctx.moveTo(vx + vw - 10, valY);
+    ctx.lineTo(pipeX, valY);
+    ctx.lineTo(pipeX, topY);
+    ctx.lineTo(vx + vw * 0.52, topY);
+    ctx.lineTo(vx + vw * 0.52, iy + 36);
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    // PBR Valve at bottom outlet
+    P.drawMachinedValve(ctx, vx + vw + 44, valY, 34, 1);
+
+    // Spraying golden droplets onto top mash
+    for (let d = 0; d < 9; d++) {
+      const prog = ((t * 1.4 + d * 0.14) % 1);
+      const dx = vx + vw * 0.52 + (d - 4) * 14 * prog;
+      const dy = iy + 36 + prog * 64;
+      drawSphere3D(dx, dy, 6, '#FFF2B2', '#E88A1A', '#8F3C04');
+    }
+    ctx.restore();
+
+    // Right side: 4 clean layer callout cards aligned vertically
+    const layers = [
+      { n: 'TẦNG 1', title: 'Đá đè & Vỉ gài chặt', desc: 'Ép ngập xác cá dưới nước muối, ngăn oxy hóa hư hỏng', y: 215, col: '#566573' },
+      { n: 'TẦNG 2', title: '12–15 tấn Chượp (3 Cá : 1 Muối)', desc: 'Enzym Protease thủy phân chậm suốt 12 tháng thành axit amin ngọt hậu', y: 412, col: AMBER },
+      { n: 'TẦNG 3', title: 'Lớp lọc sinh học tự nhiên', desc: 'Rơm khô, vỏ sò & chổi rành giữ lại cặn bã, cho nước cốt trong suốt', y: 609, col: '#9B752E' },
+      { n: 'TẦNG 4', title: 'Van lù & Kéo rút tuần hoàn', desc: 'Bơm nước bổi từ đáy rưới ngược lên đỉnh tạo độ mặn & màu cánh gián đều', y: 806, col: RED },
+    ];
+    layers.forEach((L, idx) => {
+      const p = easeOut((t - idx * 0.65) / 0.8);
+      ctx.save(); ctx.globalAlpha = p;
+      drawLabCard(1180, L.y, 660, 172, { stroke: L.col, r: 18 });
+      ctx.fillStyle = L.col; roundRect(1204, L.y + 20, 112, 34, 8); ctx.fill();
+      ctx.font = '800 17px BeVietnamPro'; ctx.fillStyle = '#FFFFFF'; ctx.fillText(L.n, 1222, L.y + 43);
+      ctx.font = '800 25px BeVietnamPro'; ctx.fillStyle = INK; ctx.fillText(L.title, 1332, L.y + 46);
+      ctx.font = '600 20px BeVietnamPro'; ctx.fillStyle = INK_SUB;
+      const words = L.desc.split(' ');
+      let l1 = '', l2 = '';
+      words.forEach(w => { if ((l1 + ' ' + w).length < 44) l1 += (l1 ? ' ' : '') + w; else l2 += (l2 ? ' ' : '') + w; });
+      ctx.fillText(l1, 1204, L.y + 98);
+      if (l2) ctx.fillText(l2, 1204, L.y + 130);
+      ctx.restore();
+    });
+  }
+
+  // =========================================================================
+  // M05 — X-RAY PHÂN TỬ DIỆP LỤC CHLOROPHYLL -> PHEOPHYTIN + CẢNH BÁO ĐỎ (B34–B36)
+  // =========================================================================
+  function renderM05(t, dur) {
+    drawLabPaper('neutral');
+    drawEditorialHeader('CHƯƠNG 3 · HÓA HỌC MÀU XANH BÁNH CHƯNG', 'Chiếc nhẫn Diệp lục Chlorophyll & Cảnh báo an toàn', 'Khi luộc lâu trong môi trường axit: Ion H⁺ đánh bật nhân Magie Mg²⁺ biến xanh ngọc thành nâu úa', GREEN);
+
+    // 3 Phases: P1 (0..32%) Green Chlorophyll · P2 (32..66%) H+ kicks Mg2+ -> Brown Pheophytin · P3 (66..100%) Safety Split (NO BATTERY vs SAFE METHOD)
+    const ph2 = clamp((t - dur * 0.30) / (dur * 0.22));
+    const ph3 = clamp((t - dur * 0.64) / 1.2);
+
+    if (ph3 < 0.99) {
+      ctx.save();
+      ctx.globalAlpha = 1 - ph3;
+      drawLabCard(80, 198, 1760, 810, { stroke: ph2 > 0.55 ? 'rgba(145,112,48,0.35)' : 'rgba(31,122,62,0.30)', r: 24 });
+
+      // Left: Porphyrin Molecular Ring ("Gemstone Ring")
+      const cx = 610, cy = 590, R = 210;
+      const brown = easeInOut(clamp((ph2 - 0.35) / 0.5));
+      const ringCol = `rgb(${Math.round(lerp(24, 142, brown))}, ${Math.round(lerp(148, 122, brown))}, ${Math.round(lerp(76, 54, brown))})`;
+      const ringGlow = `rgba(${Math.round(lerp(36, 165, brown))}, ${Math.round(lerp(185, 140, brown))}, ${Math.round(lerp(98, 62, brown))}, 0.20)`;
+
+      // Outer molecular halo
+      ctx.fillStyle = ringGlow;
+      ctx.beginPath(); ctx.arc(cx, cy, R + 65, 0, Math.PI * 2); ctx.fill();
+
+      // 4 Pyrrole pentagons + Nitrogen bonds forming Porphyrin ring
+      ctx.strokeStyle = ringCol; ctx.lineWidth = 10;
+      ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.stroke();
+
+      for (let q = 0; q < 4; q++) {
+        const ang = q * Math.PI / 2 + Math.PI / 4;
+        const nx = cx + Math.cos(ang) * 105;
+        const ny = cy + Math.sin(ang) * 105;
+        const px = cx + Math.cos(ang) * R;
+        const py = cy + Math.sin(ang) * R;
+        // Bond to center
+        ctx.strokeStyle = ringCol; ctx.lineWidth = 6;
+        ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(nx, ny); ctx.stroke();
+        // Pyrrole outer ring node
+        drawSphere3D(px, py, 34, '#E8FFF0', ringCol, '#1D3B24');
+        // Nitrogen atom N
+        drawSphere3D(nx, ny, 24, '#D9EEFF', BLUE, '#102C4D');
+        ctx.font = '800 22px BeVietnamPro'; ctx.fillStyle = '#FFFFFF'; ctx.textAlign = 'center';
+        ctx.fillText('N', nx, ny + 8);
+      }
+
+      // Central Mg2+ gemstone — gets knocked away in Phase 2 by 2 H+ ions!
+      const mgOffset = easeInOut(clamp((ph2 - 0.25) / 0.55)) * 270;
+      const mgX = cx + mgOffset * 0.9;
+      const mgY = cy - mgOffset * 0.85;
+      drawSphere3D(mgX, mgY, 44, '#E3FFF4', '#18B87A', '#085C3A');
+      ctx.font = '800 26px BeVietnamPro'; ctx.fillStyle = '#FFFFFF'; ctx.textAlign = 'center';
+      ctx.fillText('Mg²⁺', mgX, mgY + 9);
+
+      // Incoming red H+ acid ions in Phase 2
+      if (ph2 > 0.02) {
+        const hIn = easeInOut(clamp(ph2 / 0.65));
+        [[-1, 1], [1, 1]].forEach(([sx, sy], hi) => {
+          const hx = lerp(cx + sx * 360, cx + sx * 24, hIn);
+          const hy = lerp(cy + sy * 240, cy + (hi === 0 ? -10 : 18), hIn);
+          drawSphere3D(hx, hy, 28, '#FFD8D4', RED, '#7A110C');
+          ctx.font = '800 22px BeVietnamPro'; ctx.fillStyle = '#FFFFFF'; ctx.textAlign = 'center';
+          ctx.fillText('H⁺', hx, hy + 8);
+        });
+      }
+      ctx.textAlign = 'left';
+
+      // Right Side: Reaction Explanation Card
+      drawLabCard(1050, 265, 730, 665, { fill: '#FAF9F5', stroke: BORDER, r: 20, shadow: false });
+      ctx.font = '800 32px BeVietnamPro';
+      ctx.fillStyle = brown > 0.5 ? '#8E732E' : GREEN;
+      ctx.fillText(brown > 0.5 ? 'PHEOPHYTIN · MÀU VÀNG ÚA XỈN' : 'CHLOROPHYLL · SẮC XANH NGỌC', 1095, 338);
+
+      ctx.font = '700 23px BeVietnamPro'; ctx.fillStyle = INK;
+      ctx.fillText('• Cấu trúc vòng Porphyrin ôm viên đá tâm Mg²⁺', 1095, 415);
+      ctx.fillText('• Khi luộc 100°C lâu: tế bào lá vỡ, tiết axit hữu cơ', 1095, 475);
+      ctx.fillText('• 2 ion axit H⁺ lao vào ĐÁ VĂNG Magie Mg²⁺', 1095, 535);
+      ctx.fillText('• Mất nhân Mg²⁺ → lá lập tức hóa nâu xỉn!', 1095, 595);
+
+      // Chemical equation strip
+      ctx.fillStyle = brown > 0.5 ? AMBER_SOFT : TEAL_SOFT;
+      roundRect(1095, 650, 640, 86, 14); ctx.fill();
+      ctx.font = '800 24px BeVietnamPro'; ctx.fillStyle = INK; ctx.textAlign = 'center';
+      ctx.fillText('Chlorophyll (Mg²⁺) + 2 H⁺  ──▶  Pheophytin + Mg²⁺', 1415, 702);
+      ctx.textAlign = 'left';
+
+      drawHandNote(brown > 0.5 ? 'Đó là lý do rau luộc quá 5 phút đã úa vàng!' : 'Bí mật nằm ở cách giữ chặt ion Mg²⁺ suốt 10 tiếng!', 1095, 815, -0.015, brown > 0.5 ? RED : GREEN);
+      ctx.restore();
+    }
+
+    // Phase 3 (B36): S03 RED SAFETY ALERT — NEVER USE BATTERIES vs SAFE SCIENCE METHOD
+    if (ph3 > 0.01) {
+      ctx.save();
+      ctx.globalAlpha = ph3;
+      // Left Red Danger Card
+      drawLabCard(80, 200, 850, 805, { fill: '#FFF4F3', stroke: RED, r: 24 });
+      ctx.fillStyle = RED; roundRect(115, 232, 780, 74, 14); ctx.fill();
+      ctx.font = '800 30px BeVietnamPro'; ctx.fillStyle = '#FFFFFF'; ctx.textAlign = 'center';
+      ctx.fillText('✕ CẢNH BÁO ĐỎ — TUYỆT ĐỐI CẤM THỬ!', 505, 280);
+      ctx.textAlign = 'left';
+
+      // Illustrated AA battery (copper cap + dark steel body + brass '+' terminal) crossed out cleanly
+      P.drawBrushedMetalCylinder(ctx, 375, 452, 575, 452, 86, { metal: 'dark' });
+      P.drawBrushedMetalCylinder(ctx, 565, 452, 625, 452, 86, { metal: 'brass' });
+      P.drawBrushedMetalCylinder(ctx, 623, 452, 646, 452, 34, { metal: 'steel' });
+      // Red X prohibition circle centered cleanly over battery
+      ctx.strokeStyle = RED; ctx.lineWidth = 14;
+      ctx.beginPath(); ctx.arc(505, 452, 124, 0, Math.PI * 2); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(418, 365); ctx.lineTo(592, 539); ctx.stroke();
+      // Crisp non-overlapping label badge directly below prohibition icon
+      ctx.fillStyle = '#FFFFFF'; ctx.strokeStyle = RED; ctx.lineWidth = 2.5;
+      roundRect(305, 590, 400, 44, 10); ctx.fill(); ctx.stroke();
+      ctx.font = '800 21px BeVietnamPro'; ctx.fillStyle = RED; ctx.textAlign = 'center';
+      ctx.fillText('PIN ĐỘC (Zn · Pb · Cd · Hg)', 505, 619);
+      ctx.textAlign = 'left';
+
+      ctx.font = '800 28px BeVietnamPro'; ctx.fillStyle = RED;
+      ctx.fillText('Mẹo "thả pin vào nồi luộc bánh" là CỰC ĐỘC!', 125, 682);
+      ctx.font = '600 23px BeVietnamPro'; ctx.fillStyle = INK;
+      ctx.fillText('• Giải phóng kim loại nặng (chì, thủy ngân, cadimi)', 125, 738);
+      ctx.fillText('• Thấm trực tiếp qua vỏ lá vào gạo nếp gây ngộ độc', 125, 788);
+      ctx.fillText('• Gây tổn thương gan, thận & hệ thần kinh nghiêm trọng', 125, 838);
+      drawHandNote('Tuyệt đối không đánh đổi sức khỏe lấy màu xanh giả!', 125, 932, -0.015, RED);
+
+      // Right Green Safe Scientific Card
+      drawLabCard(990, 200, 850, 805, { fill: '#F1FAF5', stroke: GREEN, r: 24 });
+      ctx.fillStyle = GREEN; roundRect(1025, 232, 780, 74, 14); ctx.fill();
+      ctx.font = '800 30px BeVietnamPro'; ctx.fillStyle = '#FFFFFF'; ctx.textAlign = 'center';
+      ctx.fillText('✓ CÁCH CHUẨN KHOA HỌC & AN TOÀN 100%', 1415, 280);
+      ctx.textAlign = 'left';
+
+      const steps = [
+        ['1. Chọn lá dong bánh tẻ tươi', 'Úp mặt xanh đậm áp trực tiếp vào lớp gạo nếp'],
+        ['2. Trộn nước cốt lá riềng / lá dứa', 'Tăng sắc tố diệp lục tự nhiên + mùi thơm dịu'],
+        ['3. Châm thêm nước sôi mới', 'Pha loãng axit hữu cơ tiết ra trong suốt 10 tiếng luộc'],
+        ['4. Nồi sạch (inox/tôn sạch thực phẩm)', 'Giữ môi trường trung tính bảo toàn vòng xanh Chlorophyll'],
+      ];
+      steps.forEach(([st, sd], idx) => {
+        const sy = 355 + idx * 145;
+        drawLabCard(1030, sy, 770, 120, { fill: '#FFFFFF', stroke: 'rgba(31,122,62,0.28)', r: 16, shadow: false });
+        ctx.font = '800 25px BeVietnamPro'; ctx.fillStyle = GREEN;
+        ctx.fillText(st, 1060, sy + 48);
+        ctx.font = '600 21px BeVietnamPro'; ctx.fillStyle = INK_SUB;
+        ctx.fillText(sd, 1060, sy + 88);
+      });
+      ctx.restore();
+    }
+  }
+
+  // =========================================================================
+  // M06 — X-RAY TINH BỘT: AMYLOSE (GẠO TẺ) VS AMYLOPECTIN (GẠO NẾP) & HỒ HÓA 65-72°C
+  // =========================================================================
+  function renderM06(t, dur) {
+    drawLabPaper('warm');
+    drawEditorialHeader('CHƯƠNG 3 · CẤU TRÚC PHÂN TỬ HẠT GẠO NẾP', 'Vì sao bánh chưng để 4 ngày trời lạnh vẫn mềm dẻo?', 'Gạo tẻ chứa 20–25% mạch thẳng Amylose (dễ cứng) · Gạo nếp chứa ~98–100% nhánh Amylopectin', BLUE);
+
+    const gelP = easeInOut(clamp((t - dur * 0.48) / (dur * 0.30)));
+
+    // Left Card: Gạo tẻ (20-25% Amylose straight chopsticks)
+    drawLabCard(80, 198, 855, 810, { stroke: 'rgba(27,94,158,0.24)', r: 22 });
+    ctx.fillStyle = BLUE_SOFT; roundRect(108, 224, 799, 64, 12); ctx.fill();
+    ctx.font = '800 26px BeVietnamPro'; ctx.fillStyle = BLUE;
+    ctx.fillText('GẠO TẺ · 20–25% AMYLOSE MẠCH THẲNG', 132, 266);
+
+    // Draw parallel linear chopstick-like Amylose rods crystallizing when cool
+    for (let r = 0; r < 6; r++) {
+      const y = 370 + r * 58;
+      const sway = Math.sin(t * 2 + r) * 4;
+      ctx.strokeStyle = BLUE; ctx.lineWidth = 10; ctx.lineCap = 'round';
+      ctx.beginPath(); ctx.moveTo(155, y + sway); ctx.lineTo(845, y - sway); ctx.stroke();
+      for (let b = 0; b < 11; b++) {
+        drawSphere3D(180 + b * 64, y + lerp(sway, -sway, b / 10), 11, '#E3F0FF', '#2C75C4', '#143D6E');
+      }
+    }
+    drawLabCard(115, 745, 785, 225, { fill: '#F7FAFD', stroke: BORDER, r: 16, shadow: false });
+    ctx.font = '800 24px BeVietnamPro'; ctx.fillStyle = INK;
+    ctx.fillText('Giống bó đũa thẳng xếp song song:', 145, 796);
+    ctx.font = '600 22px BeVietnamPro'; ctx.fillStyle = INK_SUB;
+    ctx.fillText('• Nấu chín hạt tơi rời, không dính chùm', 145, 845);
+    ctx.fillText('• Khi nguội: sợi thẳng nhanh kết tinh cứng lại (cơm nguội khô)', 145, 890);
+    drawHandNote('→ Không thể gói bánh chưng dẻo rền!', 145, 940, -0.01, RED);
+
+    // Right Card: Gạo nếp (~98-100% Amylopectin branched Velcro -> Gelatinization at 65-72°C)
+    drawLabCard(985, 198, 855, 810, { stroke: 'rgba(14,124,107,0.32)', r: 22 });
+    ctx.fillStyle = TEAL_SOFT; roundRect(1013, 224, 799, 64, 12); ctx.fill();
+    ctx.font = '800 26px BeVietnamPro'; ctx.fillStyle = TEAL;
+    ctx.fillText('GẠO NẾP · ~98–100% AMYLOPECTIN PHÂN NHÁNH', 1035, 266);
+
+    // Background gelatinization gel glow growing when temp hits 65-72°C
+    if (gelP > 0.02) {
+      const gg = ctx.createRadialGradient(1412, 515, 30, 1412, 515, 340 * gelP);
+      gg.addColorStop(0, `rgba(14,124,107,${0.26 * gelP})`);
+      gg.addColorStop(1, 'rgba(14,124,107,0)');
+      ctx.fillStyle = gg;
+      ctx.beginPath(); ctx.arc(1412, 515, 340, 0, Math.PI * 2); ctx.fill();
+    }
+
+    // Branched tree-like Amylopectin clusters interlocking into sticky Gel mesh
+    const trees = [[1215, 520], [1415, 495], [1615, 525]];
+    trees.forEach(([tx, ty], ti) => {
+      const expand = 1 + gelP * 0.28;
+      ctx.save();
+      ctx.translate(tx, ty);
+      for (let b = 0; b < 8; b++) {
+        const ang = (b / 8) * Math.PI * 2 + ti * 0.4 + Math.sin(t + ti) * 0.04;
+        const len = 82 * expand;
+        const x1 = Math.cos(ang) * len, y1 = Math.sin(ang) * len;
+        ctx.strokeStyle = TEAL; ctx.lineWidth = 7; ctx.lineCap = 'round';
+        ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(x1, y1); ctx.stroke();
+        // Sub-branches (Velcro hooks)
+        [-0.55, 0.55].forEach((da) => {
+          const x2 = x1 + Math.cos(ang + da) * 44 * expand;
+          const y2 = y1 + Math.sin(ang + da) * 44 * expand;
+          ctx.lineWidth = 4.5;
+          ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+          drawSphere3D(x2, y2, 7.5, '#D8FFF4', TEAL, '#084D42');
+        });
+      }
+      drawSphere3D(0, 0, 14, '#FFFFFF', AMBER, '#8A4E08');
+      ctx.restore();
+    });
+
+    // Temperature badge for gelatinization window 65-72°C
+    const curTemp = Math.round(lerp(28, 70, gelP));
+    drawLabCard(1020, 745, 785, 225, { fill: gelP > 0.5 ? '#EBF7F4' : '#FAF9F5', stroke: TEAL, r: 16, shadow: false });
+    ctx.fillStyle = TEAL; roundRect(1045, 766, 250, 44, 10); ctx.fill();
+    ctx.font = '800 22px BeVietnamPro'; ctx.fillStyle = '#FFFFFF';
+    ctx.fillText(`NHIỆT ĐỘ: ${curTemp}°C`, 1068, 796);
+    ctx.font = '800 23px BeVietnamPro'; ctx.fillStyle = TEAL;
+    ctx.fillText(gelP > 0.5 ? 'ĐÃ HỒ HÓA TINH BỘT (65–72°C)!' : 'GIỐNG BĂNG DÍNH GAI TUA TỦA', 1318, 796);
+
+    ctx.font = '600 20px BeVietnamPro'; ctx.fillStyle = INK;
+    ctx.fillText('• Hút nước trương phồng → vỡ màng → đan mạng Gel đặc quánh', 1045, 852);
+    ctx.fillText('• Ép nóng vắt nước thừa giúp hàng tỷ nhánh đan khít, dẻo rền lâu!', 1045, 895);
+    drawHandNote('✓ Cắt bằng sợi lạt dứt khoát, không dính dao!', 1045, 945, -0.01, GREEN);
+  }
+
+  // =========================================================================
+  // M07 — X-RAY MẶT CẮT PHIN NHÔM VIỆT NAM: 3 TẦNG CHIẾT XUẤT & THANG SCA (B46–B47)
+  // =========================================================================
+  function renderM07(t, dur) {
+    drawLabPaper('warm');
+    drawEditorialHeader('CHƯƠNG 4 · HÓA LÝ LY CÀ PHÊ PHIN VIỆT NAM', 'X-Ray 3 tầng chiết xuất & Cửa sổ nhiệt vàng 92–94°C', 'Hơn 1.000 hợp chất hòa tan theo đúng 3 thứ tự — rót nước sôi 100°C sẽ kéo ồ ạt tanin đắng khét!', AMBER);
+
+    const scaldP = easeInOut(clamp((t - dur * 0.52) / (dur * 0.25)));
+
+    // Left-Center: Cutaway PBR Aluminum Phin sitting over Glass Cup
+    drawLabCard(80, 198, 920, 810, { fill: '#FBF9F5', stroke: 'rgba(138,88,36,0.22)', r: 22 });
+
+    // Glass cup beneath phin (shifted left so temperature scale + labels have spacious right padding!)
+    const cx = 365, rimY = 555;
+    ctx.save();
+    ctx.fillStyle = 'rgba(225,238,246,0.55)';
+    ctx.strokeStyle = '#7E93A6'; ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.moveTo(cx - 118, rimY + 12); ctx.lineTo(cx - 92, 920);
+    ctx.lineTo(cx + 92, 920); ctx.lineTo(cx + 118, rimY + 12);
+    ctx.closePath(); ctx.fill(); ctx.stroke();
+
+    // Extracted coffee accumulating in glass (darkens harshly if scaldP high)
+    const fillH = lerp(65, 220, clamp(t / (dur * 0.85)));
+    const cofG = ctx.createLinearGradient(cx, 920 - fillH, cx, 920);
+    cofG.addColorStop(0, scaldP > 0.5 ? '#261209' : '#5E2C12');
+    cofG.addColorStop(1, '#1A0B05');
+    ctx.fillStyle = cofG;
+    ctx.beginPath();
+    ctx.moveTo(cx - 102, 920 - fillH); ctx.lineTo(cx - 90, 918);
+    ctx.lineTo(cx + 90, 918); ctx.lineTo(cx + 102, 920 - fillH);
+    ctx.closePath(); ctx.fill();
+
+    // Falling slow espresso drops from perforated filter plate
+    for (let d = 0; d < 4; d++) {
+      const dp = ((t * (scaldP > 0.5 ? 1.8 : 0.85) + d * 0.25) % 1);
+      const dy = rimY + 26 + dp * (920 - fillH - rimY - 26);
+      drawSphere3D(cx + (d - 1.5) * 18, dy, 7, '#A66334', '#4A200C', '#1C0A03');
+    }
+
+    // Aluminum Phin Filter Plate + Brushed Aluminum Body Cutaway
+    P.drawBrushedMetalCylinder(ctx, cx - 165, rimY, cx + 165, rimY, 16, { metal: 'steel' });
+    P.drawCutawayPanel(ctx, cx - 125, 260, 250, rimY - 260, {
+      radius: 12, frameColor: '#98A4B0', innerBg: '#F4EDE2',
+      drawInside: (c, ix, iy, iw, ih) => {
+        // Hot water column on top
+        const wCol = scaldP > 0.5 ? 'rgba(230,90,65,0.34)' : 'rgba(95,180,235,0.30)';
+        c.fillStyle = wCol;
+        c.fillRect(ix, iy + 36, iw, ih - 140);
+        // Perforated metal press disc (gài ép)
+        c.fillStyle = '#8E9AA6'; c.fillRect(ix, iy + ih - 112, iw, 10);
+        // Coffee grounds bed
+        const bedG = c.createLinearGradient(ix, iy + ih - 102, ix, iy + ih);
+        bedG.addColorStop(0, '#5C3318'); bedG.addColorStop(1, '#341A0B');
+        c.fillStyle = bedG; c.fillRect(ix, iy + ih - 102, iw, 102);
+
+        // Colored extraction streams representing the 3 chemical tiers descending through coffee bed
+        const tiers = ['#E8B838', '#C86D1F', scaldP > 0.45 ? '#8E1B16' : 'rgba(142,27,22,0.22)'];
+        tiers.forEach((col, ti) => {
+          c.strokeStyle = col; c.lineWidth = ti === 2 && scaldP > 0.45 ? 9 : 5;
+          c.setLineDash([12, 10]); c.lineDashOffset = -t * 75;
+          const sx = ix + 48 + ti * 76;
+          c.beginPath(); c.moveTo(sx, iy + 55); c.lineTo(sx, iy + ih); c.stroke();
+        });
+        c.setLineDash([]);
+      }
+    });
+
+    // Vertical SCA Temperature Scale right next to phin (well clear of right cards!)
+    const tx = 655, ty0 = 265, th = 620;
+    const tG = ctx.createLinearGradient(tx, ty0, tx, ty0 + th);
+    tG.addColorStop(0, RED);         // 100°C Scorching / Bitter Tannins
+    tG.addColorStop(0.24, '#F0A21B');// 96°C
+    tG.addColorStop(0.45, GREEN);    // 92-94°C VN Golden Sweet Spot
+    tG.addColorStop(0.75, '#4A9BE8');// 85°C
+    tG.addColorStop(1, BLUE);        // 80°C Under-extracted sour
+    ctx.fillStyle = tG;
+    roundRect(tx, ty0, 34, th, 17); ctx.fill();
+
+    // Scale labels cleanly within left panel (x <= 975)
+    ctx.font = '800 20px BeVietnamPro';
+    ctx.fillStyle = RED; ctx.fillText('100°C · ĐẮNG KHÉT', tx + 48, ty0 + 22);
+    ctx.fillStyle = GREEN; ctx.fillText('92–94°C · CHUẨN PHIN', tx + 48, ty0 + th * 0.44);
+    ctx.fillStyle = BLUE; ctx.fillText('< 85°C · CHUA LOÃNG', tx + 48, ty0 + th - 10);
+
+    // Moving temperature needle
+    const needleY = lerp(ty0 + th * 0.43, ty0 + 18, scaldP);
+    ctx.fillStyle = INK;
+    ctx.beginPath(); ctx.moveTo(tx - 6, needleY); ctx.lineTo(tx - 28, needleY - 12); ctx.lineTo(tx - 28, needleY + 12); ctx.closePath(); ctx.fill();
+    ctx.restore();
+
+    // Right Panel: 3 Ordered Extraction Tiers
+    const tiersInfo = [
+      { n: 'TẦNG 1 · RA ĐẦU TIÊN', title: 'Axit hữu cơ & Tinh dầu thơm', desc: 'Tạo mùi thơm quyến rũ thanh nhẹ đặc trưng ngay những giây đầu', col: '#D49A1A', y: 215 },
+      { n: 'TẦNG 2 · TIẾP THEO', title: 'Đường Caramel & Dầu béo', desc: 'Tạo độ sánh đậm đà, ngọt hậu êm dịu ở vùng nhiệt 92–94°C', col: TEAL, y: 465 },
+      { n: 'TẦNG 3 · CUỐI HÀNG', title: 'Tanin & Polyphenol đắng chát', desc: scaldP > 0.5 ? 'Nước 100°C kéo ồ ạt tầng này xuống ly → ĐẮNG KHÉT NGHẸT CỔ!' : 'Chỉ tiết nhẹ nếu giữ đúng cửa sổ SCA 90–96°C (VN: 92–94°C)', col: RED, y: 715 },
+    ];
+    tiersInfo.forEach((T, i) => {
+      const highlight = (i === 2 && scaldP > 0.5);
+      drawLabCard(1040, T.y, 800, 222, { fill: highlight ? RED_SOFT : '#FFFFFF', stroke: T.col, r: 20 });
+      ctx.fillStyle = T.col; roundRect(1070, T.y + 24, 270, 36, 9); ctx.fill();
+      ctx.font = '800 18px BeVietnamPro'; ctx.fillStyle = '#FFFFFF'; ctx.fillText(T.n, 1088, T.y + 49);
+      ctx.font = '800 28px BeVietnamPro'; ctx.fillStyle = INK; ctx.fillText(T.title, 1070, T.y + 104);
+      ctx.font = '600 21px BeVietnamPro'; ctx.fillStyle = highlight ? RED : INK_SUB;
+      const ws = T.desc.split(' ');
+      let l1 = '', l2 = '';
+      ws.forEach(w => { if ((l1 + ' ' + w).length < 48) l1 += (l1 ? ' ' : '') + w; else l2 += (l2 ? ' ' : '') + w; });
+      ctx.fillText(l1, 1070, T.y + 152);
+      if (l2) ctx.fillText(l2, 1070, T.y + 184);
+    });
+  }
+
+  // =========================================================================
+  // M07B — X-RAY ZOOM VI MÔ XẢ KHÍ CO₂ (BLOOMING 45 GIÂY · B49 · 15.64s)
+  // =========================================================================
+  function renderM07B(t, dur) {
+    drawLabPaper('cool');
+    drawEditorialHeader('CHƯƠNG 4 · BÍ MẬT 45 GIÂY Ủ BỘT (BLOOMING)', 'Vì sao phải rót 20 ml nước rồi chờ yên 45 giây?', 'Khí CO₂ nhốt trong hạt rang sẽ đẩy bật dòng nước ra mép nếu bạn đổ ào đầy phin ngay lập tức', BLUE);
+
+    const sides = [
+      { x: 80, title: '✕ ĐỔ ÀO ĐẦY PHIN NGAY', sub: 'Khí CO₂ đẩy nước trượt ra mép (Channeling)', accent: RED, bad: true },
+      { x: 985, title: '✓ Ủ 20 ml CHỜ 45 GIÂY', sub: 'Xả sạch CO₂ → nước thấm đều 100% hạt bột', accent: TEAL, bad: false },
+    ];
+    sides.forEach((S) => {
+      drawLabCard(S.x, 198, 855, 810, { stroke: S.accent, r: 22 });
+      ctx.fillStyle = S.bad ? RED_SOFT : TEAL_SOFT;
+      roundRect(S.x + 26, 224, 803, 72, 12); ctx.fill();
+      ctx.font = '800 26px BeVietnamPro'; ctx.fillStyle = S.accent;
+      ctx.fillText(S.title, S.x + 48, 270);
+
+      // Microscopic chamber of porous roasted coffee grounds
+      const cx = S.x + 56, cy = 330, cw = 743, ch = 460;
+      ctx.save();
+      roundRect(cx, cy, cw, ch, 18); ctx.fillStyle = '#F3ECE2'; ctx.fill();
+      ctx.strokeStyle = BORDER; ctx.lineWidth = 2; ctx.stroke();
+      ctx.clip();
+
+      // Roasted coffee particle granules
+      for (let g = 0; g < 24; g++) {
+        const gx = cx + 75 + (g % 6) * 118 + (Math.floor(g / 6) % 2) * 35;
+        const gy = cy + 125 + Math.floor(g / 6) * 86;
+        drawSphere3D(gx, gy, 32, '#8F5832', '#5A3118', '#2E1609');
+      }
+
+      if (S.bad) {
+        // CO2 bubbles shooting UPWARD blocking water + water forced to walls!
+        for (let b = 0; b < 26; b++) {
+          const prog = (t * 0.85 + P.hash1(b * 13.1)) % 1;
+          const bx = cx + 110 + P.hash1(b * 29.7) * (cw - 220);
+          const by = cy + ch - 40 - prog * (ch - 70);
+          ctx.fillStyle = 'rgba(220,60,45,0.72)';
+          ctx.beginPath(); ctx.arc(bx, by, 10, 0, Math.PI * 2); ctx.fill();
+          ctx.font = '700 11px BeVietnamPro'; ctx.fillStyle = '#FFF'; ctx.textAlign = 'center';
+          ctx.fillText('CO₂', bx, by + 4);
+        }
+        ctx.textAlign = 'left';
+        // Blue water streams deflected sharply to far left & far right edges
+        ctx.strokeStyle = BLUE; ctx.lineWidth = 10; ctx.setLineDash([18, 12]); ctx.lineDashOffset = -t * 120;
+        ctx.beginPath(); ctx.moveTo(cx + cw / 2 - 40, cy + 15); ctx.quadraticCurveTo(cx + 45, cy + 100, cx + 32, cy + ch); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(cx + cw / 2 + 40, cy + 15); ctx.quadraticCurveTo(cx + cw - 45, cy + 100, cx + cw - 32, cy + ch); ctx.stroke();
+        ctx.setLineDash([]);
+      } else {
+        // Gentle CO2 vent early, then clean golden uniform percolation streams through ALL granules
+        const bloomDone = clamp(t / (dur * 0.45));
+        for (let s = 0; s < 7; s++) {
+          const sx = cx + 70 + s * 100;
+          ctx.strokeStyle = `rgba(14,124,107,${0.35 + 0.55 * bloomDone})`;
+          ctx.lineWidth = 7; ctx.setLineDash([14, 10]); ctx.lineDashOffset = -t * 80;
+          ctx.beginPath(); ctx.moveTo(sx, cy + 15); ctx.lineTo(sx, cy + ch); ctx.stroke();
+        }
+        ctx.setLineDash([]);
+        // Escaping CO2 bubbles dissipating cleanly at top surface
+        for (let b = 0; b < 14; b++) {
+          const prog = (t * 0.55 + P.hash1(b * 17.3)) % 1;
+          const bx = cx + 80 + P.hash1(b * 31.1) * (cw - 160);
+          const by = cy + 110 - prog * 95;
+          ctx.fillStyle = `rgba(14,124,107,${(1 - prog) * 0.65})`;
+          ctx.beginPath(); ctx.arc(bx, by, 8, 0, Math.PI * 2); ctx.fill();
+        }
+      }
+      ctx.restore();
+
+      ctx.font = '800 24px BeVietnamPro'; ctx.fillStyle = S.accent;
+      ctx.fillText(S.sub, S.x + 56, 855);
+      ctx.font = '600 21px BeVietnamPro'; ctx.fillStyle = INK_SUB;
+      ctx.fillText(S.bad ? 'Kết quả: Nước trôi tuột xuống ly → Cà phê vừa nhạt vừa chua loãng!' : 'Kết quả: Chiết xuất đồng đều toàn bộ lớp bột → Đậm vị & thơm nồng!', S.x + 56, 905);
+      drawHandNote(S.bad ? 'Sai lầm 90% người tự pha tại nhà mắc phải!' : 'Đếm đúng 45 giây trước khi châm đầy nước!', S.x + 56, 962, -0.01, S.accent);
+    });
+  }
+
+  // =========================================================================
+  // S04 — MATERIAL BATTLE: PHIN NHÔM VS PHIN INOX 304 (B50 · 8.95s)
+  // =========================================================================
+  function renderS04(t, dur) {
+    drawLabPaper('warm');
+    drawEditorialHeader('CHƯƠNG 4 · CÚ BẤT NGỜ VẬT LÝ VẬT LIỆU', 'Phin Nhôm truyền thống vs Phin Thép không gỉ Inox', 'Tại sao dân sành cà phê luôn dặn phải TRÁNG NÓNG phin nhôm qua nước sôi trước khi pha?', AMBER);
+
+    const p = easeOut(t / 1.0);
+    // Left Card: Real Cutout Vietnamese Aluminum Phin
+    drawLabCard(80, 200, 820, 795, { fill: '#FFFFFF', stroke: AMBER, r: 24 });
+    ctx.fillStyle = AMBER; roundRect(112, 232, 340, 48, 10); ctx.fill();
+    ctx.font = '800 23px BeVietnamPro'; ctx.fillStyle = '#FFFFFF'; ctx.fillText('PHIN NHÔM (ALUMINUM)', 134, 264);
+
+    if (IMGS.phin_cut) {
+      const sc = 0.44 * (0.94 + 0.06 * p);
+      const dw = IMGS.phin_cut.width * sc, dh = IMGS.phin_cut.height * sc;
+      ctx.save();
+      ctx.shadowColor = 'rgba(20,30,45,0.22)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 12;
+      ctx.drawImage(IMGS.phin_cut, 490 - dw / 2, 540 - dh / 2 + Math.sin(t * 2) * 5, dw, dh);
+      ctx.restore();
+    }
+    ctx.font = '800 28px BeVietnamPro'; ctx.fillStyle = INK; ctx.textAlign = 'center';
+    ctx.fillText('Nhẹ · Dễ đục lỗ mịn · Phổ biến nhất VN', 490, 855);
+    ctx.font = '700 22px BeVietnamPro'; ctx.fillStyle = AMBER;
+    ctx.fillText('Nhưng đặc tính dẫn nhiệt của Nhôm là gì? →', 490, 910);
+    ctx.textAlign = 'left';
+
+    // VS badge in center
+    drawSphere3D(960, 595, 58, '#FFF', INK, '#081018');
+    ctx.font = '800 36px BeVietnamPro'; ctx.fillStyle = '#FFFFFF'; ctx.textAlign = 'center';
+    ctx.fillText('VS', 960, 608);
+    ctx.textAlign = 'left';
+
+    // Right Card: PBR Brushed Stainless Steel 304 Phin Illustration
+    drawLabCard(1020, 200, 820, 795, { fill: '#FFFFFF', stroke: '#607385', r: 24 });
+    ctx.fillStyle = '#4B5D6E'; roundRect(1052, 232, 340, 48, 10); ctx.fill();
+    ctx.font = '800 23px BeVietnamPro'; ctx.fillStyle = '#FFFFFF'; ctx.fillText('PHIN INOX 304 (STEEL)', 1078, 264);
+
+    // Drawn photoreal brushed stainless steel phin silhouette
+    const ix = 1430, iy = 530;
+    ctx.save();
+    ctx.shadowColor = 'rgba(20,30,45,0.20)'; ctx.shadowBlur = 22; ctx.shadowOffsetY = 12;
+    const stG = ctx.createLinearGradient(ix - 125, iy, ix + 125, iy);
+    stG.addColorStop(0, '#6E7D8C'); stG.addColorStop(0.28, '#E6EDF3');
+    stG.addColorStop(0.52, '#9BAAB8'); stG.addColorStop(0.78, '#DCE5ED'); stG.addColorStop(1, '#586776');
+    ctx.fillStyle = stG;
+    roundRect(ix - 115, iy - 135, 230, 255, 10); ctx.fill();
+    ctx.shadowColor = 'transparent';
+    P.drawBrushedMetalCylinder(ctx, ix - 160, iy + 122, ix + 160, iy + 122, 18, { metal: 'steel' });
+    P.drawBrushedMetalCylinder(ctx, ix - 125, iy - 142, ix + 125, iy - 142, 16, { metal: 'steel' });
+    // Lid knob
+    drawSphere3D(ix, iy - 166, 22, '#FFFFFF', '#BCC8D4', '#5A6978');
+    // Handle loop on right
+    ctx.strokeStyle = '#7E8E9E'; ctx.lineWidth = 14;
+    ctx.beginPath(); ctx.arc(ix + 115, iy - 10, 56, -Math.PI * 0.45, Math.PI * 0.45); ctx.stroke();
+    ctx.restore();
+
+    ctx.font = '800 28px BeVietnamPro'; ctx.fillStyle = INK; ctx.textAlign = 'center';
+    ctx.fillText('Nặng · Bền · Giữ nhiệt khác hẳn Nhôm', 1430, 855);
+    ctx.font = '700 22px BeVietnamPro'; ctx.fillStyle = BLUE;
+    ctx.fillText('Chênh lệch độ dẫn nhiệt lên tới gần 13 LẦN!', 1430, 910);
+    ctx.textAlign = 'left';
+  }
+
+  // =========================================================================
+  // M08 — BẢNG ĐỘ DẪN NHIỆT (205 vs 16 W/m·K) & ĐỒ THỊ TỤT NHIỆT (B51–B52 · 27.74s)
+  // =========================================================================
+  function renderM08(t, dur) {
+    drawLabPaper('cool');
+    drawEditorialHeader('CHƯƠNG 4 · VẬT LÝ TRUYỀN NHIỆT (W/m·K)', 'Nhôm dẫn nhiệt gấp ~13 lần Inox — Phin nguội là "bộ tản nhiệt"!', 'Bỏ qua bước tráng nước sôi: nhiệt nước trong phin nhôm tụt thẳng từ 93°C xuống < 82°C', RED);
+
+    // Top Panel: Thermal Conductivity Bar Race (Aluminum ~205 vs Stainless Steel ~16 W/m·K)
+    drawLabCard(80, 198, 1760, 330, { stroke: 'rgba(22,33,46,0.16)', r: 22 });
+    ctx.font = '800 24px BeVietnamPro'; ctx.fillStyle = INK;
+    ctx.fillText('1. SO SÁNH ĐỘ DẪN NHIỆT VẬT LIỆU (W/m·K)', 120, 248);
+
+    const barP = easeOut(clamp(t / 2.2));
+    // Bar 1: Aluminum ~205 W/m·K
+    ctx.font = '800 24px BeVietnamPro'; ctx.fillStyle = AMBER;
+    ctx.fillText('NHÔM (Phin truyền thống)', 120, 326);
+    const alW = 1040 * barP;
+    if (alW > 12) {
+      P.drawBrushedMetalCylinder(ctx, 465, 318, 465 + alW, 318, 46, { metal: 'brass' });
+    }
+    ctx.font = '800 34px BeVietnamPro'; ctx.fillStyle = RED;
+    ctx.fillText(`~${Math.round(205 * barP)} W/m·K`, 485 + alW, 330);
+
+    // Bar 2: Stainless Steel 304 ~16 W/m·K
+    ctx.font = '800 24px BeVietnamPro'; ctx.fillStyle = '#4A5A6C';
+    ctx.fillText('INOX 304 (Thép không gỉ)', 120, 424);
+    const stW = 1040 * (16 / 205) * barP;
+    if (stW > 12) {
+      P.drawBrushedMetalCylinder(ctx, 465, 416, 465 + stW, 416, 46, { metal: 'steel' });
+    }
+    ctx.font = '800 30px BeVietnamPro'; ctx.fillStyle = INK_SUB;
+    ctx.fillText(`~${Math.round(16 * barP)} W/m·K`, 485 + stW, 428);
+
+    // Multiplier badge
+    ctx.fillStyle = RED_SOFT; ctx.strokeStyle = RED; ctx.lineWidth = 2.5;
+    roundRect(1420, 376, 380, 96, 16); ctx.fill(); ctx.stroke();
+    ctx.font = '800 34px BeVietnamPro'; ctx.fillStyle = RED; ctx.textAlign = 'center';
+    ctx.fillText('GẤP ~13 LẦN!', 1610, 422);
+    ctx.font = '700 19px BeVietnamPro'; ctx.fillStyle = INK;
+    ctx.fillText('Phin nguội hút nhiệt siêu tốc!', 1610, 454);
+    ctx.textAlign = 'left';
+
+    // Bottom Panel: Temperature Drop Curve (Preheated 93°C stays golden vs Cold Phin plummets < 82°C)
+    drawLabCard(80, 558, 1760, 450, { stroke: 'rgba(200,45,38,0.22)', r: 22 });
+    ctx.font = '800 24px BeVietnamPro'; ctx.fillStyle = INK;
+    ctx.fillText('2. ĐỒ THỊ NHIỆT ĐỘ NƯỚC TRONG LÒNG PHIN NHÔM (0 → 60 GIÂY)', 120, 608);
+
+    const gx = 195, gy = 935, gw = 1160, gh = 285;
+    // Golden extraction zone band (90-96°C)
+    const yOf = (deg) => gy - ((deg - 75) / 25) * gh; // 75°C..100°C
+    ctx.fillStyle = 'rgba(31,122,62,0.14)';
+    ctx.fillRect(gx, yOf(96), gw, yOf(90) - yOf(96));
+    ctx.fillStyle = 'rgba(200,45,38,0.10)';
+    ctx.fillRect(gx, yOf(84), gw, gy - yOf(84));
+
+    // Axes & degree labels
+    ctx.strokeStyle = '#7E90A2'; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.moveTo(gx, gy - gh); ctx.lineTo(gx, gy); ctx.lineTo(gx + gw, gy); ctx.stroke();
+    ctx.font = '700 18px BeVietnamPro'; ctx.fillStyle = INK_SUB;
+    [75, 82, 90, 94, 100].forEach((d) => {
+      const yy = yOf(d);
+      ctx.fillText(`${d}°C`, gx - 62, yy + 6);
+      ctx.strokeStyle = 'rgba(22,33,46,0.08)'; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(gx, yy); ctx.lineTo(gx + gw, yy); ctx.stroke();
+    });
+    [0, 15, 30, 45, 60].forEach((s) => {
+      ctx.fillText(`${s}s`, gx + (s / 60) * gw - 12, gy + 30);
+    });
+
+    const curveP = easeOut(clamp((t - dur * 0.34) / (dur * 0.35), 0.15, 1));
+    const nPts = Math.floor(80 * curveP);
+
+    // Green curve: Preheated Aluminum Phin (starts 94°C -> gently stays 91.5°C inside golden zone)
+    ctx.strokeStyle = GREEN; ctx.lineWidth = 7; ctx.lineCap = 'round';
+    ctx.beginPath();
+    for (let i = 0; i <= nPts; i++) {
+      const u = i / 80;
+      const deg = 94 - 2.3 * Math.pow(u, 0.75);
+      const px2 = gx + u * gw, py2 = yOf(deg);
+      if (i === 0) ctx.moveTo(px2, py2); else ctx.lineTo(px2, py2);
+    }
+    ctx.stroke();
+
+    // Red curve: Cold Un-rinsed Aluminum Phin (starts 93°C -> crashes rapidly down to 80.5°C!)
+    ctx.strokeStyle = RED; ctx.lineWidth = 7;
+    ctx.beginPath();
+    for (let i = 0; i <= nPts; i++) {
+      const u = i / 80;
+      const deg = 80.5 + 12.5 * Math.exp(-4.8 * u);
+      const px2 = gx + u * gw, py2 = yOf(deg);
+      if (i === 0) ctx.moveTo(px2, py2); else ctx.lineTo(px2, py2);
+    }
+    ctx.stroke();
+
+    // Right legend & 3-step formula box
+    drawLabCard(1395, 645, 410, 315, { fill: '#FBF9F5', stroke: BORDER, r: 16, shadow: false });
+    ctx.fillStyle = GREEN; ctx.fillRect(1425, 682, 28, 8);
+    ctx.font = '800 20px BeVietnamPro'; ctx.fillStyle = GREEN; ctx.fillText('Phin đã tráng nóng (92–94°C)', 1465, 694);
+    ctx.fillStyle = RED; ctx.fillRect(1425, 732, 28, 8);
+    ctx.fillStyle = RED; ctx.fillText('Phin nguội (tụt < 82°C chua gắt!)', 1465, 744);
+
+    ctx.font = '800 21px BeVietnamPro'; ctx.fillStyle = INK;
+    ctx.fillText('CÔNG THỨC 3 BƯỚC CHUẨN:', 1425, 804);
+    ctx.font = '600 19px BeVietnamPro'; ctx.fillStyle = INK_SUB;
+    ctx.fillText('1. Tráng nóng phin nhôm 3 giây', 1425, 842);
+    ctx.fillText('2. Đợi nước dịu 92–94°C (45s)', 1425, 876);
+    ctx.fillText('3. Ủ xả khí CO₂ 45s rồi châm đầy', 1425, 910);
+  }
+
+  // =========================================================================
+  // S05 — OUTRO SPLIT-DEBATE & BINGE-SESSION CARD (B56 · 18.67s · OUTRO_NO_LOGO)
+  // =========================================================================
+  function renderS05(t, dur) {
+    drawLabPaper('warm');
+    // Phase 1 (0..52%): Identity Split Debate — Phe Phin 92°C vs Phe Phở 88°C
+    // Phase 2 (52..100%): Clean Binge-Session End-Card linking to KH_LONG_10 (OUTRO_NO_LOGO!)
+    const bingeP = easeInOut(clamp((t - dur * 0.50) / 1.2));
+
+    if (bingeP < 0.99) {
+      ctx.save();
+      ctx.globalAlpha = 1 - bingeP;
+      drawEditorialHeader('CUỘC ĐỐI ĐẦU BỮA SÁNG VIỆT NAM', 'Sáng mai bạn chọn PHE nào?', 'Bình luận lựa chọn của bạn ngay bên dưới — cả hai đều là kiệt tác vật lý!', AMBER);
+
+      // Left Team: Coffee Phin 92°C
+      drawLabCard(90, 210, 825, 780, { fill: '#FFFDF8', stroke: AMBER, r: 26 });
+      ctx.fillStyle = AMBER; roundRect(126, 246, 405, 56, 12); ctx.fill();
+      ctx.font = '800 26px BeVietnamPro'; ctx.fillStyle = '#FFFFFF'; ctx.fillText('PHE TỰ PHA PHIN 92°C', 152, 283);
+      if (IMGS.phin_cut) {
+        const sc = 0.45;
+        const dw = IMGS.phin_cut.width * sc, dh = IMGS.phin_cut.height * sc;
+        ctx.drawImage(IMGS.phin_cut, 502 - dw / 2, 565 - dh / 2, dw, dh);
+      }
+      ctx.font = '800 28px BeVietnamPro'; ctx.fillStyle = INK; ctx.textAlign = 'center';
+      ctx.fillText('Tráng phin · Ủ 45 giây · Thơm lừng ngọt hậu', 502, 895);
+
+      // Right Team: Pho 88°C (clean circular frame clipping crisp real Pho photo)
+      drawLabCard(1005, 210, 825, 780, { fill: '#F7FCFB', stroke: TEAL, r: 26 });
+      ctx.fillStyle = TEAL; roundRect(1041, 246, 440, 56, 12); ctx.fill();
+      ctx.font = '800 26px BeVietnamPro'; ctx.fillStyle = '#FFFFFF'; ctx.textAlign = 'left';
+      ctx.fillText('PHE TÔ PHỞ NƯỚC TRONG', 1068, 283);
+      if (IMGS.pho) {
+        ctx.save();
+        ctx.shadowColor = 'rgba(20,35,45,0.20)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 10;
+        ctx.beginPath(); ctx.arc(1417, 575, 218, 0, Math.PI * 2); ctx.fillStyle = '#FFFFFF'; ctx.fill();
+        ctx.shadowColor = 'transparent';
+        ctx.lineWidth = 8; ctx.strokeStyle = TEAL; ctx.stroke();
+        ctx.clip();
+        drawCoverImg(IMGS.pho, 1417 - 230, 575 - 230, 460, 460);
+        ctx.restore();
+      }
+      ctx.font = '800 28px BeVietnamPro'; ctx.fillStyle = INK; ctx.textAlign = 'center';
+      ctx.fillText('Hầm 88°C · Trong veo · Collagen ngọt sánh', 1417, 895);
+
+      // Center OR badge
+      drawSphere3D(960, 600, 56, '#FFF', RED, '#7A110C');
+      ctx.font = '800 32px BeVietnamPro'; ctx.fillStyle = '#FFFFFF';
+      ctx.fillText('HAY', 960, 612);
+      ctx.textAlign = 'left';
+      ctx.restore();
+    }
+
+    if (bingeP > 0.01) {
+      ctx.save();
+      ctx.globalAlpha = bingeP;
+      // Clean Editorial End-Screen (STRICTLY OUTRO_NO_LOGO — zero channel logo overlay!)
+      drawEditorialHeader('KHÁM PHÁ TIẾP VẬT LÝ VIỆT NAM', 'Tại sao nồm ẩm, gió Lào & siêu bão lại "hành xác" đến vậy?', 'Bấm xem ngay tập tiếp theo ngay trên màn hình!', BLUE);
+
+      // Left descriptive hook card
+      drawLabCard(90, 230, 760, 690, { fill: '#FFFFFF', stroke: BLUE, r: 24 });
+      ctx.fillStyle = BLUE_SOFT; roundRect(130, 272, 340, 48, 10); ctx.fill();
+      ctx.font = '800 22px BeVietnamPro'; ctx.fillStyle = BLUE;
+      ctx.fillText('TẬP ĐỀ XUẤT TIẾP THEO', 154, 304);
+
+      ctx.font = '800 44px BeVietnamPro'; ctx.fillStyle = INK;
+      ctx.fillText('5 kiểu thời tiết', 130, 396);
+      ctx.fillText('hành xác nhất', 130, 456);
+      ctx.fillStyle = RED;
+      ctx.fillText('Việt Nam!', 130, 516);
+
+      ctx.font = '600 24px BeVietnamPro'; ctx.fillStyle = INK_SUB;
+      ctx.fillText('• Điểm sương làm nền nhà "đổ mồ hôi" mùa nồm', 130, 605);
+      ctx.fillText('• Hiệu ứng Phơn biến gió Lào thành lò sấy 42°C', 130, 655);
+      ctx.fillText('• Nhiệt động lực học siêu bão trên Biển Đông', 130, 705);
+
+      // Animated pointer arrow to YouTube End-Screen video slot on the right
+      const bounce = Math.sin(t * 5) * 14;
+      ctx.font = '800 30px BeVietnamPro'; ctx.fillStyle = BLUE;
+      ctx.fillText('Bấm xem ngay tại đây  ━━━▶', 130 + bounce, 835);
+
+      // Clean Right 16:9 YouTube End-Screen Video Card Placeholder (no conflicting graphics!)
+      drawLabCard(920, 250, 900, 520, { fill: '#EAF0F6', stroke: BLUE, r: 22 });
+      ctx.strokeStyle = BLUE; ctx.lineWidth = 4; ctx.setLineDash([14, 10]);
+      roundRect(942, 272, 856, 476, 16); ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.font = '800 30px BeVietnamPro'; ctx.fillStyle = INK_SUB; ctx.textAlign = 'center';
+      ctx.fillText('▶ XEM NGAY: 5 KIỂU THỜI TIẾT HÀNH XÁC NHẤT VN', 1370, 515);
+      ctx.font = '600 22px BeVietnamPro'; ctx.fillStyle = BLUE;
+      ctx.fillText('(Vùng đặt thẻ video End-Screen YouTube 16:9)', 1370, 560);
+      ctx.textAlign = 'left';
+      ctx.restore();
+    }
+  }
+
+  const DISPATCH = { S01: renderS01, M01: renderM01, S02: renderS02, M02: renderM02, M04: renderM04, M03: renderM03, M05: renderM05, M06: renderM06, M07: renderM07, M07B: renderM07B, S04: renderS04, M08: renderM08, S05: renderS05 };
+
+  // Expose synchronous window.renderFrame(tSec) for render_parallel_v12.mjs!
+  window.renderSceneAt = function (sceneId, tSec, durSec) {
+    const fn = DISPATCH[sceneId] || renderM01;
+    const d = durSec || SCENE_DURS[sceneId] || 15.0;
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    fn(tSec, d);
+  };
+
+  window.renderFrame = function (tSec) {
+    const d = DUR_OVERRIDE > 0 ? DUR_OVERRIDE : (SCENE_DURS[SCENE_ID] || 15.0);
+    window.renderSceneAt(SCENE_ID, tSec, d);
+  };
+
+  // Initial preview frame
+  window.renderFrame((DUR_OVERRIDE || SCENE_DURS[SCENE_ID] || 15) * 0.55);
+})();
+</script>
+</body>
+</html>

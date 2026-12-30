@@ -1,0 +1,66 @@
+{
+  "version": "12.0",
+  "channel": "SH",
+  "episodes": [
+    {
+      "episode": "SH_S035_V11",
+      "archetype": 3,
+      "assets": [
+        "sh_body_wow",
+        "sh_health_warn",
+        "meme_photo_surprised_wow",
+        "meme_stop_warning",
+        "e3d_microscope",
+        "e3d_thermometer",
+        "e3d_nerd"
+      ]
+    },
+    {
+      "episode": "SH_S036_V11",
+      "archetype": 2,
+      "assets": [
+        "sh_sleep_now",
+        "sh_immune_fight",
+        "meme_photo_freezing_cold",
+        "meme_cat_shocked",
+        "e3d_snowflake",
+        "e3d_droplet",
+        "e3d_cold_face"
+      ]
+    },
+    {
+      "episode": "SH_S037_V12",
+      "archetype": 1,
+      "assets": [
+        "bgm_kinfolk_easy_lemon"
+      ],
+      "recorded_at": "2026-12-20T16:51:07"
+    },
+    {
+      "episode": "SH_S038_V12",
+      "archetype": 4,
+      "assets": [
+        "bgm_editorial_spy_glass"
+      ],
+      "recorded_at": "2026-12-20T17:09:20"
+    },
+    {
+      "episode": "SH_S039_V12",
+      "archetype": 5,
+      "assets": [
+        "bgm_curious_sneaky_snitch"
+      ],
+      "recorded_at": "2026-12-20T18:25:47"
+    },
+    {
+      "episode": "SH_L002_V12",
+      "archetype": 3,
+      "assets": [
+        "bgm_tech_mining_moonlight",
+        "bgm_curious_investigations",
+        "bgm_doc_dark_fog"
+      ],
+      "recorded_at": "2026-12-21T00:49:54"
+    }
+  ]
+}

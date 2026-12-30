@@ -1,0 +1,10 @@
+THƯ MỤC TÀI SẢN NHẬN DIỆN 10 KÊNH YOUTUBE SONG NGỮ — CHUẨN V7.0 (01/12/2026)
+=============================================================================
+Mỗi thư mục kênh chứa đủ bộ tài sản sẵn sàng tải lên YouTube Studio (VI & EN):
+1. BANNER_VI_2560x1440.png & BANNER_EN_2560x1440.png (tràn viền, 2 tầng chữ lớn, 0 MC/mascot).
+2. AVATAR_800x800.png & WATERMARK_150x150.png (chỉ dùng làm Avatar & Watermark góc video; CẤM dán lên Outro!).
+3. MO_TA_KENH_VI.txt & MO_TA_KENH_EN.txt (copy dán vào mục Mô tả kênh).
+4. TU_KHOA_KENH_VI_EN.txt (từ khóa kênh chuẩn SEO <= 500 ký tự, copy dán 1 lần vào YouTube Studio -> Cài đặt -> Kênh -> Từ khóa).
+5. HO_SO_NHAN_DIEN.md (hồ sơ tổng hợp màu sắc, font, handle, từ khóa và DNA nhận diện riêng từng kênh).
+
+Xem nhanh toàn bộ 20 Banner VI/EN tại: 00_XEM_BANNER_VI_EN.html

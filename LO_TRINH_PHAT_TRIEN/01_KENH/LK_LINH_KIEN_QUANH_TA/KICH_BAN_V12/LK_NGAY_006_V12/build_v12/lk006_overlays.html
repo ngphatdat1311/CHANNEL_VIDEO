@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>LK_NGAY_006 — V12.2 Kinetic Subtitles & Hook Overlay</title>
+  <style>
+    @font-face {
+      font-family: 'BeVietnamPro';
+      src: url('../../../../../02_HE_THONG/fonts/BeVietnamPro-SemiBold.ttf') format('truetype');
+      font-weight: 600;
+    }
+    @font-face {
+      font-family: 'BeVietnamPro';
+      src: url('../../../../../02_HE_THONG/fonts/Lato-Heavy.ttf') format('truetype');
+      font-weight: 800;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+    canvas { display: block; width: 1080px; height: 1920px; background: transparent; }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <script src="../../../../../02_HE_THONG/tools/capcut_fx_engine_v10.js"></script>
+  <script>
+  (() => {
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d', { alpha: true });
+    const W = 1080, H = 1920;
+    const FX = window.CapCutV10;
+    const CUES = [{"index": 1, "start": 0.0, "end": 1.62, "text": "Cùng in sạc nhanh 65W,", "words": [{"w": "Cùng", "start": 0.0, "end": 0.26}, {"w": "in", "start": 0.26, "end": 0.46}, {"w": "sạc", "start": 0.46, "end": 0.72}, {"w": "nhanh", "start": 0.72, "end": 0.98}, {"w": "65W,", "start": 0.98, "end": 1.62}]}, {"index": 2, "start": 1.74, "end": 2.85, "text": "vỏ ngoài giống hệt nhau —", "words": [{"w": "vỏ", "start": 1.74, "end": 1.84}, {"w": "ngoài", "start": 1.84, "end": 2.06}, {"w": "giống", "start": 2.06, "end": 2.26}, {"w": "hệt", "start": 2.26, "end": 2.46}, {"w": "nhau", "start": 2.46, "end": 2.74}, {"w": "—", "start": 2.74, "end": 2.86}]}, {"index": 3, "start": 2.86, "end": 5.64, "text": "nhưng mổ bụng củ 50K cạnh 500K,", "words": [{"w": "nhưng", "start": 2.86, "end": 2.94}, {"w": "mổ", "start": 2.94, "end": 3.14}, {"w": "bụng", "start": 3.14, "end": 3.32}, {"w": "củ", "start": 3.32, "end": 3.48}, {"w": "50K", "start": 3.76, "end": 4.2}, {"w": "cạnh", "start": 4.48, "end": 4.7}, {"w": "500K,", "start": 4.98, "end": 5.64}]}, {"index": 4, "start": 5.74, "end": 6.66, "text": "bạn sẽ rùng mình!", "words": [{"w": "bạn", "start": 5.74, "end": 5.86}, {"w": "sẽ", "start": 5.86, "end": 6.0}, {"w": "rùng", "start": 6.32, "end": 6.5}, {"w": "mình!", "start": 6.5, "end": 6.66}]}, {"index": 5, "start": 6.98, "end": 8.87, "text": "Hãy tưởng tượng ổ điện 220V", "words": [{"w": "Hãy", "start": 6.98, "end": 7.16}, {"w": "tưởng", "start": 7.16, "end": 7.3}, {"w": "tượng", "start": 7.3, "end": 7.54}, {"w": "ổ", "start": 7.54, "end": 7.78}, {"w": "điện", "start": 7.78, "end": 8.02}, {"w": "220V", "start": 8.02, "end": 8.88}]}, {"index": 6, "start": 8.88, "end": 10.82, "text": "là hồ thủy điện áp suất khủng.", "words": [{"w": "là", "start": 8.88, "end": 9.18}, {"w": "hồ", "start": 9.44, "end": 9.66}, {"w": "thủy", "start": 9.66, "end": 9.86}, {"w": "điện", "start": 9.86, "end": 10.04}, {"w": "áp", "start": 10.04, "end": 10.28}, {"w": "suất", "start": 10.28, "end": 10.42}, {"w": "khủng.", "start": 10.6, "end": 10.82}]}, {"index": 7, "start": 11.0, "end": 12.29, "text": "Chiếc điện thoại lại chỉ chịu nổi", "words": [{"w": "Chiếc", "start": 11.0, "end": 11.18}, {"w": "điện", "start": 11.18, "end": 11.34}, {"w": "thoại", "start": 11.34, "end": 11.56}, {"w": "lại", "start": 11.56, "end": 11.78}, {"w": "chỉ", "start": 11.78, "end": 11.84}, {"w": "chịu", "start": 11.84, "end": 12.1}, {"w": "nổi", "start": 12.1, "end": 12.3}]}, {"index": 8, "start": 12.3, "end": 13.92, "text": "dòng 5 đến 20V êm dịu.", "words": [{"w": "dòng", "start": 12.3, "end": 12.5}, {"w": "5", "start": 12.5, "end": 12.72}, {"w": "đến", "start": 12.72, "end": 12.94}, {"w": "20V", "start": 12.94, "end": 13.42}, {"w": "êm", "start": 13.42, "end": 13.7}, {"w": "dịu.", "start": 13.7, "end": 13.92}]}, {"index": 9, "start": 14.2, "end": 15.61, "text": "Bên trong củ sạc chuẩn có đủ", "words": [{"w": "Bên", "start": 14.2, "end": 14.42}, {"w": "trong", "start": 14.42, "end": 14.58}, {"w": "củ", "start": 14.58, "end": 14.78}, {"w": "sạc", "start": 14.78, "end": 15.04}, {"w": "chuẩn", "start": 15.04, "end": 15.24}, {"w": "có", "start": 15.24, "end": 15.44}, {"w": "đủ", "start": 15.44, "end": 15.62}]}, {"index": 10, "start": 15.62, "end": 16.86, "text": "ba lớp gác cổng bảo vệ:", "words": [{"w": "ba", "start": 15.62, "end": 15.82}, {"w": "lớp", "start": 15.82, "end": 16.1}, {"w": "gác", "start": 16.1, "end": 16.28}, {"w": "cổng", "start": 16.28, "end": 16.48}, {"w": "bảo", "start": 16.48, "end": 16.62}, {"w": "vệ:", "start": 16.62, "end": 16.86}]}, {"index": 11, "start": 16.98, "end": 18.24, "text": "cầu chì nhiệt chống quá tải,", "words": [{"w": "cầu", "start": 16.98, "end": 17.1}, {"w": "chì", "start": 17.1, "end": 17.34}, {"w": "nhiệt", "start": 17.44, "end": 17.62}, {"w": "chống", "start": 17.62, "end": 17.8}, {"w": "quá", "start": 17.8, "end": 17.98}, {"w": "tải,", "start": 17.98, "end": 18.24}]}, {"index": 12, "start": 18.34, "end": 19.52, "text": "tụ lọc nhiễu giữ dòng phẳng,", "words": [{"w": "tụ", "start": 18.34, "end": 18.46}, {"w": "lọc", "start": 18.46, "end": 18.68}, {"w": "nhiễu", "start": 18.68, "end": 18.84}, {"w": "giữ", "start": 18.84, "end": 19.06}, {"w": "dòng", "start": 19.06, "end": 19.24}, {"w": "phẳng,", "start": 19.24, "end": 19.52}]}, {"index": 13, "start": 19.78, "end": 21.7, "text": "và rãnh cách ly chuẩn IEC.", "words": [{"w": "và", "start": 19.78, "end": 19.96}, {"w": "rãnh", "start": 19.96, "end": 20.16}, {"w": "cách", "start": 20.16, "end": 20.32}, {"w": "ly", "start": 20.32, "end": 20.5}, {"w": "chuẩn", "start": 20.5, "end": 20.74}, {"w": "IEC.", "start": 21.14, "end": 21.7}]}, {"index": 14, "start": 21.84, "end": 23.33, "text": "Giữa mạch điện lưới và đầu USB", "words": [{"w": "Giữa", "start": 21.84, "end": 22.0}, {"w": "mạch", "start": 22.0, "end": 22.14}, {"w": "điện", "start": 22.14, "end": 22.32}, {"w": "lưới", "start": 22.32, "end": 22.58}, {"w": "và", "start": 22.58, "end": 22.78}, {"w": "đầu", "start": 22.78, "end": 22.92}, {"w": "USB", "start": 22.92, "end": 23.34}]}, {"index": 15, "start": 23.34, "end": 24.79, "text": "phải chừa khoảng trống cách điện", "words": [{"w": "phải", "start": 23.34, "end": 23.7}, {"w": "chừa", "start": 23.7, "end": 23.94}, {"w": "khoảng", "start": 23.94, "end": 24.22}, {"w": "trống", "start": 24.22, "end": 24.4}, {"w": "cách", "start": 24.4, "end": 24.56}, {"w": "điện", "start": 24.56, "end": 24.8}]}, {"index": 16, "start": 24.8, "end": 26.25, "text": "tối thiểu 5 đến 6 mi-li-mét.", "words": [{"w": "tối", "start": 24.8, "end": 25.02}, {"w": "thiểu", "start": 25.02, "end": 25.22}, {"w": "5", "start": 25.22, "end": 25.4}, {"w": "đến", "start": 25.4, "end": 25.58}, {"w": "6", "start": 25.58, "end": 25.65}, {"w": "mi-li-mét.", "start": 25.65, "end": 26.26}]}, {"index": 17, "start": 26.26, "end": 28.72, "text": "Khoan đã, củ 50K thì sao?", "words": [{"w": "Khoan", "start": 26.26, "end": 27.04}, {"w": "đã,", "start": 27.04, "end": 27.46}, {"w": "củ", "start": 27.46, "end": 27.62}, {"w": "50K", "start": 27.86, "end": 28.34}, {"w": "thì", "start": 28.34, "end": 28.54}, {"w": "sao?", "start": 28.54, "end": 28.72}]}, {"index": 18, "start": 28.88, "end": 30.05, "text": "Mổ ra trống huơ trống hoác:", "words": [{"w": "Mổ", "start": 28.88, "end": 29.0}, {"w": "ra", "start": 29.0, "end": 29.18}, {"w": "trống", "start": 29.18, "end": 29.38}, {"w": "huơ", "start": 29.38, "end": 29.58}, {"w": "trống", "start": 29.72, "end": 29.82}, {"w": "hoác:", "start": 29.82, "end": 30.06}]}, {"index": 19, "start": 30.06, "end": 31.48, "text": "cắt sạch cầu chì, bỏ tụ lọc,", "words": [{"w": "cắt", "start": 30.06, "end": 30.2}, {"w": "sạch", "start": 30.2, "end": 30.42}, {"w": "cầu", "start": 30.42, "end": 30.6}, {"w": "chì,", "start": 30.6, "end": 30.84}, {"w": "bỏ", "start": 31.0, "end": 31.12}, {"w": "tụ", "start": 31.12, "end": 31.3}, {"w": "lọc,", "start": 31.3, "end": 31.48}]}, {"index": 20, "start": 31.54, "end": 33.48, "text": "ép khe an toàn dưới 1 mi-li-mét!", "words": [{"w": "ép", "start": 31.54, "end": 31.62}, {"w": "khe", "start": 31.62, "end": 32.1}, {"w": "an", "start": 32.1, "end": 32.3}, {"w": "toàn", "start": 32.3, "end": 32.58}, {"w": "dưới", "start": 32.58, "end": 32.82}, {"w": "1", "start": 32.82, "end": 32.88}, {"w": "mi-li-mét!", "start": 32.88, "end": 33.48}]}, {"index": 21, "start": 34.18, "end": 35.77, "text": "Sự thật là chỉ cần trời nồm ẩm", "words": [{"w": "Sự", "start": 34.18, "end": 34.38}, {"w": "thật", "start": 34.38, "end": 34.6}, {"w": "là", "start": 34.6, "end": 34.8}, {"w": "chỉ", "start": 34.8, "end": 34.96}, {"w": "cần", "start": 34.96, "end": 35.18}, {"w": "trời", "start": 35.18, "end": 35.38}, {"w": "nồm", "start": 35.38, "end": 35.6}, {"w": "ẩm", "start": 35.6, "end": 35.78}]}, {"index": 22, "start": 35.78, "end": 37.62, "text": "hay hạt bụi dẫn điện lọt vào,", "words": [{"w": "hay", "start": 35.78, "end": 36.02}, {"w": "hạt", "start": 36.26, "end": 36.46}, {"w": "bụi", "start": 36.46, "end": 36.74}, {"w": "dẫn", "start": 36.74, "end": 36.92}, {"w": "điện", "start": 36.92, "end": 37.14}, {"w": "lọt", "start": 37.14, "end": 37.35}, {"w": "vào,", "start": 37.35, "end": 37.62}]}, {"index": 23, "start": 37.72, "end": 38.97, "text": "điện cao áp có thể đánh xuyên", "words": [{"w": "điện", "start": 37.72, "end": 37.86}, {"w": "cao", "start": 37.86, "end": 38.06}, {"w": "áp", "start": 38.06, "end": 38.22}, {"w": "có", "start": 38.22, "end": 38.4}, {"w": "thể", "start": 38.4, "end": 38.52}, {"w": "đánh", "start": 38.52, "end": 38.7}, {"w": "xuyên", "start": 38.7, "end": 38.98}]}, {"index": 24, "start": 38.98, "end": 40.04, "text": "thẳng ra sợi dây sạc.", "words": [{"w": "thẳng", "start": 38.98, "end": 39.24}, {"w": "ra", "start": 39.24, "end": 39.46}, {"w": "sợi", "start": 39.46, "end": 39.68}, {"w": "dây", "start": 39.68, "end": 39.78}, {"w": "sạc.", "start": 39.78, "end": 40.04}]}, {"index": 25, "start": 40.28, "end": 42.07, "text": "Kiểm định của tổ chức UL", "words": [{"w": "Kiểm", "start": 40.28, "end": 40.48}, {"w": "định", "start": 40.48, "end": 40.66}, {"w": "của", "start": 41.1, "end": 41.38}, {"w": "tổ", "start": 41.38, "end": 41.6}, {"w": "chức", "start": 41.6, "end": 41.8}, {"w": "UL", "start": 41.8, "end": 42.08}]}, {"index": 26, "start": 42.08, "end": 43.97, "text": "trên 400 củ sạc nhái cho thấy", "words": [{"w": "trên", "start": 42.08, "end": 42.38}, {"w": "400", "start": 42.38, "end": 42.72}, {"w": "củ", "start": 42.72, "end": 43.04}, {"w": "sạc", "start": 43.04, "end": 43.3}, {"w": "nhái", "start": 43.3, "end": 43.54}, {"w": "cho", "start": 43.54, "end": 43.76}, {"w": "thấy", "start": 43.76, "end": 43.98}]}, {"index": 27, "start": 43.98, "end": 46.45, "text": "tới 99% trượt test cách điện.", "words": [{"w": "tới", "start": 43.98, "end": 44.24}, {"w": "99%", "start": 44.24, "end": 44.72}, {"w": "trượt", "start": 45.16, "end": 45.44}, {"w": "test", "start": 45.44, "end": 46.06}, {"w": "cách", "start": 46.06, "end": 46.2}, {"w": "điện.", "start": 46.2, "end": 46.46}]}, {"index": 28, "start": 46.46, "end": 48.54, "text": "Nhưng đừng tự cạy củ sạc ở nhà!", "words": [{"w": "Nhưng", "start": 46.46, "end": 46.68}, {"w": "đừng", "start": 47.2, "end": 47.44}, {"w": "tự", "start": 47.44, "end": 47.6}, {"w": "cạy", "start": 47.6, "end": 47.78}, {"w": "củ", "start": 47.78, "end": 47.96}, {"w": "sạc", "start": 47.96, "end": 48.24}, {"w": "ở", "start": 48.24, "end": 48.36}, {"w": "nhà!", "start": 48.36, "end": 48.54}]}, {"index": 29, "start": 49.28, "end": 50.99, "text": "Chỉ cần để ý độ đầm tay", "words": [{"w": "Chỉ", "start": 49.28, "end": 49.42}, {"w": "cần", "start": 49.42, "end": 49.64}, {"w": "để", "start": 49.64, "end": 49.84}, {"w": "ý", "start": 49.84, "end": 50.06}, {"w": "độ", "start": 50.06, "end": 50.36}, {"w": "đầm", "start": 50.36, "end": 50.8}, {"w": "tay", "start": 50.8, "end": 51.0}]}, {"index": 30, "start": 51.0, "end": 52.85, "text": "và độ nóng sau 30 phút sạc.", "words": [{"w": "và", "start": 51.0, "end": 51.22}, {"w": "độ", "start": 51.22, "end": 51.42}, {"w": "nóng", "start": 51.42, "end": 51.7}, {"w": "sau", "start": 51.7, "end": 51.92}, {"w": "30", "start": 51.92, "end": 52.18}, {"w": "phút", "start": 52.18, "end": 52.42}, {"w": "sạc.", "start": 52.6, "end": 52.86}]}, {"index": 31, "start": 52.86, "end": 55.31, "text": "Còn bạn, dùng củ sạc theo máy", "words": [{"w": "Còn", "start": 52.86, "end": 52.96}, {"w": "bạn,", "start": 52.96, "end": 53.16}, {"w": "dùng", "start": 53.34, "end": 54.34}, {"w": "củ", "start": 54.34, "end": 54.54}, {"w": "sạc", "start": 54.54, "end": 54.9}, {"w": "theo", "start": 54.9, "end": 55.04}, {"w": "máy", "start": 55.04, "end": 55.32}]}, {"index": 32, "start": 55.32, "end": 56.76, "text": "hay đã đổi sang sạc GaN rời?", "words": [{"w": "hay", "start": 55.32, "end": 55.5}, {"w": "đã", "start": 55.5, "end": 55.72}, {"w": "đổi", "start": 55.72, "end": 55.98}, {"w": "sang", "start": 55.98, "end": 56.18}, {"w": "sạc", "start": 56.18, "end": 56.46}, {"w": "GaN", "start": 56.46, "end": 56.6}, {"w": "rời?", "start": 56.6, "end": 56.76}]}];
+
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const easeOut = t => 1 - Math.pow(1 - clamp(t, 0, 1), 3);
+
+    // Clean contextual editorial tags on real-footage beats (ZERO top-center HUD pill bullets!)
+    const TAGS = [
+      { start: 7.0,  end: 10.9, text: 'Ổ ĐIỆN 220V · ÁP SUẤT CAO', bg: '#B91C1C', fg: '#FFFFFF', y: 240 },
+      { start: 11.0, end: 14.1, text: 'ĐIỆN THOẠI · CHỈ CHỊU 5V–20V', bg: '#0369A1', fg: '#FFFFFF', y: 240 },
+      { start: 14.3, end: 21.7, text: '3 LỚP BẢO VỆ · CHUẨN IEC', bg: '#0F766E', fg: '#FFFFFF', y: 240 },
+      { start: 40.3, end: 46.4, text: 'UL TEST: 397/400 TRƯỢT (99%)', bg: '#DC2626', fg: '#FFFFFF', y: 240 },
+      { start: 46.5, end: 49.2, text: 'KHÔNG TỰ CẠY VỎ 220V!', bg: '#B91C1C', fg: '#FFFFFF', y: 240 },
+      { start: 49.3, end: 52.8, text: 'ĐẦM TAY · KHÔNG NÓNG RAN', bg: '#0F766E', fg: '#FFFFFF', y: 240 },
+    ];
+
+    function drawTag(tSec) {
+      for (const tg of TAGS) {
+        if (tSec >= tg.start && tSec <= tg.end) {
+          const aIn = easeOut((tSec - tg.start) / 0.18);
+          const aOut = easeOut((tg.end - tSec) / 0.18);
+          const alpha = Math.min(aIn, aOut);
+          ctx.save();
+          ctx.globalAlpha = alpha;
+          ctx.font = '800 38px BeVietnamPro, sans-serif';
+          ctx.textBaseline = 'middle';
+          const tw = ctx.measureText(tg.text).width;
+          const bw = tw + 56, bh = 68;
+          const bx = W / 2 - bw / 2, by = tg.y - bh / 2;
+          ctx.fillStyle = 'rgba(0, 0, 0, 0.28)';
+          ctx.beginPath(); ctx.roundRect(bx, by + 5, bw, bh, 16); ctx.fill();
+          ctx.fillStyle = tg.bg;
+          ctx.beginPath(); ctx.roundRect(bx, by, bw, bh, 16); ctx.fill();
+          ctx.strokeStyle = '#FFFFFF';
+          ctx.lineWidth = 3;
+          ctx.stroke();
+          ctx.fillStyle = tg.fg;
+          ctx.textAlign = 'center';
+          ctx.fillText(tg.text, W / 2, tg.y + 1);
+          ctx.restore();
+          break;
+        }
+      }
+    }
+
+    window.renderFrame = function(tSec) {
+      ctx.clearRect(0, 0, W, H);
+      // 1. V12.2 Owner Lock: 0-3.1s Yellow Hook Title Card
+      FX.drawYellowHookCard(ctx, ['MỔ BỤNG CỦ SẠC', '50K VS 500K!'], tSec, W, H, {
+        startSec: 0.0, endSec: 3.1, fontSize: 64, bgColor: '#FFD60A', textColor: '#0A0A0A'
+      });
+
+      // 2. Contextual editorial tags on real-footage beats
+      drawTag(tSec);
+
+      // 3. V12.2 Owner Lock: 1-Line Clean Subtitles with #FFD60A active word highlight (stripAlpha: 0)
+      let activeCue = null;
+      for (const c of CUES) {
+        if (tSec >= c.start - 0.02 && tSec <= c.end + 0.04) {
+          activeCue = c;
+          break;
+        }
+      }
+      if (activeCue) {
+        FX.drawKineticSubtitleV12(ctx, activeCue, tSec, W, H, {
+          channel: 'LK',
+          highlightColor: '#FFD60A',
+          baseColor: '#FFFFFF',
+          spokenColor: '#FFFFFF',
+          stripAlpha: 0.0,
+          fontSize: 50,
+          y: Math.round(H * 0.745),
+        });
+      }
+    };
+
+    window.__V10_READY = true;
+    window.renderFrame(0);
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+{
+  "episode": "LS_NGAY_008",
+  "channel": "LS",
+  "format": "short",
+  "version": "12.3",
+  "voice_gender": "male",
+  "voice_name": "Puck",
+  "style_preset": "CLEAN_REAL_FOOTAGE_V12_3_ZERO_JITTER",
+  "cut_off_date": "20/12/2026",
+  "ls_truth_label": "ĐÃ ĐƯỢC GIẢI THÍCH",
+  "yellow_hook_card": [
+    "TÀU ĐẮM CÙ LAO CHÀM:",
+    "240.000 CỔ VẬT 500 NĂM!"
+  ],
+  "title_options": [
+    "Kho báu tàu đắm Cù Lao Chàm: 240.000 cổ vật dưới đáy biển!",
+    "Ngư dân kéo lưới trúng kho báu 500 năm dưới đáy biển Quảng Nam!",
+    "Bí ẩn tàu đắm Cù Lao Chàm: Lời giải làm rúng động giới khảo cổ!"
+  ],
+  "title_selected": "Kho báu tàu đắm Cù Lao Chàm: 240.000 cổ vật dưới đáy biển!",
+  "ending_type": "Mic-Drop Punchline",
+  "edit_archetype": 2,
+  "bgm_tone": "serious",
+  "lead_in_s": 0.14,
+  "lines": [
+    {
+      "scene_id": "B01",
+      "paragraph": 1,
+      "beat_type": "HOOK",
+      "text_display": "Ngư dân Quảng Nam kéo lưới lên không thấy cá, mà toàn chén đĩa gốm cổ — dưới đáy biển sâu 70 mét là con tàu kho báu 500 năm tuổi!",
+      "text_tts": "Ngư dân Quảng Nam kéo lưới lên không thấy cá, mà toàn chén đĩa gốm cổ, dưới đáy biển sâu bảy mươi mét là con tàu kho báu năm trăm năm tuổi!"
+    },
+    {
+      "scene_id": "B02",
+      "paragraph": 1,
+      "beat_type": "SETUP",
+      "text_display": "Nhưng đây không phải chuyện truyền thuyết — bí ẩn này đã được giải thích trọn vẹn.",
+      "text_tts": "Nhưng đây không phải chuyện truyền thuyết, bí ẩn này đã được giải thích trọn vẹn."
+    },
+    {
+      "scene_id": "B03",
+      "paragraph": 1,
+      "beat_type": "DATA_BOMB",
+      "text_display": "Từ năm 1997 đến 1999, các nhà khảo cổ Việt Nam và Đại học Oxford đã lặn xuống Cù Lao Chàm. Họ khai quật xác con tàu buôn dài 30 mét.",
+      "text_tts": "Từ năm một nghìn chín trăm chín mươi bảy đến một nghìn chín trăm chín mươi chín, các nhà khảo cổ Việt Nam và Đại học Óc phớt đã lặn xuống Cù Lao Chàm. Họ khai quật xác con tàu buôn dài ba mươi mét."
+    },
+    {
+      "scene_id": "B04",
+      "paragraph": 2,
+      "beat_type": "REVEAL",
+      "text_display": "Kết quả khiến cả thế giới sửng sốt: hơn 240.000 hiện vật gốm men lam thế kỷ 15 vẫn nguyên vẹn đến kinh ngạc.",
+      "text_tts": "Kết quả khiến cả thế giới sửng sốt, hơn hai trăm bốn mươi nghìn hiện vật gốm men lam thế kỷ mười lăm vẫn nguyên vẹn đến kinh ngạc."
+    },
+    {
+      "scene_id": "B05",
+      "paragraph": 2,
+      "beat_type": "MECHANISM",
+      "text_display": "Vì sao nằm dưới đáy biển 500 năm mà nước men vẫn sáng bóng như mới? Chính lớp bùn dày thiếu oxy ở độ sâu 70 mét đã niêm phong kho báu này.",
+      "text_tts": "Vì sao nằm dưới đáy biển năm trăm năm mà nước men vẫn sáng bóng như mới? Chính lớp bùn dày thiếu ô xy ở độ sâu bảy mươi mét đã niêm phong kho báu này."
+    },
+    {
+      "scene_id": "B06",
+      "paragraph": 2,
+      "beat_type": "TWIST",
+      "text_display": "Khoan đã — bất ngờ nhất không nằm ở giá trị hàng triệu đô, mà ở nơi sản xuất số gốm này.",
+      "text_tts": "Khoan đã, bất ngờ nhất không nằm ở giá trị hàng triệu đô, mà ở nơi sản xuất số gốm này."
+    },
+    {
+      "scene_id": "B07",
+      "paragraph": 3,
+      "beat_type": "PROOF",
+      "text_display": "Toàn bộ không phải đồ Trung Hoa, mà là gốm Chu Đậu của làng gốm Hải Dương thời Đại Việt thế kỷ 15.",
+      "text_tts": "Toàn bộ không phải đồ Trung Hoa, mà là gốm Chu Đậu của làng gốm Hải Dương thời Đại Việt thế kỷ mười lăm."
+    },
+    {
+      "scene_id": "B08",
+      "paragraph": 3,
+      "beat_type": "IMPLICATION",
+      "text_display": "Con tàu đã chứng minh Việt Nam xưa từng là công xưởng gốm xuất khẩu vang danh trên con đường tơ lụa trên biển đi tận Trung Đông.",
+      "text_tts": "Con tàu đã chứng minh Việt Nam xưa từng là công xưởng gốm xuất khẩu vang danh trên con đường tơ lụa trên biển đi tận Trung Đông."
+    },
+    {
+      "scene_id": "B09",
+      "paragraph": 3,
+      "beat_type": "PUNCHLINE",
+      "text_display": "Hàng trăm năm bị nhầm là đồ nước ngoài — con tàu đắm Cù Lao Chàm đã trả lại đúng tên cho tuyệt tác gốm Việt!",
+      "text_tts": "Hàng trăm năm bị nhầm là đồ nước ngoài, con tàu đắm Cù Lao Chàm đã trả lại đúng tên cho tuyệt tác gốm Việt!"
+    }
+  ]
+}

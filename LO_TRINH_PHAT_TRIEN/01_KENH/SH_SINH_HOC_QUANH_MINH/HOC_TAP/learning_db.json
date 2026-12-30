@@ -1,0 +1,289 @@
+{
+  "version": "12.0-V3",
+  "channel": "SH",
+  "name_vi": "Sinh Học Quanh Mình",
+  "updated_at": "2026-12-20T19:06:54",
+  "episodes_logged": [
+    {
+      "episode": "SH_S036_V11",
+      "date": "2026-12-17",
+      "score_legacy": null,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "SH_S035_V11",
+      "date": "2026-12-17",
+      "score_legacy": null,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "SH_S034_V10",
+      "date": "2026-12-14",
+      "score_legacy": null,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "SH_S033_V96",
+      "date": "2026-12-14",
+      "score_legacy": null,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "SH_S032_V96",
+      "date": "2026-12-14",
+      "score_legacy": null,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "SH_V123_ZERO_JITTER_LOCK",
+      "date": "2026-12-20",
+      "score": 8.8,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "SH-D1EFB4",
+        "SH-E6AAD0",
+        "SH-FBF5FE"
+      ],
+      "graduated_fixed": [],
+      "source": "v12_record_episode"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "SH-MD_1D6FB9",
+      "key": "MD_1D6FB9",
+      "category": "audio",
+      "title": "2 Vũ khí giữ chân độc quyền kênh `SH`",
+      "rule": "(1) **Bài test tự kiểm tra 2 giây tương tác** (`2 → 1` kèm Foley nhịp tim/phản xạ thật + ngắt nhạc `BGM_CUT`) ở đầu tập, và (2) **Thị kính hiển vi quang học tròn (`400× · NIH SEM`)** đặt nhãn phóng đại dưới vành kính (không che tế bào) để soi xuyên lớp đời thực vào ảnh hiển vi thật.",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ]
+    },
+    {
+      "id": "SH-MD_DE457B",
+      "key": "MD_DE457B",
+      "category": "pacing",
+      "title": "Nhịp thị giác 100% sống động & trần lặp hình",
+      "rule": "Dùng ≥ 80–100% ảnh thật HD + tối thiểu 2–3 video clip quay thật 24 fps, cắt chủ động trung bình `1,8–2,5s/nhịp`, **tối đa 2 lần xuất hiện/ảnh**, và cắt sạch thành khung đơn nếu ảnh khoa học gốc dạng ghép nhiều ô (ví dụ ảnh 2×2).",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ]
+    },
+    {
+      "id": "SH-MD_B55BB0",
+      "key": "MD_B55BB0",
+      "category": "culture",
+      "title": "Sàng lọc tư liệu bằng mắt thật & tối ưu bố cục chữ theo ảnh",
+      "rule": "Luôn loại sớm clip tối/nhòe/lệch bối cảnh phương Tây; khi ảnh nền có biển hiệu Việt Nam (như phố đi bộ) hoặc gương mặt trẻ em/mũ bảo hiểm ở phần trên, chủ động dời chữ lớn vào dải tối sạch (hoặc nhấc lên vùng thoáng) để không đè chủ thể.",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ]
+    },
+    {
+      "id": "SH-MD_1ECF31",
+      "key": "MD_1ECF31",
+      "category": "thumbnail",
+      "title": "Ưu tiên độ rõ ràng ngay giây đầu Thumbnail & Hook",
+      "rule": "Chạy **clip quay thật 24 fps cận cảnh hành động chính sáng rõ ngay `0–2s`** (không cần làm mờ nền mở đầu); trên Thumbnail đặt chủ thể đời thực Việt Nam sạch logo nối trực tiếp bằng mũi tên bút dạ sang vòng kính hiển vi `400×`, và luôn đợi mép gạt Split-Wipe đi qua `> 75%` màn hình mới bật chữ tiêu đề lớn.",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ]
+    },
+    {
+      "id": "SH-MD_63227A",
+      "key": "MD_63227A",
+      "category": "audio",
+      "title": "Khớp 100% giữa tai nghe và mắt thấy (V12.0 Khóa 1 Model TTS Duy Nhất)",
+      "rule": "Dùng giọng nữ `Aoede` (`gemini-3.1-flash-tts-preview --mode paragraph`, tốc độ tự nhiên `4,10–4,75 từ/giây`, khóa 1 model duy nhất cả tập; chỉ dùng `VieNeu-TTS v3 Turbo ⭐ Ngọc Huyền T=0.52` dự phòng toàn bài khi mất API). Giữ nguyên nhịp thở dấu phẩy/câu tự nhiên, không đọc liên thanh và kết hợp nhạc nền không lời hợp tông + Foley thật.",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ]
+    },
+    {
+      "id": "SH-MD_11D3CE",
+      "key": "MD_11D3CE",
+      "category": "culture",
+      "title": "Tỷ lệ Tri-Layer Hybrid `~55–60%` Quay thật + `~35–40%` Mô hình Photoreal X-Ray (`V12.0`)",
+      "rule": "Đan xen clip quay thật 1080p/4K (ưu tiên bối cảnh châu Á/Việt Nam hoặc cận cảnh vật thể trung tính) với mô hình sinh học sắc nét & ảnh hiển vi SEM thật (crop sát `getbbox()` cho cutout 2.5D); **không lặp meme phương Tây** (`meme_cat_shocked`, cô gái tóc xù Tây) và kiểm chặt không tràn chữ mép khung.",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ]
+    },
+    {
+      "id": "SH-YT_SHORT_OVER_60S",
+      "key": "YT_SHORT_OVER_60S",
+      "category": "pacing",
+      "title": "Khóa thời lượng Shorts 48–58s (đang có 8/9 tập > 61s)",
+      "rule": "Dữ liệu kênh thật cho thấy các Short 65–75s tụt view rõ rệt so với tập ≤ 60s. Ép kịch bản gọn 205–235 từ, cắt nhịp gãy gọn đúng 48–58s để bật Seamless Loop!",
+      "status": "HARD_BLOCK",
+      "severity": "HIGH",
+      "source": "youtube_crawl",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "yt_crawl:2026-12-17"
+      ]
+    },
+    {
+      "id": "SH-YT_LOW_COMMENTS",
+      "key": "YT_LOW_COMMENTS",
+      "category": "script",
+      "title": "Bật Bẫy Bình Luận 2 Phe (Identity Split) ở 1,5s cuối",
+      "rule": "Kênh thật đang gần như 0 bình luận; bỏ câu kết đóng/kêu gọi sáo rỗng, thay bằng 1 câu hỏi chia 2 phe trực diện gắn trải nghiệm đời thực (VD: 'Phe A hay Phe B?') để kéo comment tự nhiên.",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "youtube_crawl",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "yt_crawl:2026-12-17"
+      ]
+    },
+    {
+      "id": "SH-YT_WINNING_FORMULA",
+      "key": "YT_WINNING_FORMULA",
+      "category": "youtube_data",
+      "title": "Nhân bản công thức thắng (1199.0 view/ngày)",
+      "rule": "Video 'Uống một ngụm bia đã đỏ bừng mặt: không phải nhóm máu tốt!' đang kéo 1199.0 view/ngày (1,199 view) — ưu tiên các chủ đề sát đời sống Việt Nam, có con số/nghịch lý trực diện tương tự để nhân đà đề xuất.",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "youtube_crawl",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "yt_crawl:2026-12-17"
+      ]
+    },
+    {
+      "id": "SH-FBF5FE",
+      "key": null,
+      "category": "tech",
+      "title": "V12.3 Zero-Jitter: Render đồng bộ canvas.toDataURL + intra-only (-g 1 -bf 0)",
+      "rule": "BẮT BUỘC render mọi cảnh <canvas> bằng render_parallel_v12.mjs V12.3 (đọc đồng bộ canvas.toDataURL, cấm Page.captureScreenshot bất đồng bộ & cấm -c:v copy nối chunk B-frame)",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "SH_V123_ZERO_JITTER_LOCK"
+      ]
+    },
+    {
+      "id": "SH-D1EFB4",
+      "key": null,
+      "category": "visual",
+      "title": "V12.3 Zero-Jitter: Bản đồ/giấy nền 2x supersampled offscreen & Fixed-Anchor Typography",
+      "rule": "Pre-render bản đồ/nền giấy lên offscreen canvas 2x (imageSmoothingQuality='high') để zoom/pan mượt 0 rung nét, và khóa tọa độ cố định cho số liệu (cấm số chạy giật đơn vị sang trái/phải)",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "SH_V123_ZERO_JITTER_LOCK"
+      ]
+    },
+    {
+      "id": "SH-E6AAD0",
+      "key": null,
+      "category": "tech",
+      "title": "V12.3 Pre-Delivery Smoothness Audit bắt buộc qua qa_check.py --video",
+      "rule": "Trước khi đóng gói Đợt 5/5 trên cả 10 kênh, bắt buộc vượt cổng V12.3 Zero-Jitter trong qa_check.py --video xác nhận 0 khung hình đứng lặp (frozen duplicate frames) trong các cảnh chuyển động",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "SH_V123_ZERO_JITTER_LOCK"
+      ]
+    }
+  ],
+  "youtube_signals": {
+    "crawled_at": "2026-12-17T19:57:42",
+    "my_channel_url": "https://www.youtube.com/@sinhhocquanhminhh",
+    "own_videos_count": 9,
+    "shorts_count": 9,
+    "longs_count": 0,
+    "shorts_median_views": 106,
+    "longs_median_views": 0,
+    "winning_video": {
+      "title": "Uống một ngụm bia đã đỏ bừng mặt: không phải nhóm máu tốt!",
+      "views": 1199,
+      "views_per_day": 1199.0,
+      "format": "SHORT"
+    },
+    "fastest_video": {
+      "title": "Uống một ngụm bia đã đỏ bừng mặt: không phải nhóm máu tốt!",
+      "views": 1199,
+      "views_per_day": 1199.0,
+      "format": "SHORT"
+    },
+    "competitor_top_outlier": {
+      "competitor": "Kiến Thức Thú Vị Official",
+      "ratio": 4.25,
+      "views": 506979,
+      "title": "Phân biệt các loại dây sạc Type C thật giả",
+      "url": "https://www.youtube.com/watch?v=sxTT7oqL34w"
+    },
+    "bottlenecks": [
+      "8/9 Shorts dài > 61s làm hụt retention.",
+      "Bình luận rất thấp (0.0/video) — cần kích hoạt kết tranh luận Identity Split."
+    ]
+  }
+}

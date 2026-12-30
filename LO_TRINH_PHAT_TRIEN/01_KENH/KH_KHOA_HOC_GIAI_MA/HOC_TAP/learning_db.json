@@ -1,0 +1,816 @@
+{
+  "version": "12.0-V3",
+  "channel": "KH",
+  "name_vi": "Khoa Học Giải Mã",
+  "updated_at": "2026-12-21T15:32:46",
+  "episodes_logged": [
+    {
+      "episode": "KH_LONG_10_V11",
+      "date": "2026-12-16",
+      "score_legacy": 9.8,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "KH_NGAY_019_V11",
+      "date": "2026-12-15",
+      "score_legacy": 9.8,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "KH_NGAY_018_V11",
+      "date": "2026-12-15",
+      "score_legacy": 9.9,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "KH_NGAY_018_V105",
+      "date": "2026-12-15",
+      "score_legacy": null,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "KH_NGAY_017_V105",
+      "date": "2026-12-15",
+      "score_legacy": 9.8,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "KH_NGAY_016_V105",
+      "date": "2026-12-15",
+      "score_legacy": 9.8,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "KH_NGAY_015_V105",
+      "date": "2026-12-15",
+      "score_legacy": 9.7,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "KH_LONG_09_V104",
+      "date": "2026-12-15",
+      "score_legacy": 9.8,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "KH_NGAY_014_V104",
+      "date": "2026-12-15",
+      "score_legacy": 9.8,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "KH_NGAY_014_V103",
+      "date": "2026-12-15",
+      "score_legacy": null,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "KH_LONG_09_V10",
+      "date": "2026-12-15",
+      "score_legacy": 9.8,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "KH_NGAY_013_V10",
+      "date": "2026-12-14",
+      "score_legacy": 9.8,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "KH_NGAY_012_V10",
+      "date": "2026-12-14",
+      "score_legacy": 9.7,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "KH_NGAY_011_V95",
+      "date": "2026-12-13",
+      "score_legacy": 8.9,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "KH_NGAY_008_V96",
+      "date": "2026-12-14",
+      "score_legacy": 9.4,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "KH_NGAY_009_V96",
+      "date": "2026-12-14",
+      "score_legacy": 9.6,
+      "source": "migrated_md"
+    },
+    {
+      "episode": "KH_NGAY_021_V12",
+      "date": "2026-12-17",
+      "score": 8.6,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "KH-B99D96",
+        "KH-D71104",
+        "KH-E2940B"
+      ],
+      "graduated_fixed": [],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "KH_LONG_11_V12",
+      "date": "2026-12-18",
+      "score": 8.4,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "KH-001A0A",
+        "KH-6F6517",
+        "KH-E64E1F"
+      ],
+      "graduated_fixed": [],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "KH_V123_ZERO_JITTER_LOCK",
+      "date": "2026-12-20",
+      "score": 8.8,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "KH-D1EFB4",
+        "KH-E6AAD0",
+        "KH-FBF5FE"
+      ],
+      "graduated_fixed": [
+        "KH-MD_7396FA",
+        "KH-MD_DF1B7F",
+        "KH-MD_E51AAC",
+        "KH-MD_30CDDA",
+        "KH-MD_0C7C12",
+        "KH-MD_21F5B9"
+      ],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "KH_NGAY_022_V12",
+      "date": "2026-12-21",
+      "score": 8.5,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "KH-2941DE",
+        "KH-E1F8B5",
+        "KH-EB7774"
+      ],
+      "graduated_fixed": [
+        "KH-E2940B",
+        "KH-B99D96",
+        "KH-D71104"
+      ],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "KH_NGAY_023_V12",
+      "date": "2026-12-21",
+      "score": 8.6,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "KH-317158",
+        "KH-82DEBF",
+        "KH-D18D4B"
+      ],
+      "graduated_fixed": [
+        "KH-001A0A",
+        "KH-6F6517",
+        "KH-E64E1F"
+      ],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "KH_NGAY_024_V12",
+      "date": "2026-12-21",
+      "score": 8.7,
+      "flaws_count": 3,
+      "flaw_ids": [
+        "KH-A33D2D",
+        "KH-E6FECC",
+        "KH-FAF6ED"
+      ],
+      "graduated_fixed": [
+        "KH-FBF5FE",
+        "KH-D1EFB4",
+        "KH-E6AAD0"
+      ],
+      "source": "v12_record_episode"
+    },
+    {
+      "episode": "KH_LONG_12_V12",
+      "date": "2026-12-21",
+      "score": 8.4,
+      "flaws_count": 4,
+      "flaw_ids": [
+        "KH-3F5C4E",
+        "KH-7BBA92",
+        "KH-860FF3",
+        "KH-CF4F9C"
+      ],
+      "graduated_fixed": [
+        "KH-2941DE",
+        "KH-EB7774",
+        "KH-E1F8B5"
+      ],
+      "source": "v12_record_episode"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "KH-MD_7396FA",
+      "key": "MD_7396FA",
+      "category": "pacing",
+      "title": "Kỹ thuật ghép FFmpeg & CFR chuẩn (Chứng thực `KH_LONG_10`)",
+      "rule": "Khi ghép overlay PNG RGBA lên clip thật luôn dùng `-loop 1 -framerate 24 -i ovr.png` (KHÔNG đặt `shortest=1`), ép CFR `-vf fps=24,format=yuv420p -r 24` trước khi nối; với Long `16:9`, săn đủ `≥ 50` clip thật `1080p–4K` + `≥ 20` ảnh `2K–5K` (lọc sạch CGI/3D) để đạt `0 FAIL · 0 WARN`.",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "KH-MD_DF1B7F",
+      "key": "MD_DF1B7F",
+      "category": "visual",
+      "title": "Đồ họa Vật lý PBR Chân thực (`photoreal_model_kit_v106.js`)",
+      "rule": "Bọc trực tiếp ảnh chụp thật vào vật thể chuyển động (vd vân cắt đôi viên mưa đá thật), dùng mây thể tích nhiều lớp bóng mềm, phân bố hạt phun phi-tương-quan (`seed` tách khỏi `spread`), bọc nhãn ngoài cỡ lớn cho `drawAnalogPressureGauge`, và giữ tối thiểu 1 cú Match-Cut hình học + 1 Kính lúp quang học có kết cấu nền phủ kín mặt kính.",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "KH-MD_E51AAC",
+      "key": "MD_E51AAC",
+      "category": "audio",
+      "title": "Ánh sáng, Nhạc nền & Bản sắc Việt Nam (`KH`)",
+      "rule": "Chọn nhạc không lời hiện đại đúng tông khoa học–đời sống (**CẤM nhạc hoạt hình rượt đuổi kiểu *Run Amok* cho chủ đề thiên tai/nghiêm túc**, tránh pumping sidechain đè giọng); loại sạch clip stock người Tây/cánh đồng máy gặt lạc đề, ưu tiên cận cảnh vật thể/bối cảnh Việt Nam và luôn kiểm tọa độ `crop=1080:1920:x:0` trúng tâm chủ thể.",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "KH-MD_30CDDA",
+      "key": "MD_30CDDA",
+      "category": "audio",
+      "title": "Độ mượt giọng `Orus` & Thời lượng vàng Shorts `56–59s`",
+      "rule": "Giữ kịch bản Shorts `~230–245` từ (`≤ 26` từ/beat), nghe kiểm âm 100% để bắt sống lỗi trôi giọng Nam hoặc lặp cụm từ trong `--mode paragraph` rồi thu lại riêng đoạn lỗi; không viết phiên âm kiểu `X-` (`Xten-phót`) khiến máy đọc sai.",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "KH-MD_0C7C12",
+      "key": "MD_0C7C12",
+      "category": "tech",
+      "title": "Khớp tuyệt đối số liệu giữa Tai nghe – Tiêu đề – Mô hình",
+      "rule": "Con số đọc, chữ bật màn hình và thanh/đồng hồ chạy animation phải khớp 100%; mã hóa dấu ngoặc `()` thành `%28...%29` trong URL Wikimedia để không gãy link Markdown.",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "KH-MD_21F5B9",
+      "key": "MD_21F5B9",
+      "category": "pacing",
+      "title": "Kết thúc Shorts V12.0 giữ chân tối đa",
+      "rule": "Thay hộp Outro chào kết kiểu cũ bằng **Seamless Loop** hoặc câu tranh luận sắc gọn 1,5s (không dán emoji trơ ở góc trên phải làm watermark).",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "migrated_md",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "BAI_HOC_KENH.md#Sec1"
+      ],
+      "fixed_at": "2026-12-20"
+    },
+    {
+      "id": "KH-YT_SHORT_OVER_60S",
+      "key": "YT_SHORT_OVER_60S",
+      "category": "pacing",
+      "title": "Khóa thời lượng Shorts 48–58s (đang có 7/10 tập > 61s)",
+      "rule": "Dữ liệu kênh thật cho thấy các Short 65–75s tụt view rõ rệt so với tập ≤ 60s. Ép kịch bản gọn 205–235 từ, cắt nhịp gãy gọn đúng 48–58s để bật Seamless Loop!",
+      "status": "HARD_BLOCK",
+      "severity": "HIGH",
+      "source": "youtube_crawl",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "yt_crawl:2026-12-17"
+      ]
+    },
+    {
+      "id": "KH-YT_LOW_COMMENTS",
+      "key": "YT_LOW_COMMENTS",
+      "category": "script",
+      "title": "Bật Bẫy Bình Luận 2 Phe (Identity Split) ở 1,5s cuối",
+      "rule": "Kênh thật đang gần như 0 bình luận; bỏ câu kết đóng/kêu gọi sáo rỗng, thay bằng 1 câu hỏi chia 2 phe trực diện gắn trải nghiệm đời thực (VD: 'Phe A hay Phe B?') để kéo comment tự nhiên.",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "youtube_crawl",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "yt_crawl:2026-12-17"
+      ]
+    },
+    {
+      "id": "KH-YT_LONG_CTR_GAP",
+      "key": "YT_LONG_CTR_GAP",
+      "category": "thumbnail",
+      "title": "Đột phá CTR Video Dài & Gắn Cầu Nối Related Video từ Shorts",
+      "rule": "Video Long '1 tấn không khí đè lên vai bạn: giải mã áp' có Like 17.39% (nội dung tốt) nhưng chỉ 23 view → tập trung tăng độ sốc thị giác Thumbnail 16:9 (1–3 chữ lớn) và gắn Related Video kéo traffic từ Shorts.",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "youtube_crawl",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "yt_crawl:2026-12-17"
+      ]
+    },
+    {
+      "id": "KH-YT_WINNING_FORMULA",
+      "key": "YT_WINNING_FORMULA",
+      "category": "youtube_data",
+      "title": "Nhân bản công thức thắng (955.0 view/ngày)",
+      "rule": "Video 'Bí mật nồi phở hầm 12 tiếng trong vắt: sai nhiệt là đục!' đang kéo 955.0 view/ngày (955 view) — ưu tiên các chủ đề sát đời sống Việt Nam, có con số/nghịch lý trực diện tương tự để nhân đà đề xuất.",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "youtube_crawl",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "yt_crawl:2026-12-17"
+      ]
+    },
+    {
+      "id": "KH-E2940B",
+      "key": null,
+      "category": "visual",
+      "title": "Chênh sáng gắt đêm->giấy sáng ở mốc 4,5s->9,6s (luma 42->198)",
+      "rule": "Khi nối từ clip đêm tối sang thẻ Reaction Meme, dùng nền ảnh đêm làm dịu thay vì giấy sáng luma 200 để tránh giật mắt",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "KH_NGAY_021_V12"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "KH-B99D96",
+      "key": null,
+      "category": "visual",
+      "title": "Ảnh sạc ở B08-B09 là cổng sạc ô tô điện thay vì xe máy điện nhà ống VN",
+      "rule": "Ưu tiên săn ảnh/clip cận cảnh xe máy điện 2 bánh và ổ cắm tường Việt Nam sát kịch bản thay vì cổng sạc ô tô điện",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "KH_NGAY_021_V12"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "KH-D71104",
+      "key": null,
+      "category": "tech",
+      "title": "Lệch chữ ký đồng bộ window.renderFrame(tSec) trên render_parallel_v12.mjs",
+      "rule": "Mọi HTML5 Canvas scene dùng render_parallel_v12.mjs bắt buộc preload toàn bộ ảnh vào RAM trước khi gán window.renderFrame(tSec) đồng bộ",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "evidence": [
+        "KH_NGAY_021_V12"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "KH-001A0A",
+      "key": null,
+      "category": "visual",
+      "title": "Chênh sáng gắt khi cắt từ clip bếp tối sang PBR nền giấy sáng",
+      "rule": "Chèn crossfade/dissolve 0.35s hoặc nâng nhẹ shadow clip bếp tối trước khi cắt sang PBR nền sáng #F6F4EE",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "evidence": [
+        "KH_LONG_11_V12"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "KH-6F6517",
+      "key": null,
+      "category": "tech",
+      "title": "Thiếu clip quay thật đặc thù bánh chưng lá dong & nhà thùng Phú Quốc",
+      "rule": "Săn thêm video Wikimedia Commons / SEA CC0 cho món Việt đặc thù thay vì phụ thuộc ảnh tĩnh & clip bếp tổng quát",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "evidence": [
+        "KH_LONG_11_V12"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "KH-E64E1F",
+      "key": null,
+      "category": "audio",
+      "title": "BGM vòng mix 1 (-28.5 dB) hơi nổi bass dưới giọng đọc 11 phút",
+      "rule": "Khóa mặc định BGM Long ở -34 dB RMS + EQ highpass 120Hz / lowpass 8500Hz / -2.5dB @ 2.2kHz ngay từ lần mix 1",
+      "status": "VERIFIED_FIXED",
+      "severity": "LOW",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "evidence": [
+        "KH_LONG_11_V12"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "KH-FBF5FE",
+      "key": null,
+      "category": "tech",
+      "title": "V12.3 Zero-Jitter: Render đồng bộ canvas.toDataURL + intra-only (-g 1 -bf 0)",
+      "rule": "BẮT BUỘC render mọi cảnh <canvas> bằng render_parallel_v12.mjs V12.3 (đọc đồng bộ canvas.toDataURL, cấm Page.captureScreenshot bất đồng bộ & cấm -c:v copy nối chunk B-frame)",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "KH_V123_ZERO_JITTER_LOCK"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "KH-D1EFB4",
+      "key": null,
+      "category": "visual",
+      "title": "V12.3 Zero-Jitter: Bản đồ/giấy nền 2x supersampled offscreen & Fixed-Anchor Typography",
+      "rule": "Pre-render bản đồ/nền giấy lên offscreen canvas 2x (imageSmoothingQuality='high') để zoom/pan mượt 0 rung nét, và khóa tọa độ cố định cho số liệu (cấm số chạy giật đơn vị sang trái/phải)",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "KH_V123_ZERO_JITTER_LOCK"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "KH-E6AAD0",
+      "key": null,
+      "category": "tech",
+      "title": "V12.3 Pre-Delivery Smoothness Audit bắt buộc qua qa_check.py --video",
+      "rule": "Trước khi đóng gói Đợt 5/5 trên cả 10 kênh, bắt buộc vượt cổng V12.3 Zero-Jitter trong qa_check.py --video xác nhận 0 khung hình đứng lặp (frozen duplicate frames) trong các cảnh chuyển động",
+      "status": "VERIFIED_FIXED",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "evidence": [
+        "KH_V123_ZERO_JITTER_LOCK"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "KH-2941DE",
+      "key": null,
+      "category": "tech",
+      "title": "Clip Pixabay 25fps mã hóa lại 30fps gây trùng khung mỗi khung thứ 6 (clip_02_electric_arc_sparks.mp4)",
+      "rule": "Mọi clip B-roll stock từ Pixabay khi ghép 30fps bắt buộc lọc qua mpdecimate + setpts=N/(30*TB) để loại bỏ khung trùng có sẵn trong nguồn gốc",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "KH_NGAY_022_V12"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "KH-EB7774",
+      "key": null,
+      "category": "audio",
+      "title": "Beat B02 (5.57-10.55s) hơi nhanh nhẹ (5.82 w/s, 1 WARN trên qa_check.py) và phải chạy…",
+      "rule": "Giữ câu B02 gọn dưới 22 từ để tốc độ nói tự nhiên nằm gọn 4.2-4.8 w/s (0 WARN) và theo dõi hạn mức API 3.1 trước giờ thu",
+      "status": "VERIFIED_FIXED",
+      "severity": "LOW",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "KH_NGAY_022_V12"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "KH-E1F8B5",
+      "key": null,
+      "category": "visual",
+      "title": "Clip mây sấm sét ban đêm (clip_06_lightning_clouds.mp4) lẫn trong video ban ngày gây cảnh báo nền tối &…",
+      "rule": "Sàng lọc độ sáng trung bình (luma) của mọi clip B-roll ngay từ Đợt 2/5, không trộn clip trời tối đen vào chuỗi cảnh ban ngày sáng",
+      "status": "VERIFIED_FIXED",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 3,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "KH_NGAY_022_V12"
+      ],
+      "fixed_at": "2026-12-21"
+    },
+    {
+      "id": "KH-317158",
+      "key": null,
+      "category": "audio",
+      "title": "Gemini TTS Puck vòng 1 bị trôi sang giọng nữ ở Đoạn 1 (0:00-0:11) dù cấu hình male",
+      "rule": "Luôn nghe kiểm âm 100% từ giây 0:00 để bắt lỗi trôi giới tính đoạn mở đầu và thu lại ngay bằng --reuse-lines",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "KH_NGAY_023_V12"
+      ]
+    },
+    {
+      "id": "KH-82DEBF",
+      "key": null,
+      "category": "visual",
+      "title": "Chênh sáng gắt từ mô hình M01 nền giấy sáng (13.4s luma 227) sang clip than hồng tối (18.0s luma 52, 1 WARN…",
+      "rule": "Chèn 0.25s xfade hoặc cảnh chuyển trung gian độ sáng trung bình giữa mô hình nền giấy trắng và clip lửa/than tối",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "KH_NGAY_023_V12"
+      ]
+    },
+    {
+      "id": "KH-D18D4B",
+      "key": null,
+      "category": "tech",
+      "title": "2 cảnh pan ảnh tĩnh độ phân giải cao (pan_s04, pan_s09) bị timeout khi chạy 4 worker Chrome song song trên…",
+      "rule": "Ưu tiên dùng PIL Image.Transform.AFFINE (64-bit float BICUBIC) trực tiếp cho các cảnh pan/zoom ảnh tĩnh thay vì nạp base64 JPEG lớn vào 4 Chrome worker",
+      "status": "ACTIVE",
+      "severity": "LOW",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 2,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "KH_NGAY_023_V12"
+      ]
+    },
+    {
+      "id": "KH-E6FECC",
+      "key": null,
+      "category": "audio",
+      "title": "Beat B04 (17.76-22.97s) có tốc độ ước lượng 5.57 w/s (1 WARN trên qa_check.py) và cụm 'chảo dầu ngập' ở 0:43…",
+      "rule": "Rút gọn câu dài trên 22 từ xuống <= 20 từ và thêm dấu phẩy nhẹ trước cụm danh từ dài để đạt 0 WARN tuyệt đối",
+      "status": "ACTIVE",
+      "severity": "LOW",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "KH_NGAY_024_V12"
+      ]
+    },
+    {
+      "id": "KH-FAF6ED",
+      "key": null,
+      "category": "visual",
+      "title": "Clip chảo chiên B01b/B04a (clip_01_pan_frying_oil.mp4) là xào rau trong chảo dầu thay vì cuốn nem rán thật…",
+      "rule": "Ưu tiên săn hoặc quay clip macro nem rán/chả giò ngập dầu vàng thật để sát bối cảnh bếp Việt 100%",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "KH_NGAY_024_V12"
+      ]
+    },
+    {
+      "id": "KH-A33D2D",
+      "key": null,
+      "category": "pacing",
+      "title": "Tổng thời lượng 46.93s hơi ngắn hơn nhẹ so với sàn 48s vàng của kênh KH (dù vẫn cực gọn và giữ chân tốt)",
+      "rule": "Giữ kịch bản Shorts 220-230 từ (~50-54s) để nằm trọn trong vùng 48-58s",
+      "status": "ACTIVE",
+      "severity": "LOW",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 1,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "KH_NGAY_024_V12"
+      ]
+    },
+    {
+      "id": "KH-7BBA92",
+      "key": null,
+      "category": "audio",
+      "title": "Gemini TTS 429 quota buộc chuyển VieNeu-TTS cục bộ",
+      "rule": "Với tập Long >10 phút cần dự trù quota Gemini hoặc chạy tập Long trước khi xả nhiều tập Short trong ngày để giữ biểu cảm Sawtooth Re-Hook tối đa",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "KH_LONG_12_V12"
+      ]
+    },
+    {
+      "id": "KH-860FF3",
+      "key": null,
+      "category": "pacing",
+      "title": "Nhịp đọc trung bình 4.68 w/s và B32 đạt 5.33 w/s hơi nhanh cho video Long 10 phút",
+      "rule": "Chèn dấu ngắt thở nhẹ hơn ở các câu liệt kê con số kỹ thuật khi tổng hợp VieNeu-TTS để giữ nhịp 4.2-4.5 w/s dễ nghe hơn",
+      "status": "ACTIVE",
+      "severity": "LOW",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "KH_LONG_12_V12"
+      ]
+    },
+    {
+      "id": "KH-3F5C4E",
+      "key": null,
+      "category": "tech",
+      "title": "Cờ -shortest trong FFmpeg cắt cụt 3.1s cuối khi mux kèm Soft CC mov_text ngắn hơn audio",
+      "rule": "Tuyệt đối KHÔNG dùng -shortest khi mux thêm phụ đề mềm .srt cho Long — khóa cứng bằng -t <exact_audio_dur>",
+      "status": "ACTIVE",
+      "severity": "HIGH",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "KH_LONG_12_V12"
+      ]
+    },
+    {
+      "id": "KH-CF4F9C",
+      "key": null,
+      "category": "visual",
+      "title": "Chênh sáng giữa mô hình nền giấy sáng (luma ~230) và cảnh đường phố râm/mưa (luma ~65) do cấm fade-to-black",
+      "rule": "Khi dựng Long có nền giấy sáng, ưu tiên clip ban ngày sáng hơn ở các điểm cắt liền kề mô hình hoặc dùng fade màu giấy #F5F3EC thay vì fade đen",
+      "status": "ACTIVE",
+      "severity": "MEDIUM",
+      "source": "episode_critique",
+      "occurrences": 1,
+      "clean_streak": 0,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "evidence": [
+        "KH_LONG_12_V12"
+      ]
+    }
+  ],
+  "youtube_signals": {
+    "crawled_at": "2026-12-17T19:56:56",
+    "my_channel_url": "https://www.youtube.com/@khoahocgiaimax",
+    "own_videos_count": 13,
+    "shorts_count": 10,
+    "longs_count": 3,
+    "shorts_median_views": 882,
+    "longs_median_views": 85,
+    "winning_video": {
+      "title": "Landmark 81 cao 461m gặp bão có lắc lư không?",
+      "views": 1571,
+      "views_per_day": 785.5,
+      "format": "SHORT"
+    },
+    "fastest_video": {
+      "title": "Bí mật nồi phở hầm 12 tiếng trong vắt: sai nhiệt là đục!",
+      "views": 955,
+      "views_per_day": 955.0,
+      "format": "SHORT"
+    },
+    "competitor_top_outlier": {
+      "competitor": "Veritasium",
+      "ratio": 7.02,
+      "views": 25323727,
+      "title": "I finally saw quantum physics with my own eyes... (It's spookier than I expected)",
+      "url": "https://www.youtube.com/watch?v=KfODG5REyss"
+    },
+    "bottlenecks": [
+      "7/10 Shorts dài > 61s làm hụt retention.",
+      "Bình luận rất thấp (0.2/video) — cần kích hoạt kết tranh luận Identity Split.",
+      "Long '1 tấn không khí đè lên vai bạn: giải mã …' Like 17.39% nhưng mới 23 view → nút thắt CTR & Related Video."
+    ]
+  }
+}

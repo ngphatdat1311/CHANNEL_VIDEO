@@ -1,0 +1,3 @@
+World of Algorithms — visualizing the algorithms, data structures, and AI logic running behind every screen you touch. No coding background required — just curiosity.
+• New Shorts: Mon, Wed, Fri · Deep-Dive Algorithm Documentaries: Odd-week Sundays.
+Note: Computer science education only; no hacking, exploitation, or unauthorized security tutorials.

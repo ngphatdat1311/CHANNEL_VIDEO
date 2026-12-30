@@ -1,0 +1,58 @@
+{
+  "version": "12.0-V3",
+  "channel_code": "TC",
+  "name_vi": "Tiền Bạc Dễ Hiểu",
+  "name_en": "Money Made Clear",
+  "monetization_track": "YPP",
+  "sdk_family": "EXPLAINER_SATIRE",
+  "studio_identity": "Editorial Paper Collage × CapCut Satire Edit",
+  "voice_profile": {
+    "primary_engine": "gemini",
+    "gemini_voice": "Puck",
+    "gemini_acting_vi": "Giọng nam 29 tuổi sắc sảo, duyên dáng và gần gũi như người anh ngồi cà phê bật mí mánh tiền bạc (~3.9 từ/giây): nhấn mạnh sắc nét ở con số mất tiền và cú lật, có nhịp dừng hài hước sâu cay cho người nghe thấm, cực rõ chữ và có đầu có đuôi.",
+    "vieneu_preset": "Minh Triết",
+    "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/TC_ref.wav",
+    "vieneu_temp": 0.52,
+    "gender": "male",
+    "tts_mode": "paragraph",
+    "fallback_engine": "vieneu"
+  },
+  "audio_mix_v12": {
+    "family": "EXPLAINER_SATIRE",
+    "mood": "Smart editorial jazz/lo-fi podcast groove (calm confidence)",
+    "bgm_db": -16.0,
+    "bgm_eq_cut_hz": 2300,
+    "bgm_eq_cut_db": -3.2,
+    "sc_threshold": 0.045,
+    "sc_ratio": 1.6,
+    "sc_attack_ms": 28,
+    "sc_release_ms": 370,
+    "subtitle_highlight_hex": "#FACC15"
+  },
+  "color_system": {
+    "bg": "#EFE9DC",
+    "surface": "#161616",
+    "ink": "#141414",
+    "primary": "#C89B3C",
+    "accent": "#C81E1E"
+  },
+  "paths": {
+    "shared_engine_root": "../../02_HE_THONG",
+    "constitution": "../../02_HE_THONG/rules/V12_MASTER_CONSTITUTION.md",
+    "roadmap_master_json": "../../02_HE_THONG/roadmap/05_TC_500.json",
+    "cooldown_state_file": "../../02_HE_THONG/state_per_channel/cooldown_TC.json",
+    "dam_sqlite": "../../02_HE_THONG/state_per_channel/asset_dam_v12.sqlite",
+    "upload_delivery_dir": "SAN_PHAM_DANG",
+    "technical_vault_dir": "../../04_LUU_TRU/HO_SO_KY_THUAT/TC",
+    "learning_dir": "HOC_TAP"
+  },
+  "delivery_policy": {
+    "upload_dir_files": [
+      "video.mp4",
+      "thumbnail.png (or thumbnail_A/B/C.png for Long)",
+      "noi_dung_dang.txt"
+    ],
+    "safe_to_delete_after_upload": true,
+    "technical_vault_preserves_copyright_forever": true
+  }
+}

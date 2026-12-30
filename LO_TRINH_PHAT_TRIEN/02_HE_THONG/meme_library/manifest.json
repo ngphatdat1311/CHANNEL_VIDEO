@@ -1,0 +1,4044 @@
+{
+  "version": "12.0",
+  "updated": "2026-12-17",
+  "policy": "100% YouTube Copyright-Safe Tier-1 Creator Library (88 Microsoft Fluent Emoji 3D MIT + 60 Channel-Exclusive Die-Cut Stickers + 32 Context-Tagged Reaction Memes). Mandatory 3-episode anti-repeat cooldown via asset_cooldown_v11.py!",
+  "counts": {
+    "emoji_3d": 88,
+    "stickers_v11": 180,
+    "reaction_clips_and_cards": 31,
+    "legacy_stickers_deprecated": 8,
+    "total_active_v12": 299
+  },
+  "emoji_3d": [
+    {
+      "id": "e3d_exploding_head",
+      "file": "emoji_3d/e3d_exploding_head.png",
+      "category": "shock",
+      "label_vi": "Nổ não / Quá đỉnh",
+      "channels": [
+        "KH",
+        "TT",
+        "LK",
+        "SH",
+        "TC"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Exploding%20head/3D/exploding_head_3d.png"
+    },
+    {
+      "id": "e3d_astonished",
+      "file": "emoji_3d/e3d_astonished.png",
+      "category": "shock",
+      "label_vi": "Sốc nặng / Há hốc",
+      "channels": [
+        "KH",
+        "LS",
+        "SH",
+        "TC",
+        "TN"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Astonished%20face/3D/astonished_face_3d.png"
+    },
+    {
+      "id": "e3d_face_screaming",
+      "file": "emoji_3d/e3d_face_screaming.png",
+      "category": "shock",
+      "label_vi": "Hoảng hồn / Thót tim",
+      "channels": [
+        "KH",
+        "LS",
+        "TC",
+        "SH",
+        "QL"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Face%20screaming%20in%20fear/3D/face_screaming_in_fear_3d.png"
+    },
+    {
+      "id": "e3d_flushed",
+      "file": "emoji_3d/e3d_flushed.png",
+      "category": "shock",
+      "label_vi": "Đỏ mặt ngượng / Ngơ ngác",
+      "channels": [
+        "MB",
+        "QL",
+        "TC",
+        "SA"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Flushed%20face/3D/flushed_face_3d.png"
+    },
+    {
+      "id": "e3d_mind_sparkle",
+      "file": "emoji_3d/e3d_mind_sparkle.png",
+      "category": "reaction",
+      "label_vi": "Lấp lánh / Xịn xò",
+      "channels": [
+        "MB",
+        "SA",
+        "KH",
+        "SH",
+        "LK"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sparkles/3D/sparkles_3d.png"
+    },
+    {
+      "id": "e3d_eyes",
+      "file": "emoji_3d/e3d_eyes.png",
+      "category": "reaction",
+      "label_vi": "Liếc mắt soi kỹ",
+      "channels": [
+        "LS",
+        "TN",
+        "QL",
+        "TC",
+        "TT"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Eyes/3D/eyes_3d.png"
+    },
+    {
+      "id": "e3d_collision",
+      "file": "emoji_3d/e3d_collision.png",
+      "category": "shock",
+      "label_vi": "Bùng nổ / Chấn động",
+      "channels": [
+        "KH",
+        "LK",
+        "TT",
+        "TN"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Collision/3D/collision_3d.png"
+    },
+    {
+      "id": "e3d_dizzy",
+      "file": "emoji_3d/e3d_dizzy.png",
+      "category": "shock",
+      "label_vi": "Choáng váng",
+      "channels": [
+        "KH",
+        "SH",
+        "TT",
+        "TC"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Dizzy/3D/dizzy_3d.png"
+    },
+    {
+      "id": "e3d_sweat_smile",
+      "file": "emoji_3d/e3d_sweat_smile.png",
+      "category": "humor",
+      "label_vi": "Cười trừ đổ mồ hôi",
+      "channels": [
+        "KH",
+        "QL",
+        "TC",
+        "MB",
+        "SH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Grinning%20face%20with%20sweat/3D/grinning_face_with_sweat_3d.png"
+    },
+    {
+      "id": "e3d_hot_face",
+      "file": "emoji_3d/e3d_hot_face.png",
+      "category": "heat",
+      "label_vi": "Nóng rực / Cháy mặt",
+      "channels": [
+        "KH",
+        "SH",
+        "MB"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hot%20face/3D/hot_face_3d.png"
+    },
+    {
+      "id": "e3d_cold_face",
+      "file": "emoji_3d/e3d_cold_face.png",
+      "category": "cold",
+      "label_vi": "Lạnh cóng / Đóng băng",
+      "channels": [
+        "KH",
+        "SH",
+        "MB"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cold%20face/3D/cold_face_3d.png"
+    },
+    {
+      "id": "e3d_melting_face",
+      "file": "emoji_3d/e3d_melting_face.png",
+      "category": "humor",
+      "label_vi": "Tan chảy / Bất lực",
+      "channels": [
+        "KH",
+        "QL",
+        "TC",
+        "TT",
+        "MB"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Melting%20face/3D/melting_face_3d.png"
+    },
+    {
+      "id": "e3d_skull",
+      "file": "emoji_3d/e3d_skull.png",
+      "category": "humor",
+      "label_vi": "Cạn lời / Toang thật rồi",
+      "channels": [
+        "TC",
+        "QL",
+        "TT",
+        "KH",
+        "LK"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Skull/3D/skull_3d.png"
+    },
+    {
+      "id": "e3d_clown",
+      "file": "emoji_3d/e3d_clown.png",
+      "category": "humor",
+      "label_vi": "Tự làm hề / Bị lừa rồi",
+      "channels": [
+        "TC",
+        "QL",
+        "TT"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Clown%20face/3D/clown_face_3d.png"
+    },
+    {
+      "id": "e3d_rolling_eyes",
+      "file": "emoji_3d/e3d_rolling_eyes.png",
+      "category": "humor",
+      "label_vi": "Đảo mắt ngán ngẩm",
+      "channels": [
+        "QL",
+        "TC",
+        "MB",
+        "KH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Face%20with%20rolling%20eyes/3D/face_with_rolling_eyes_3d.png"
+    },
+    {
+      "id": "e3d_smirking",
+      "file": "emoji_3d/e3d_smirking.png",
+      "category": "humor",
+      "label_vi": "Cười nửa miệng / Biết tỏng",
+      "channels": [
+        "QL",
+        "TC",
+        "TT",
+        "LS"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Smirking%20face/3D/smirking_face_3d.png"
+    },
+    {
+      "id": "e3d_joy",
+      "file": "emoji_3d/e3d_joy.png",
+      "category": "humor",
+      "label_vi": "Cười ra nước mắt",
+      "channels": [
+        "KH",
+        "SH",
+        "TC",
+        "MB",
+        "QL"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Face%20with%20tears%20of%20joy/3D/face_with_tears_of_joy_3d.png"
+    },
+    {
+      "id": "e3d_upside_down",
+      "file": "emoji_3d/e3d_upside_down.png",
+      "category": "humor",
+      "label_vi": "Ổn lắm luôn á (ngược)",
+      "channels": [
+        "QL",
+        "TC",
+        "TT",
+        "SA"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Upside-down%20face/3D/upside-down_face_3d.png"
+    },
+    {
+      "id": "e3d_shushing",
+      "file": "emoji_3d/e3d_shushing.png",
+      "category": "clue",
+      "label_vi": "Suỵt / Bí mật ít ai biết",
+      "channels": [
+        "LS",
+        "TC",
+        "QL",
+        "TT",
+        "KH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Shushing%20face/3D/shushing_face_3d.png"
+    },
+    {
+      "id": "e3d_nerd",
+      "file": "emoji_3d/e3d_nerd.png",
+      "category": "science",
+      "label_vi": "Mọt khoa học / Giải thích kỹ",
+      "channels": [
+        "KH",
+        "TT",
+        "LK",
+        "SH",
+        "SA"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Nerd%20face/3D/nerd_face_3d.png"
+    },
+    {
+      "id": "e3d_sunglasses",
+      "file": "emoji_3d/e3d_sunglasses.png",
+      "category": "proud",
+      "label_vi": "Ngầu đét / Chuẩn bài",
+      "channels": [
+        "KH",
+        "LK",
+        "TC",
+        "MB",
+        "TT"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Smiling%20face%20with%20sunglasses/3D/smiling_face_with_sunglasses_3d.png"
+    },
+    {
+      "id": "e3d_saluting",
+      "file": "emoji_3d/e3d_saluting.png",
+      "category": "proud",
+      "label_vi": "Nể phục / Chào kính nể",
+      "channels": [
+        "KH",
+        "LS",
+        "QL",
+        "TN"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Saluting%20face/3D/saluting_face_3d.png"
+    },
+    {
+      "id": "e3d_thinking",
+      "file": "emoji_3d/e3d_thinking.png",
+      "category": "clue",
+      "label_vi": "Suy ngẫm / Chờ đã",
+      "channels": [
+        "KH",
+        "LS",
+        "TT",
+        "TC",
+        "SA",
+        "QL"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Thinking%20face/3D/thinking_face_3d.png"
+    },
+    {
+      "id": "e3d_monocle",
+      "file": "emoji_3d/e3d_monocle.png",
+      "category": "clue",
+      "label_vi": "Soi cực kỹ / Nghi vấn",
+      "channels": [
+        "LS",
+        "TN",
+        "TC",
+        "LK",
+        "KH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Face%20with%20monocle/3D/face_with_monocle_3d.png"
+    },
+    {
+      "id": "e3d_magnifying",
+      "file": "emoji_3d/e3d_magnifying.png",
+      "category": "clue",
+      "label_vi": "Kính lúp soi chi tiết",
+      "channels": [
+        "KH",
+        "LS",
+        "LK",
+        "TN",
+        "SH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Magnifying%20glass%20tilted%20left/3D/magnifying_glass_tilted_left_3d.png"
+    },
+    {
+      "id": "e3d_light_bulb",
+      "file": "emoji_3d/e3d_light_bulb.png",
+      "category": "clue",
+      "label_vi": "Nảy số / Hóa ra là vậy!",
+      "channels": [
+        "KH",
+        "TT",
+        "SA",
+        "QL",
+        "LK"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Light%20bulb/3D/light_bulb_3d.png"
+    },
+    {
+      "id": "e3d_warning",
+      "file": "emoji_3d/e3d_warning.png",
+      "category": "alert",
+      "label_vi": "Cảnh báo nguy hiểm!",
+      "channels": [
+        "KH",
+        "LK",
+        "SH",
+        "TC",
+        "MB"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Warning/3D/warning_3d.png"
+    },
+    {
+      "id": "e3d_prohibited",
+      "file": "emoji_3d/e3d_prohibited.png",
+      "category": "alert",
+      "label_vi": "Cấm tuyệt đối / Đừng làm!",
+      "channels": [
+        "KH",
+        "LK",
+        "SH",
+        "MB",
+        "TC"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Prohibited/3D/prohibited_3d.png"
+    },
+    {
+      "id": "e3d_cross_mark",
+      "file": "emoji_3d/e3d_cross_mark.png",
+      "category": "alert",
+      "label_vi": "Sai bét / Loại bỏ",
+      "channels": [
+        "KH",
+        "LK",
+        "SH",
+        "TC",
+        "MB",
+        "QL"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cross%20mark/3D/cross_mark_3d.png"
+    },
+    {
+      "id": "e3d_check_mark",
+      "file": "emoji_3d/e3d_check_mark.png",
+      "category": "alert",
+      "label_vi": "Chuẩn xác 100%",
+      "channels": [
+        "KH",
+        "LK",
+        "SH",
+        "TC",
+        "MB",
+        "QL",
+        "TT"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Check%20mark%20button/3D/check_mark_button_3d.png"
+    },
+    {
+      "id": "e3d_red_question",
+      "file": "emoji_3d/e3d_red_question.png",
+      "category": "clue",
+      "label_vi": "Câu hỏi lớn?",
+      "channels": [
+        "KH",
+        "LS",
+        "TT",
+        "TC",
+        "TN"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Red%20question%20mark/3D/red_question_mark_3d.png"
+    },
+    {
+      "id": "e3d_red_exclamation",
+      "file": "emoji_3d/e3d_red_exclamation.png",
+      "category": "alert",
+      "label_vi": "Điểm chốt cực quan trọng!",
+      "channels": [
+        "KH",
+        "TN",
+        "TC",
+        "LK",
+        "SH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Red%20exclamation%20mark/3D/red_exclamation_mark_3d.png"
+    },
+    {
+      "id": "e3d_fire",
+      "file": "emoji_3d/e3d_fire.png",
+      "category": "science",
+      "label_vi": "Lửa thật / Cực nóng",
+      "channels": [
+        "KH",
+        "LK",
+        "SH",
+        "TC"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Fire/3D/fire_3d.png"
+    },
+    {
+      "id": "e3d_droplet",
+      "file": "emoji_3d/e3d_droplet.png",
+      "category": "science",
+      "label_vi": "Giọt nước / Hơi ẩm",
+      "channels": [
+        "KH",
+        "SH",
+        "MB"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Droplet/3D/droplet_3d.png"
+    },
+    {
+      "id": "e3d_snowflake",
+      "file": "emoji_3d/e3d_snowflake.png",
+      "category": "science",
+      "label_vi": "Băng giá / Mưa đá",
+      "channels": [
+        "KH",
+        "SH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Snowflake/3D/snowflake_3d.png"
+    },
+    {
+      "id": "e3d_thermometer",
+      "file": "emoji_3d/e3d_thermometer.png",
+      "category": "science",
+      "label_vi": "Nhiệt kế tăng vọt",
+      "channels": [
+        "KH",
+        "SH",
+        "MB"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Thermometer/3D/thermometer_3d.png"
+    },
+    {
+      "id": "e3d_high_voltage",
+      "file": "emoji_3d/e3d_high_voltage.png",
+      "category": "science",
+      "label_vi": "Điện áp / Sốc năng lượng",
+      "channels": [
+        "KH",
+        "LK",
+        "TT"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/High%20voltage/3D/high_voltage_3d.png"
+    },
+    {
+      "id": "e3d_cloud_lightning",
+      "file": "emoji_3d/e3d_cloud_lightning.png",
+      "category": "science",
+      "label_vi": "Mây dông sấm sét",
+      "channels": [
+        "KH",
+        "TN"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cloud%20with%20lightning%20and%20rain/3D/cloud_with_lightning_and_rain_3d.png"
+    },
+    {
+      "id": "e3d_tornado",
+      "file": "emoji_3d/e3d_tornado.png",
+      "category": "science",
+      "label_vi": "Xoáy gió / Bão lớn",
+      "channels": [
+        "KH",
+        "TN"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Tornado/3D/tornado_3d.png"
+    },
+    {
+      "id": "e3d_magnet",
+      "file": "emoji_3d/e3d_magnet.png",
+      "category": "science",
+      "label_vi": "Từ trường / Lực hút",
+      "channels": [
+        "KH",
+        "LK"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Magnet/3D/magnet_3d.png"
+    },
+    {
+      "id": "e3d_test_tube",
+      "file": "emoji_3d/e3d_test_tube.png",
+      "category": "science",
+      "label_vi": "Phản ứng hóa học",
+      "channels": [
+        "KH",
+        "SH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Test%20tube/3D/test_tube_3d.png"
+    },
+    {
+      "id": "e3d_microscope",
+      "file": "emoji_3d/e3d_microscope.png",
+      "category": "science",
+      "label_vi": "Soi vi mô phòng lab",
+      "channels": [
+        "KH",
+        "SH",
+        "MB"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Microscope/3D/microscope_3d.png"
+    },
+    {
+      "id": "e3d_rocket",
+      "file": "emoji_3d/e3d_rocket.png",
+      "category": "science",
+      "label_vi": "Tăng tốc vọt / Công nghệ đỉnh",
+      "channels": [
+        "KH",
+        "TT",
+        "TC",
+        "LK"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png"
+    },
+    {
+      "id": "e3d_gear",
+      "file": "emoji_3d/e3d_gear.png",
+      "category": "science",
+      "label_vi": "Cơ chế vận hành cơ khí",
+      "channels": [
+        "KH",
+        "LK",
+        "TT",
+        "QL"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Gear/3D/gear_3d.png"
+    },
+    {
+      "id": "e3d_stopwatch",
+      "file": "emoji_3d/e3d_stopwatch.png",
+      "category": "time",
+      "label_vi": "Đồng hồ bấm giây",
+      "channels": [
+        "KH",
+        "SH",
+        "TT",
+        "QL"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Stopwatch/3D/stopwatch_3d.png"
+    },
+    {
+      "id": "e3d_hourglass",
+      "file": "emoji_3d/e3d_hourglass.png",
+      "category": "time",
+      "label_vi": "Thời gian trôi / Đếm ngược",
+      "channels": [
+        "LS",
+        "TC",
+        "SA",
+        "KH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hourglass%20not%20done/3D/hourglass_not_done_3d.png"
+    },
+    {
+      "id": "e3d_brain",
+      "file": "emoji_3d/e3d_brain.png",
+      "category": "bio",
+      "label_vi": "Não bộ / Thần kinh",
+      "channels": [
+        "SH",
+        "SA",
+        "TT",
+        "QL"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Brain/3D/brain_3d.png"
+    },
+    {
+      "id": "e3d_anatomical_heart",
+      "file": "emoji_3d/e3d_anatomical_heart.png",
+      "category": "bio",
+      "label_vi": "Nhịp tim / Tuần hoàn",
+      "channels": [
+        "SH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Anatomical%20heart/3D/anatomical_heart_3d.png"
+    },
+    {
+      "id": "e3d_lungs",
+      "file": "emoji_3d/e3d_lungs.png",
+      "category": "bio",
+      "label_vi": "Phổi / Hô hấp",
+      "channels": [
+        "SH",
+        "KH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Lungs/3D/lungs_3d.png"
+    },
+    {
+      "id": "e3d_dna",
+      "file": "emoji_3d/e3d_dna.png",
+      "category": "bio",
+      "label_vi": "Gen / Sinh học phân tử",
+      "channels": [
+        "SH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Dna/3D/dna_3d.png"
+    },
+    {
+      "id": "e3d_microbe",
+      "file": "emoji_3d/e3d_microbe.png",
+      "category": "bio",
+      "label_vi": "Vi khuẩn / Tế bào miễn dịch",
+      "channels": [
+        "SH",
+        "MB"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Microbe/3D/microbe_3d.png"
+    },
+    {
+      "id": "e3d_hot_beverage",
+      "file": "emoji_3d/e3d_hot_beverage.png",
+      "category": "food",
+      "label_vi": "Cà phê nóng / Trà ấm",
+      "channels": [
+        "KH",
+        "SA",
+        "SH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hot%20beverage/3D/hot_beverage_3d.png"
+    },
+    {
+      "id": "e3d_cooking",
+      "file": "emoji_3d/e3d_cooking.png",
+      "category": "food",
+      "label_vi": "Chảo nóng / Chín trứng",
+      "channels": [
+        "KH",
+        "SH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cooking/3D/cooking_3d.png"
+    },
+    {
+      "id": "e3d_leaf",
+      "file": "emoji_3d/e3d_leaf.png",
+      "category": "nature",
+      "label_vi": "Thiên nhiên / Thoáng mát",
+      "channels": [
+        "SH",
+        "MB",
+        "KH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Leaf%20fluttering%20in%20wind/3D/leaf_fluttering_in_wind_3d.png"
+    },
+    {
+      "id": "e3d_sleeping",
+      "file": "emoji_3d/e3d_sleeping.png",
+      "category": "bio",
+      "label_vi": "Giấc ngủ / Mệt lả",
+      "channels": [
+        "SH",
+        "QL",
+        "SA"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sleeping%20face/3D/sleeping_face_3d.png"
+    },
+    {
+      "id": "e3d_money_wings",
+      "file": "emoji_3d/e3d_money_wings.png",
+      "category": "finance",
+      "label_vi": "Tiền bay mất hút",
+      "channels": [
+        "TC",
+        "QL",
+        "TN"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Money%20with%20wings/3D/money_with_wings_3d.png"
+    },
+    {
+      "id": "e3d_money_bag",
+      "file": "emoji_3d/e3d_money_bag.png",
+      "category": "finance",
+      "label_vi": "Túi tiền / Lợi nhuận",
+      "channels": [
+        "TC",
+        "QL",
+        "TN"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Money%20bag/3D/money_bag_3d.png"
+    },
+    {
+      "id": "e3d_chart_up",
+      "file": "emoji_3d/e3d_chart_up.png",
+      "category": "finance",
+      "label_vi": "Biểu đồ tăng vọt",
+      "channels": [
+        "TC",
+        "TN",
+        "QL",
+        "TT"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Chart%20increasing/3D/chart_increasing_3d.png"
+    },
+    {
+      "id": "e3d_chart_down",
+      "file": "emoji_3d/e3d_chart_down.png",
+      "category": "finance",
+      "label_vi": "Biểu đồ lao dốc",
+      "channels": [
+        "TC",
+        "TN",
+        "QL"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Chart%20decreasing/3D/chart_decreasing_3d.png"
+    },
+    {
+      "id": "e3d_credit_card",
+      "file": "emoji_3d/e3d_credit_card.png",
+      "category": "finance",
+      "label_vi": "Thẻ tín dụng / Phí ẩn",
+      "channels": [
+        "TC"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Credit%20card/3D/credit_card_3d.png"
+    },
+    {
+      "id": "e3d_bank",
+      "file": "emoji_3d/e3d_bank.png",
+      "category": "finance",
+      "label_vi": "Ngân hàng / Tài chính",
+      "channels": [
+        "TC",
+        "TN"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bank/3D/bank_3d.png"
+    },
+    {
+      "id": "e3d_receipt",
+      "file": "emoji_3d/e3d_receipt.png",
+      "category": "finance",
+      "label_vi": "Hóa đơn / Chi phí",
+      "channels": [
+        "TC",
+        "QL"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Receipt/3D/receipt_3d.png"
+    },
+    {
+      "id": "e3d_balance_scale",
+      "file": "emoji_3d/e3d_balance_scale.png",
+      "category": "finance",
+      "label_vi": "Cán cân lợi ích / Đánh đổi",
+      "channels": [
+        "TC",
+        "QL",
+        "TN",
+        "LS"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Balance%20scale/3D/balance_scale_3d.png"
+    },
+    {
+      "id": "e3d_globe",
+      "file": "emoji_3d/e3d_globe.png",
+      "category": "geo",
+      "label_vi": "Bản đồ châu Á / Toàn cầu",
+      "channels": [
+        "TN",
+        "LS",
+        "KH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Globe%20showing%20asia-australia/3D/globe_showing_asia-australia_3d.png"
+    },
+    {
+      "id": "e3d_ship",
+      "file": "emoji_3d/e3d_ship.png",
+      "category": "geo",
+      "label_vi": "Tàu hàng / Chuỗi cung ứng",
+      "channels": [
+        "TN",
+        "LS"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Ship/3D/ship_3d.png"
+    },
+    {
+      "id": "e3d_compass",
+      "file": "emoji_3d/e3d_compass.png",
+      "category": "history",
+      "label_vi": "La bàn định hướng / Thám hiểm",
+      "channels": [
+        "LS",
+        "TN",
+        "SA"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Compass/3D/compass_3d.png"
+    },
+    {
+      "id": "e3d_scroll",
+      "file": "emoji_3d/e3d_scroll.png",
+      "category": "history",
+      "label_vi": "Sử liệu cổ / Hồ sơ xưa",
+      "channels": [
+        "LS",
+        "SA"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Scroll/3D/scroll_3d.png"
+    },
+    {
+      "id": "e3d_classical_building",
+      "file": "emoji_3d/e3d_classical_building.png",
+      "category": "history",
+      "label_vi": "Di tích / Công trình cổ",
+      "channels": [
+        "LS",
+        "TN"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Classical%20building/3D/classical_building_3d.png"
+    },
+    {
+      "id": "e3d_battery",
+      "file": "emoji_3d/e3d_battery.png",
+      "category": "tech",
+      "label_vi": "Pin / Năng lượng",
+      "channels": [
+        "LK",
+        "TT"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Battery/3D/battery_3d.png"
+    },
+    {
+      "id": "e3d_electric_plug",
+      "file": "emoji_3d/e3d_electric_plug.png",
+      "category": "tech",
+      "label_vi": "Nguồn điện / Sạc nhanh",
+      "channels": [
+        "LK"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Electric%20plug/3D/electric_plug_3d.png"
+    },
+    {
+      "id": "e3d_laptop",
+      "file": "emoji_3d/e3d_laptop.png",
+      "category": "tech",
+      "label_vi": "Máy tính / Lập trình",
+      "channels": [
+        "TT",
+        "LK",
+        "QL"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Laptop/3D/laptop_3d.png"
+    },
+    {
+      "id": "e3d_mobile_phone",
+      "file": "emoji_3d/e3d_mobile_phone.png",
+      "category": "tech",
+      "label_vi": "Điện thoại / App",
+      "channels": [
+        "TT",
+        "LK"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Mobile%20phone/3D/mobile_phone_3d.png"
+    },
+    {
+      "id": "e3d_robot",
+      "file": "emoji_3d/e3d_robot.png",
+      "category": "tech",
+      "label_vi": "AI / Thuật toán tự động",
+      "channels": [
+        "TT",
+        "LK",
+        "QL"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Robot/3D/robot_3d.png"
+    },
+    {
+      "id": "e3d_locked",
+      "file": "emoji_3d/e3d_locked.png",
+      "category": "tech",
+      "label_vi": "Bảo mật / Khóa an toàn",
+      "channels": [
+        "TT",
+        "KH",
+        "TC"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Locked/3D/locked_3d.png"
+    },
+    {
+      "id": "e3d_wrench",
+      "file": "emoji_3d/e3d_wrench.png",
+      "category": "tech",
+      "label_vi": "Mổ xẻ phần cứng / Sửa chữa",
+      "channels": [
+        "LK",
+        "KH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Wrench/3D/wrench_3d.png"
+    },
+    {
+      "id": "e3d_satellite",
+      "file": "emoji_3d/e3d_satellite.png",
+      "category": "tech",
+      "label_vi": "Vệ tinh / Tín hiệu",
+      "channels": [
+        "KH",
+        "TT",
+        "TN"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Satellite/3D/satellite_3d.png"
+    },
+    {
+      "id": "e3d_open_book",
+      "file": "emoji_3d/e3d_open_book.png",
+      "category": "book",
+      "label_vi": "Trang sách / Tri thức",
+      "channels": [
+        "SA",
+        "LS"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Open%20book/3D/open_book_3d.png"
+    },
+    {
+      "id": "e3d_books",
+      "file": "emoji_3d/e3d_books.png",
+      "category": "book",
+      "label_vi": "Tủ sách kinh điển",
+      "channels": [
+        "SA"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Books/3D/books_3d.png"
+    },
+    {
+      "id": "e3d_memo",
+      "file": "emoji_3d/e3d_memo.png",
+      "category": "office",
+      "label_vi": "Ghi chú / Bản kế hoạch",
+      "channels": [
+        "SA",
+        "QL",
+        "TC"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Memo/3D/memo_3d.png"
+    },
+    {
+      "id": "e3d_briefcase",
+      "file": "emoji_3d/e3d_briefcase.png",
+      "category": "office",
+      "label_vi": "Công sở / Sự nghiệp",
+      "channels": [
+        "QL",
+        "TC"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Briefcase/3D/briefcase_3d.png"
+    },
+    {
+      "id": "e3d_handshake",
+      "file": "emoji_3d/e3d_handshake.png",
+      "category": "office",
+      "label_vi": "Đàm phán / Thỏa thuận",
+      "channels": [
+        "QL",
+        "TN",
+        "TC"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Handshake/3D/handshake_3d.png"
+    },
+    {
+      "id": "e3d_speech_balloon",
+      "file": "emoji_3d/e3d_speech_balloon.png",
+      "category": "office",
+      "label_vi": "Ẩn ý giao tiếp / Phản biện",
+      "channels": [
+        "QL",
+        "SA"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Speech%20balloon/3D/speech_balloon_3d.png"
+    },
+    {
+      "id": "e3d_tshirt",
+      "file": "emoji_3d/e3d_tshirt.png",
+      "category": "fashion",
+      "label_vi": "Áo cotton / Chất vải",
+      "channels": [
+        "MB"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/T-shirt/3D/t-shirt_3d.png"
+    },
+    {
+      "id": "e3d_dress",
+      "file": "emoji_3d/e3d_dress.png",
+      "category": "fashion",
+      "label_vi": "Váy dáng chuẩn / Tỷ lệ đẹp",
+      "channels": [
+        "MB"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Dress/3D/dress_3d.png"
+    },
+    {
+      "id": "e3d_running_shoe",
+      "file": "emoji_3d/e3d_running_shoe.png",
+      "category": "fashion",
+      "label_vi": "Giày mềm bảo vệ chân bé",
+      "channels": [
+        "MB",
+        "SH"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Running%20shoe/3D/running_shoe_3d.png"
+    },
+    {
+      "id": "e3d_baby",
+      "file": "emoji_3d/e3d_baby.png",
+      "category": "fashion",
+      "label_vi": "Em bé an toàn dễ chịu",
+      "channels": [
+        "MB"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Baby/Default/3D/baby_3d_default.png"
+    },
+    {
+      "id": "e3d_shield",
+      "file": "emoji_3d/e3d_shield.png",
+      "category": "alert",
+      "label_vi": "Lá chắn bảo vệ an toàn",
+      "channels": [
+        "KH",
+        "MB",
+        "SH",
+        "TT",
+        "LK"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Shield/3D/shield_3d.png"
+    },
+    {
+      "id": "e3d_trophy",
+      "file": "emoji_3d/e3d_trophy.png",
+      "category": "proud",
+      "label_vi": "Đỉnh cao / Top 1",
+      "channels": [
+        "KH",
+        "QL",
+        "TC",
+        "TT"
+      ],
+      "author": "Microsoft Fluent Emoji",
+      "license": "MIT License (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Trophy/3D/trophy_3d.png"
+    }
+  ],
+  "stickers_v11": [
+    {
+      "id": "kh_hot_fire",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_hot_fire.png",
+      "label_vi": "NÓNG RỰC!",
+      "emoji_id": "e3d_fire",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_ice_cold",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_ice_cold.png",
+      "label_vi": "LẠNH CÓNG!",
+      "emoji_id": "e3d_snowflake",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_mind_boom",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_mind_boom.png",
+      "label_vi": "SỐC VẬT LÝ!",
+      "emoji_id": "e3d_exploding_head",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_dont_try",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_dont_try.png",
+      "label_vi": "ĐỪNG THỬ!",
+      "emoji_id": "e3d_prohibited",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_lab_verified",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_lab_verified.png",
+      "label_vi": "CHUẨN KHOA HỌC!",
+      "emoji_id": "e3d_check_mark",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_micro_zoom",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_micro_zoom.png",
+      "label_vi": "SOI VI MÔ!",
+      "emoji_id": "e3d_microscope",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_secret_file",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_secret_file.png",
+      "label_vi": "HỒ SƠ MẬT",
+      "emoji_id": "e3d_scroll",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_real_truth",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_real_truth.png",
+      "label_vi": "SỰ THẬT?!",
+      "emoji_id": "e3d_monocle",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_ancient_clue",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_ancient_clue.png",
+      "label_vi": "DẤU VẾT CỔ",
+      "emoji_id": "e3d_compass",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_unsolved",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_unsolved.png",
+      "label_vi": "CHƯA LỜI GIẢI",
+      "emoji_id": "e3d_red_question",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_decoded",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_decoded.png",
+      "label_vi": "GIẢI MÃ RỒI!",
+      "emoji_id": "e3d_light_bulb",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_heritage",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_heritage.png",
+      "label_vi": "KỲ TÍCH XƯA",
+      "emoji_id": "e3d_classical_building",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_brain_overload",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_brain_overload.png",
+      "label_vi": "NÃO QUÁ TẢI!",
+      "emoji_id": "e3d_brain",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_heart_pump",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_heart_pump.png",
+      "label_vi": "NHỊP TIM TĂNG!",
+      "emoji_id": "e3d_anatomical_heart",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_body_wow",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_body_wow.png",
+      "label_vi": "CƠ THỂ ĐỈNH!",
+      "emoji_id": "e3d_mind_sparkle",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_health_warn",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_health_warn.png",
+      "label_vi": "ĐỪNG CHỦ QUAN!",
+      "emoji_id": "e3d_warning",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_immune_fight",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_immune_fight.png",
+      "label_vi": "TẾ BÀO CHIẾN!",
+      "emoji_id": "e3d_microbe",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_sleep_now",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_sleep_now.png",
+      "label_vi": "NGỦ ĐI BẠN ƠI!",
+      "emoji_id": "e3d_sleeping",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_dont_open",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_dont_open.png",
+      "label_vi": "ĐỪNG TỰ MỞ!",
+      "emoji_id": "e3d_prohibited",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_overvolt",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_overvolt.png",
+      "label_vi": "QUÁ ÁP RỒI!",
+      "emoji_id": "e3d_high_voltage",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_teardown",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_teardown.png",
+      "label_vi": "MỔ XẺ MÁY!",
+      "emoji_id": "e3d_wrench",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_battery_dead",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_battery_dead.png",
+      "label_vi": "CHAI PIN RỒI!",
+      "emoji_id": "e3d_battery",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_pro_gear",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_pro_gear.png",
+      "label_vi": "XỊN PHẦN CỨNG!",
+      "emoji_id": "e3d_sunglasses",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_pcb_inspect",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_pcb_inspect.png",
+      "label_vi": "SOI MẠCH THẬT",
+      "emoji_id": "e3d_magnifying",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_money_gone",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_money_gone.png",
+      "label_vi": "BAY MÀU VÍ!",
+      "emoji_id": "e3d_money_wings",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_hidden_fee",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_hidden_fee.png",
+      "label_vi": "PHÍ ẨN ĐÓ!",
+      "emoji_id": "e3d_receipt",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_compound_up",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_compound_up.png",
+      "label_vi": "LÃI KÉP LÊN!",
+      "emoji_id": "e3d_chart_up",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_crash_down",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_crash_down.png",
+      "label_vi": "LAO DỐC MẠNH!",
+      "emoji_id": "e3d_chart_down",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_consumer_trap",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_consumer_trap.png",
+      "label_vi": "BẪY TIÊU DÙNG!",
+      "emoji_id": "e3d_clown",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_smart_save",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_smart_save.png",
+      "label_vi": "GIỮ TIỀN CHUẨN!",
+      "emoji_id": "e3d_money_bag",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_ai_knows",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_ai_knows.png",
+      "label_vi": "AI ĐỌC VỊ BẠN!",
+      "emoji_id": "e3d_robot",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_bug_crash",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_bug_crash.png",
+      "label_vi": "LỖI CODE RỒI!",
+      "emoji_id": "e3d_skull",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_speed_10x",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_speed_10x.png",
+      "label_vi": "TĂNG TỐC 10×!",
+      "emoji_id": "e3d_rocket",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_security_lock",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_security_lock.png",
+      "label_vi": "KHÓA BẢO MẬT!",
+      "emoji_id": "e3d_locked",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_algo_aha",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_algo_aha.png",
+      "label_vi": "NẢY THUẬT TOÁN!",
+      "emoji_id": "e3d_light_bulb",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_watching_you",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_watching_you.png",
+      "label_vi": "BỊ THEO DÕI?!",
+      "emoji_id": "e3d_eyes",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_deep_hit",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_deep_hit.png",
+      "label_vi": "THẤM THÍA QUÁ",
+      "emoji_id": "e3d_open_book",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_mind_shift",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_mind_shift.png",
+      "label_vi": "ĐỔI TƯ DUY!",
+      "emoji_id": "e3d_light_bulb",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_reflect",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_reflect.png",
+      "label_vi": "NGẪM LẠI NHÉ",
+      "emoji_id": "e3d_thinking",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_classic_pick",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_classic_pick.png",
+      "label_vi": "SÁCH KINH ĐIỂN",
+      "emoji_id": "e3d_books",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_take_note",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_take_note.png",
+      "label_vi": "GHI NHỚ NGAY!",
+      "emoji_id": "e3d_memo",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_epiphany",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_epiphany.png",
+      "label_vi": "TỈNH NGỘ RỒI!",
+      "emoji_id": "e3d_mind_sparkle",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_breaking",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_breaking.png",
+      "label_vi": "TIN NÓNG THẬT!",
+      "emoji_id": "e3d_red_exclamation",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_chokepoint",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_chokepoint.png",
+      "label_vi": "ĐIỂM NGHẼN!",
+      "emoji_id": "e3d_globe",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_supply_chain",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_supply_chain.png",
+      "label_vi": "CHUỖI CUNG ỨNG",
+      "emoji_id": "e3d_ship",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_fact_check",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_fact_check.png",
+      "label_vi": "SOI SỐ LIỆU!",
+      "emoji_id": "e3d_monocle",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_market_shift",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_market_shift.png",
+      "label_vi": "BIẾN ĐỘNG MẠNH",
+      "emoji_id": "e3d_chart_up",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_watch_close",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_watch_close.png",
+      "label_vi": "ĐÁNG CHÚ Ý!",
+      "emoji_id": "e3d_eyes",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_deadline",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_deadline.png",
+      "label_vi": "DEADLINE GỌI!",
+      "emoji_id": "e3d_stopwatch",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_boss_watch",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_boss_watch.png",
+      "label_vi": "SẾP ĐANG NHÌN!",
+      "emoji_id": "e3d_eyes",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_subtext",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_subtext.png",
+      "label_vi": "ẨN Ý ĐÓ NHA!",
+      "emoji_id": "e3d_speech_balloon",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_burnout",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_burnout.png",
+      "label_vi": "HẾT PIN HỌP!",
+      "emoji_id": "e3d_melting_face",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_deal_win",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_deal_win.png",
+      "label_vi": "CHỐT DEAL NGON!",
+      "emoji_id": "e3d_handshake",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_top_lead",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_top_lead.png",
+      "label_vi": "ĐỈNH QUẢN LÝ!",
+      "emoji_id": "e3d_trophy",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_breathable",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_breathable.png",
+      "label_vi": "VẢI THOÁNG MÁT",
+      "emoji_id": "e3d_tshirt",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_baby_safe",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_baby_safe.png",
+      "label_vi": "AN TOÀN CHO BÉ",
+      "emoji_id": "e3d_baby",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_fit_pro",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_fit_pro.png",
+      "label_vi": "CHUẨN DÁNG MẸ!",
+      "emoji_id": "e3d_dress",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_skin_shield",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_skin_shield.png",
+      "label_vi": "BẢO VỆ DA BÉ",
+      "emoji_id": "e3d_shield",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_soft_shoe",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_soft_shoe.png",
+      "label_vi": "ÊM CHÂN CỰC!",
+      "emoji_id": "e3d_running_shoe",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_glow_style",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_glow_style.png",
+      "label_vi": "XINH XỈU LUÔN!",
+      "emoji_id": "e3d_mind_sparkle",
+      "author": "Original Studio Production V11.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_ap_suat_cao",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_ap_suat_cao.png",
+      "label_vi": "ÁP SUẤT CỰC CAO!",
+      "emoji_id": "e3d_thermometer",
+      "dims": "636x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_goc_nhin_xray",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_goc_nhin_xray.png",
+      "label_vi": "MỔ XẺ X-RAY!",
+      "emoji_id": "e3d_magnifying",
+      "dims": "531x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_su_that_ngo_ngang",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_su_that_ngo_ngang.png",
+      "label_vi": "SỰ THẬT NGỠ NGÀNG!",
+      "emoji_id": "e3d_astonished",
+      "dims": "708x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_quy_luat_vat_ly",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_quy_luat_vat_ly.png",
+      "label_vi": "ĐÚNG VẬT LÝ 100%!",
+      "emoji_id": "e3d_check_mark",
+      "dims": "647x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_bay_nhiet_do",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_bay_nhiet_do.png",
+      "label_vi": "BẪY NHIỆT ĐỘ!",
+      "emoji_id": "e3d_hot_face",
+      "dims": "539x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_dien_ap_nguy_hiem",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_dien_ap_nguy_hiem.png",
+      "label_vi": "CAO ÁP NGUY HIỂM!",
+      "emoji_id": "e3d_high_voltage",
+      "dims": "660x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_gio_thoc_nguoc",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_gio_thoc_nguoc.png",
+      "label_vi": "GIÓ THỐC NGƯỢC!",
+      "emoji_id": "e3d_tornado",
+      "dims": "627x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_dong_bang_tuc_thi",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_dong_bang_tuc_thi.png",
+      "label_vi": "ĐÓNG BĂNG TỨC THÌ!",
+      "emoji_id": "e3d_snowflake",
+      "dims": "693x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_phat_no_nang_luong",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_phat_no_nang_luong.png",
+      "label_vi": "BÙNG NỔ NĂNG LƯỢNG!",
+      "emoji_id": "e3d_collision",
+      "dims": "750x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_tu_truong_manh",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_tu_truong_manh.png",
+      "label_vi": "LỰC HÚT CỰC MẠNH!",
+      "emoji_id": "e3d_magnet",
+      "dims": "679x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_sai_lam_kinh_dien",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_sai_lam_kinh_dien.png",
+      "label_vi": "SAI LẦM KINH ĐIỂN!",
+      "emoji_id": "e3d_cross_mark",
+      "dims": "645x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "kh_giai_ma_nhanh",
+      "channel": "KH",
+      "file": "stickers_v11/KH/kh_giai_ma_nhanh.png",
+      "label_vi": "GIẢI MÃ 60 GIÂY!",
+      "emoji_id": "e3d_light_bulb",
+      "dims": "588x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_mo_bung_that",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_mo_bung_that.png",
+      "label_vi": "MỔ BỤNG LINH KIỆN!",
+      "emoji_id": "e3d_magnifying",
+      "dims": "670x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_hang_xin_vs_re",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_hang_xin_vs_re.png",
+      "label_vi": "XỊN VS RẺ!",
+      "emoji_id": "e3d_eyes",
+      "dims": "441x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_cat_giam_ngam",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_cat_giam_ngam.png",
+      "label_vi": "CẮT GIẢM NGẦM!",
+      "emoji_id": "e3d_warning",
+      "dims": "593x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_chuan_thong_so",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_chuan_thong_so.png",
+      "label_vi": "CHUẨN THÔNG SỐ!",
+      "emoji_id": "e3d_check_mark",
+      "dims": "637x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_qua_tai_nhiet",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_qua_tai_nhiet.png",
+      "label_vi": "QUÁ TẢI NHIỆT!",
+      "emoji_id": "e3d_fire",
+      "dims": "550x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_chay_mach_dien",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_chay_mach_dien.png",
+      "label_vi": "NGUY CƠ CHẬP MẠCH!",
+      "emoji_id": "e3d_high_voltage",
+      "dims": "721x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_dung_mua_vo_van",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_dung_mua_vo_van.png",
+      "label_vi": "ĐỪNG MUA HỚ!",
+      "emoji_id": "e3d_prohibited",
+      "dims": "548x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_soi_bo_mach",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_soi_bo_mach.png",
+      "label_vi": "SOI CẬN BO MẠCH!",
+      "emoji_id": "e3d_monocle",
+      "dims": "633x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_meo_chon_do",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_meo_chon_do.png",
+      "label_vi": "MẸO CHỌN ĐỒ BỀN!",
+      "emoji_id": "e3d_light_bulb",
+      "dims": "651x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_chi_tiet_an",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_chi_tiet_an.png",
+      "label_vi": "CHI TIẾT ẨN BÊN TRONG!",
+      "emoji_id": "e3d_thinking",
+      "dims": "767x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_ben_gap_doi",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_ben_gap_doi.png",
+      "label_vi": "BỀN GẤP ĐÔI!",
+      "emoji_id": "e3d_mind_sparkle",
+      "dims": "513x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "lk_canh_bao_an_toan",
+      "channel": "LK",
+      "file": "stickers_v11/LK/lk_canh_bao_an_toan.png",
+      "label_vi": "LƯU Ý AN TOÀN!",
+      "emoji_id": "e3d_red_exclamation",
+      "dims": "574x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_thuat_toan_doc_vi",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_thuat_toan_doc_vi.png",
+      "label_vi": "THUẬT TOÁN ĐỌC VỊ!",
+      "emoji_id": "e3d_eyes",
+      "dims": "685x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_lo_ho_toan_hoc",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_lo_ho_toan_hoc.png",
+      "label_vi": "BÍ MẬT TOÁN HỌC!",
+      "emoji_id": "e3d_light_bulb",
+      "dims": "626x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_bay_de_xuat",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_bay_de_xuat.png",
+      "label_vi": "BẪY ĐỀ XUẤT!",
+      "emoji_id": "e3d_warning",
+      "dims": "519x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_toi_uu_hoa",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_toi_uu_hoa.png",
+      "label_vi": "TỐI ƯU CỰC ĐỈNH!",
+      "emoji_id": "e3d_check_mark",
+      "dims": "608x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_hop_den_ai",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_hop_den_ai.png",
+      "label_vi": "MỞ HỘP ĐEN AI!",
+      "emoji_id": "e3d_magnifying",
+      "dims": "565x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_loi_nghin_ty",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_loi_nghin_ty.png",
+      "label_vi": "LỖI CODE NGHÌN TỶ!",
+      "emoji_id": "e3d_exploding_head",
+      "dims": "666x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_luat_tro_choi",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_luat_tro_choi.png",
+      "label_vi": "LÝ THUYẾT TRÒ CHƠI!",
+      "emoji_id": "e3d_nerd",
+      "dims": "702x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_chay_dua_toc_do",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_chay_dua_toc_do.png",
+      "label_vi": "TỐC ĐỘ ÁNH SÁNG!",
+      "emoji_id": "e3d_high_voltage",
+      "dims": "648x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_ao_giac_so_lieu",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_ao_giac_so_lieu.png",
+      "label_vi": "ẢO GIÁC DỮ LIỆU!",
+      "emoji_id": "e3d_dizzy",
+      "dims": "600x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_khong_ngau_nhien",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_khong_ngau_nhien.png",
+      "label_vi": "KHÔNG HỀ NGẪU NHIÊN!",
+      "emoji_id": "e3d_monocle",
+      "dims": "752x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_vong_lap_vo_tan",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_vong_lap_vo_tan.png",
+      "label_vi": "VÒNG LẶP VÔ TẬN!",
+      "emoji_id": "e3d_red_question",
+      "dims": "639x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tt_hieu_luon_1_phut",
+      "channel": "TT",
+      "file": "stickers_v11/TT/tt_hieu_luon_1_phut.png",
+      "label_vi": "HIỂU NGAY 1 PHÚT!",
+      "emoji_id": "e3d_mind_sparkle",
+      "dims": "630x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_ho_so_mat",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_ho_so_mat.png",
+      "label_vi": "HỒ SƠ MẬT!",
+      "emoji_id": "e3d_shushing",
+      "dims": "472x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_lat_nguoc_su_sach",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_lat_nguoc_su_sach.png",
+      "label_vi": "LẬT NGƯỢC SỬ SÁCH!",
+      "emoji_id": "e3d_astonished",
+      "dims": "698x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_bang_chung_vang",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_bang_chung_vang.png",
+      "label_vi": "BẰNG CHỨNG VÀNG!",
+      "emoji_id": "e3d_magnifying",
+      "dims": "672x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_bi_an_nghin_nam",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_bi_an_nghin_nam.png",
+      "label_vi": "BÍ ẨN NGHÌN NĂM!",
+      "emoji_id": "e3d_red_question",
+      "dims": "613x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_gia_thuyet_moi",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_gia_thuyet_moi.png",
+      "label_vi": "GIẢ THUYẾT MỚI!",
+      "emoji_id": "e3d_thinking",
+      "dims": "596x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_di_tich_viet",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_di_tich_viet.png",
+      "label_vi": "DI SẢN ĐẤT VIỆT!",
+      "emoji_id": "e3d_mind_sparkle",
+      "dims": "588x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_chua_co_loi_giai",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_chua_co_loi_giai.png",
+      "label_vi": "CHƯA CÓ LỜI GIẢI!",
+      "emoji_id": "e3d_eyes",
+      "dims": "624x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_da_giai_ma",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_da_giai_ma.png",
+      "label_vi": "ĐÃ ĐƯỢC GIẢI MÃ!",
+      "emoji_id": "e3d_check_mark",
+      "dims": "621x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_cu_lat_bat_ngo",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_cu_lat_bat_ngo.png",
+      "label_vi": "CÚ LẬT BẤT NGỜ!",
+      "emoji_id": "e3d_exploding_head",
+      "dims": "599x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_chi_tiet_bi_quen",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_chi_tiet_bi_quen.png",
+      "label_vi": "CHI TIẾT BỊ QUÊN!",
+      "emoji_id": "e3d_monocle",
+      "dims": "606x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_kiem_chung_khoa_hoc",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_kiem_chung_khoa_hoc.png",
+      "label_vi": "KIỂM CHỨNG KHẢO CỔ!",
+      "emoji_id": "e3d_light_bulb",
+      "dims": "735x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ls_canh_bao_truyen_thuyet",
+      "channel": "LS",
+      "file": "stickers_v11/LS/ls_canh_bao_truyen_thuyet.png",
+      "label_vi": "CHỈ LÀ TRUYỀN THUYẾT!",
+      "emoji_id": "e3d_warning",
+      "dims": "766x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_diem_nong_hom_nay",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_diem_nong_hom_nay.png",
+      "label_vi": "ĐIỂM NÓNG HÔM NAY!",
+      "emoji_id": "e3d_fire",
+      "dims": "704x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_nhin_ro_ban_chat",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_nhin_ro_ban_chat.png",
+      "label_vi": "NHÌN RÕ BẢN CHẤT!",
+      "emoji_id": "e3d_magnifying",
+      "dims": "651x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_tac_dong_tui_tien",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_tac_dong_tui_tien.png",
+      "label_vi": "TÁC ĐỘNG TỚI BẠN!",
+      "emoji_id": "e3d_red_exclamation",
+      "dims": "656x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_con_so_biet_noi",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_con_so_biet_noi.png",
+      "label_vi": "CON SỐ BIẾT NÓI!",
+      "emoji_id": "e3d_monocle",
+      "dims": "604x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_chuoi_cung_ung",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_chuoi_cung_ung.png",
+      "label_vi": "ĐỨT GÃY CHUỖI CUNG ỨNG!",
+      "emoji_id": "e3d_warning",
+      "dims": "842x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_toan_canh_60s",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_toan_canh_60s.png",
+      "label_vi": "TOÀN CẢNH 60 GIÂY!",
+      "emoji_id": "e3d_light_bulb",
+      "dims": "683x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_hai_mat_van_de",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_hai_mat_van_de.png",
+      "label_vi": "HAI MẶT VẤN ĐỀ!",
+      "emoji_id": "e3d_thinking",
+      "dims": "587x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_tin_da_kiem_chung",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_tin_da_kiem_chung.png",
+      "label_vi": "ĐÃ KIỂM CHỨNG!",
+      "emoji_id": "e3d_check_mark",
+      "dims": "587x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_chuyen_dich_lon",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_chuyen_dich_lon.png",
+      "label_vi": "CHUYỂN DỊCH LỚN!",
+      "emoji_id": "e3d_eyes",
+      "dims": "640x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_dung_doc_luot",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_dung_doc_luot.png",
+      "label_vi": "ĐỪNG ĐỌC LƯỚT!",
+      "emoji_id": "e3d_prohibited",
+      "dims": "606x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_cu_soc_thi_truong",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_cu_soc_thi_truong.png",
+      "label_vi": "CÚ SỐC THỊ TRƯỜNG!",
+      "emoji_id": "e3d_collision",
+      "dims": "690x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tn_goc_nhin_viet_nam",
+      "channel": "TN",
+      "file": "stickers_v11/TN/tn_goc_nhin_viet_nam.png",
+      "label_vi": "GÓC NHÌN VIỆT NAM!",
+      "emoji_id": "e3d_mind_sparkle",
+      "dims": "677x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_meo_3_giay",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_meo_3_giay.png",
+      "label_vi": "THỬ NGAY 3 GIÂY!",
+      "emoji_id": "e3d_light_bulb",
+      "dims": "613x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_an_toan_da_be",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_an_toan_da_be.png",
+      "label_vi": "ÊM DỊU DA BÉ!",
+      "emoji_id": "e3d_check_mark",
+      "dims": "520x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_dung_chon_nham",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_dung_chon_nham.png",
+      "label_vi": "MẸ ĐỪNG CHỌN NHẦM!",
+      "emoji_id": "e3d_cross_mark",
+      "dims": "729x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_thoang_mat_ca_ngay",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_thoang_mat_ca_ngay.png",
+      "label_vi": "THOÁNG MÁT CẢ NGÀY!",
+      "emoji_id": "e3d_droplet",
+      "dims": "744x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_hack_dang_cuc_dinh",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_hack_dang_cuc_dinh.png",
+      "label_vi": "HACK DÁNG CỰC ĐỈNH!",
+      "emoji_id": "e3d_mind_sparkle",
+      "dims": "727x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_soi_chat_vai",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_soi_chat_vai.png",
+      "label_vi": "SOI KỸ CHẤT VẢI!",
+      "emoji_id": "e3d_magnifying",
+      "dims": "596x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_me_viet_luu_ngay",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_me_viet_luu_ngay.png",
+      "label_vi": "MẸ LƯU NGAY NHA!",
+      "emoji_id": "e3d_saluting",
+      "dims": "641x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_de_chiu_cuc_ky",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_de_chiu_cuc_ky.png",
+      "label_vi": "MẶC CỰC DỄ CHỊU!",
+      "emoji_id": "e3d_joy",
+      "dims": "630x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_luu_y_nhi_khoa",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_luu_y_nhi_khoa.png",
+      "label_vi": "CHUẨN NHI KHOA!",
+      "emoji_id": "e3d_monocle",
+      "dims": "615x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_khong_bi_nong_rom",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_khong_bi_nong_rom.png",
+      "label_vi": "TẠM BIỆT NÓNG RÔM!",
+      "emoji_id": "e3d_snowflake",
+      "dims": "695x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_ti_le_vang",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_ti_le_vang.png",
+      "label_vi": "TỶ LỆ VÀNG 1/3!",
+      "emoji_id": "e3d_sunglasses",
+      "dims": "573x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "mb_tranh_bay_mua_sam",
+      "channel": "MB",
+      "file": "stickers_v11/MB/mb_tranh_bay_mua_sam.png",
+      "label_vi": "TRÁNH BẪY MUA ĐỒ!",
+      "emoji_id": "e3d_warning",
+      "dims": "679x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_mot_trang_tinh_thuc",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_mot_trang_tinh_thuc.png",
+      "label_vi": "MỘT TRANG TỈNH THỨC!",
+      "emoji_id": "e3d_light_bulb",
+      "dims": "757x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_cham_tim_qua",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_cham_tim_qua.png",
+      "label_vi": "CHẠM TIM THẬT SỰ!",
+      "emoji_id": "e3d_mind_sparkle",
+      "dims": "657x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_ghi_chu_dat_gia",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_ghi_chu_dat_gia.png",
+      "label_vi": "GHI CHÚ ĐẮT GIÁ!",
+      "emoji_id": "e3d_monocle",
+      "dims": "602x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_cham_lai_1_phut",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_cham_lai_1_phut.png",
+      "label_vi": "CHẬM LẠI 1 PHÚT!",
+      "emoji_id": "e3d_shushing",
+      "dims": "609x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_nghich_ly_cuoc_song",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_nghich_ly_cuoc_song.png",
+      "label_vi": "NGHỊCH LÝ CUỘC SỐNG!",
+      "emoji_id": "e3d_thinking",
+      "dims": "754x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_luu_lai_ngam",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_luu_lai_ngam.png",
+      "label_vi": "LƯU LẠI ĐỂ NGẪM!",
+      "emoji_id": "e3d_check_mark",
+      "dims": "624x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_goc_nhin_khac",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_goc_nhin_khac.png",
+      "label_vi": "GÓC NHÌN HOÀN TOÀN KHÁC!",
+      "emoji_id": "e3d_eyes",
+      "dims": "872x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_cu_vo_oa",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_cu_vo_oa.png",
+      "label_vi": "CÚ VỠ ÒA TÂM LÝ!",
+      "emoji_id": "e3d_astonished",
+      "dims": "616x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_triet_ly_doi_thuong",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_triet_ly_doi_thuong.png",
+      "label_vi": "TRIẾT LÝ ĐỜI THƯỜNG!",
+      "emoji_id": "e3d_nerd",
+      "dims": "720x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_thoat_bay_tu_duy",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_thoat_bay_tu_duy.png",
+      "label_vi": "THOÁT BẪY TƯ DUY!",
+      "emoji_id": "e3d_warning",
+      "dims": "660x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_hieu_chinh_minh",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_hieu_chinh_minh.png",
+      "label_vi": "HIỂU CHÍNH MÌNH!",
+      "emoji_id": "e3d_saluting",
+      "dims": "608x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sa_cuon_sach_nen_doc",
+      "channel": "SA",
+      "file": "stickers_v11/SA/sa_cuon_sach_nen_doc.png",
+      "label_vi": "ĐÁNG ĐỌC 1 LẦN!",
+      "emoji_id": "e3d_sunglasses",
+      "dims": "602x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_tu_thu_2_giay",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_tu_thu_2_giay.png",
+      "label_vi": "TỰ THỬ NGAY 2 GIÂY!",
+      "emoji_id": "e3d_eyes",
+      "dims": "686x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_kinh_hien_vi_400x",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_kinh_hien_vi_400x.png",
+      "label_vi": "SOI HIỂN VI 400×!",
+      "emoji_id": "e3d_magnifying",
+      "dims": "603x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_co_the_sieu_dinh",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_co_the_sieu_dinh.png",
+      "label_vi": "CƠ THỂ SIÊU ĐỈNH!",
+      "emoji_id": "e3d_mind_sparkle",
+      "dims": "627x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_dung_hieu_nham",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_dung_hieu_nham.png",
+      "label_vi": "ĐỪNG HIỂU NHẦM NHA!",
+      "emoji_id": "e3d_cross_mark",
+      "dims": "731x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_canh_bao_suc_khoe",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_canh_bao_suc_khoe.png",
+      "label_vi": "LƯU Ý SỨC KHỎE!",
+      "emoji_id": "e3d_warning",
+      "dims": "602x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_phan_xa_tu_nhien",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_phan_xa_tu_nhien.png",
+      "label_vi": "PHẢN XẠ TỰ NHIÊN!",
+      "emoji_id": "e3d_high_voltage",
+      "dims": "650x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_gen_quyet_dinh",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_gen_quyet_dinh.png",
+      "label_vi": "DO GEN QUYẾT ĐỊNH!",
+      "emoji_id": "e3d_nerd",
+      "dims": "687x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_su_that_y_sinh",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_su_that_y_sinh.png",
+      "label_vi": "SỰ THẬT SINH HỌC!",
+      "emoji_id": "e3d_check_mark",
+      "dims": "645x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_soc_he_mien_dich",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_soc_he_mien_dich.png",
+      "label_vi": "HỆ MIỄN DỊCH QUÁ ĐỈNH!",
+      "emoji_id": "e3d_astonished",
+      "dims": "762x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_thoi_quen_can_sua",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_thoi_quen_can_sua.png",
+      "label_vi": "THÓI QUEN CẦN SỬA!",
+      "emoji_id": "e3d_prohibited",
+      "dims": "687x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_gui_ngay_nguoi_than",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_gui_ngay_nguoi_than.png",
+      "label_vi": "GỬI NGAY NGƯỜI THÂN!",
+      "emoji_id": "e3d_saluting",
+      "dims": "741x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sh_tin_hieu_co_the",
+      "channel": "SH",
+      "file": "stickers_v11/SH/sh_tin_hieu_co_the.png",
+      "label_vi": "TÍN HIỆU CƠ THỂ!",
+      "emoji_id": "e3d_red_exclamation",
+      "dims": "593x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_xot_vi_qua",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_xot_vi_qua.png",
+      "label_vi": "NGHE XÓT VÍ QUÁ!",
+      "emoji_id": "e3d_sweat_smile",
+      "dims": "623x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_bay_lai_suat",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_bay_lai_suat.png",
+      "label_vi": "BẪY LÃI SUẤT!",
+      "emoji_id": "e3d_warning",
+      "dims": "527x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_tinh_lai_ngay",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_tinh_lai_ngay.png",
+      "label_vi": "TÍNH LẠI NGAY!",
+      "emoji_id": "e3d_monocle",
+      "dims": "552x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_lo_thung_tien",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_lo_thung_tien.png",
+      "label_vi": "LỖ THỦNG TIỀN LẺ!",
+      "emoji_id": "e3d_red_exclamation",
+      "dims": "637x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_ao_giac_gia_re",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_ao_giac_gia_re.png",
+      "label_vi": "ẢO GIÁC GIÁ RẺ!",
+      "emoji_id": "e3d_clown",
+      "dims": "574x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_phep_tinh_that",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_phep_tinh_that.png",
+      "label_vi": "PHÉP TÍNH THẬT 100%!",
+      "emoji_id": "e3d_check_mark",
+      "dims": "722x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_lat_bai_ngua",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_lat_bai_ngua.png",
+      "label_vi": "LẬT BÀI NGỬA!",
+      "emoji_id": "e3d_exploding_head",
+      "dims": "539x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_giu_chat_vi",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_giu_chat_vi.png",
+      "label_vi": "GIỮ CHẶT VÍ TIỀN!",
+      "emoji_id": "e3d_shushing",
+      "dims": "607x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_khong_nhu_quang_cao",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_khong_nhu_quang_cao.png",
+      "label_vi": "KHÔNG NHƯ QUẢNG CÁO!",
+      "emoji_id": "e3d_cross_mark",
+      "dims": "786x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_quy_tac_vang",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_quy_tac_vang.png",
+      "label_vi": "QUY TẮC VÀNG!",
+      "emoji_id": "e3d_light_bulb",
+      "dims": "564x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_so_lieu_soc",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_so_lieu_soc.png",
+      "label_vi": "CON SỐ GIẬT MÌNH!",
+      "emoji_id": "e3d_astonished",
+      "dims": "644x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "tc_chon_phe_nao",
+      "channel": "TC",
+      "file": "stickers_v11/TC/tc_chon_phe_nao.png",
+      "label_vi": "BẠN CHỌN PHE NÀO?",
+      "emoji_id": "e3d_thinking",
+      "dims": "688x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_y_het_cong_ty_minh",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_y_het_cong_ty_minh.png",
+      "label_vi": "Y HỆT CÔNG TY MÌNH!",
+      "emoji_id": "e3d_sweat_smile",
+      "dims": "702x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_bay_cong_so",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_bay_cong_so.png",
+      "label_vi": "BẪY CÔNG SỞ!",
+      "emoji_id": "e3d_warning",
+      "dims": "535x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_doc_vi_sep",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_doc_vi_sep.png",
+      "label_vi": "ĐỌC VỊ Ý SẾP!",
+      "emoji_id": "e3d_eyes",
+      "dims": "520x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_chieu_xu_ly_kheo",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_chieu_xu_ly_kheo.png",
+      "label_vi": "CHIÊU XỬ LÝ KHÉO!",
+      "emoji_id": "e3d_light_bulb",
+      "dims": "638x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_dung_mac_bay",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_dung_mac_bay.png",
+      "label_vi": "ĐỪNG MẮC BẪY NÀY!",
+      "emoji_id": "e3d_prohibited",
+      "dims": "680x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_deal_luong_chuan",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_deal_luong_chuan.png",
+      "label_vi": "DEAL LƯƠNG CHUẨN!",
+      "emoji_id": "e3d_sunglasses",
+      "dims": "693x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_tam_ly_dam_phan",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_tam_ly_dam_phan.png",
+      "label_vi": "TÂM LÝ ĐÀM PHÁN!",
+      "emoji_id": "e3d_monocle",
+      "dims": "637x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_chuan_quan_ly",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_chuan_quan_ly.png",
+      "label_vi": "CHUẨN QUẢN LÝ XỊN!",
+      "emoji_id": "e3d_check_mark",
+      "dims": "683x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_nghe_hoi_nhot",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_nghe_hoi_nhot.png",
+      "label_vi": "NGHE HƠI NHỘT NHA!",
+      "emoji_id": "e3d_smirking",
+      "dims": "689x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_luu_dung_khi_hop",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_luu_dung_khi_hop.png",
+      "label_vi": "LƯU DÙNG KHI HỌP!",
+      "emoji_id": "e3d_saluting",
+      "dims": "654x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_cu_quay_xe",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_cu_quay_xe.png",
+      "label_vi": "CÚ QUAY XE QUẢN TRỊ!",
+      "emoji_id": "e3d_exploding_head",
+      "dims": "728x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "ql_sai_lam_lanh_dao",
+      "channel": "QL",
+      "file": "stickers_v11/QL/ql_sai_lam_lanh_dao.png",
+      "label_vi": "LỖI LÃNH ĐẠO HAY GẶP!",
+      "emoji_id": "e3d_cross_mark",
+      "dims": "758x164",
+      "author": "Original Studio Production V12.0 (with Microsoft Fluent Emoji MIT)",
+      "license": "Original Studio Production + MIT (Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    }
+  ],
+  "reaction_clips": [
+    {
+      "id": "meme_cat_shocked",
+      "file": "clips/meme_cat_shocked.mp4",
+      "label_vi": "Sốc nặng / Mắt tròn xoe",
+      "dims": "2580x1439",
+      "author": "Solarselle77",
+      "license": "Pixabay Content License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://pixabay.com/videos/id-329138/",
+      "tags": [
+        "shock",
+        "animal",
+        "funny"
+      ],
+      "channels": [
+        "KH",
+        "SH",
+        "TC",
+        "MB"
+      ],
+      "media_type": "video",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_dog_confused",
+      "file": "clips/meme_dog_confused.mp4",
+      "label_vi": "Ngơ ngác / Khó hiểu",
+      "dims": "1280x720",
+      "author": "brixiv",
+      "license": "Pixabay Content License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://pixabay.com/videos/id-251873/",
+      "tags": [
+        "confused",
+        "animal",
+        "funny"
+      ],
+      "channels": [
+        "KH",
+        "SH",
+        "TC",
+        "QL"
+      ],
+      "media_type": "video",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_facepalm_stress",
+      "file": "clips/meme_facepalm_stress.mp4",
+      "label_vi": "Ôm đầu bất lực / Toang rồi",
+      "dims": "720x1365",
+      "author": "DespiertaYa",
+      "license": "Pixabay Content License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://pixabay.com/videos/id-272238/",
+      "tags": [
+        "stress",
+        "facepalm",
+        "fail"
+      ],
+      "channels": [
+        "TC",
+        "QL",
+        "TT",
+        "LK"
+      ],
+      "media_type": "video",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_money_flying",
+      "file": "clips/meme_money_flying.mp4",
+      "label_vi": "Bay màu ví tiền",
+      "dims": "1280x720",
+      "author": "olenchic",
+      "license": "Pixabay Content License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://pixabay.com/videos/id-208082/",
+      "tags": [
+        "money",
+        "broke",
+        "finance"
+      ],
+      "channels": [
+        "TC",
+        "QL",
+        "TN"
+      ],
+      "media_type": "video",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_mind_blown",
+      "file": "clips/meme_mind_blown.mp4",
+      "label_vi": "Nổ não / Quá đỉnh",
+      "dims": "1280x720",
+      "author": "sacral75",
+      "license": "Pixabay Content License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://pixabay.com/videos/id-136298/",
+      "tags": [
+        "shock",
+        "mind_blown"
+      ],
+      "channels": [
+        "KH",
+        "TT",
+        "SH",
+        "LS"
+      ],
+      "media_type": "video",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_thinking_hm",
+      "file": "clips/meme_thinking_hm.mp4",
+      "label_vi": "Suy tư / Nghi ngờ",
+      "dims": "1280x720",
+      "author": "Mohamed_hassan",
+      "license": "Pixabay Content License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://pixabay.com/videos/id-387409/",
+      "tags": [
+        "thinking",
+        "clue"
+      ],
+      "channels": [
+        "LS",
+        "KH",
+        "TT",
+        "SA"
+      ],
+      "media_type": "video",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_laughing_funny",
+      "file": "clips/meme_laughing_funny.mp4",
+      "label_vi": "Cười xỉu / Hài hước",
+      "dims": "2560x1440",
+      "author": "Stuck1",
+      "license": "Pixabay Content License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://pixabay.com/videos/id-32938/",
+      "tags": [
+        "funny",
+        "laugh"
+      ],
+      "channels": [
+        "KH",
+        "TC",
+        "QL",
+        "MB",
+        "SH"
+      ],
+      "media_type": "video",
+      "region": "WEST"
+    },
+    {
+      "id": "meme_clock_waiting",
+      "file": "clips/meme_clock_waiting.mp4",
+      "label_vi": "Chờ đợi mòn mỏi",
+      "dims": "2732x1440",
+      "author": "wastedgeneration",
+      "license": "Pixabay Content License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://pixabay.com/videos/id-15629/",
+      "tags": [
+        "time",
+        "waiting"
+      ],
+      "channels": [
+        "KH",
+        "QL",
+        "TT",
+        "TC"
+      ],
+      "media_type": "video",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_stop_warning",
+      "file": "clips/meme_stop_warning.mp4",
+      "label_vi": "Khoan dừng lại! Đừng làm!",
+      "tags": [
+        "stop",
+        "warning",
+        "nope"
+      ],
+      "channels": [
+        "KH",
+        "LK",
+        "SH",
+        "MB",
+        "TC"
+      ],
+      "dims": "3840x2160",
+      "author": "DEZYNE_3D",
+      "license": "Pixabay Content License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://pixabay.com/videos/id-296475/",
+      "media_type": "video",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_surprised_wow",
+      "file": "reaction_photos/meme_photo_surprised_wow.jpg",
+      "label_vi": "Hết hồn / Quá bất ngờ",
+      "tags": [
+        "shock",
+        "mind_blown",
+        "aha"
+      ],
+      "channels": [
+        "KH",
+        "LS",
+        "SH",
+        "TC",
+        "TT"
+      ],
+      "dims": "5760x3840",
+      "author": "Look Studio",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/a-woman-with-curly-hair-is-making-a-surprised-face-klKIQ9vu6mw",
+      "media_type": "photo",
+      "region": "WEST"
+    },
+    {
+      "id": "meme_photo_laughing_joy",
+      "file": "reaction_photos/meme_photo_laughing_joy.jpg",
+      "label_vi": "Cười xỉu / Quá duyên",
+      "tags": [
+        "funny",
+        "laugh"
+      ],
+      "channels": [
+        "KH",
+        "TC",
+        "QL",
+        "MB",
+        "SH"
+      ],
+      "dims": "3445x5168",
+      "author": "Ivana Cajina",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/smiling-woman-wearing-gray-hoodie-dnL6ZIpht2s",
+      "media_type": "photo",
+      "region": "WEST"
+    },
+    {
+      "id": "meme_photo_thinking_deep",
+      "file": "reaction_photos/meme_photo_thinking_deep.jpg",
+      "label_vi": "Khoan đã... có gì đó sai sai",
+      "tags": [
+        "thinking",
+        "clue"
+      ],
+      "channels": [
+        "LS",
+        "KH",
+        "TT",
+        "TC",
+        "SA"
+      ],
+      "dims": "4160x6240",
+      "author": "Ludovic Migneault",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/man-in-gray-button-up-shirt-B9YbNbaemMI",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_confused_shrug",
+      "file": "reaction_photos/meme_photo_confused_shrug.jpg",
+      "label_vi": "Ủa gì vậy trời?",
+      "tags": [
+        "confused",
+        "question"
+      ],
+      "channels": [
+        "KH",
+        "TC",
+        "TT",
+        "QL",
+        "LK"
+      ],
+      "dims": "8256x5504",
+      "author": "Fotos",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/a-man-wearing-glasses-IV77H7TwJto",
+      "media_type": "photo",
+      "region": "WEST"
+    },
+    {
+      "id": "meme_photo_stressed_work",
+      "file": "reaction_photos/meme_photo_stressed_work.jpg",
+      "label_vi": "Áp lực / Toang thật rồi!",
+      "tags": [
+        "stress",
+        "office",
+        "burnout"
+      ],
+      "channels": [
+        "QL",
+        "TC",
+        "TT",
+        "LK"
+      ],
+      "dims": "5184x3456",
+      "author": "Elisa Ventur",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/stressed-woman-with-head-in-hands-at-laptop-yjHh4JpZQT8",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_hot_summer",
+      "file": "reaction_photos/meme_photo_hot_summer.jpg",
+      "label_vi": "Nóng muốn bốc hơi!",
+      "tags": [
+        "heat",
+        "summer"
+      ],
+      "channels": [
+        "KH",
+        "SH",
+        "MB"
+      ],
+      "dims": "6240x4160",
+      "author": "Delaney Van",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/metal-desk-fan-in-sunlit-room-MvCW2PE9Tbg",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_freezing_cold",
+      "file": "reaction_photos/meme_photo_freezing_cold.jpg",
+      "label_vi": "Lạnh run cầm cập!",
+      "tags": [
+        "cold",
+        "weather"
+      ],
+      "channels": [
+        "KH",
+        "SH",
+        "MB"
+      ],
+      "dims": "5274x8000",
+      "author": "Foad Roshan",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/person-in-red-jacket-wearing-blue-knit-cap-standing-near-snow-covered-trees-during-daytime-oE4LnkMGWps",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_fire_spectacle",
+      "file": "reaction_photos/meme_photo_fire_spectacle.jpg",
+      "label_vi": "Đứng xem mà há hốc mồm!",
+      "tags": [
+        "fire",
+        "proud",
+        "vn",
+        "wow"
+      ],
+      "channels": [
+        "KH",
+        "LS",
+        "TN"
+      ],
+      "dims": "2641x3962",
+      "author": "zuzanka galczynska",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/group-of-people-watching-fireworks-display-c5_eQi4rrjA",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_money_stack",
+      "file": "reaction_photos/meme_photo_money_stack.jpg",
+      "label_vi": "Tiền chồng chất / Lãi lớn",
+      "tags": [
+        "money",
+        "rich",
+        "finance"
+      ],
+      "channels": [
+        "TC",
+        "TN",
+        "QL"
+      ],
+      "dims": "6000x4000",
+      "author": "Zachary Kadolph",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/grayscale-photo-of-a-bunch-of-metal-tools-IFSvUMApzsI",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_empty_pocket",
+      "file": "reaction_photos/meme_photo_empty_pocket.jpg",
+      "label_vi": "Mở ví thấy gió lùa",
+      "tags": [
+        "broke",
+        "money",
+        "finance"
+      ],
+      "channels": [
+        "TC",
+        "MB",
+        "QL"
+      ],
+      "dims": "6016x4016",
+      "author": "Emil Kalibradov",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/person-in-red-blue-and-white-plaid-long-sleeve-shirt-holding-black-leather-bifold-wallet-LLp_CJpxSBc",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_coffee_mood",
+      "file": "reaction_photos/meme_photo_coffee_mood.jpg",
+      "label_vi": "Nhấp ngụm tỉnh cả người!",
+      "tags": [
+        "coffee",
+        "food",
+        "bliss"
+      ],
+      "channels": [
+        "KH",
+        "SA",
+        "SH"
+      ],
+      "dims": "5910x3944",
+      "author": "Mike Cox",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/a-person-holding-a-cup-57-BMwyzijw",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_spicy_heat",
+      "file": "reaction_photos/meme_photo_spicy_heat.jpg",
+      "label_vi": "Bếp lửa rực sáng!",
+      "tags": [
+        "food",
+        "fire",
+        "wow"
+      ],
+      "channels": [
+        "KH",
+        "SH"
+      ],
+      "dims": "5760x3840",
+      "author": "Johnathan Macedo",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/man-in-white-chef-uniform-cooking-4NQEvxW2_4w",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_coding_late",
+      "file": "reaction_photos/meme_photo_coding_late.jpg",
+      "label_vi": "Code xuyên đêm sửa bug",
+      "tags": [
+        "tech",
+        "coding",
+        "busy"
+      ],
+      "channels": [
+        "TT",
+        "LK",
+        "QL"
+      ],
+      "dims": "5184x3456",
+      "author": "Jefferson Santos",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/person-using-laptop-computers-9SoCnyQmkzI",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_reading_aha",
+      "file": "reaction_photos/meme_photo_reading_aha.jpg",
+      "label_vi": "Đọc tới đâu thấm tới đó",
+      "tags": [
+        "book",
+        "calm",
+        "wisdom"
+      ],
+      "channels": [
+        "SA",
+        "LS"
+      ],
+      "dims": "3840x2160",
+      "author": "Vitaly Gariev",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/woman-reading-book-in-cafe-L3KMt1iEzBk",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_baby_smile",
+      "file": "reaction_photos/meme_photo_baby_smile.jpg",
+      "label_vi": "Bé cười tít mắt siêu cưng",
+      "tags": [
+        "baby",
+        "cute",
+        "family"
+      ],
+      "channels": [
+        "MB",
+        "SH"
+      ],
+      "dims": "5184x3456",
+      "author": "Daniel Thomas",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/baby-in-pink-shirt-lying-on-white-textile-_tYNzEqehMk",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_fashion_glow",
+      "file": "reaction_photos/meme_photo_fashion_glow.jpg",
+      "label_vi": "Lên đồ tự tin hết nấc",
+      "tags": [
+        "fashion",
+        "style"
+      ],
+      "channels": [
+        "MB"
+      ],
+      "dims": "5438x8157",
+      "author": "Vladimir Fedotov",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/woman-in-white-long-sleeve-shirt-sitting-on-chair-fGd-DwD9yJw",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_detective_clue",
+      "file": "reaction_photos/meme_photo_detective_clue.jpg",
+      "label_vi": "Soi kính lúp từng manh mối",
+      "tags": [
+        "clue",
+        "mystery",
+        "history"
+      ],
+      "channels": [
+        "LS",
+        "TN",
+        "KH"
+      ],
+      "dims": "7952x5260",
+      "author": "Sesha Reddy Kovvuri",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/silver-and-gold-compass-on-black-leather-textile-Go5qDQJQSU4",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_traffic_chaos",
+      "file": "reaction_photos/meme_photo_traffic_chaos.jpg",
+      "label_vi": "Kẹt xe đứng hình mất 5 giây",
+      "tags": [
+        "traffic",
+        "car",
+        "stress"
+      ],
+      "channels": [
+        "KH",
+        "TN",
+        "TC"
+      ],
+      "dims": "3072x4608",
+      "author": "Koushik Pal",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/aerial-photography-of-vehicles-yBhOcUr4TVY",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_storm_dramatic",
+      "file": "reaction_photos/meme_photo_storm_dramatic.jpg",
+      "label_vi": "Mây đen kéo tới ầm ầm!",
+      "tags": [
+        "storm",
+        "rain",
+        "weather"
+      ],
+      "channels": [
+        "KH",
+        "TN"
+      ],
+      "dims": "2079x2599",
+      "author": "Max LaRochelle",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/lightning-strike-at-night-uu-Jw5SunYI",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_dog_stare",
+      "file": "reaction_photos/meme_photo_dog_stare.jpg",
+      "label_vi": "Ánh mắt phán xét của boss",
+      "tags": [
+        "funny",
+        "curious",
+        "animal"
+      ],
+      "channels": [
+        "KH",
+        "SH",
+        "MB",
+        "TC"
+      ],
+      "dims": "3704x2469",
+      "author": "LUM3N",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/a-dogs-face-staring-directly-at-the-camera-DwDCTnlp-V4",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_cat_judging",
+      "file": "reaction_photos/meme_photo_cat_judging.jpg",
+      "label_vi": "Mặt lạnh như tiền / Không tin đâu",
+      "tags": [
+        "funny",
+        "sarcasm",
+        "animal"
+      ],
+      "channels": [
+        "TC",
+        "QL",
+        "KH",
+        "TT"
+      ],
+      "dims": "3021x3852",
+      "author": "Bodega",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/a-grumpy-looking-tabby-cat-with-yellow-eyes-p1d17qncJI4",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    },
+    {
+      "id": "meme_photo_victory_cheer",
+      "file": "reaction_photos/meme_photo_victory_cheer.jpg",
+      "label_vi": "Quá đỉnh 10 điểm!",
+      "tags": [
+        "proud",
+        "victory",
+        "ok"
+      ],
+      "channels": [
+        "KH",
+        "QL",
+        "TC",
+        "TT",
+        "MB"
+      ],
+      "dims": "6912x4608",
+      "author": "Nimi Diffa",
+      "license": "Unsplash License (Free Commercial · Tier 1)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://unsplash.com/photos/man-in-black-polo-shirt-wearing-black-framed-eyeglasses-0CJSG72wvhU",
+      "media_type": "photo",
+      "region": "NEUTRAL_MACRO"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "sticker_question_marks",
+      "file": "stickers/sticker_question_marks.svg",
+      "label_vi": "Dấu ??? hoang mang",
+      "author": "Original Studio Production (V10.5)",
+      "license": "Original Studio Production (Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sticker_empty_wallet",
+      "file": "stickers/sticker_empty_wallet.svg",
+      "label_vi": "Ví rỗng bay mất tiền",
+      "author": "Original Studio Production (V10.5)",
+      "license": "Original Studio Production (Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sticker_brain_smoke",
+      "file": "stickers/sticker_brain_smoke.svg",
+      "label_vi": "Não bốc khói / Quá tải",
+      "author": "Original Studio Production (V10.5)",
+      "license": "Original Studio Production (Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sticker_dont_press",
+      "file": "stickers/sticker_dont_press.svg",
+      "label_vi": "Nút đỏ ĐỪNG BẤM!",
+      "author": "Original Studio Production (V10.5)",
+      "license": "Original Studio Production (Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sticker_red_x_nope",
+      "file": "stickers/sticker_red_x_nope.svg",
+      "label_vi": "Dấu X đỏ vẽ tay (SAI BÉT!)",
+      "author": "Original Studio Production (V10.5)",
+      "license": "Original Studio Production (Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sticker_green_check_ok",
+      "file": "stickers/sticker_green_check_ok.svg",
+      "label_vi": "Dấu tích xanh vẽ tay (CHUẨN!)",
+      "author": "Original Studio Production (V10.5)",
+      "license": "Original Studio Production (Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sticker_sweat_drop",
+      "file": "stickers/sticker_sweat_drop.svg",
+      "label_vi": "Giọt mồ hôi bất lực",
+      "author": "Original Studio Production (V10.5)",
+      "license": "Original Studio Production (Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    },
+    {
+      "id": "sticker_lightbulb_aha",
+      "file": "stickers/sticker_lightbulb_aha.svg",
+      "label_vi": "Bóng đèn Aha! / Nảy số",
+      "author": "Original Studio Production (V10.5)",
+      "license": "Original Studio Production (Tier 1 Safe)",
+      "tier": "TIER_1_SAFE"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+1
+00:00:00,160 --> 00:00:06,090
+Xe máy điện sạc qua đêm bốc khói trắng, phản xạ đầu tiên là hắt xô nước — nhưng với pin li-thi-um, dập vậy lửa không hề tắt!
+
+2
+00:00:06,090 --> 00:00:11,793
+Thậm chí vừa tắt ngoài vỏ, vài tiếng sau nó lại tự bùng lên dữ dội hơn! Vì sao nước lại chịu thua trước khối pin này?
+
+3
+00:00:12,113 --> 00:00:17,903
+Hãy hình dung pắc pin dưới gầm xe như hộp thép chứa hàng trăm que diêm, mà mỗi que lại mang sẵn bình ô-xy riêng!
+
+4
+00:00:17,903 --> 00:00:24,718
+Bên trong từng seo pin, hai cực âm dương chỉ cách nhau lớp màng nhựa mỏng không phẩy không hai mi-li-mét — mỏng hơn cả sợi tóc!
+
+5
+00:00:25,038 --> 00:00:32,368
+Khi sạc lỗi đẩy nhiệt qua một trăm ba mươi độ, màng này chảy tan gây đoản mạch. Tới hai trăm độ, cực dương tự nhả khí ô-xy ngay trong lõi!
+
+6
+00:00:32,368 --> 00:00:38,245
+Nhiệt vọt thẳng lên tám trăm độ Xê, kéo hàng chục seo bên cạnh phát nổ theo kiểu đô-mi-nô — gọi là thoát nhiệt dây chuyền!
+
+7
+00:00:38,565 --> 00:00:45,015
+Cộng thêm vỏ pin chống nước kín mít, một xô nước hắt ngoài chỉ trượt qua vỏ thép, không thể rút cạn nhiệt ở lõi nên rất dễ tái cháy!
+
+8
+00:00:45,015 --> 00:00:51,535
+Bởi vậy, đừng bao giờ sạc xe qua đêm ở cửa ra vào nhà ống — vừa đi về hãy chờ pin nguội hai mươi phút rồi mới cắm sạc chính hãng!
+
+9
+00:00:51,535 --> 00:00:55,760
+Còn nhà bạn: phe sạc ban ngày đầy là rút, hay vẫn liều cắm xuyên đêm ngoài phòng khách?

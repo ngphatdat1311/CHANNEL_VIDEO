@@ -1,0 +1,106 @@
+{
+  "version": "12.0",
+  "channel": "MB",
+  "episodes": [
+    {
+      "episode": "MB_S022_V11",
+      "archetype": 2,
+      "assets": [
+        "meme_stop_warning",
+        "meme_photo_baby_smile",
+        "mb_baby_safe",
+        "mb_glow_style",
+        "e3d_eyes",
+        "e3d_droplet",
+        "e3d_check_mark",
+        "e3d_shield"
+      ]
+    },
+    {
+      "episode": "MB_S025_V11",
+      "archetype": 3,
+      "assets": [
+        "meme_photo_hot_summer",
+        "meme_photo_laughing_joy",
+        "mb_breathable",
+        "mb_skin_shield",
+        "e3d_hot_face",
+        "e3d_magnifying",
+        "e3d_sweat_smile",
+        "e3d_tshirt"
+      ]
+    },
+    {
+      "episode": "MB_S026_V11",
+      "archetype": 1,
+      "assets": [
+        "meme_photo_dog_stare",
+        "meme_photo_fashion_glow",
+        "mb_fit_pro",
+        "e3d_sunglasses",
+        "e3d_melting_face",
+        "e3d_warning",
+        "e3d_mind_sparkle"
+      ]
+    },
+    {
+      "episode": "MB_S027_V11",
+      "archetype": 5,
+      "assets": [
+        "meme_photo_surprised_wow",
+        "meme_photo_thinking_deep",
+        "e3d_prohibited",
+        "e3d_microscope",
+        "e3d_microbe",
+        "e3d_leaf"
+      ]
+    },
+    {
+      "episode": "MB_S028_V11",
+      "archetype": 6,
+      "assets": [
+        "meme_photo_freezing_cold",
+        "meme_photo_victory_cheer",
+        "mb_baby_safe",
+        "e3d_droplet",
+        "e3d_cold_face",
+        "e3d_check_mark",
+        "e3d_baby"
+      ]
+    },
+    {
+      "episode": "MB_S029_V11",
+      "archetype": 2,
+      "assets": [
+        "meme_cat_shocked",
+        "meme_photo_laughing_joy",
+        "mb_glow_style",
+        "e3d_dress",
+        "e3d_sweat_smile",
+        "e3d_eyes",
+        "e3d_mind_sparkle"
+      ]
+    },
+    {
+      "episode": "MB_S030_V11",
+      "archetype": 4,
+      "assets": [
+        "meme_photo_dog_stare",
+        "meme_photo_fashion_glow",
+        "mb_fit_pro",
+        "e3d_tshirt",
+        "e3d_cross_mark",
+        "e3d_sunglasses",
+        "e3d_flushed"
+      ]
+    },
+    {
+      "episode": "MB_S031_V12",
+      "archetype": 5,
+      "assets": [
+        "bgm_kinfolk_easy_lemon"
+      ],
+      "recorded_at": "2026-12-21T20:49:12"
+    }
+  ]
+}

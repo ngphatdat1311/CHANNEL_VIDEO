@@ -1,0 +1,58 @@
+{
+  "version": "12.0-V3",
+  "channel_code": "SA",
+  "name_vi": "Đọc Sách Cùng Mình",
+  "name_en": "Read and Reflect",
+  "monetization_track": "AFF",
+  "sdk_family": "SUNLIT_EDITORIAL",
+  "studio_identity": "Warm Poetic Film Essay × Tactile Paper Edit",
+  "voice_profile": {
+    "primary_engine": "gemini",
+    "gemini_voice": "Umbriel",
+    "gemini_acting_vi": "Giọng kể chuyện ấm áp, sâu lắng và chân thành như người bạn thân trò chuyện buổi tối (~3.6 từ/giây): có đầu có đuôi, nhấn nhẹ đầy cảm xúc ở câu chốt chạm tim, nhả chữ êm rõ và có khoảng nghỉ đắt giá.",
+    "vieneu_preset": "Trúc Ly",
+    "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/SA_ref.wav",
+    "vieneu_temp": 0.52,
+    "gender": "male",
+    "tts_mode": "paragraph",
+    "fallback_engine": "vieneu"
+  },
+  "audio_mix_v12": {
+    "family": "SUNLIT_EDITORIAL",
+    "mood": "Gentle acoustic guitar / warm piano essay underscore",
+    "bgm_db": -19.0,
+    "bgm_eq_cut_hz": 2500,
+    "bgm_eq_cut_db": -3.5,
+    "sc_threshold": 0.04,
+    "sc_ratio": 1.45,
+    "sc_attack_ms": 40,
+    "sc_release_ms": 460,
+    "subtitle_highlight_hex": "#FCD34D"
+  },
+  "color_system": {
+    "bg": "#F3ECE1",
+    "surface": "#E5DAC8",
+    "ink": "#2C221E",
+    "primary": "#8C4A27",
+    "accent": "#3B5949"
+  },
+  "paths": {
+    "shared_engine_root": "../../02_HE_THONG",
+    "constitution": "../../02_HE_THONG/rules/V12_MASTER_CONSTITUTION.md",
+    "roadmap_master_json": "../../02_HE_THONG/roadmap/07_SA_500.json",
+    "cooldown_state_file": "../../02_HE_THONG/state_per_channel/cooldown_SA.json",
+    "dam_sqlite": "../../02_HE_THONG/state_per_channel/asset_dam_v12.sqlite",
+    "upload_delivery_dir": "SAN_PHAM_DANG",
+    "technical_vault_dir": "../../04_LUU_TRU/HO_SO_KY_THUAT/SA",
+    "learning_dir": "HOC_TAP"
+  },
+  "delivery_policy": {
+    "upload_dir_files": [
+      "video.mp4",
+      "thumbnail.png (or thumbnail_A/B/C.png for Long)",
+      "noi_dung_dang.txt"
+    ],
+    "safe_to_delete_after_upload": true,
+    "technical_vault_preserves_copyright_forever": true
+  }
+}

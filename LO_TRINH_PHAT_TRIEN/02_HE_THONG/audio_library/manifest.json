@@ -1,0 +1,883 @@
+{
+  "version": "12.0",
+  "policy": "Only TIER_1_SAFE (CC0 / PD / YouTube Audio Library No-Attribution / Pixabay Non-ContentID) and TIER_2_CC_BY (with exact author + URL) allowed.",
+  "bgm": [
+    {
+      "id": "bgm_curious_sneaky_snitch",
+      "file": "bgm/bgm_curious_sneaky_snitch.mp3",
+      "mood": "curious_upbeat",
+      "author": "Kevin MacLeod (Sneaky Snitch)",
+      "license": "CC BY 4.0 (incompetech.com)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sneaky%20Snitch.mp3"
+    },
+    {
+      "id": "bgm_mystery_spacial_harvest",
+      "file": "bgm/bgm_mystery_spacial_harvest.mp3",
+      "mood": "mystery_suspense",
+      "author": "Kevin MacLeod (Spacial Harvest)",
+      "license": "CC BY 4.0 (incompetech.com)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://commons.wikimedia.org/wiki/File:Spacial_Harvest_(ISRC_USUAN1100653).mp3"
+    },
+    {
+      "id": "bgm_satire_funkorama",
+      "file": "bgm/bgm_satire_funkorama.mp3",
+      "mood": "satire_quirky",
+      "author": "Kevin MacLeod (Funkorama)",
+      "license": "CC BY 4.0 (incompetech.com)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Funkorama.mp3"
+    },
+    {
+      "id": "bgm_warm_carefree",
+      "file": "bgm/bgm_warm_carefree.mp3",
+      "mood": "warm_storytelling",
+      "author": "Kevin MacLeod (Carefree)",
+      "license": "CC BY 4.0 (incompetech.com)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3"
+    },
+    {
+      "id": "bgm_tech_cipher",
+      "file": "bgm/bgm_tech_cipher.mp3",
+      "mood": "tech_modern_pulse",
+      "author": "Kevin MacLeod (Cipher)",
+      "license": "CC BY 4.0 (incompetech.com)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cipher2.mp3"
+    },
+    {
+      "id": "bgm_curious_investigations",
+      "file": "bgm/bgm_curious_investigations.mp3",
+      "mood": "curious_upbeat",
+      "author": "Kevin MacLeod (Investigations)",
+      "license": "CC BY 4.0 (incompetech.com)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Investigations.mp3"
+    },
+    {
+      "id": "bgm_tech_voxel_revolution",
+      "file": "bgm/bgm_tech_voxel_revolution.mp3",
+      "mood": "tech_modern_pulse",
+      "author": "Kevin MacLeod (Voxel Revolution)",
+      "license": "CC BY 4.0 (incompetech.com)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Voxel%20Revolution.mp3"
+    },
+    {
+      "id": "bgm_doc_deep_noise",
+      "file": "bgm/bgm_doc_deep_noise.mp3",
+      "mood": "documentary_tension",
+      "author": "Kevin MacLeod (Deep Noise)",
+      "license": "CC BY 4.0 (incompetech.com)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deep%20Noise.mp3"
+    },
+    {
+      "id": "bgm_tiktok_monkeys_spinning",
+      "file": "bgm/bgm_tiktok_monkeys_spinning.mp3",
+      "mood": "tiktok_playful",
+      "author": "Kevin MacLeod (Monkeys Spinning Monkeys)",
+      "license": "CC BY 4.0 (incompetech.com · 100% Instrumental)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://commons.wikimedia.org/wiki/File%3AKevin_MacLeod_-_Monkeys_Spinning_Monkeys.ogg"
+    },
+    {
+      "id": "bgm_tiktok_scheming_weasel",
+      "file": "bgm/bgm_tiktok_scheming_weasel.mp3",
+      "mood": "tiktok_twist",
+      "author": "Kevin MacLeod (Scheming Weasel (faster version))",
+      "license": "CC BY 4.0 (incompetech.com · 100% Instrumental)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://commons.wikimedia.org/wiki/File%3AKevin_MacLeod_-_Scheming_Weasel_%28faster%29.wav"
+    },
+    {
+      "id": "bgm_tiktok_lobby_time",
+      "file": "bgm/bgm_tiktok_lobby_time.mp3",
+      "mood": "tiktok_satire_groove",
+      "author": "Kevin MacLeod (Lobby Time)",
+      "license": "CC BY 4.0 (incompetech.com · 100% Instrumental)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://commons.wikimedia.org/wiki/File%3ALobby_Time_%28ISRC_USUAN1600054%29.mp3"
+    },
+    {
+      "id": "bgm_tiktok_run_amok",
+      "file": "bgm/bgm_tiktok_run_amok.mp3",
+      "mood": "tiktok_high_energy",
+      "author": "Kevin MacLeod (Run Amok)",
+      "license": "CC BY 4.0 (incompetech.com · 100% Instrumental)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://commons.wikimedia.org/wiki/File%3ARun_Amok_%28ISRC_USUAN1400024%29.mp3"
+    },
+    {
+      "id": "bgm_tiktok_digital_lemonade",
+      "file": "bgm/bgm_tiktok_digital_lemonade.mp3",
+      "mood": "tiktok_upbeat_electro",
+      "author": "Kevin MacLeod (Digital Lemonade)",
+      "license": "CC BY 4.0 (incompetech.com · 100% Instrumental)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://commons.wikimedia.org/wiki/File%3ADigital_Lemonade_%28ISRC_USUAN1700010%29.mp3"
+    },
+    {
+      "id": "bgm_tiktok_chill_wave",
+      "file": "bgm/bgm_tiktok_chill_wave.mp3",
+      "mood": "tiktok_lofi_chill",
+      "author": "Kevin MacLeod (Chill Wave)",
+      "license": "CC BY 4.0 (incompetech.com · 100% Instrumental)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://commons.wikimedia.org/wiki/File%3AChill_Wave_%28ISRC_USUAN1600048%29.mp3"
+    },
+    {
+      "id": "bgm_tiktok_local_forecast",
+      "file": "bgm/bgm_tiktok_local_forecast.mp3",
+      "mood": "tiktok_satire_groove",
+      "author": "Kevin MacLeod (Local Forecast - Elevator)",
+      "license": "CC BY 4.0 (incompetech.com · 100% Instrumental)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://commons.wikimedia.org/wiki/File%3ALocal_Forecast_-_Elevator_%28ISRC_USUAN1300012%29.mp3"
+    },
+    {
+      "id": "bgm_kinfolk_porch_swing",
+      "file": "bgm/bgm_kinfolk_porch_swing.mp3",
+      "mood": "warm_poetic",
+      "channels": [
+        "SA",
+        "MB"
+      ],
+      "label_vi": "Acoustic hiên nhà ấm áp chậm rãi",
+      "author": "Kevin MacLeod (\"Porch Swing Days - slower\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Porch%20Swing%20Days%20-%20slower.mp3"
+    },
+    {
+      "id": "bgm_kinfolk_easy_lemon",
+      "file": "bgm/bgm_kinfolk_easy_lemon.mp3",
+      "mood": "warm_kinfolk",
+      "channels": [
+        "MB",
+        "SH"
+      ],
+      "label_vi": "Nhạc sáng nắng vui nhẹ gia đình",
+      "author": "Kevin MacLeod (\"Easy Lemon\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Easy%20Lemon.mp3"
+    },
+    {
+      "id": "bgm_kinfolk_deliberate",
+      "file": "bgm/bgm_kinfolk_deliberate.mp3",
+      "mood": "warm_poetic",
+      "channels": [
+        "SA",
+        "TN"
+      ],
+      "label_vi": "Ambient piano tĩnh lặng sâu sắc",
+      "author": "Kevin MacLeod (\"Deliberate Thought\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deliberate%20Thought.mp3"
+    },
+    {
+      "id": "bgm_kinfolk_windswept",
+      "file": "bgm/bgm_kinfolk_windswept.mp3",
+      "mood": "warm_poetic",
+      "channels": [
+        "SA",
+        "LS"
+      ],
+      "label_vi": "Nhạc phim du dương suy ngẫm",
+      "author": "Kevin MacLeod (\"Windswept\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Windswept.mp3"
+    },
+    {
+      "id": "bgm_doc_gathering_darkness",
+      "file": "bgm/bgm_doc_gathering_darkness.mp3",
+      "mood": "archival_mystery",
+      "channels": [
+        "LS",
+        "TN"
+      ],
+      "label_vi": "Nhịp điều tra căng thẳng trầm lắng",
+      "author": "Kevin MacLeod (\"Gathering Darkness\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gathering%20Darkness.mp3"
+    },
+    {
+      "id": "bgm_kinfolk_touching_moments",
+      "file": "bgm/bgm_kinfolk_touching_moments.mp3",
+      "mood": "warm_poetic",
+      "channels": [
+        "SA",
+        "MB"
+      ],
+      "label_vi": "Giai điệu cảm xúc nhẹ nhàng",
+      "author": "Kevin MacLeod (\"Touching Moments Two - Higher\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Touching%20Moments%20Two%20-%20Higher.mp3"
+    },
+    {
+      "id": "bgm_doc_dark_fog",
+      "file": "bgm/bgm_doc_dark_fog.mp3",
+      "mood": "archival_mystery",
+      "channels": [
+        "LS",
+        "TN"
+      ],
+      "label_vi": "Âm nền bí ẩn lịch sử trinh thám",
+      "author": "Kevin MacLeod (\"Dark Fog\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Fog.mp3"
+    },
+    {
+      "id": "bgm_tech_newer_wave",
+      "file": "bgm/bgm_tech_newer_wave.mp3",
+      "mood": "tech_clean",
+      "channels": [
+        "KH",
+        "TT",
+        "LK"
+      ],
+      "label_vi": "Synthwave công nghệ gọn hiện đại",
+      "author": "Kevin MacLeod (\"Newer Wave\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Newer%20Wave.mp3"
+    },
+    {
+      "id": "bgm_tech_protofunk",
+      "file": "bgm/bgm_tech_protofunk.mp3",
+      "mood": "lab_groove",
+      "channels": [
+        "KH",
+        "LK",
+        "TC"
+      ],
+      "label_vi": "Funk phòng lab hiện đại sắc nét",
+      "author": "Kevin MacLeod (\"Protofunk\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Protofunk.mp3"
+    },
+    {
+      "id": "bgm_tech_werq",
+      "file": "bgm/bgm_tech_werq.mp3",
+      "mood": "lab_groove",
+      "channels": [
+        "LK",
+        "TT",
+        "KH"
+      ],
+      "label_vi": "Nhịp mổ xẻ phần cứng dứt khoát",
+      "author": "Kevin MacLeod (\"Werq\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Werq.mp3"
+    },
+    {
+      "id": "bgm_tech_laserpack",
+      "file": "bgm/bgm_tech_laserpack.mp3",
+      "mood": "tech_clean",
+      "channels": [
+        "TT",
+        "LK"
+      ],
+      "label_vi": "Điện tử vi mạch tốc độ cao",
+      "author": "Kevin MacLeod (\"Laserpack\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Laserpack.mp3"
+    },
+    {
+      "id": "bgm_doc_sovereign",
+      "file": "bgm/bgm_doc_sovereign.mp3",
+      "mood": "documentary_news",
+      "channels": [
+        "TN",
+        "LS"
+      ],
+      "label_vi": "Phóng sự thời sự trang trọng",
+      "author": "Kevin MacLeod (\"Sovereign\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sovereign.mp3"
+    },
+    {
+      "id": "bgm_tech_mining_moonlight",
+      "file": "bgm/bgm_tech_mining_moonlight.mp3",
+      "mood": "lab_groove",
+      "channels": [
+        "KH",
+        "SH",
+        "LK"
+      ],
+      "label_vi": "Nhịp tò mò khám phá hiện đại",
+      "author": "Kevin MacLeod (\"Mining by Moonlight\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mining%20by%20Moonlight.mp3"
+    },
+    {
+      "id": "bgm_editorial_spy_glass",
+      "file": "bgm/bgm_editorial_spy_glass.mp3",
+      "mood": "editorial_satire",
+      "channels": [
+        "QL",
+        "TC",
+        "SH"
+      ],
+      "label_vi": "Nhịp đọc vị công sở hóm hỉnh",
+      "author": "Kevin MacLeod (\"Spy Glass\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Spy%20Glass.mp3"
+    },
+    {
+      "id": "bgm_editorial_george_street",
+      "file": "bgm/bgm_editorial_george_street.mp3",
+      "mood": "editorial_jazz",
+      "channels": [
+        "TC",
+        "QL",
+        "SH"
+      ],
+      "label_vi": "Jazz phố hiện đại lôi cuốn",
+      "author": "Kevin MacLeod (\"George Street Shuffle\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/George%20Street%20Shuffle.mp3"
+    },
+    {
+      "id": "bgm_editorial_covert_affair",
+      "file": "bgm/bgm_editorial_covert_affair.mp3",
+      "mood": "editorial_satire",
+      "channels": [
+        "TC",
+        "QL",
+        "LS"
+      ],
+      "label_vi": "Nhịp bóc trần bí mật sắc sảo",
+      "author": "Kevin MacLeod (\"Covert Affair\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Covert%20Affair.mp3"
+    },
+    {
+      "id": "bgm_editorial_i_knew_a_guy",
+      "file": "bgm/bgm_editorial_i_knew_a_guy.mp3",
+      "mood": "editorial_jazz",
+      "channels": [
+        "TC",
+        "LS",
+        "QL"
+      ],
+      "label_vi": "Jazz điều tra trầm ấm",
+      "author": "Kevin MacLeod (\"I Knew a Guy\")",
+      "license": "CC BY 4.0 (incompetech.com · Free Commercial · Tier 2 Verified)",
+      "tier": "TIER_2_CC_BY",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/I%20Knew%20a%20Guy.mp3"
+    }
+  ],
+  "foley": [
+    {
+      "id": "foley_camera_shutter",
+      "file": "foley/foley_camera_shutter.wav",
+      "mood": "camera_shutter",
+      "author": "Wikimedia Commons Public Domain / CC0",
+      "license": "Public Domain",
+      "tier": "TIER_1_SAFE",
+      "url": "https://commons.wikimedia.org/wiki/File:Canon_digital_ixus_55_normalized_turn_on_off_take_photo_press_buttons.ogg"
+    },
+    {
+      "id": "foley_boiling_water_pour",
+      "file": "foley/foley_boiling_water_pour.wav",
+      "mood": "water_pour_boil",
+      "author": "Wikimedia Commons Public Domain / CC0",
+      "license": "Public Domain",
+      "tier": "TIER_1_SAFE",
+      "url": "https://commons.wikimedia.org/wiki/File:Boiling_water_being_poured_into_a_mug_for_tea.ogg"
+    },
+    {
+      "id": "foley_water_sizzle",
+      "file": "foley/foley_water_sizzle.wav",
+      "mood": "water_pour_boil",
+      "author": "Wikimedia Commons Public Domain / CC0",
+      "license": "Public Domain",
+      "tier": "TIER_1_SAFE",
+      "url": "https://commons.wikimedia.org/wiki/File:Water_vaporizing_on_hot_stones.ogg"
+    },
+    {
+      "id": "foley_keyboard_typing",
+      "file": "foley/foley_keyboard_typing.wav",
+      "mood": "keyboard_mouse",
+      "author": "Wikimedia Commons Public Domain / CC0",
+      "license": "CC0 1.0",
+      "tier": "TIER_1_SAFE",
+      "url": "https://commons.wikimedia.org/wiki/File:Typing_-_Model_F_122_1984.ogg"
+    },
+    {
+      "id": "foley_clock_ticking",
+      "file": "foley/foley_clock_ticking.wav",
+      "mood": "clock_ticking",
+      "author": "Wikimedia Commons Public Domain / CC0",
+      "license": "Public Domain",
+      "tier": "TIER_1_SAFE",
+      "url": "https://commons.wikimedia.org/wiki/File:Clock_ticking.ogg"
+    },
+    {
+      "id": "foley_alarm_clock_tick",
+      "file": "foley/foley_alarm_clock_tick.wav",
+      "mood": "clock_ticking",
+      "author": "Wikimedia Commons Public Domain / CC0",
+      "license": "Public Domain",
+      "tier": "TIER_1_SAFE",
+      "url": "https://commons.wikimedia.org/wiki/File:Alarm_clock_ticking.ogg"
+    },
+    {
+      "id": "foley_paper_turn",
+      "file": "foley/foley_paper_turn.wav",
+      "mood": "paper_rip_turn",
+      "author": "Wikimedia Commons Public Domain / CC0",
+      "license": "Public Domain",
+      "tier": "TIER_1_SAFE",
+      "url": "https://commons.wikimedia.org/wiki/File:Crackling_sound_of_short_metal_bristles.ogg"
+    },
+    {
+      "id": "foley_rain_wind",
+      "file": "foley/foley_rain_wind.wav",
+      "mood": "wind_rain_ambience",
+      "author": "Wikimedia Commons Public Domain / CC0",
+      "license": "Public Domain",
+      "tier": "TIER_1_SAFE",
+      "url": "https://commons.wikimedia.org/wiki/File:Rain_(1).ogg"
+    },
+    {
+      "id": "foley_street_traffic",
+      "file": "foley/foley_street_traffic.wav",
+      "mood": "street_traffic_vn",
+      "author": "Wikimedia Commons Public Domain / CC0",
+      "license": "CC0 1.0",
+      "tier": "TIER_1_SAFE",
+      "url": "https://commons.wikimedia.org/wiki/File:Hakodate_City_car_530_Walk_through_tone.wav"
+    },
+    {
+      "id": "foley_door_click",
+      "file": "foley/foley_door_click.wav",
+      "mood": "door_click_slam",
+      "author": "Wikimedia Commons Public Domain / CC0",
+      "license": "CC0 1.0",
+      "tier": "TIER_1_SAFE",
+      "url": "https://commons.wikimedia.org/wiki/File:Door_knocker_audio.ogg"
+    },
+    {
+      "id": "foley_coin_clink",
+      "file": "foley/foley_coin_clink.wav",
+      "mood": "coin_cash_paper",
+      "author": "Wikimedia Commons Public Domain / CC0",
+      "license": "Public Domain",
+      "tier": "TIER_1_SAFE",
+      "url": "https://commons.wikimedia.org/wiki/File:Coins_dropped_in_metallic_moneybox.ogg"
+    },
+    {
+      "id": "foley_wood_knock",
+      "file": "foley/foley_wood_knock.wav",
+      "mood": "wood_stone_impact",
+      "author": "Wikimedia Commons Public Domain / CC0",
+      "license": "Public Domain",
+      "tier": "TIER_1_SAFE",
+      "url": "https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg"
+    },
+    {
+      "id": "foley_fabric_rustle",
+      "file": "foley/foley_fabric_rustle.wav",
+      "mood": "fabric_rustle",
+      "author": "Wikimedia Commons Public Domain / CC0",
+      "license": "Public Domain",
+      "tier": "TIER_1_SAFE",
+      "url": "https://commons.wikimedia.org/wiki/File:Bag_of_coins.ogg"
+    },
+    {
+      "id": "foley_metal_tool",
+      "file": "foley/foley_metal_tool.wav",
+      "mood": "metal_tool_click",
+      "author": "Wikimedia Commons Public Domain / CC0",
+      "license": "Public Domain",
+      "tier": "TIER_1_SAFE",
+      "url": "https://commons.wikimedia.org/wiki/File:Crackling_sound_of_short_metal_bristles.ogg"
+    },
+    {
+      "id": "foley_v12_highlighter_stroke",
+      "file": "foley/foley_v12_highlighter_stroke.wav",
+      "mood": "editorial",
+      "channels": [
+        "LS",
+        "TN",
+        "TC",
+        "SA"
+      ],
+      "label_vi": "Bút dạ quang quét giấy",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_paper_flip_crisp",
+      "file": "foley/foley_v12_paper_flip_crisp.wav",
+      "mood": "editorial",
+      "channels": [
+        "LS",
+        "SA",
+        "TC",
+        "MB"
+      ],
+      "label_vi": "Lật trang hồ sơ/sách",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_odometer_tick",
+      "file": "foley/foley_v12_odometer_tick.wav",
+      "mood": "finance",
+      "channels": [
+        "TC",
+        "KH",
+        "TT",
+        "QL"
+      ],
+      "label_vi": "Số liệu chạy cơ học odometer",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_coin_drop_metal",
+      "file": "foley/foley_v12_coin_drop_metal.wav",
+      "mood": "finance",
+      "channels": [
+        "TC",
+        "LS",
+        "SH"
+      ],
+      "label_vi": "Đồng xu kim loại rơi",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_keyboard_mech_burst",
+      "file": "foley/foley_v12_keyboard_mech_burst.wav",
+      "mood": "tech",
+      "channels": [
+        "TT",
+        "QL",
+        "TN"
+      ],
+      "label_vi": "Gõ bàn phím cơ nhanh",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_tape_measure_zip",
+      "file": "foley/foley_v12_tape_measure_zip.wav",
+      "mood": "fashion",
+      "channels": [
+        "MB",
+        "LK",
+        "KH"
+      ],
+      "label_vi": "Kéo thước dây / đo tỷ lệ",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_switch_click_hard",
+      "file": "foley/foley_v12_switch_click_hard.wav",
+      "mood": "hardware",
+      "channels": [
+        "LK",
+        "KH",
+        "TT"
+      ],
+      "label_vi": "Bấm công tắc cơ khí dứt khoát",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_receipt_tear",
+      "file": "foley/foley_v12_receipt_tear.wav",
+      "mood": "finance",
+      "channels": [
+        "TC",
+        "MB",
+        "QL"
+      ],
+      "label_vi": "Xé hóa đơn giấy",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_heartbeat_soft",
+      "file": "foley/foley_v12_heartbeat_soft.wav",
+      "mood": "biology",
+      "channels": [
+        "SH",
+        "LS"
+      ],
+      "label_vi": "Nhịp tim đập tự nhiên",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_microscope_focus",
+      "file": "foley/foley_v12_microscope_focus.wav",
+      "mood": "science",
+      "channels": [
+        "SH",
+        "KH",
+        "LK"
+      ],
+      "label_vi": "Chỉnh nét kính hiển vi/ống kính",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_wax_seal_stamp",
+      "file": "foley/foley_v12_wax_seal_stamp.wav",
+      "mood": "archival",
+      "channels": [
+        "LS",
+        "TN",
+        "TC"
+      ],
+      "label_vi": "Đóng dấu sáp / mực đỏ",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_water_drop_clear",
+      "file": "foley/foley_v12_water_drop_clear.wav",
+      "mood": "nature",
+      "channels": [
+        "MB",
+        "SH",
+        "KH"
+      ],
+      "label_vi": "Giọt nước rơi trong trẻo",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_fabric_rustle_soft",
+      "file": "foley/foley_v12_fabric_rustle_soft.wav",
+      "mood": "fashion",
+      "channels": [
+        "MB",
+        "SA"
+      ],
+      "label_vi": "Vò / vuốt vải mềm Kinfolk",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_calculator_beep",
+      "file": "foley/foley_v12_calculator_beep.wav",
+      "mood": "finance",
+      "channels": [
+        "TC",
+        "QL",
+        "TT"
+      ],
+      "label_vi": "Bấm máy tính tiền",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_office_chat_ping",
+      "file": "foley/foley_v12_office_chat_ping.wav",
+      "mood": "office",
+      "channels": [
+        "QL",
+        "TT",
+        "TN"
+      ],
+      "label_vi": "Tin nhắn công sở tinh tế",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_book_close_thud",
+      "file": "foley/foley_v12_book_close_thud.wav",
+      "mood": "editorial",
+      "channels": [
+        "SA",
+        "LS"
+      ],
+      "label_vi": "Gấp trang sách gỗ ấm",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_circuit_spark_short",
+      "file": "foley/foley_v12_circuit_spark_short.wav",
+      "mood": "hardware",
+      "channels": [
+        "LK",
+        "KH",
+        "TT"
+      ],
+      "label_vi": "Tia mạch điện ngắn",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_whoosh_air_velvet",
+      "file": "foley/foley_v12_whoosh_air_velvet.wav",
+      "mood": "transition",
+      "channels": [
+        "MB",
+        "SA",
+        "SH",
+        "TC"
+      ],
+      "label_vi": "Chuyển cảnh gió lụa êm",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_whoosh_whip_tight",
+      "file": "foley/foley_v12_whoosh_whip_tight.wav",
+      "mood": "transition",
+      "channels": [
+        "KH",
+        "LK",
+        "TT",
+        "LS",
+        "TN",
+        "QL"
+      ],
+      "label_vi": "Whip-pan gọn sắc",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_glass_clink_soft",
+      "file": "foley/foley_v12_glass_clink_soft.wav",
+      "mood": "lifestyle",
+      "channels": [
+        "KH",
+        "SA",
+        "MB"
+      ],
+      "label_vi": "Chạm ly thủy tinh trong",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_map_pin_drop",
+      "file": "foley/foley_v12_map_pin_drop.wav",
+      "mood": "map",
+      "channels": [
+        "LS",
+        "TN",
+        "KH"
+      ],
+      "label_vi": "Ghim chốt bản đồ địa lý",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_ambient_rain_soft",
+      "file": "foley/foley_v12_ambient_rain_soft.wav",
+      "mood": "ambience",
+      "channels": [
+        "SA",
+        "LS",
+        "MB",
+        "KH"
+      ],
+      "label_vi": "Nền mưa rơi nhẹ hiện trường",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_ambient_room_warm",
+      "file": "foley/foley_v12_ambient_room_warm.wav",
+      "mood": "ambience",
+      "channels": [
+        "SA",
+        "TC",
+        "QL",
+        "MB"
+      ],
+      "label_vi": "Nền phòng ấm tự nhiên",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "foley_v12_sub_drop_clean",
+      "file": "foley/foley_v12_sub_drop_clean.wav",
+      "mood": "dramatic",
+      "channels": [
+        "KH",
+        "LS",
+        "TN",
+        "TC",
+        "SH"
+      ],
+      "label_vi": "Cú thả trầm twist sạch",
+      "author": "Original Studio DSP Production V12.0",
+      "license": "Original Studio Production (CC0 / Free Commercial · Tier 1 Safe)",
+      "tier": "TIER_1_SAFE",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+TỪ KHÓA KÊNH YOUTUBE STUDIO — LINH KIỆN QUANH TA (LK · CHUẨN V5.0)
+Cách dán: YouTube Studio -> Cài đặt (Settings) -> Kênh (Channel) -> Thông tin cơ bản (Basic info) -> Từ khóa (Keywords)
+(Giới hạn YouTube: 500 ký tự — Copy nguyên 1 dòng dưới đây dán vào, YouTube sẽ tự tách thành từng thẻ!)
+
+================================================================
+1. TỪ KHÓA KÊNH VIỆT NAM (VI) — 277/500 ký tự
+================================================================
+linh kiện quanh ta, linh kiện điện tử, điện tử cơ bản, mổ xẻ thiết bị, nguyên lý hoạt động, kỹ thuật điện tử, pin lithium, củ sạc nhanh, an toàn điện, thiết bị gia dụng, vi mạch bán dẫn, cảm biến điện tử, điện dân dụng, công nghệ phần cứng, giải mã công nghệ, kiến thức điện tử
+
+================================================================
+2. CHANNEL KEYWORDS (EN INTERNATIONAL) — 302/500 chars
+================================================================
+components around us, electronics explained, how electronics work, hardware teardown, electrical engineering, semiconductor chips, lithium battery science, circuit basics, power electronics, everyday tech, engineering documentary, sensors explained, electrical safety, gadget internals, tech mechanisms

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<style>
+  @font-face {
+    font-family: 'BeVietnamPro';
+    src: url('file:///run/media/nguyendat/USB_DATA/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/BeVietnamPro-Bold.ttf');
+    font-weight: 700;
+  }
+  @font-face {
+    font-family: 'BeVietnamPro';
+    src: url('file:///run/media/nguyendat/USB_DATA/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/BeVietnamPro-SemiBold.ttf');
+    font-weight: 600;
+  }
+  @font-face {
+    font-family: 'NotoSerif';
+    src: url('file:///run/media/nguyendat/USB_DATA/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/NotoSerif-Bold.ttf');
+    font-weight: 700;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #FAF6F0; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const W = 1080, H = 1920;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const easeOutCubic = t => 1 - Math.pow(1 - clamp(t, 0, 1), 3);
+
+// 2x supersampled offscreen warm linen paper texture (V12.3 zero-shimmer)
+const paperCanvas = document.createElement('canvas');
+paperCanvas.width = W * 2;
+paperCanvas.height = H * 2;
+const pctx = paperCanvas.getContext('2d');
+
+function buildPaperBackdrop() {
+  const g = pctx.createLinearGradient(0, 0, 0, H * 2);
+  g.addColorStop(0, '#FBF7F1');
+  g.addColorStop(0.5, '#F6EFE4');
+  g.addColorStop(1, '#EFE5D6');
+  pctx.fillStyle = g;
+  pctx.fillRect(0, 0, W * 2, H * 2);
+
+  // Warm morning window sunlight diagonal wash
+  const sun = pctx.createRadialGradient(W * 1.65, H * 0.28, 60, W * 1.4, H * 0.45, W * 1.6);
+  sun.addColorStop(0, 'rgba(255, 246, 224, 0.72)');
+  sun.addColorStop(1, 'rgba(255, 246, 224, 0)');
+  pctx.fillStyle = sun;
+  pctx.fillRect(0, 0, W * 2, H * 2);
+
+  // Subtle woven linen grain (deterministic, zero flicker)
+  pctx.strokeStyle = 'rgba(130, 108, 86, 0.045)';
+  pctx.lineWidth = 2;
+  for (let y = 0; y < H * 2; y += 14) {
+    pctx.beginPath();
+    pctx.moveTo(0, y);
+    pctx.lineTo(W * 2, y);
+    pctx.stroke();
+  }
+  for (let x = 0; x < W * 2; x += 18) {
+    pctx.beginPath();
+    pctx.moveTo(x, 0);
+    pctx.lineTo(x, H * 2);
+    pctx.stroke();
+  }
+}
+buildPaperBackdrop();
+
+// Preload real macro cotton photo for subtle editorial plate accent
+const cottonPhoto = new Image();
+cottonPhoto.src = 'file:///tmp/mb_s031_v12/media/PHOTO_03_cotton_folded_kinfolk.jpg';
+let photoLoaded = false;
+cottonPhoto.onload = () => { photoLoaded = true; window.__V10_READY = true; };
+cottonPhoto.onerror = () => { window.__V10_READY = true; };
+setTimeout(() => { window.__V10_READY = true; }, 600);
+
+function drawRoundedRect(x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.roundRect(x, y, w, h, r);
+}
+
+// Draw woven fabric texture inside a clipped layer band
+function drawWeavePattern(x, y, w, h, kind, tSec) {
+  ctx.save();
+  drawRoundedRect(x, y, w, h, 24);
+  ctx.clip();
+
+  if (kind === 'cotton') {
+    const g = ctx.createLinearGradient(x, y, x, y + h);
+    g.addColorStop(0, '#FFFDF9');
+    g.addColorStop(1, '#F1E8DA');
+    ctx.fillStyle = g;
+    ctx.fillRect(x, y, w, h);
+
+    // Fine breathable cotton criss-cross weave
+    ctx.strokeStyle = 'rgba(176, 154, 128, 0.28)';
+    ctx.lineWidth = 2;
+    for (let xx = x + 10; xx < x + w; xx += 20) {
+      ctx.beginPath(); ctx.moveTo(xx, y); ctx.lineTo(xx, y + h); ctx.stroke();
+    }
+    for (let yy = y + 10; yy < y + h; yy += 20) {
+      ctx.beginPath(); ctx.moveTo(x, yy); ctx.lineTo(x + w, yy); ctx.stroke();
+    }
+    // Micro breathable pores
+    ctx.fillStyle = 'rgba(94, 124, 104, 0.14)';
+    for (let xx = x + 20; xx < x + w - 10; xx += 40) {
+      for (let yy = y + 20; yy < y + h - 10; yy += 40) {
+        ctx.beginPath(); ctx.arc(xx, yy, 3.2, 0, Math.PI * 2); ctx.fill();
+      }
+    }
+  } else if (kind === 'fleece') {
+    const g = ctx.createLinearGradient(x, y, x, y + h);
+    g.addColorStop(0, '#E9D8C3');
+    g.addColorStop(1, '#D8BE9F');
+    ctx.fillStyle = g;
+    ctx.fillRect(x, y, w, h);
+
+    // Plush knit loops (V-stitch rows)
+    ctx.strokeStyle = 'rgba(135, 98, 66, 0.30)';
+    ctx.lineWidth = 3;
+    for (let row = y + 22; row < y + h - 10; row += 28) {
+      for (let col = x + 16; col < x + w - 16; col += 34) {
+        ctx.beginPath();
+        ctx.moveTo(col, row - 7);
+        ctx.lineTo(col + 10, row + 7);
+        ctx.lineTo(col + 20, row - 7);
+        ctx.stroke();
+      }
+    }
+    // Trapped warm air pockets (gentle monotonic breath)
+    const pulse = 0.5 + 0.5 * Math.sin(tSec * 2.8);
+    for (let i = 0; i < 8; i++) {
+      const px = x + 78 + i * 96;
+      const py = y + h * 0.5 + Math.sin(i * 1.4 + tSec * 1.4) * 14;
+      const rad = 18 + pulse * 4;
+      const ag = ctx.createRadialGradient(px, py, 2, px, py, rad);
+      ag.addColorStop(0, 'rgba(232, 146, 84, 0.42)');
+      ag.addColorStop(1, 'rgba(232, 146, 84, 0.0)');
+      ctx.fillStyle = ag;
+      ctx.beginPath(); ctx.arc(px, py, rad, 0, Math.PI * 2); ctx.fill();
+    }
+  } else if (kind === 'shell') {
+    const g = ctx.createLinearGradient(x, y, x, y + h);
+    g.addColorStop(0, '#6B8B76');
+    g.addColorStop(1, '#526F5C');
+    ctx.fillStyle = g;
+    ctx.fillRect(x, y, w, h);
+
+    // Subtle diagonal twill weave
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.12)';
+    ctx.lineWidth = 2;
+    for (let d = -h; d < w + h; d += 18) {
+      ctx.beginPath();
+      ctx.moveTo(x + d, y);
+      ctx.lineTo(x + d - h * 0.6, y + h);
+      ctx.stroke();
+    }
+    // Top specular highlight edge
+    ctx.fillStyle = 'rgba(255, 255, 255, 0.22)';
+    ctx.fillRect(x, y, w, 6);
+  }
+  ctx.restore();
+}
+
+window.renderFrame = function(tSec) {
+  ctx.clearRect(0, 0, W, H);
+  ctx.imageSmoothingEnabled = true;
+  ctx.imageSmoothingQuality = 'high';
+
+  // 1. Draw 2x supersampled sunlit paper backdrop (0 shimmer)
+  ctx.drawImage(paperCanvas, 0, 0, W * 2, H * 2, 0, 0, W, H);
+
+  // Subtle macro cotton texture watermark at very top-right for Kinfolk depth
+  if (photoLoaded) {
+    ctx.save();
+    ctx.globalAlpha = 0.08;
+    ctx.drawImage(cottonPhoto, 0, 0, cottonPhoto.width, cottonPhoto.height, 0, 0, W, H);
+    ctx.restore();
+  }
+
+  // Timeline phases inside 9.00s model (24.4s -> 33.4s of episode):
+  // Phase 1 (0.0 -> 5.0s): Layer 1 Cotton breathable & wicking moisture
+  // Phase 2 (5.0 -> 7.0s): Layer 2 Fleece/Knit trapping warm air
+  // Phase 3 (7.0 -> 9.0s): Layer 3 Windbreaker shell deflecting cold wind
+  const p1 = easeOutCubic(clamp((tSec - 0.15) / 0.65, 0, 1));
+  const p2 = easeOutCubic(clamp((tSec - 4.75) / 0.65, 0, 1));
+  const p3 = easeOutCubic(clamp((tSec - 6.65) / 0.65, 0, 1));
+
+  // Header Title (Fixed-Anchor Editorial Serif — NO pill badge, NO neon!)
+  ctx.save();
+  ctx.fillStyle = '#5E7C68';
+  ctx.font = '700 30px BeVietnamPro';
+  ctx.textAlign = 'center';
+  ctx.fillText('KHOA HỌC MẶC ẤM CHO BÉ', W * 0.5, 195);
+
+  ctx.fillStyle = '#2D2420';
+  ctx.font = '700 66px NotoSerif';
+  ctx.fillText('Quy Tắc 3 Lớp Mỏng', W * 0.5, 275);
+
+  // Warm terracotta divider rule
+  ctx.fillStyle = '#B56576';
+  ctx.fillRect(W * 0.5 - 90, 306, 180, 5);
+  ctx.restore();
+
+  // Diagram container coordinates (safely inside x: 90..950, y: 370..1290 — well above subtitle y=1430!)
+  const boxX = 96, boxW = 840;
+
+  // --- COLD WIND STREAMLINES AT TOP (only appear cleanly as Layer 3 enters, zero text overlap) ---
+  if (p3 > 0.02) {
+    ctx.save();
+    ctx.globalAlpha = p3 * 0.94;
+    ctx.fillStyle = '#4A7791';
+    ctx.font = '700 28px BeVietnamPro';
+    ctx.textAlign = 'left';
+    ctx.fillText('GIÓ LẠNH TRƯỢT RA NGOÀI', boxX + 12, 366);
+    for (let i = 0; i < 4; i++) {
+      const phase = (tSec * 1.15 + i * 0.25) % 1;
+      const wx = lerp(boxX - 20, boxX + boxW + 10, phase);
+      const wy = 416 + (i % 2) * 32;
+      const deflect = (wx > boxX + 80 && wx < boxX + boxW - 80)
+        ? -Math.sin(((wx - (boxX + 80)) / (boxW - 160)) * Math.PI) * 18
+        : 0;
+      ctx.strokeStyle = '#5A8CA8';
+      ctx.lineWidth = 4.5;
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(wx - 70, wy + deflect * 0.6);
+      ctx.quadraticCurveTo(wx - 20, wy + deflect - 8, wx + 35, wy + deflect * 0.8);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(wx + 24, wy + deflect * 0.8 - 8);
+      ctx.lineTo(wx + 37, wy + deflect * 0.8);
+      ctx.lineTo(wx + 24, wy + deflect * 0.8 + 8);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  // --- LAYER 3: WINDBREAKER SHELL (y = 490..660) ---
+  if (p3 > 0.01) {
+    const y3 = lerp(430, 495, p3);
+    const h3 = 162;
+    ctx.save();
+    ctx.globalAlpha = p3;
+    // Soft grounded shadow
+    ctx.fillStyle = 'rgba(45, 36, 32, 0.12)';
+    drawRoundedRect(boxX + 6, y3 + 10, boxW, h3, 24);
+    ctx.fill();
+    drawWeavePattern(boxX, y3, boxW, h3, 'shell', tSec);
+    ctx.strokeStyle = '#3F5848';
+    ctx.lineWidth = 3;
+    drawRoundedRect(boxX, y3, boxW, h3, 24);
+    ctx.stroke();
+
+    // Fixed-anchor label inside clean translucent warm badge
+    ctx.fillStyle = 'rgba(250, 246, 240, 0.94)';
+    drawRoundedRect(boxX + 26, y3 + 26, 480, 110, 16);
+    ctx.fill();
+    ctx.fillStyle = '#5E7C68';
+    ctx.font = '700 26px BeVietnamPro';
+    ctx.textAlign = 'left';
+    ctx.fillText('LỚP 3 · NGOÀI CÙNG', boxX + 48, y3 + 66);
+    ctx.fillStyle = '#2D2420';
+    ctx.font = '700 32px BeVietnamPro';
+    ctx.fillText('Áo khoác nhẹ chắn gió', boxX + 48, y3 + 110);
+
+    // Right concise tag
+    ctx.fillStyle = '#FAF6F0';
+    ctx.font = '700 28px BeVietnamPro';
+    ctx.textAlign = 'right';
+    ctx.fillText('Cởi gọn 2 giây ✓', boxX + boxW - 32, y3 + 92);
+    ctx.restore();
+  }
+
+  // --- LAYER 2: FLEECE / KNIT INSULATION (y = 700..875) ---
+  if (p2 > 0.01) {
+    const y2 = lerp(655, 702, p2);
+    const h2 = 168;
+    ctx.save();
+    ctx.globalAlpha = p2;
+    ctx.fillStyle = 'rgba(45, 36, 32, 0.11)';
+    drawRoundedRect(boxX + 6, y2 + 10, boxW, h2, 24);
+    ctx.fill();
+    drawWeavePattern(boxX, y2, boxW, h2, 'fleece', tSec);
+    ctx.strokeStyle = '#B59472';
+    ctx.lineWidth = 3;
+    drawRoundedRect(boxX, y2, boxW, h2, 24);
+    ctx.stroke();
+
+    ctx.fillStyle = 'rgba(250, 246, 240, 0.94)';
+    drawRoundedRect(boxX + 26, y2 + 28, 480, 112, 16);
+    ctx.fill();
+    ctx.fillStyle = '#A6633C';
+    ctx.font = '700 26px BeVietnamPro';
+    ctx.textAlign = 'left';
+    ctx.fillText('LỚP 2 · GIỮ NHIỆT', boxX + 48, y2 + 68);
+    ctx.fillStyle = '#2D2420';
+    ctx.font = '700 32px BeVietnamPro';
+    ctx.fillText('Áo nỉ hoặc len sợi mịn', boxX + 48, y2 + 112);
+
+    ctx.fillStyle = '#6E3F21';
+    ctx.font = '700 28px BeVietnamPro';
+    ctx.textAlign = 'right';
+    ctx.fillText('Khóa hơi ấm ✓', boxX + boxW - 32, y2 + 94);
+    ctx.restore();
+  }
+
+  // --- LAYER 1: COTTON BASE LAYER (y = 915..1090) ---
+  const y1 = lerp(960, 916, p1);
+  const h1 = 172;
+  ctx.save();
+  ctx.globalAlpha = p1;
+  ctx.fillStyle = 'rgba(45, 36, 32, 0.10)';
+  drawRoundedRect(boxX + 6, y1 + 10, boxW, h1, 24);
+  ctx.fill();
+  drawWeavePattern(boxX, y1, boxW, h1, 'cotton', tSec);
+  ctx.strokeStyle = '#C9B7A2';
+  ctx.lineWidth = 3;
+  drawRoundedRect(boxX, y1, boxW, h1, 24);
+  ctx.stroke();
+
+  // Animated moisture-wicking droplets rising smoothly (monotonic integrated motion)
+  for (let i = 0; i < 7; i++) {
+    const cycle = (tSec * 0.55 + i * 0.145) % 1;
+    const dx = boxX + 545 + (i % 4) * 68;
+    const dy = lerp(y1 + h1 + 22, y1 + 18, cycle);
+    const da = Math.sin(cycle * Math.PI) * 0.85;
+    ctx.save();
+    ctx.globalAlpha = da * p1;
+    ctx.fillStyle = '#5E98B3';
+    ctx.beginPath();
+    ctx.arc(dx, dy, 6.5, 0, Math.PI * 2);
+    ctx.fill();
+    // Soft upward vapor trail
+    ctx.strokeStyle = 'rgba(94, 152, 179, 0.55)';
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.moveTo(dx, dy + 8);
+    ctx.lineTo(dx, dy + 22);
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  ctx.fillStyle = 'rgba(255, 253, 249, 0.96)';
+  drawRoundedRect(boxX + 26, y1 + 30, 480, 112, 16);
+  ctx.fill();
+  ctx.fillStyle = '#B56576';
+  ctx.font = '700 26px BeVietnamPro';
+  ctx.textAlign = 'left';
+  ctx.fillText('LỚP 1 · SÁT DA BÉ', boxX + 48, y1 + 70);
+  ctx.fillStyle = '#2D2420';
+  ctx.font = '700 32px BeVietnamPro';
+  ctx.fillText('100% Cotton mềm thoáng', boxX + 48, y1 + 114);
+
+  ctx.fillStyle = 'rgba(255, 253, 249, 0.92)';
+  drawRoundedRect(boxX + 528, y1 + 60, 290, 52, 12);
+  ctx.fill();
+  ctx.fillStyle = '#3B6F87';
+  ctx.font = '700 26px BeVietnamPro';
+  ctx.textAlign = 'center';
+  ctx.fillText('Thấm ẩm khô lưng ✓', boxX + 673, y1 + 95);
+  ctx.restore();
+
+  // --- BABY SKIN BASE BAR (y = 1132..1238) ---
+  ctx.save();
+  const skinG = ctx.createLinearGradient(boxX, 1132, boxX, 1238);
+  skinG.addColorStop(0, '#F5D5BE');
+  skinG.addColorStop(1, '#EBBFA0');
+  ctx.fillStyle = skinG;
+  drawRoundedRect(boxX, 1132, boxW, 106, 22);
+  ctx.fill();
+  ctx.strokeStyle = '#D4A585';
+  ctx.lineWidth = 2.5;
+  ctx.stroke();
+
+  ctx.fillStyle = '#5A3A28';
+  ctx.font = '700 30px BeVietnamPro';
+  ctx.textAlign = 'center';
+  ctx.fillText('LÀN DA LƯNG BÉ · ẤM KHÔ VỪA ĐỦ', boxX + boxW * 0.5, 1196);
+  ctx.restore();
+
+  // Subtle active step progress bar at bottom of diagram (y=1276, fixed-anchor)
+  const activeStep = tSec < 4.75 ? 1 : (tSec < 6.65 ? 2 : 3);
+  const labels = ['1. Thấm ẩm', '2. Giữ nhiệt', '3. Chắn gió'];
+  for (let s = 0; s < 3; s++) {
+    const sx = boxX + s * 288;
+    const sw = 264;
+    const isOn = (s + 1) <= activeStep;
+    ctx.fillStyle = isOn ? '#5E7C68' : 'rgba(130, 108, 86, 0.18)';
+    drawRoundedRect(sx, 1268, sw, 10, 5);
+    ctx.fill();
+    ctx.fillStyle = isOn ? '#2D2420' : 'rgba(45, 36, 32, 0.45)';
+    ctx.font = '700 25px BeVietnamPro';
+    ctx.textAlign = 'center';
+    ctx.fillText(labels[s], sx + sw * 0.5, 1314);
+  }
+};
+</script>
+</body>
+</html>

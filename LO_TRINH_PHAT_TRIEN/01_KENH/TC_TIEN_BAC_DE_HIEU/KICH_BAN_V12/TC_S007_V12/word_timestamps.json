@@ -1,0 +1,2530 @@
+{
+  "version": "12.0",
+  "engine": "faster-whisper-large-v3-turbo-int8-cpu",
+  "channel": "TC",
+  "highlight_color": "#FACC15",
+  "audio_file": "dialogue_master_vi.wav",
+  "audio_duration_s": 52.02,
+  "align_elapsed_s": 31.65,
+  "stats": {
+    "exact_matched": 193,
+    "total_words": 205,
+    "exact_match_rate": 0.941,
+    "whisper_raw_words": 206
+  },
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 1.59,
+      "text": "Nhận thưởng Tết mà thấy phiếu",
+      "words": [
+        {
+          "w": "Nhận",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "w": "thưởng",
+          "start": 0.4,
+          "end": 0.64
+        },
+        {
+          "w": "Tết",
+          "start": 0.64,
+          "end": 0.94
+        },
+        {
+          "w": "mà",
+          "start": 0.94,
+          "end": 1.14
+        },
+        {
+          "w": "thấy",
+          "start": 1.14,
+          "end": 1.34
+        },
+        {
+          "w": "phiếu",
+          "start": 1.34,
+          "end": 1.6
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 1.6,
+      "end": 3.35,
+      "text": "lương trừ thẳng gần 5 triệu tiền",
+      "words": [
+        {
+          "w": "lương",
+          "start": 1.6,
+          "end": 1.82
+        },
+        {
+          "w": "trừ",
+          "start": 1.82,
+          "end": 2.12
+        },
+        {
+          "w": "thẳng",
+          "start": 2.12,
+          "end": 2.38
+        },
+        {
+          "w": "gần",
+          "start": 2.38,
+          "end": 2.66
+        },
+        {
+          "w": "5",
+          "start": 2.66,
+          "end": 2.96
+        },
+        {
+          "w": "triệu",
+          "start": 2.96,
+          "end": 3.18
+        },
+        {
+          "w": "tiền",
+          "start": 3.18,
+          "end": 3.36
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 3.36,
+      "end": 4.4,
+      "text": "thuế, chắc ai cũng xót ruột đúng",
+      "words": [
+        {
+          "w": "thuế,",
+          "start": 3.36,
+          "end": 3.6
+        },
+        {
+          "w": "chắc",
+          "start": 3.68,
+          "end": 3.86
+        },
+        {
+          "w": "ai",
+          "start": 3.86,
+          "end": 4.1
+        },
+        {
+          "w": "cũng",
+          "start": 4.1,
+          "end": 4.3
+        },
+        {
+          "w": "xót",
+          "start": 4.3,
+          "end": 4.54
+        },
+        {
+          "w": "ruột",
+          "start": 4.54,
+          "end": 4.76
+        },
+        {
+          "w": "đúng",
+          "start": 4.76,
+          "end": 4.9
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "start": 4.41,
+      "end": 5.13,
+      "text": "không?",
+      "words": [
+        {
+          "w": "không?",
+          "start": 4.9,
+          "end": 5.04
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "start": 5.14,
+      "end": 6.93,
+      "text": "Nhưng khoan buồn vội — phần lớn số",
+      "words": [
+        {
+          "w": "Nhưng",
+          "start": 5.14,
+          "end": 5.3
+        },
+        {
+          "w": "khoan",
+          "start": 5.3,
+          "end": 5.72
+        },
+        {
+          "w": "buồn",
+          "start": 5.72,
+          "end": 6.02
+        },
+        {
+          "w": "vội",
+          "start": 6.02,
+          "end": 6.28
+        },
+        {
+          "w": "—",
+          "start": 6.28,
+          "end": 6.36
+        },
+        {
+          "w": "phần",
+          "start": 6.36,
+          "end": 6.52
+        },
+        {
+          "w": "lớn",
+          "start": 6.52,
+          "end": 6.76
+        },
+        {
+          "w": "số",
+          "start": 6.76,
+          "end": 6.94
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "start": 6.94,
+      "end": 8.34,
+      "text": "tiền đó thực ra không hề mất trắng",
+      "words": [
+        {
+          "w": "tiền",
+          "start": 6.94,
+          "end": 7.12
+        },
+        {
+          "w": "đó",
+          "start": 7.12,
+          "end": 7.26
+        },
+        {
+          "w": "thực",
+          "start": 7.26,
+          "end": 7.42
+        },
+        {
+          "w": "ra",
+          "start": 7.42,
+          "end": 7.66
+        },
+        {
+          "w": "không",
+          "start": 7.66,
+          "end": 8.0
+        },
+        {
+          "w": "hề",
+          "start": 8.0,
+          "end": 8.26
+        },
+        {
+          "w": "mất",
+          "start": 8.26,
+          "end": 8.46
+        },
+        {
+          "w": "trắng",
+          "start": 8.46,
+          "end": 8.68
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "start": 8.35,
+      "end": 9.07,
+      "text": "đâu!",
+      "words": [
+        {
+          "w": "đâu!",
+          "start": 8.68,
+          "end": 8.9
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "start": 9.08,
+      "end": 10.37,
+      "text": "Ví dụ lương 20 triệu, theo mức",
+      "words": [
+        {
+          "w": "Ví",
+          "start": 9.08,
+          "end": 9.16
+        },
+        {
+          "w": "dụ",
+          "start": 9.16,
+          "end": 9.28
+        },
+        {
+          "w": "lương",
+          "start": 9.4,
+          "end": 9.52
+        },
+        {
+          "w": "20",
+          "start": 9.52,
+          "end": 9.82
+        },
+        {
+          "w": "triệu,",
+          "start": 9.82,
+          "end": 10.04
+        },
+        {
+          "w": "theo",
+          "start": 10.04,
+          "end": 10.18
+        },
+        {
+          "w": "mức",
+          "start": 10.18,
+          "end": 10.38
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "start": 10.38,
+      "end": 12.51,
+      "text": "giảm trừ bản thân mới 15,5 triệu",
+      "words": [
+        {
+          "w": "giảm",
+          "start": 10.38,
+          "end": 10.62
+        },
+        {
+          "w": "trừ",
+          "start": 10.62,
+          "end": 10.82
+        },
+        {
+          "w": "bản",
+          "start": 10.82,
+          "end": 11.0
+        },
+        {
+          "w": "thân",
+          "start": 11.0,
+          "end": 11.16
+        },
+        {
+          "w": "mới",
+          "start": 11.16,
+          "end": 11.42
+        },
+        {
+          "w": "15,5",
+          "start": 11.42,
+          "end": 12.28
+        },
+        {
+          "w": "triệu",
+          "start": 12.28,
+          "end": 12.52
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "start": 12.52,
+      "end": 14.71,
+      "text": "năm 2026, bình thường bạn chỉ đóng",
+      "words": [
+        {
+          "w": "năm",
+          "start": 12.52,
+          "end": 12.72
+        },
+        {
+          "w": "2026,",
+          "start": 12.72,
+          "end": 13.62
+        },
+        {
+          "w": "bình",
+          "start": 13.8,
+          "end": 13.96
+        },
+        {
+          "w": "thường",
+          "start": 13.96,
+          "end": 14.14
+        },
+        {
+          "w": "bạn",
+          "start": 14.14,
+          "end": 14.36
+        },
+        {
+          "w": "chỉ",
+          "start": 14.36,
+          "end": 14.52
+        },
+        {
+          "w": "đóng",
+          "start": 14.52,
+          "end": 14.72
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "start": 14.72,
+      "end": 16.36,
+      "text": "hơn 100 nghìn tiền thuế mỗi tháng.",
+      "words": [
+        {
+          "w": "hơn",
+          "start": 14.72,
+          "end": 14.92
+        },
+        {
+          "w": "100",
+          "start": 14.92,
+          "end": 15.32
+        },
+        {
+          "w": "nghìn",
+          "start": 15.32,
+          "end": 15.56
+        },
+        {
+          "w": "tiền",
+          "start": 15.56,
+          "end": 15.8
+        },
+        {
+          "w": "thuế",
+          "start": 15.8,
+          "end": 15.96
+        },
+        {
+          "w": "mỗi",
+          "start": 15.96,
+          "end": 16.14
+        },
+        {
+          "w": "tháng.",
+          "start": 16.14,
+          "end": 16.36
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "start": 16.72,
+      "end": 18.65,
+      "text": "Thế nhưng tới tháng nhận thêm 40",
+      "words": [
+        {
+          "w": "Thế",
+          "start": 16.72,
+          "end": 16.88
+        },
+        {
+          "w": "nhưng",
+          "start": 16.88,
+          "end": 17.04
+        },
+        {
+          "w": "tới",
+          "start": 17.04,
+          "end": 17.38
+        },
+        {
+          "w": "tháng",
+          "start": 17.38,
+          "end": 17.74
+        },
+        {
+          "w": "nhận",
+          "start": 17.74,
+          "end": 18.02
+        },
+        {
+          "w": "thêm",
+          "start": 18.02,
+          "end": 18.24
+        },
+        {
+          "w": "40",
+          "start": 18.24,
+          "end": 18.66
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "start": 18.66,
+      "end": 20.35,
+      "text": "triệu thưởng Tết, kế toán cộng dồn",
+      "words": [
+        {
+          "w": "triệu",
+          "start": 18.66,
+          "end": 18.98
+        },
+        {
+          "w": "thưởng",
+          "start": 18.98,
+          "end": 19.16
+        },
+        {
+          "w": "Tết,",
+          "start": 19.16,
+          "end": 19.38
+        },
+        {
+          "w": "kế",
+          "start": 19.44,
+          "end": 19.54
+        },
+        {
+          "w": "toán",
+          "start": 19.54,
+          "end": 19.76
+        },
+        {
+          "w": "cộng",
+          "start": 19.76,
+          "end": 20.1
+        },
+        {
+          "w": "dồn",
+          "start": 20.1,
+          "end": 20.36
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "start": 20.36,
+      "end": 22.49,
+      "text": "lên 60 triệu nên hệ thống đẩy tạm",
+      "words": [
+        {
+          "w": "lên",
+          "start": 20.36,
+          "end": 20.52
+        },
+        {
+          "w": "60",
+          "start": 20.52,
+          "end": 20.92
+        },
+        {
+          "w": "triệu",
+          "start": 20.92,
+          "end": 21.26
+        },
+        {
+          "w": "nên",
+          "start": 21.32,
+          "end": 21.42
+        },
+        {
+          "w": "hệ",
+          "start": 21.42,
+          "end": 21.62
+        },
+        {
+          "w": "thống",
+          "start": 21.62,
+          "end": 21.82
+        },
+        {
+          "w": "đẩy",
+          "start": 21.82,
+          "end": 22.18
+        },
+        {
+          "w": "tạm",
+          "start": 22.18,
+          "end": 22.5
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "start": 22.5,
+      "end": 24.29,
+      "text": "phần thưởng lên bậc thuế 20%.",
+      "words": [
+        {
+          "w": "phần",
+          "start": 22.5,
+          "end": 22.7
+        },
+        {
+          "w": "thưởng",
+          "start": 22.7,
+          "end": 22.92
+        },
+        {
+          "w": "lên",
+          "start": 22.92,
+          "end": 23.12
+        },
+        {
+          "w": "bậc",
+          "start": 23.12,
+          "end": 23.34
+        },
+        {
+          "w": "thuế",
+          "start": 23.34,
+          "end": 23.56
+        },
+        {
+          "w": "20%.",
+          "start": 23.56,
+          "end": 24.3
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "start": 24.3,
+      "end": 26.63,
+      "text": "Kết quả là tháng đó bạn bị tạm trừ",
+      "words": [
+        {
+          "w": "Kết",
+          "start": 24.3,
+          "end": 24.62
+        },
+        {
+          "w": "quả",
+          "start": 24.62,
+          "end": 24.84
+        },
+        {
+          "w": "là",
+          "start": 24.84,
+          "end": 24.98
+        },
+        {
+          "w": "tháng",
+          "start": 24.98,
+          "end": 25.22
+        },
+        {
+          "w": "đó",
+          "start": 25.22,
+          "end": 25.46
+        },
+        {
+          "w": "bạn",
+          "start": 25.46,
+          "end": 25.9
+        },
+        {
+          "w": "bị",
+          "start": 25.9,
+          "end": 26.1
+        },
+        {
+          "w": "tạm",
+          "start": 26.1,
+          "end": 26.36
+        },
+        {
+          "w": "trừ",
+          "start": 26.36,
+          "end": 26.64
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "start": 26.64,
+      "end": 28.25,
+      "text": "gần 5 triệu đồng — nhìn phiếu",
+      "words": [
+        {
+          "w": "gần",
+          "start": 26.64,
+          "end": 26.96
+        },
+        {
+          "w": "5",
+          "start": 26.96,
+          "end": 27.3
+        },
+        {
+          "w": "triệu",
+          "start": 27.3,
+          "end": 27.54
+        },
+        {
+          "w": "đồng",
+          "start": 27.54,
+          "end": 27.72
+        },
+        {
+          "w": "—",
+          "start": 27.72,
+          "end": 27.84
+        },
+        {
+          "w": "nhìn",
+          "start": 27.84,
+          "end": 28.04
+        },
+        {
+          "w": "phiếu",
+          "start": 28.04,
+          "end": 28.26
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "start": 28.26,
+      "end": 29.49,
+      "text": "lương mà giật mình luôn!",
+      "words": [
+        {
+          "w": "lương",
+          "start": 28.26,
+          "end": 28.48
+        },
+        {
+          "w": "mà",
+          "start": 28.48,
+          "end": 28.64
+        },
+        {
+          "w": "giật",
+          "start": 28.64,
+          "end": 28.94
+        },
+        {
+          "w": "mình",
+          "start": 28.94,
+          "end": 29.22
+        },
+        {
+          "w": "luôn!",
+          "start": 29.22,
+          "end": 29.5
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "start": 29.5,
+      "end": 31.74,
+      "text": "Mấu chốt nằm ở chữ tạm khấu trừ:",
+      "words": [
+        {
+          "w": "Mấu",
+          "start": 29.5,
+          "end": 29.86
+        },
+        {
+          "w": "chốt",
+          "start": 29.86,
+          "end": 30.14
+        },
+        {
+          "w": "nằm",
+          "start": 30.14,
+          "end": 30.64
+        },
+        {
+          "w": "ở",
+          "start": 30.64,
+          "end": 30.74
+        },
+        {
+          "w": "chữ",
+          "start": 30.74,
+          "end": 30.92
+        },
+        {
+          "w": "tạm",
+          "start": 30.92,
+          "end": 31.1
+        },
+        {
+          "w": "khấu",
+          "start": 31.1,
+          "end": 31.44
+        },
+        {
+          "w": "trừ:",
+          "start": 31.44,
+          "end": 31.74
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "start": 31.78,
+      "end": 33.17,
+      "text": "đến tháng 3 quyết toán, toàn bộ",
+      "words": [
+        {
+          "w": "đến",
+          "start": 31.78,
+          "end": 31.9
+        },
+        {
+          "w": "tháng",
+          "start": 31.9,
+          "end": 32.06
+        },
+        {
+          "w": "3",
+          "start": 32.06,
+          "end": 32.24
+        },
+        {
+          "w": "quyết",
+          "start": 32.24,
+          "end": 32.54
+        },
+        {
+          "w": "toán,",
+          "start": 32.54,
+          "end": 32.72
+        },
+        {
+          "w": "toàn",
+          "start": 32.8,
+          "end": 32.98
+        },
+        {
+          "w": "bộ",
+          "start": 32.98,
+          "end": 33.18
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "start": 33.18,
+      "end": 34.95,
+      "text": "thu nhập cả năm được chia đều lại",
+      "words": [
+        {
+          "w": "thu",
+          "start": 33.18,
+          "end": 33.32
+        },
+        {
+          "w": "nhập",
+          "start": 33.32,
+          "end": 33.54
+        },
+        {
+          "w": "cả",
+          "start": 33.54,
+          "end": 33.7
+        },
+        {
+          "w": "năm",
+          "start": 33.7,
+          "end": 33.9
+        },
+        {
+          "w": "được",
+          "start": 33.9,
+          "end": 34.06
+        },
+        {
+          "w": "chia",
+          "start": 34.06,
+          "end": 34.38
+        },
+        {
+          "w": "đều",
+          "start": 34.38,
+          "end": 34.74
+        },
+        {
+          "w": "lại",
+          "start": 34.74,
+          "end": 34.96
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "start": 34.96,
+      "end": 35.92,
+      "text": "cho 12 tháng.",
+      "words": [
+        {
+          "w": "cho",
+          "start": 34.96,
+          "end": 35.14
+        },
+        {
+          "w": "12",
+          "start": 35.14,
+          "end": 35.58
+        },
+        {
+          "w": "tháng.",
+          "start": 35.58,
+          "end": 35.92
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "start": 36.12,
+      "end": 37.67,
+      "text": "Tính lại theo khung năm, tiền thuế",
+      "words": [
+        {
+          "w": "Tính",
+          "start": 36.12,
+          "end": 36.42
+        },
+        {
+          "w": "lại",
+          "start": 36.42,
+          "end": 36.64
+        },
+        {
+          "w": "theo",
+          "start": 36.64,
+          "end": 36.8
+        },
+        {
+          "w": "khung",
+          "start": 36.8,
+          "end": 36.98
+        },
+        {
+          "w": "năm,",
+          "start": 36.98,
+          "end": 37.16
+        },
+        {
+          "w": "tiền",
+          "start": 37.26,
+          "end": 37.44
+        },
+        {
+          "w": "thuế",
+          "start": 37.44,
+          "end": 37.68
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "start": 37.68,
+      "end": 39.59,
+      "text": "thực chỉ khoảng 3,4 triệu — tức là",
+      "words": [
+        {
+          "w": "thực",
+          "start": 37.68,
+          "end": 37.88
+        },
+        {
+          "w": "chỉ",
+          "start": 37.88,
+          "end": 38.14
+        },
+        {
+          "w": "khoảng",
+          "start": 38.14,
+          "end": 38.46
+        },
+        {
+          "w": "3,4",
+          "start": 38.46,
+          "end": 38.8
+        },
+        {
+          "w": "triệu",
+          "start": 38.8,
+          "end": 39.06
+        },
+        {
+          "w": "—",
+          "start": 39.06,
+          "end": 39.26
+        },
+        {
+          "w": "tức",
+          "start": 39.34,
+          "end": 39.48
+        },
+        {
+          "w": "là",
+          "start": 39.48,
+          "end": 39.6
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "start": 39.6,
+      "end": 41.01,
+      "text": "bạn được hoàn thẳng về tài khoản",
+      "words": [
+        {
+          "w": "bạn",
+          "start": 39.6,
+          "end": 39.76
+        },
+        {
+          "w": "được",
+          "start": 39.76,
+          "end": 39.9
+        },
+        {
+          "w": "hoàn",
+          "start": 39.9,
+          "end": 40.16
+        },
+        {
+          "w": "thẳng",
+          "start": 40.16,
+          "end": 40.48
+        },
+        {
+          "w": "về",
+          "start": 40.48,
+          "end": 40.62
+        },
+        {
+          "w": "tài",
+          "start": 40.62,
+          "end": 40.76
+        },
+        {
+          "w": "khoản",
+          "start": 40.76,
+          "end": 41.02
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "start": 41.02,
+      "end": 42.08,
+      "text": "hơn 2,8 triệu!",
+      "words": [
+        {
+          "w": "hơn",
+          "start": 41.02,
+          "end": 41.42
+        },
+        {
+          "w": "2,8",
+          "start": 41.42,
+          "end": 41.82
+        },
+        {
+          "w": "triệu!",
+          "start": 41.82,
+          "end": 42.08
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "start": 42.38,
+      "end": 44.51,
+      "text": "Nên nhớ giữ chứng từ khấu trừ và",
+      "words": [
+        {
+          "w": "Nên",
+          "start": 42.38,
+          "end": 42.58
+        },
+        {
+          "w": "nhớ",
+          "start": 42.58,
+          "end": 42.9
+        },
+        {
+          "w": "giữ",
+          "start": 42.9,
+          "end": 43.36
+        },
+        {
+          "w": "chứng",
+          "start": 43.36,
+          "end": 43.56
+        },
+        {
+          "w": "từ",
+          "start": 43.56,
+          "end": 43.74
+        },
+        {
+          "w": "khấu",
+          "start": 43.74,
+          "end": 44.0
+        },
+        {
+          "w": "trừ",
+          "start": 44.0,
+          "end": 44.28
+        },
+        {
+          "w": "và",
+          "start": 44.28,
+          "end": 44.52
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "start": 44.52,
+      "end": 46.47,
+      "text": "mở ứng dụng eTax Mobile nộp tờ",
+      "words": [
+        {
+          "w": "mở",
+          "start": 44.52,
+          "end": 44.88
+        },
+        {
+          "w": "ứng",
+          "start": 44.88,
+          "end": 45.08
+        },
+        {
+          "w": "dụng",
+          "start": 45.08,
+          "end": 45.24
+        },
+        {
+          "w": "eTax",
+          "start": 45.24,
+          "end": 45.62
+        },
+        {
+          "w": "Mobile",
+          "start": 45.62,
+          "end": 45.98
+        },
+        {
+          "w": "nộp",
+          "start": 46.16,
+          "end": 46.34
+        },
+        {
+          "w": "tờ",
+          "start": 46.34,
+          "end": 46.48
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "start": 46.48,
+      "end": 47.68,
+      "text": "khai gợi ý vào tháng 3 nhé.",
+      "words": [
+        {
+          "w": "khai",
+          "start": 46.48,
+          "end": 46.7
+        },
+        {
+          "w": "gợi",
+          "start": 46.7,
+          "end": 46.9
+        },
+        {
+          "w": "ý",
+          "start": 46.9,
+          "end": 47.04
+        },
+        {
+          "w": "vào",
+          "start": 47.04,
+          "end": 47.18
+        },
+        {
+          "w": "tháng",
+          "start": 47.18,
+          "end": 47.3
+        },
+        {
+          "w": "3",
+          "start": 47.3,
+          "end": 47.48
+        },
+        {
+          "w": "nhé.",
+          "start": 47.48,
+          "end": 47.68
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "start": 47.74,
+      "end": 49.27,
+      "text": "Năm ngoái bạn có tự làm hoàn thuế",
+      "words": [
+        {
+          "w": "Năm",
+          "start": 47.74,
+          "end": 47.88
+        },
+        {
+          "w": "ngoái",
+          "start": 47.88,
+          "end": 48.14
+        },
+        {
+          "w": "bạn",
+          "start": 48.14,
+          "end": 48.32
+        },
+        {
+          "w": "có",
+          "start": 48.32,
+          "end": 48.48
+        },
+        {
+          "w": "tự",
+          "start": 48.48,
+          "end": 48.68
+        },
+        {
+          "w": "làm",
+          "start": 48.68,
+          "end": 48.86
+        },
+        {
+          "w": "hoàn",
+          "start": 48.86,
+          "end": 49.06
+        },
+        {
+          "w": "thuế",
+          "start": 49.06,
+          "end": 49.28
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "start": 49.28,
+      "end": 50.83,
+      "text": "lấy lại tiền không, hay để quên",
+      "words": [
+        {
+          "w": "lấy",
+          "start": 49.28,
+          "end": 49.48
+        },
+        {
+          "w": "lại",
+          "start": 49.48,
+          "end": 49.56
+        },
+        {
+          "w": "tiền",
+          "start": 49.56,
+          "end": 49.76
+        },
+        {
+          "w": "không,",
+          "start": 49.76,
+          "end": 49.92
+        },
+        {
+          "w": "hay",
+          "start": 50.0,
+          "end": 50.18
+        },
+        {
+          "w": "để",
+          "start": 50.18,
+          "end": 50.54
+        },
+        {
+          "w": "quên",
+          "start": 50.54,
+          "end": 50.84
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "start": 50.84,
+      "end": 51.56,
+      "text": "luôn rồi?",
+      "words": [
+        {
+          "w": "luôn",
+          "start": 50.84,
+          "end": 51.0
+        },
+        {
+          "w": "rồi?",
+          "start": 51.0,
+          "end": 51.16
+        }
+      ]
+    }
+  ],
+  "flat_words": [
+    {
+      "cue_index": 1,
+      "w": "Nhận",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "cue_index": 1,
+      "w": "thưởng",
+      "start": 0.4,
+      "end": 0.64
+    },
+    {
+      "cue_index": 1,
+      "w": "Tết",
+      "start": 0.64,
+      "end": 0.94
+    },
+    {
+      "cue_index": 1,
+      "w": "mà",
+      "start": 0.94,
+      "end": 1.14
+    },
+    {
+      "cue_index": 1,
+      "w": "thấy",
+      "start": 1.14,
+      "end": 1.34
+    },
+    {
+      "cue_index": 1,
+      "w": "phiếu",
+      "start": 1.34,
+      "end": 1.6
+    },
+    {
+      "cue_index": 2,
+      "w": "lương",
+      "start": 1.6,
+      "end": 1.82
+    },
+    {
+      "cue_index": 2,
+      "w": "trừ",
+      "start": 1.82,
+      "end": 2.12
+    },
+    {
+      "cue_index": 2,
+      "w": "thẳng",
+      "start": 2.12,
+      "end": 2.38
+    },
+    {
+      "cue_index": 2,
+      "w": "gần",
+      "start": 2.38,
+      "end": 2.66
+    },
+    {
+      "cue_index": 2,
+      "w": "5",
+      "start": 2.66,
+      "end": 2.96
+    },
+    {
+      "cue_index": 2,
+      "w": "triệu",
+      "start": 2.96,
+      "end": 3.18
+    },
+    {
+      "cue_index": 2,
+      "w": "tiền",
+      "start": 3.18,
+      "end": 3.36
+    },
+    {
+      "cue_index": 3,
+      "w": "thuế,",
+      "start": 3.36,
+      "end": 3.6
+    },
+    {
+      "cue_index": 3,
+      "w": "chắc",
+      "start": 3.68,
+      "end": 3.86
+    },
+    {
+      "cue_index": 3,
+      "w": "ai",
+      "start": 3.86,
+      "end": 4.1
+    },
+    {
+      "cue_index": 3,
+      "w": "cũng",
+      "start": 4.1,
+      "end": 4.3
+    },
+    {
+      "cue_index": 3,
+      "w": "xót",
+      "start": 4.3,
+      "end": 4.54
+    },
+    {
+      "cue_index": 3,
+      "w": "ruột",
+      "start": 4.54,
+      "end": 4.76
+    },
+    {
+      "cue_index": 3,
+      "w": "đúng",
+      "start": 4.76,
+      "end": 4.9
+    },
+    {
+      "cue_index": 4,
+      "w": "không?",
+      "start": 4.9,
+      "end": 5.04
+    },
+    {
+      "cue_index": 5,
+      "w": "Nhưng",
+      "start": 5.14,
+      "end": 5.3
+    },
+    {
+      "cue_index": 5,
+      "w": "khoan",
+      "start": 5.3,
+      "end": 5.72
+    },
+    {
+      "cue_index": 5,
+      "w": "buồn",
+      "start": 5.72,
+      "end": 6.02
+    },
+    {
+      "cue_index": 5,
+      "w": "vội",
+      "start": 6.02,
+      "end": 6.28
+    },
+    {
+      "cue_index": 5,
+      "w": "—",
+      "start": 6.28,
+      "end": 6.36
+    },
+    {
+      "cue_index": 5,
+      "w": "phần",
+      "start": 6.36,
+      "end": 6.52
+    },
+    {
+      "cue_index": 5,
+      "w": "lớn",
+      "start": 6.52,
+      "end": 6.76
+    },
+    {
+      "cue_index": 5,
+      "w": "số",
+      "start": 6.76,
+      "end": 6.94
+    },
+    {
+      "cue_index": 6,
+      "w": "tiền",
+      "start": 6.94,
+      "end": 7.12
+    },
+    {
+      "cue_index": 6,
+      "w": "đó",
+      "start": 7.12,
+      "end": 7.26
+    },
+    {
+      "cue_index": 6,
+      "w": "thực",
+      "start": 7.26,
+      "end": 7.42
+    },
+    {
+      "cue_index": 6,
+      "w": "ra",
+      "start": 7.42,
+      "end": 7.66
+    },
+    {
+      "cue_index": 6,
+      "w": "không",
+      "start": 7.66,
+      "end": 8.0
+    },
+    {
+      "cue_index": 6,
+      "w": "hề",
+      "start": 8.0,
+      "end": 8.26
+    },
+    {
+      "cue_index": 6,
+      "w": "mất",
+      "start": 8.26,
+      "end": 8.46
+    },
+    {
+      "cue_index": 6,
+      "w": "trắng",
+      "start": 8.46,
+      "end": 8.68
+    },
+    {
+      "cue_index": 7,
+      "w": "đâu!",
+      "start": 8.68,
+      "end": 8.9
+    },
+    {
+      "cue_index": 8,
+      "w": "Ví",
+      "start": 9.08,
+      "end": 9.16
+    },
+    {
+      "cue_index": 8,
+      "w": "dụ",
+      "start": 9.16,
+      "end": 9.28
+    },
+    {
+      "cue_index": 8,
+      "w": "lương",
+      "start": 9.4,
+      "end": 9.52
+    },
+    {
+      "cue_index": 8,
+      "w": "20",
+      "start": 9.52,
+      "end": 9.82
+    },
+    {
+      "cue_index": 8,
+      "w": "triệu,",
+      "start": 9.82,
+      "end": 10.04
+    },
+    {
+      "cue_index": 8,
+      "w": "theo",
+      "start": 10.04,
+      "end": 10.18
+    },
+    {
+      "cue_index": 8,
+      "w": "mức",
+      "start": 10.18,
+      "end": 10.38
+    },
+    {
+      "cue_index": 9,
+      "w": "giảm",
+      "start": 10.38,
+      "end": 10.62
+    },
+    {
+      "cue_index": 9,
+      "w": "trừ",
+      "start": 10.62,
+      "end": 10.82
+    },
+    {
+      "cue_index": 9,
+      "w": "bản",
+      "start": 10.82,
+      "end": 11.0
+    },
+    {
+      "cue_index": 9,
+      "w": "thân",
+      "start": 11.0,
+      "end": 11.16
+    },
+    {
+      "cue_index": 9,
+      "w": "mới",
+      "start": 11.16,
+      "end": 11.42
+    },
+    {
+      "cue_index": 9,
+      "w": "15,5",
+      "start": 11.42,
+      "end": 12.28
+    },
+    {
+      "cue_index": 9,
+      "w": "triệu",
+      "start": 12.28,
+      "end": 12.52
+    },
+    {
+      "cue_index": 10,
+      "w": "năm",
+      "start": 12.52,
+      "end": 12.72
+    },
+    {
+      "cue_index": 10,
+      "w": "2026,",
+      "start": 12.72,
+      "end": 13.62
+    },
+    {
+      "cue_index": 10,
+      "w": "bình",
+      "start": 13.8,
+      "end": 13.96
+    },
+    {
+      "cue_index": 10,
+      "w": "thường",
+      "start": 13.96,
+      "end": 14.14
+    },
+    {
+      "cue_index": 10,
+      "w": "bạn",
+      "start": 14.14,
+      "end": 14.36
+    },
+    {
+      "cue_index": 10,
+      "w": "chỉ",
+      "start": 14.36,
+      "end": 14.52
+    },
+    {
+      "cue_index": 10,
+      "w": "đóng",
+      "start": 14.52,
+      "end": 14.72
+    },
+    {
+      "cue_index": 11,
+      "w": "hơn",
+      "start": 14.72,
+      "end": 14.92
+    },
+    {
+      "cue_index": 11,
+      "w": "100",
+      "start": 14.92,
+      "end": 15.32
+    },
+    {
+      "cue_index": 11,
+      "w": "nghìn",
+      "start": 15.32,
+      "end": 15.56
+    },
+    {
+      "cue_index": 11,
+      "w": "tiền",
+      "start": 15.56,
+      "end": 15.8
+    },
+    {
+      "cue_index": 11,
+      "w": "thuế",
+      "start": 15.8,
+      "end": 15.96
+    },
+    {
+      "cue_index": 11,
+      "w": "mỗi",
+      "start": 15.96,
+      "end": 16.14
+    },
+    {
+      "cue_index": 11,
+      "w": "tháng.",
+      "start": 16.14,
+      "end": 16.36
+    },
+    {
+      "cue_index": 12,
+      "w": "Thế",
+      "start": 16.72,
+      "end": 16.88
+    },
+    {
+      "cue_index": 12,
+      "w": "nhưng",
+      "start": 16.88,
+      "end": 17.04
+    },
+    {
+      "cue_index": 12,
+      "w": "tới",
+      "start": 17.04,
+      "end": 17.38
+    },
+    {
+      "cue_index": 12,
+      "w": "tháng",
+      "start": 17.38,
+      "end": 17.74
+    },
+    {
+      "cue_index": 12,
+      "w": "nhận",
+      "start": 17.74,
+      "end": 18.02
+    },
+    {
+      "cue_index": 12,
+      "w": "thêm",
+      "start": 18.02,
+      "end": 18.24
+    },
+    {
+      "cue_index": 12,
+      "w": "40",
+      "start": 18.24,
+      "end": 18.66
+    },
+    {
+      "cue_index": 13,
+      "w": "triệu",
+      "start": 18.66,
+      "end": 18.98
+    },
+    {
+      "cue_index": 13,
+      "w": "thưởng",
+      "start": 18.98,
+      "end": 19.16
+    },
+    {
+      "cue_index": 13,
+      "w": "Tết,",
+      "start": 19.16,
+      "end": 19.38
+    },
+    {
+      "cue_index": 13,
+      "w": "kế",
+      "start": 19.44,
+      "end": 19.54
+    },
+    {
+      "cue_index": 13,
+      "w": "toán",
+      "start": 19.54,
+      "end": 19.76
+    },
+    {
+      "cue_index": 13,
+      "w": "cộng",
+      "start": 19.76,
+      "end": 20.1
+    },
+    {
+      "cue_index": 13,
+      "w": "dồn",
+      "start": 20.1,
+      "end": 20.36
+    },
+    {
+      "cue_index": 14,
+      "w": "lên",
+      "start": 20.36,
+      "end": 20.52
+    },
+    {
+      "cue_index": 14,
+      "w": "60",
+      "start": 20.52,
+      "end": 20.92
+    },
+    {
+      "cue_index": 14,
+      "w": "triệu",
+      "start": 20.92,
+      "end": 21.26
+    },
+    {
+      "cue_index": 14,
+      "w": "nên",
+      "start": 21.32,
+      "end": 21.42
+    },
+    {
+      "cue_index": 14,
+      "w": "hệ",
+      "start": 21.42,
+      "end": 21.62
+    },
+    {
+      "cue_index": 14,
+      "w": "thống",
+      "start": 21.62,
+      "end": 21.82
+    },
+    {
+      "cue_index": 14,
+      "w": "đẩy",
+      "start": 21.82,
+      "end": 22.18
+    },
+    {
+      "cue_index": 14,
+      "w": "tạm",
+      "start": 22.18,
+      "end": 22.5
+    },
+    {
+      "cue_index": 15,
+      "w": "phần",
+      "start": 22.5,
+      "end": 22.7
+    },
+    {
+      "cue_index": 15,
+      "w": "thưởng",
+      "start": 22.7,
+      "end": 22.92
+    },
+    {
+      "cue_index": 15,
+      "w": "lên",
+      "start": 22.92,
+      "end": 23.12
+    },
+    {
+      "cue_index": 15,
+      "w": "bậc",
+      "start": 23.12,
+      "end": 23.34
+    },
+    {
+      "cue_index": 15,
+      "w": "thuế",
+      "start": 23.34,
+      "end": 23.56
+    },
+    {
+      "cue_index": 15,
+      "w": "20%.",
+      "start": 23.56,
+      "end": 24.3
+    },
+    {
+      "cue_index": 16,
+      "w": "Kết",
+      "start": 24.3,
+      "end": 24.62
+    },
+    {
+      "cue_index": 16,
+      "w": "quả",
+      "start": 24.62,
+      "end": 24.84
+    },
+    {
+      "cue_index": 16,
+      "w": "là",
+      "start": 24.84,
+      "end": 24.98
+    },
+    {
+      "cue_index": 16,
+      "w": "tháng",
+      "start": 24.98,
+      "end": 25.22
+    },
+    {
+      "cue_index": 16,
+      "w": "đó",
+      "start": 25.22,
+      "end": 25.46
+    },
+    {
+      "cue_index": 16,
+      "w": "bạn",
+      "start": 25.46,
+      "end": 25.9
+    },
+    {
+      "cue_index": 16,
+      "w": "bị",
+      "start": 25.9,
+      "end": 26.1
+    },
+    {
+      "cue_index": 16,
+      "w": "tạm",
+      "start": 26.1,
+      "end": 26.36
+    },
+    {
+      "cue_index": 16,
+      "w": "trừ",
+      "start": 26.36,
+      "end": 26.64
+    },
+    {
+      "cue_index": 17,
+      "w": "gần",
+      "start": 26.64,
+      "end": 26.96
+    },
+    {
+      "cue_index": 17,
+      "w": "5",
+      "start": 26.96,
+      "end": 27.3
+    },
+    {
+      "cue_index": 17,
+      "w": "triệu",
+      "start": 27.3,
+      "end": 27.54
+    },
+    {
+      "cue_index": 17,
+      "w": "đồng",
+      "start": 27.54,
+      "end": 27.72
+    },
+    {
+      "cue_index": 17,
+      "w": "—",
+      "start": 27.72,
+      "end": 27.84
+    },
+    {
+      "cue_index": 17,
+      "w": "nhìn",
+      "start": 27.84,
+      "end": 28.04
+    },
+    {
+      "cue_index": 17,
+      "w": "phiếu",
+      "start": 28.04,
+      "end": 28.26
+    },
+    {
+      "cue_index": 18,
+      "w": "lương",
+      "start": 28.26,
+      "end": 28.48
+    },
+    {
+      "cue_index": 18,
+      "w": "mà",
+      "start": 28.48,
+      "end": 28.64
+    },
+    {
+      "cue_index": 18,
+      "w": "giật",
+      "start": 28.64,
+      "end": 28.94
+    },
+    {
+      "cue_index": 18,
+      "w": "mình",
+      "start": 28.94,
+      "end": 29.22
+    },
+    {
+      "cue_index": 18,
+      "w": "luôn!",
+      "start": 29.22,
+      "end": 29.5
+    },
+    {
+      "cue_index": 19,
+      "w": "Mấu",
+      "start": 29.5,
+      "end": 29.86
+    },
+    {
+      "cue_index": 19,
+      "w": "chốt",
+      "start": 29.86,
+      "end": 30.14
+    },
+    {
+      "cue_index": 19,
+      "w": "nằm",
+      "start": 30.14,
+      "end": 30.64
+    },
+    {
+      "cue_index": 19,
+      "w": "ở",
+      "start": 30.64,
+      "end": 30.74
+    },
+    {
+      "cue_index": 19,
+      "w": "chữ",
+      "start": 30.74,
+      "end": 30.92
+    },
+    {
+      "cue_index": 19,
+      "w": "tạm",
+      "start": 30.92,
+      "end": 31.1
+    },
+    {
+      "cue_index": 19,
+      "w": "khấu",
+      "start": 31.1,
+      "end": 31.44
+    },
+    {
+      "cue_index": 19,
+      "w": "trừ:",
+      "start": 31.44,
+      "end": 31.74
+    },
+    {
+      "cue_index": 20,
+      "w": "đến",
+      "start": 31.78,
+      "end": 31.9
+    },
+    {
+      "cue_index": 20,
+      "w": "tháng",
+      "start": 31.9,
+      "end": 32.06
+    },
+    {
+      "cue_index": 20,
+      "w": "3",
+      "start": 32.06,
+      "end": 32.24
+    },
+    {
+      "cue_index": 20,
+      "w": "quyết",
+      "start": 32.24,
+      "end": 32.54
+    },
+    {
+      "cue_index": 20,
+      "w": "toán,",
+      "start": 32.54,
+      "end": 32.72
+    },
+    {
+      "cue_index": 20,
+      "w": "toàn",
+      "start": 32.8,
+      "end": 32.98
+    },
+    {
+      "cue_index": 20,
+      "w": "bộ",
+      "start": 32.98,
+      "end": 33.18
+    },
+    {
+      "cue_index": 21,
+      "w": "thu",
+      "start": 33.18,
+      "end": 33.32
+    },
+    {
+      "cue_index": 21,
+      "w": "nhập",
+      "start": 33.32,
+      "end": 33.54
+    },
+    {
+      "cue_index": 21,
+      "w": "cả",
+      "start": 33.54,
+      "end": 33.7
+    },
+    {
+      "cue_index": 21,
+      "w": "năm",
+      "start": 33.7,
+      "end": 33.9
+    },
+    {
+      "cue_index": 21,
+      "w": "được",
+      "start": 33.9,
+      "end": 34.06
+    },
+    {
+      "cue_index": 21,
+      "w": "chia",
+      "start": 34.06,
+      "end": 34.38
+    },
+    {
+      "cue_index": 21,
+      "w": "đều",
+      "start": 34.38,
+      "end": 34.74
+    },
+    {
+      "cue_index": 21,
+      "w": "lại",
+      "start": 34.74,
+      "end": 34.96
+    },
+    {
+      "cue_index": 22,
+      "w": "cho",
+      "start": 34.96,
+      "end": 35.14
+    },
+    {
+      "cue_index": 22,
+      "w": "12",
+      "start": 35.14,
+      "end": 35.58
+    },
+    {
+      "cue_index": 22,
+      "w": "tháng.",
+      "start": 35.58,
+      "end": 35.92
+    },
+    {
+      "cue_index": 23,
+      "w": "Tính",
+      "start": 36.12,
+      "end": 36.42
+    },
+    {
+      "cue_index": 23,
+      "w": "lại",
+      "start": 36.42,
+      "end": 36.64
+    },
+    {
+      "cue_index": 23,
+      "w": "theo",
+      "start": 36.64,
+      "end": 36.8
+    },
+    {
+      "cue_index": 23,
+      "w": "khung",
+      "start": 36.8,
+      "end": 36.98
+    },
+    {
+      "cue_index": 23,
+      "w": "năm,",
+      "start": 36.98,
+      "end": 37.16
+    },
+    {
+      "cue_index": 23,
+      "w": "tiền",
+      "start": 37.26,
+      "end": 37.44
+    },
+    {
+      "cue_index": 23,
+      "w": "thuế",
+      "start": 37.44,
+      "end": 37.68
+    },
+    {
+      "cue_index": 24,
+      "w": "thực",
+      "start": 37.68,
+      "end": 37.88
+    },
+    {
+      "cue_index": 24,
+      "w": "chỉ",
+      "start": 37.88,
+      "end": 38.14
+    },
+    {
+      "cue_index": 24,
+      "w": "khoảng",
+      "start": 38.14,
+      "end": 38.46
+    },
+    {
+      "cue_index": 24,
+      "w": "3,4",
+      "start": 38.46,
+      "end": 38.8
+    },
+    {
+      "cue_index": 24,
+      "w": "triệu",
+      "start": 38.8,
+      "end": 39.06
+    },
+    {
+      "cue_index": 24,
+      "w": "—",
+      "start": 39.06,
+      "end": 39.26
+    },
+    {
+      "cue_index": 24,
+      "w": "tức",
+      "start": 39.34,
+      "end": 39.48
+    },
+    {
+      "cue_index": 24,
+      "w": "là",
+      "start": 39.48,
+      "end": 39.6
+    },
+    {
+      "cue_index": 25,
+      "w": "bạn",
+      "start": 39.6,
+      "end": 39.76
+    },
+    {
+      "cue_index": 25,
+      "w": "được",
+      "start": 39.76,
+      "end": 39.9
+    },
+    {
+      "cue_index": 25,
+      "w": "hoàn",
+      "start": 39.9,
+      "end": 40.16
+    },
+    {
+      "cue_index": 25,
+      "w": "thẳng",
+      "start": 40.16,
+      "end": 40.48
+    },
+    {
+      "cue_index": 25,
+      "w": "về",
+      "start": 40.48,
+      "end": 40.62
+    },
+    {
+      "cue_index": 25,
+      "w": "tài",
+      "start": 40.62,
+      "end": 40.76
+    },
+    {
+      "cue_index": 25,
+      "w": "khoản",
+      "start": 40.76,
+      "end": 41.02
+    },
+    {
+      "cue_index": 26,
+      "w": "hơn",
+      "start": 41.02,
+      "end": 41.42
+    },
+    {
+      "cue_index": 26,
+      "w": "2,8",
+      "start": 41.42,
+      "end": 41.82
+    },
+    {
+      "cue_index": 26,
+      "w": "triệu!",
+      "start": 41.82,
+      "end": 42.08
+    },
+    {
+      "cue_index": 27,
+      "w": "Nên",
+      "start": 42.38,
+      "end": 42.58
+    },
+    {
+      "cue_index": 27,
+      "w": "nhớ",
+      "start": 42.58,
+      "end": 42.9
+    },
+    {
+      "cue_index": 27,
+      "w": "giữ",
+      "start": 42.9,
+      "end": 43.36
+    },
+    {
+      "cue_index": 27,
+      "w": "chứng",
+      "start": 43.36,
+      "end": 43.56
+    },
+    {
+      "cue_index": 27,
+      "w": "từ",
+      "start": 43.56,
+      "end": 43.74
+    },
+    {
+      "cue_index": 27,
+      "w": "khấu",
+      "start": 43.74,
+      "end": 44.0
+    },
+    {
+      "cue_index": 27,
+      "w": "trừ",
+      "start": 44.0,
+      "end": 44.28
+    },
+    {
+      "cue_index": 27,
+      "w": "và",
+      "start": 44.28,
+      "end": 44.52
+    },
+    {
+      "cue_index": 28,
+      "w": "mở",
+      "start": 44.52,
+      "end": 44.88
+    },
+    {
+      "cue_index": 28,
+      "w": "ứng",
+      "start": 44.88,
+      "end": 45.08
+    },
+    {
+      "cue_index": 28,
+      "w": "dụng",
+      "start": 45.08,
+      "end": 45.24
+    },
+    {
+      "cue_index": 28,
+      "w": "eTax",
+      "start": 45.24,
+      "end": 45.62
+    },
+    {
+      "cue_index": 28,
+      "w": "Mobile",
+      "start": 45.62,
+      "end": 45.98
+    },
+    {
+      "cue_index": 28,
+      "w": "nộp",
+      "start": 46.16,
+      "end": 46.34
+    },
+    {
+      "cue_index": 28,
+      "w": "tờ",
+      "start": 46.34,
+      "end": 46.48
+    },
+    {
+      "cue_index": 29,
+      "w": "khai",
+      "start": 46.48,
+      "end": 46.7
+    },
+    {
+      "cue_index": 29,
+      "w": "gợi",
+      "start": 46.7,
+      "end": 46.9
+    },
+    {
+      "cue_index": 29,
+      "w": "ý",
+      "start": 46.9,
+      "end": 47.04
+    },
+    {
+      "cue_index": 29,
+      "w": "vào",
+      "start": 47.04,
+      "end": 47.18
+    },
+    {
+      "cue_index": 29,
+      "w": "tháng",
+      "start": 47.18,
+      "end": 47.3
+    },
+    {
+      "cue_index": 29,
+      "w": "3",
+      "start": 47.3,
+      "end": 47.48
+    },
+    {
+      "cue_index": 29,
+      "w": "nhé.",
+      "start": 47.48,
+      "end": 47.68
+    },
+    {
+      "cue_index": 30,
+      "w": "Năm",
+      "start": 47.74,
+      "end": 47.88
+    },
+    {
+      "cue_index": 30,
+      "w": "ngoái",
+      "start": 47.88,
+      "end": 48.14
+    },
+    {
+      "cue_index": 30,
+      "w": "bạn",
+      "start": 48.14,
+      "end": 48.32
+    },
+    {
+      "cue_index": 30,
+      "w": "có",
+      "start": 48.32,
+      "end": 48.48
+    },
+    {
+      "cue_index": 30,
+      "w": "tự",
+      "start": 48.48,
+      "end": 48.68
+    },
+    {
+      "cue_index": 30,
+      "w": "làm",
+      "start": 48.68,
+      "end": 48.86
+    },
+    {
+      "cue_index": 30,
+      "w": "hoàn",
+      "start": 48.86,
+      "end": 49.06
+    },
+    {
+      "cue_index": 30,
+      "w": "thuế",
+      "start": 49.06,
+      "end": 49.28
+    },
+    {
+      "cue_index": 31,
+      "w": "lấy",
+      "start": 49.28,
+      "end": 49.48
+    },
+    {
+      "cue_index": 31,
+      "w": "lại",
+      "start": 49.48,
+      "end": 49.56
+    },
+    {
+      "cue_index": 31,
+      "w": "tiền",
+      "start": 49.56,
+      "end": 49.76
+    },
+    {
+      "cue_index": 31,
+      "w": "không,",
+      "start": 49.76,
+      "end": 49.92
+    },
+    {
+      "cue_index": 31,
+      "w": "hay",
+      "start": 50.0,
+      "end": 50.18
+    },
+    {
+      "cue_index": 31,
+      "w": "để",
+      "start": 50.18,
+      "end": 50.54
+    },
+    {
+      "cue_index": 31,
+      "w": "quên",
+      "start": 50.54,
+      "end": 50.84
+    },
+    {
+      "cue_index": 32,
+      "w": "luôn",
+      "start": 50.84,
+      "end": 51.0
+    },
+    {
+      "cue_index": 32,
+      "w": "rồi?",
+      "start": 51.0,
+      "end": 51.16
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# NỘI DUNG ĐĂNG YOUTUBE SHORTS — LK_NGAY_007 (Chuẩn V5.1 / V12.0 · BUILD_AUDIENCE)
+
+## TIÊU ĐỀ ĐỀ XUẤT TỐT NHẤT (AI CHỌN SẴN)
+GaN là gì mà củ sạc 100W bé bằng nửa cục cũ?
+
+## PHƯƠNG ÁN TIÊU ĐỀ THAM KHẢO
+Phương án 2: Bí mật vật liệu 3,4 eV thu nhỏ cục sạc gạch 100W!
+Phương án 3: Tại sao củ sạc GaN 100W bỏ gọn túi quần không nóng?
+Phương án 4: Silicon vs GaN: vì sao biến áp đồng thu nhỏ một nửa?
+
+## MÔ TẢ VIDEO
+Ngày xưa cục sạc laptop 100W nặng như cục gạch, còn ngày nay củ sạc GaN 100W bé xíu bỏ gọn túi quần!
+Video giải mã nguyên lý vật liệu bán dẫn Gallium Nitride (GaN) có độ rộng vùng cấm 3,4 eV — rộng gấp 3 lần Silicon (1,12 eV) — giúp đóng ngắt ở tần số cao gấp nhiều lần, thu nhỏ cuộn biến áp đồng đi hơn một nửa và đẩy hiệu suất chuyển đổi lên 93–95% qua chuẩn USB-C Power Delivery.
+
+⚠️ Lưu ý an toàn: Video minh họa kiến thức kỹ thuật điện tử & vật liệu bán dẫn — tuyệt đối không tự tháo củ sạc điện lưới 220V tại nhà.
+
+Nguồn tham khảo kỹ thuật:
+- Gallium Nitride (GaN) Semiconductor Physics: https://en.wikipedia.org/wiki/Gallium_nitride
+- Navitas Semiconductor GaNFast Technical Overview: https://www.navitassemi.com/ganfast/
+- USB-IF USB Power Delivery (USB-C PD): https://www.usb.org/usb-charger-pd
+
+Ghi công tư liệu (Credits):
+- Video thác nước: Darren Wyn Rees (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File%3ATresaith_Waterfall.ogv
+- Video lắp ráp bo mạch smartphone: Kathinka Engels & Inke Pickhardt (CC BY 3.0) — https://commons.wikimedia.org/wiki/File%3AGigaset_Smartphone_Production_II_Connecting_the_Mainboard_and_the_Microphone.webm
+- Video cận cảnh USB: ExerceoTech (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File%3ABent_USB_stick.webm
+- Video cơ cấu máy phát: HeloSpark (CC BY 3.0) — https://commons.wikimedia.org/wiki/File%3AElectricity_generating_exercise_bike_build_log.webm
+- Nhạc nền: Kevin MacLeod ("Protofunk") (CC BY 4.0) — https://incompetech.com/music/royalty-free/mp3-royaltyfree/Protofunk.mp3
+
+#LinhKienQuanhTa #SacGaN #CongNgheSacNhanh #BanDan #Shorts
+
+## TỪ KHÓA / TAGS
+sạc gan là gì, củ sạc gan 100w, gallium nitride, silicon vs gan, củ sạc nhanh, usb-c pd, biến áp đồng, linh kiện điện tử, linh kiện quanh ta, shorts công nghệ
+
+## BÌNH LUẬN GHIM
+Chiếc balo đi làm / đi học của bạn hiện tại còn phải vác cục sạc laptop nặng nửa ký hay đã gom gọn về một củ sạc GaN đa cổng rồi?

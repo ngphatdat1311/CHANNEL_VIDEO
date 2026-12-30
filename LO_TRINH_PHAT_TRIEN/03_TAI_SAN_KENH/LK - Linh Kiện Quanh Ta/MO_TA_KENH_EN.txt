@@ -1,0 +1,4 @@
+Components Around Us — tearing down the hidden hardware inside the devices and systems powering modern life.
+From microscopic transistors and sensors to power grids, undersea fiber cables, and jet turbines — visualized with crisp cutaway engineering.
+• New Shorts: Mon, Wed, Fri, Sun · Engineering Deep-Dives: Bi-weekly Saturdays.
+Note: Educational principles only — never open or repair live mains-powered hardware or lithium batteries at home.

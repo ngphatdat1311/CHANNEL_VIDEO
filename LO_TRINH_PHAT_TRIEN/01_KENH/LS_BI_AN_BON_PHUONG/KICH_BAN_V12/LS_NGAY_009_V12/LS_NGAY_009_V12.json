@@ -1,0 +1,92 @@
+{
+  "episode": "LS_NGAY_009",
+  "channel": "LS",
+  "format": "short",
+  "version": "12.2",
+  "voice_gender": "male",
+  "voice_name": "Puck",
+  "style_preset": "CLEAN_REAL_FOOTAGE_V12_2",
+  "cut_off_date": "20/12/2026",
+  "ls_truth_label": "ĐÃ ĐƯỢC GIẢI THÍCH",
+  "yellow_hook_card": [
+    "THÁNG 10 NĂM 1582",
+    "BIẾN MẤT 10 NGÀY?!"
+  ],
+  "title_options": [
+    "Vì sao lịch thế giới biến mất hẳn 10 ngày năm 1582?",
+    "10 ngày biến mất năm 1582: Sự thật lịch sử ít ai ngờ!",
+    "Tháng 10 năm 1582: Chuyện gì xảy ra với 10 ngày bị xóa?"
+  ],
+  "title_selected": "Vì sao lịch thế giới biến mất hẳn 10 ngày năm 1582?",
+  "ending_type": "Seamless Loop",
+  "edit_archetype": 4,
+  "bgm_tone": "neutral",
+  "lead_in_s": 0.14,
+  "lines": [
+    {
+      "scene_id": "B01",
+      "paragraph": 1,
+      "beat_type": "HOOK",
+      "text_display": "Tối thứ Năm ngày 4 tháng 10 năm 1582, cả châu Âu đi ngủ — sáng hôm sau mở mắt đã là thứ Sáu ngày 15!",
+      "text_tts": "Tối thứ Năm ngày bốn tháng mười năm một nghìn năm trăm tám mươi hai, cả châu Âu đi ngủ, sáng hôm sau mở mắt đã là thứ Sáu ngày mười lăm!"
+    },
+    {
+      "scene_id": "B02",
+      "paragraph": 1,
+      "beat_type": "SETUP",
+      "text_display": "Mười ngày trong lịch sử bỗng bốc hơi không dấu vết, nhưng bí ẩn này đã được giải thích hoàn toàn bằng thiên văn học.",
+      "text_tts": "Mười ngày trong lịch sử bỗng bốc hơi không dấu vết, nhưng bí ẩn này đã được giải thích hoàn toàn bằng thiên văn học."
+    },
+    {
+      "scene_id": "B03",
+      "paragraph": 1,
+      "beat_type": "DATA_BOMB",
+      "text_display": "Trước năm 1582, phương Tây dùng lịch Julius suốt hơn 1.600 năm — nhưng mỗi năm lịch này bị dài hơn thực tế khoảng 11 phút.",
+      "text_tts": "Trước năm một nghìn năm trăm tám mươi hai, phương Tây dùng lịch Giu li ớt suốt hơn một nghìn sáu trăm năm, nhưng mỗi năm lịch này bị dài hơn thực tế khoảng mười một phút."
+    },
+    {
+      "scene_id": "B04",
+      "paragraph": 2,
+      "beat_type": "EXPLAIN",
+      "text_display": "Nghe 11 phút tưởng nhỏ xíu, nhưng cộng dồn qua hàng chục thế kỷ, ngày Xuân phân đã bị trôi lệch hẳn 10 ngày so với Mặt Trời!",
+      "text_tts": "Nghe mười một phút tưởng nhỏ xíu, nhưng cộng dồn qua hàng chục thế kỷ, ngày Xuân phân đã bị trôi lệch hẳn mười ngày so với Mặt Trời!"
+    },
+    {
+      "scene_id": "B05",
+      "paragraph": 2,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "Nếu cứ để mặc, vài nghìn năm nữa mùa đông sẽ trôi tuột sang giữa tháng 7!",
+      "text_tts": "Nếu cứ để mặc, vài nghìn năm nữa mùa đông sẽ trôi tuột sang giữa tháng bảy!"
+    },
+    {
+      "scene_id": "B06",
+      "paragraph": 2,
+      "beat_type": "PAYOFF",
+      "text_display": "Thế là Giáo hoàng Gregory XIII ký sắc chỉ cắt thẳng 10 ngày và đổi quy tắc năm nhuận — khai sinh bộ Dương lịch cả thế giới dùng hôm nay.",
+      "text_tts": "Thế là Giáo hoàng Grê gô ri mười ba ký sắc chỉ cắt thẳng mười ngày và đổi quy tắc năm nhuận, khai sinh bộ Dương lịch cả thế giới dùng hôm nay."
+    },
+    {
+      "scene_id": "B07",
+      "paragraph": 3,
+      "beat_type": "REHOOK",
+      "bgm_cut": true,
+      "text_display": "Khoan đã — nước Anh khi ấy nhất quyết không nghe theo, mãi 170 năm sau mới chịu đổi vào năm 1752.",
+      "text_tts": "Khoan đã, nước Anh khi ấy nhất quyết không nghe theo, mãi một trăm bảy mươi năm sau mới chịu đổi vào năm một nghìn bảy trăm năm mươi hai."
+    },
+    {
+      "scene_id": "B08",
+      "paragraph": 3,
+      "beat_type": "ESCALATE",
+      "text_display": "Lúc đó lịch đã lệch thêm một ngày, nên người Anh phải nhảy cóc tận 11 ngày — khiến bao người lo sốt vó tưởng mất oan tuổi thọ lẫn tiền công!",
+      "text_tts": "Lúc đó lịch đã lệch thêm một ngày, nên người Anh phải nhảy cóc tận mười một ngày, khiến bao người lo sốt vó tưởng mất oan tuổi thọ lẫn tiền công!"
+    },
+    {
+      "scene_id": "B09",
+      "paragraph": 3,
+      "beat_type": "ENDING",
+      "text_display": "Vậy nên trước thềm năm mới 2027, bạn cứ thử kéo lịch điện thoại về tháng 10 năm 1582 mà xem — đúng...",
+      "text_tts": "Vậy nên trước thềm năm mới hai không hai bảy, bạn cứ thử kéo lịch điện thoại về tháng mười năm một nghìn năm trăm tám mươi hai mà xem, đúng..."
+    }
+  ]
+}

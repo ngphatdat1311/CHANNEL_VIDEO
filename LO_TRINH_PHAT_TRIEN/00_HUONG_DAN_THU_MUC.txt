@@ -1,0 +1,50 @@
+HƯỚNG DẪN THƯ MỤC — HỆ THỐNG 10 KÊNH HYBRID EXPLAINER PHI-AI · CHUẨN V12.0 (20/12/2026)
+
+Chế độ vận hành: LỘ TRÌNH CUỐN CHIẾU 2 TUẦN (20/12/2026 – 02/01/2027) · 10 kênh × 8 tập/2 tuần = 80 tập (60 Short + 20 Long) · đã xong Sprint: 24/80 (lịch sử trước đó: 206 tập).
+- Vì sao chuyển từ lộ trình 500 tập sang Sprint 2 tuần cuốn chiếu: bám sát 100% sự kiện thực tế, thời tiết, chi phí sinh hoạt, xu hướng & quy định mới tại Việt Nam, không bị loãng chủ đề hay lỗi thời; hết mỗi 2 tuần nạp dữ liệu YouTube Analytics để lên Sprint 2 tuần kế tiếp.
+- Chuẩn V12.0 (áp dụng toàn bộ 10 kênh · Short & Long): 10 Studio độc bản × Hybrid Explainer (~55–60% video/ảnh quay thật HD không lặp + ~35–40% mô hình code 24fps/30fps sub-pixel phi-AI đồng bộ ánh sáng video thật) × Giọng gemini-3.1-flash-tts-preview 1,00× (1 model xuyên suốt, cấm atempo < 0,95) × Căn từng từ bằng faster-whisper large-v3-turbo × Phụ đề 1 dòng gọn YouTube (Soft CC Long) × Thumbnail ảnh thật 100% CTR ≥ 9.5/10 × Bản quyền 3 tầng × 5 Đợt cân bằng (20%/đợt).
+- Kênh kiếm tiền YouTube (chỉ đăng YouTube): KH, LS, SH, TC, TT, TN, QL.
+- Kênh Affiliate (đang giai đoạn Xây kênh — chưa gắn link): LK, SA, MB.
+
+TẦNG GỐC
+- 00_HUONG_DAN_THU_MUC.txt ............ file này
+- 00_MO_TAI_DAY.html ................... bảng điều khiển mở bằng trình duyệt
+- 00_LO_TRINH_2_TUAN_10_KENH.docx/.md .. tổng quan Sprint 2 tuần (80 tập / 10 kênh, kèm kịch bản khung)
+- 00_QUY_CHUAN_TONG_THE.docx ........... bản Word gộp bộ quy chuẩn hệ thống V12.0
+- 00_DANH_SACH_KENH_YOUTUBE_VI_EN.md ... link 10 kênh VI/EN
+- 00_KE_HOACH_AFFILIATE_MB_LK_SA.md .... kế hoạch lộ trình 3 kênh Affiliate
+- 00_ANALYTICS_YOUTUBE/ ................ thả file CSV YouTube Studio để AI phân tích
+- GEMINI.md / AGENTS.md ................ chỉ dẫn V12.0 cho Antigravity (tự động nạp)
+- CLAUDE.md ............................ chỉ dẫn V12.0 cho Claude (tự động nạp)
+- AI_HANDOVER.md ....................... bàn giao trạng thái V12.0 cho AI
+- .agents/skills/ ...................... 10 skill kênh V12.0 cho Antigravity
+
+01_KENH/<MÃ>_<TÊN>/  (10 kênh — đồng bộ chuẩn V12.0)
+- KICH_BAN_V12/ ........................ Kịch bản V12.0 chi tiết từng tập (<MÃ_TẬP>_V12/)
+- SAN_PHAM_DANG/ ....................... Thành phẩm sẵn sàng đăng YouTube (xóa tự do sau khi đăng)
+- CONFIG/ .............................. channel_profile.json, channel_links.json, content_playbook_v3.md
+- HOC_TAP/ ............................. ACTIVE_LESSONS.md, ANALYTICS_CSV/, learning_db.json
+- TAI_LIEU_WORD/<MÃ>_LO_TRINH_KICH_BAN_2_TUAN.docx ... File Word lộ trình & kịch bản chi tiết 2 tuần (8 tập: 6 Short + 2 Long)
+- <MÃ>_LO_TRINH_2_TUAN.md, LICH_NOI_DUNG.json ... Lộ trình 2 tuần đồng bộ tự động (không sửa tay)
+- GEMINI.md, AGENTS.md, CLAUDE.md ...... chỉ dẫn riêng kênh + bản sắc Studio & bài học tự học
+- BAI_HOC_KENH.md ...................... nhật ký tự đánh giá đóng vai người xem sau từng tập
+- NHAT_KY_KENH.md ...................... nhật ký sản xuất
+
+02_HE_THONG/  (nguồn sự thật duy nhất)
+- rules/ ............ V12_MASTER_CONSTITUTION.md (LUẬT CHÍNH V12.0), V3_CONTENT_RETENTION_PLAYBOOK.md, OWNER_RULES.md, ...
+- config/ ........... v9_channel_identities.json, audio_mix_matrix_v12.json, audio_mood_catalog.json, design_tokens.json, pronunciation_dict.json, word_template.docx
+- roadmap_2tuan/ .... 10 file JSON nguồn Sprint 2 tuần (<NN>_<MÃ>_2TUAN.json) + bản sao WORD_DOCX/
+- roadmap/ .......... kho lịch sử các tập cũ (206 tập đã dựng trước Sprint 2 tuần)
+- tools/ ............ generate_2week_sprint.py, build_word_2tuan.py, render_parallel_v12.mjs, word_aligner_v12.py (large-v3-turbo), soundscape_mixer_v3.py, voiceover_studio_v9.py, script_retention_lint_v3.py, qa_check.py, package_delivery_v12.py, sync_all.py, sync_ai_files.py, sync_to_app.py
+- fonts/ ............ BeVietnamPro-Regular/SemiBold/Bold/ExtraBold.ttf, ...
+- claude_projects_pack/<MÃ>/ ... gói tải lên Claude Projects trên web
+
+03_TAI_SAN_KENH/ ... banner, avatar, watermark, mô tả kênh của 10 kênh
+04_LUU_TRU/HO_SO_KY_THUAT/ ... kho bảo vệ bản quyền & hồ sơ kỹ thuật V12.0 (< 4GB/ZIP)
+
+LỆNH NHANH CHO AI (QUY TRÌNH 5 ĐỢT CÂN BẰNG 20%/ĐỢT · LỊCH 3 SHORT + 1 LONG/TUẦN — CHUẨN V12.0):
+- "Chạy Đợt 1/5 tập <MÃ_TẬP> kênh <MÃ>" (Đối chiếu 2–3 video hot VN + Fact-check nguồn thật + Kịch bản V3 Retention + Storyboard Hybrid)
+- "Chạy Đợt 2/5 tập <MÃ_TẬP> kênh <MÃ>" (Tuyển chọn ảnh/clip 1080p/4K VN-first không lặp + Cutout + Cooldown + Bản quyền 3 tầng)
+- "Chạy Đợt 3/5 tập <MÃ_TẬP> kênh <MÃ>" (Giọng gemini-3.1-flash-tts-preview 1,00× + Soundscape 3 lớp + Căn từ faster-whisper large-v3-turbo + Kiểm tai 100%)
+- "Chạy Đợt 4/5 tập <MÃ_TẬP> kênh <MÃ>" (Code mô hình giải thích đúng hệ sinh thái SDK + Dựng phim sạch + Soi Visual QA 2 vòng)
+- "Chạy Đợt 5/5 tập <MÃ_TẬP> kênh <MÃ>" (Render 30fps Full-HD + Kiểm âm MP4 + Thumbnail ảnh thật + QA 6 cổng 0 FAIL + Đóng gói SAN_PHAM_DANG/ + Tự học + sync_all.py)

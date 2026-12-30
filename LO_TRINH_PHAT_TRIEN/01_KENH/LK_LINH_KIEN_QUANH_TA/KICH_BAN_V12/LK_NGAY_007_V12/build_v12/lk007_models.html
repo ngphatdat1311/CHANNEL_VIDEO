@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>LK_NGAY_007 — V12.3 Optical Loupe & GaN vs Silicon PBR X-Ray</title>
+  <style>
+    @font-face {
+      font-family: 'BeVietnamPro';
+      src: url('../../../../../02_HE_THONG/fonts/BeVietnamPro-SemiBold.ttf') format('truetype');
+      font-weight: 600;
+    }
+    @font-face {
+      font-family: 'BeVietnamPro';
+      src: url('../../../../../02_HE_THONG/fonts/Lato-Heavy.ttf') format('truetype');
+      font-weight: 800;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 1080px; height: 1920px; overflow: hidden; background: #F4F5F7; }
+    canvas { display: block; width: 1080px; height: 1920px; }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <script>
+  (() => {
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d', { alpha: false });
+    const W = 1080, H = 1920;
+
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, t) => a + (b - a) * clamp(t, 0, 1);
+    const easeOut = t => 1 - Math.pow(1 - clamp(t, 0, 1), 3);
+    const easeInOut = t => {
+      t = clamp(t, 0, 1);
+      return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    };
+
+    const ASSETS = {
+      coil: '../real_media/photo_09_giant_copper_coil.jpg',
+      wafer: '../real_media/photo_02_gan_wafer.jpg',
+      die: '../real_media/photo_01_microchip_die.jpg',
+      travel: '../real_media/photo_08_travel_laptop.jpg',
+      desk: '../real_media/photo_05_laptop_desk.jpg',
+    };
+    const imgs = {};
+
+    function loadImg(src) {
+      return new Promise((resolve) => {
+        const im = new Image();
+        im.onload = () => resolve(im);
+        im.onerror = () => resolve(null);
+        im.src = src;
+      });
+    }
+
+    function drawCover(g, img, x, y, w, h, zoom = 1.0, panX = 0, panY = 0) {
+      if (!img || !img.naturalWidth) return;
+      g.save();
+      g.beginPath(); g.rect(x, y, w, h); g.clip();
+      g.imageSmoothingEnabled = true;
+      g.imageSmoothingQuality = 'high';
+      const ir = img.naturalWidth / img.naturalHeight;
+      const cr = w / h;
+      let dw, dh;
+      if (ir > cr) { dh = h * zoom; dw = dh * ir; }
+      else { dw = w * zoom; dh = dw / ir; }
+      g.drawImage(img, x + (w - dw) / 2 + panX, y + (h - dh) / 2 + panY, dw, dh);
+      g.restore();
+    }
+
+    // 2x supersampled offscreen daylight hardware studio matte (V12.3 Zero-Jitter)
+    let offLab = null;
+    function buildOffLab() {
+      const oc = document.createElement('canvas');
+      oc.width = W * 2; oc.height = H * 2;
+      const g = oc.getContext('2d');
+      g.scale(2, 2);
+      const grad = g.createRadialGradient(W * 0.45, H * 0.34, 60, W * 0.5, H * 0.52, H * 0.85);
+      grad.addColorStop(0, '#FFFFFF');
+      grad.addColorStop(0.55, '#F4F5F7');
+      grad.addColorStop(1, '#E2E8F0');
+      g.fillStyle = grad;
+      g.fillRect(0, 0, W, H);
+
+      if (imgs.wafer) {
+        g.save();
+        g.globalAlpha = 0.06;
+        g.filter = 'blur(16px) saturate(0.7) brightness(1.2)';
+        drawCover(g, imgs.wafer, 0, 0, W, H, 1.05);
+        g.restore();
+      }
+
+      // Precision millimeter ticks along margins
+      g.strokeStyle = 'rgba(30, 41, 59, 0.07)';
+      g.lineWidth = 1.5;
+      for (let y = 160; y <= H - 320; y += 40) {
+        const len = (y % 160 === 0) ? 20 : 10;
+        g.beginPath();
+        g.moveTo(28, y); g.lineTo(28 + len, y);
+        g.moveTo(W - 28, y); g.lineTo(W - 28 - len, y);
+        g.stroke();
+      }
+      offLab = oc;
+    }
+
+    function drawFixedTag(g, text, x, y, opts = {}) {
+      const {
+        bg = '#1E293B', fg = '#FFFFFF', fontSize = 34, padX = 26, padY = 13,
+        radius = 14, alpha = 1.0, border = null
+      } = opts;
+      g.save();
+      g.globalAlpha = alpha;
+      g.font = `800 ${fontSize}px BeVietnamPro, sans-serif`;
+      g.textBaseline = 'middle';
+      const tw = g.measureText(text).width;
+      const bw = tw + padX * 2, bh = fontSize + padY * 2;
+      const bx = x - bw / 2, by = y - bh / 2;
+
+      g.fillStyle = 'rgba(15, 23, 42, 0.18)';
+      g.beginPath(); g.roundRect(bx, by + 5, bw, bh, radius); g.fill();
+
+      g.fillStyle = bg;
+      g.beginPath(); g.roundRect(bx, by, bw, bh, radius); g.fill();
+      if (border) { g.strokeStyle = border; g.lineWidth = 3; g.stroke(); }
+
+      g.fillStyle = fg;
+      g.textAlign = 'center';
+      g.fillText(text, x, y + 1);
+      g.restore();
+    }
+
+    // =========================================================================
+    // PBR OPTICAL MAGNIFYING LOUPE (Active Lesson #3 from LK_NGAY_006!)
+    // =========================================================================
+    function drawOpticalLoupe(g, img, lx, ly, radius, mag = 2.15, baseZoom = 1.04) {
+      if (!img || !img.naturalWidth) return;
+      g.save();
+      // Grounded drop shadow under loupe ring
+      g.fillStyle = 'rgba(15, 23, 42, 0.36)';
+      g.beginPath(); g.arc(lx + 10, ly + 16, radius + 14, 0, Math.PI * 2); g.fill();
+
+      // Magnified lens interior
+      g.save();
+      g.beginPath(); g.arc(lx, ly, radius, 0, Math.PI * 2); g.clip();
+      g.imageSmoothingEnabled = true;
+      g.imageSmoothingQuality = 'high';
+      // Compute cover dimensions of base image
+      const ir = img.naturalWidth / img.naturalHeight;
+      const cr = W / H;
+      let bw, bh;
+      if (ir > cr) { bh = H * baseZoom; bw = bh * ir; }
+      else { bw = W * baseZoom; bh = bw / ir; }
+      const bx = (W - bw) / 2, by = (H - bh) / 2;
+      // Draw magnified around (lx, ly)
+      const mx = lx - (lx - bx) * mag;
+      const my = ly - (ly - by) * mag;
+      g.drawImage(img, mx, my, bw * mag, bh * mag);
+
+      // Subtle optical glass inner rim vignette + curved glass glare
+      const vig = g.createRadialGradient(lx, ly, radius * 0.65, lx, ly, radius);
+      vig.addColorStop(0, 'rgba(255,255,255,0)');
+      vig.addColorStop(1, 'rgba(15,23,42,0.28)');
+      g.fillStyle = vig;
+      g.fillRect(lx - radius, ly - radius, radius * 2, radius * 2);
+
+      g.fillStyle = 'rgba(255,255,255,0.22)';
+      g.beginPath();
+      g.ellipse(lx - radius * 0.28, ly - radius * 0.32, radius * 0.42, radius * 0.16, -0.55, 0, Math.PI * 2);
+      g.fill();
+
+      // Precision optical crosshair reticle inside lens
+      g.strokeStyle = 'rgba(255, 214, 10, 0.72)';
+      g.lineWidth = 2;
+      g.beginPath();
+      g.moveTo(lx - 24, ly); g.lineTo(lx - 8, ly);
+      g.moveTo(lx + 8, ly); g.lineTo(lx + 24, ly);
+      g.moveTo(lx, ly - 24); g.lineTo(lx, ly - 8);
+      g.moveTo(lx, ly + 8); g.lineTo(lx, ly + 24);
+      g.stroke();
+      g.restore();
+
+      // Machined brushed-aluminum outer bezel ring
+      const rg = g.createLinearGradient(lx - radius, ly - radius, lx + radius, ly + radius);
+      rg.addColorStop(0, '#F8FAFC');
+      rg.addColorStop(0.35, '#94A3B8');
+      rg.addColorStop(0.65, '#334155');
+      rg.addColorStop(1, '#E2E8F0');
+      g.strokeStyle = rg;
+      g.lineWidth = 18;
+      g.beginPath(); g.arc(lx, ly, radius + 6, 0, Math.PI * 2); g.stroke();
+
+      // Inner amber technical ring accent
+      g.strokeStyle = '#D9822B';
+      g.lineWidth = 3.5;
+      g.beginPath(); g.arc(lx, ly, radius - 2, 0, Math.PI * 2); g.stroke();
+      g.restore();
+    }
+
+    // =========================================================================
+    // SCENE A (0.00 -> 3.82s): OPTICAL LOUPE OVER REAL GIANT COPPER COIL
+    // =========================================================================
+    function renderCoilLoupe(t) {
+      const p = clamp(t / 3.82, 0, 1);
+      const zoom = lerp(1.18, 1.24, p);
+      drawCover(ctx, imgs.coil, 0, 0, W, H, zoom, -24, 30);
+      // Soft dark vignette for contrast
+      const sc = ctx.createLinearGradient(0, 0, 0, 320);
+      sc.addColorStop(0, 'rgba(15, 23, 42, 0.56)');
+      sc.addColorStop(1, 'rgba(15, 23, 42, 0)');
+      ctx.fillStyle = sc;
+      ctx.fillRect(0, 0, W, 320);
+
+      // Gliding optical loupe magnifying real copper transformer windings!
+      const lx = lerp(W * 0.42, W * 0.58, easeInOut(p));
+      const ly = lerp(H * 0.48, H * 0.44, easeInOut(p));
+      drawOpticalLoupe(ctx, imgs.coil, lx, ly, 235, 2.2, zoom);
+
+      drawFixedTag(ctx, 'BIẾN ÁP ĐỒNG KHỔNG LỒ · CỤC SẠC CŨ', W / 2, 230, {
+        bg: '#B45309', fg: '#FFFFFF', fontSize: 34, border: '#FFFFFF'
+      });
+    }
+
+    // =========================================================================
+    // SCENE B1 (3.82 -> 8.71s, dur 4.89s): ZOOM-THROUGH WAFER -> MICROCHIP DIE
+    // =========================================================================
+    function renderWaferZoom(t) {
+      const p = clamp(t / 4.89, 0, 1);
+      if (t < 2.45) {
+        const p1 = clamp(t / 2.45, 0, 1);
+        drawCover(ctx, imgs.wafer, 0, 0, W, H, lerp(1.02, 1.16, easeInOut(p1)));
+        drawFixedTag(ctx, 'VẬT LIỆU BÁN DẪN · GALLIUM NITRIDE', W / 2, 230, {
+          bg: '#0369A1', fg: '#FFFFFF', fontSize: 34, border: '#FFFFFF'
+        });
+      } else {
+        const p2 = clamp((t - 2.45) / 2.44, 0, 1);
+        const z = lerp(1.03, 1.12, p2);
+        drawCover(ctx, imgs.die, 0, 0, W, H, z);
+        const lx = lerp(W * 0.46, W * 0.54, easeInOut(p2));
+        const ly = lerp(H * 0.48, H * 0.46, easeInOut(p2));
+        drawOpticalLoupe(ctx, imgs.die, lx, ly, 225, 2.15, z);
+        drawFixedTag(ctx, 'CHIP GaN · VÙNG CẤM 3,4 eV (×3 SILICON)', W / 2, 230, {
+          bg: '#0F766E', fg: '#FFFFFF', fontSize: 34, border: '#FFFFFF'
+        });
+      }
+    }
+
+    // =========================================================================
+    // PBR COPPER TRANSFORMER + OSCILLOSCOPE PRIMITIVES (V10.6 + V12.3)
+    // =========================================================================
+    function drawPBRTransformer(g, cx, cy, w, h, label, accent = '#D97706') {
+      g.save();
+      const x = cx - w / 2, y = cy - h / 2;
+      // Grounded shadow
+      g.fillStyle = 'rgba(15, 23, 42, 0.22)';
+      g.beginPath(); g.roundRect(x + 8, y + 12, w, h, 14); g.fill();
+      // Dark ferrite E-core
+      const fg = g.createLinearGradient(x, y, x + w, y + h);
+      fg.addColorStop(0, '#334155');
+      fg.addColorStop(0.5, '#1E293B');
+      fg.addColorStop(1, '#0F172A');
+      g.fillStyle = fg;
+      g.beginPath(); g.roundRect(x, y, w, h, 12); g.fill();
+
+      // Enameled copper windings (left & right windows)
+      const drawCoil = (bx, by, bw, bh) => {
+        const cg = g.createLinearGradient(bx, by, bx + bw, by);
+        cg.addColorStop(0, '#9A3412');
+        cg.addColorStop(0.38, '#EA580C');
+        cg.addColorStop(0.65, '#FDBA74');
+        cg.addColorStop(1, '#7C2D12');
+        g.fillStyle = cg;
+        g.fillRect(bx, by, bw, bh);
+        g.strokeStyle = 'rgba(67, 20, 7, 0.42)';
+        g.lineWidth = 1.5;
+        for (let yy = by + 5; yy < by + bh; yy += 5) {
+          g.beginPath(); g.moveTo(bx, yy); g.lineTo(bx + bw, yy); g.stroke();
+        }
+      };
+      drawCoil(x + 12, y + 18, w * 0.25, h - 36);
+      drawCoil(x + w - 12 - w * 0.25, y + 18, w * 0.25, h - 36);
+
+      // Yellow Kapton polyimide center wrap
+      const tw = w * 0.38;
+      const kg = g.createLinearGradient(cx - tw / 2, y, cx + tw / 2, y);
+      kg.addColorStop(0, '#CA8A04');
+      kg.addColorStop(0.35, '#FACC15');
+      kg.addColorStop(0.65, '#FEF08A');
+      kg.addColorStop(1, '#A16207');
+      g.fillStyle = kg;
+      g.fillRect(cx - tw / 2, y + 10, tw, h - 20);
+      g.strokeStyle = '#854D0E';
+      g.lineWidth = 2;
+      g.strokeRect(cx - tw / 2, y + 10, tw, h - 20);
+
+      // Crisp centered badge
+      g.fillStyle = 'rgba(15, 23, 42, 0.90)';
+      const pw = Math.min(w - 16, 170), ph = 38;
+      g.beginPath(); g.roundRect(cx - pw / 2, cy - ph / 2, pw, ph, 8); g.fill();
+      g.fillStyle = '#FFFFFF';
+      g.font = `800 ${w > 180 ? 20 : 16}px BeVietnamPro, sans-serif`;
+      g.textAlign = 'center';
+      g.textBaseline = 'middle';
+      g.fillText(label, cx, cy + 1);
+      g.restore();
+    }
+
+    function drawSwitchingWave(g, x, y, w, h, cycles, phase, color, bgTint) {
+      g.save();
+      g.fillStyle = bgTint;
+      g.beginPath(); g.roundRect(x, y, w, h, 14); g.fill();
+      g.strokeStyle = 'rgba(15, 23, 42, 0.12)';
+      g.lineWidth = 2;
+      g.stroke();
+
+      // Subtle horizontal center reference line
+      g.strokeStyle = 'rgba(15, 23, 42, 0.08)';
+      g.lineWidth = 1.5;
+      g.beginPath(); g.moveTo(x + 12, y + h / 2); g.lineTo(x + w - 12, y + h / 2); g.stroke();
+
+      // Crisp square-wave switching trace
+      g.save();
+      g.beginPath(); g.roundRect(x + 10, y + 8, w - 20, h - 16, 8); g.clip();
+      g.strokeStyle = color;
+      g.lineWidth = 4.5;
+      g.lineJoin = 'round';
+      g.beginPath();
+      const padX = 16, padY = 22;
+      const topY = y + padY, botY = y + h - padY;
+      const steps = 180;
+      for (let i = 0; i <= steps; i++) {
+        const u = i / steps;
+        const px = x + padX + u * (w - padX * 2);
+        const val = Math.sin((u * cycles + phase) * Math.PI * 2);
+        const py = val >= 0 ? topY : botY;
+        if (i === 0) g.moveTo(px, py);
+        else g.lineTo(px, py);
+      }
+      g.stroke();
+      g.restore();
+      g.restore();
+    }
+
+    // =========================================================================
+    // SCENE B2 (8.71 -> 25.88s, dur 17.17s): SILICON vs GaN PBR X-RAY CUTAWAY
+    // =========================================================================
+    function renderGaNXRay(t) {
+      ctx.imageSmoothingEnabled = true;
+      ctx.imageSmoothingQuality = 'high';
+      ctx.drawImage(offLab, 0, 0, W * 2, H * 2, 0, 0, W, H);
+
+      const pShrink = easeInOut(clamp((t - 8.5) / 1.4, 0, 1));
+
+      // Fixed-anchor clean daylight editorial header (ZERO HUD pill!)
+      ctx.save();
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.font = '800 44px BeVietnamPro, sans-serif';
+      ctx.fillStyle = '#0F172A';
+      ctx.fillText('SILICON CŨ vs GaN HIỆN ĐẠI (100W)', W / 2, 195);
+      ctx.font = '600 26px BeVietnamPro, sans-serif';
+      ctx.fillStyle = '#475569';
+      ctx.fillText('Tần số đóng ngắt càng nhanh → Cuộn biến áp càng nhỏ gọn', W / 2, 245);
+      ctx.restore();
+
+      // --- TOP MODULE: SILICON (1,1 eV · SLOW · HUGE TRANSFORMER) ---
+      const cx = 74, cw = W - 148;
+      const yTop = 300, hTop = 415;
+      ctx.fillStyle = '#FFFFFF';
+      ctx.beginPath(); ctx.roundRect(cx, yTop, cw, hTop, 24); ctx.fill();
+      ctx.strokeStyle = '#CBD5E1'; ctx.lineWidth = 3; ctx.stroke();
+
+      // Top badge
+      drawFixedTag(ctx, 'SILICON (Si) · VÙNG CẤM 1,1 eV', cx + 290, yTop + 48, {
+        bg: '#475569', fg: '#FFFFFF', fontSize: 27, padX: 22, padY: 10
+      });
+      drawFixedTag(ctx, '50–100 kHz', cx + cw - 135, yTop + 48, {
+        bg: '#FEF3C7', fg: '#92400E', fontSize: 26, padX: 18, padY: 10, border: '#F59E0B'
+      });
+
+      // Slow square wave (left)
+      drawSwitchingWave(ctx, cx + 32, yTop + 106, 440, 148, 2.5, t * 0.45, '#D97706', '#FFFBEB');
+      ctx.save();
+      ctx.font = '800 23px BeVietnamPro, sans-serif';
+      ctx.fillStyle = '#92400E';
+      ctx.textAlign = 'center';
+      ctx.fillText('ĐÓNG NGẮT CHẬM · TỎA NHIỆT NHIỀU', cx + 252, yTop + 292);
+      ctx.font = '600 21px BeVietnamPro, sans-serif';
+      ctx.fillStyle = '#64748B';
+      ctx.fillText('Phải dùng biến áp đồng cực lớn để trữ điện', cx + 252, yTop + 328);
+      ctx.restore();
+
+      // MASSIVE Copper Transformer (right)
+      drawPBRTransformer(ctx, cx + cw - 200, yTop + 240, 290, 224, 'BIẾN ÁP 100%');
+
+      // --- BOTTOM MODULE: GaN (3,4 eV · FAST · COMPACT −50% TRANSFORMER) ---
+      const yBot = 755, hBot = 415;
+      ctx.fillStyle = '#FFFFFF';
+      ctx.beginPath(); ctx.roundRect(cx, yBot, cw, hBot, 24); ctx.fill();
+      ctx.strokeStyle = '#0D9488'; ctx.lineWidth = 4; ctx.stroke();
+
+      drawFixedTag(ctx, 'GaN (Gallium Nitride) · 3,4 eV (×3)', cx + 315, yBot + 48, {
+        bg: '#0F766E', fg: '#FFFFFF', fontSize: 27, padX: 22, padY: 10
+      });
+      drawFixedTag(ctx, '500 kHz–1 MHz', cx + cw - 150, yBot + 48, {
+        bg: '#CCFBF1', fg: '#115E59', fontSize: 25, padX: 18, padY: 10, border: '#14B8A6'
+      });
+
+      // Fast high-frequency square wave (left)
+      drawSwitchingWave(ctx, cx + 32, yBot + 106, 440, 148, 12.0, t * 1.4, '#0D9488', '#F0FDFA');
+      ctx.save();
+      ctx.font = '800 23px BeVietnamPro, sans-serif';
+      ctx.fillStyle = '#0F766E';
+      ctx.textAlign = 'center';
+      ctx.fillText('ĐÓNG NGẮT SIÊU TỐC · HIỆU SUẤT 93–95%', cx + 252, yBot + 292);
+      ctx.font = '600 21px BeVietnamPro, sans-serif';
+      ctx.fillStyle = '#475569';
+      ctx.fillText('Thu nhỏ biến áp & tụ điện đi hơn một nửa!', cx + 252, yBot + 328);
+      ctx.restore();
+
+      // Transformer shrinks smoothly from 100% -> 48% right in front of viewer!
+      const ganW = lerp(290, 152, pShrink);
+      const ganH = lerp(230, 124, pShrink);
+      // Dashed ghost outline of old Silicon transformer for instant size contrast
+      if (pShrink > 0.1) {
+        ctx.save();
+        ctx.globalAlpha = pShrink * 0.75;
+        ctx.strokeStyle = '#94A3B8';
+        ctx.lineWidth = 3;
+        ctx.setLineDash([10, 8]);
+        ctx.beginPath();
+        ctx.roundRect(cx + cw - 200 - 145, yBot + 245 - 115, 290, 230, 14);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.restore();
+      }
+      drawPBRTransformer(ctx, cx + cw - 200, yBot + 245, ganW, ganH, pShrink > 0.5 ? 'MINI −50%' : 'GaN 100W');
+
+      // Fixed-anchor summary bar below bottom module (safe above subtitle zone y=1430!)
+      drawFixedTag(
+        ctx,
+        pShrink > 0.4 ? '✓ CÙNG 100W · THU NHỎ >50% THỂ TÍCH · ÍT NÓNG' : '✓ VÙNG CẤM RỘNG GẤP 3 LẦN SILICON',
+        W / 2, yBot + hBot + 58,
+        {
+          bg: '#CCFBF1', fg: '#115E59', fontSize: 28, padX: 28, padY: 14, border: '#14B8A6'
+        }
+      );
+    }
+
+    // =========================================================================
+    // SCENE C (25.88 -> 31.694s, dur 5.814s): PULL-BACK OUTRO (OUTRO_NO_LOGO)
+    // =========================================================================
+    function renderPullBackOutro(t) {
+      const p = clamp(t / 5.814, 0, 1);
+      // Smooth Pull-Back zoom (1.16 -> 1.00) on 100% neutral clean minimal laptop desk (0 foreign text!)
+      const zoom = lerp(1.16, 1.00, easeOut(p));
+      drawCover(ctx, imgs.desk, 0, 0, W, H, zoom);
+      const sc = ctx.createLinearGradient(0, 0, 0, 320);
+      sc.addColorStop(0, 'rgba(15, 23, 42, 0.52)');
+      sc.addColorStop(1, 'rgba(15, 23, 42, 0)');
+      ctx.fillStyle = sc;
+      ctx.fillRect(0, 0, W, 320);
+
+      drawFixedTag(ctx, '100W · GỌN TÚI QUẦN · KHÔNG CỤC GẠCH', W / 2, 230, {
+        bg: '#0F766E', fg: '#FFFFFF', fontSize: 34, border: '#FFFFFF'
+      });
+    }
+
+    window.renderFrame = function(tSec) {
+      ctx.clearRect(0, 0, W, H);
+      if (tSec < 3.82) {
+        renderCoilLoupe(tSec);
+      } else if (tSec < 8.71) {
+        renderWaferZoom(tSec - 3.82);
+      } else if (tSec < 25.88) {
+        renderGaNXRay(tSec - 8.71);
+      } else {
+        renderPullBackOutro(tSec - 25.88);
+      }
+    };
+
+    Promise.all(
+      Object.entries(ASSETS).map(async ([k, src]) => { imgs[k] = await loadImg(src); })
+    ).then(() => {
+      buildOffLab();
+      window.__V10_READY = true;
+      window.renderFrame(0);
+    });
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face {
+    font-family: 'Be Vietnam Pro';
+    src: url('file:///run/media/nguyendat/USB_DATA/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/BeVietnamPro-SemiBold.ttf') format('truetype');
+    font-weight: 600 900;
+  }
+  @font-face {
+    font-family: 'DejaVu Sans';
+    src: url('file:///run/media/nguyendat/USB_DATA/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/DejaVuSans-Bold.ttf') format('truetype');
+    font-weight: 700 900;
+  }
+  html, body { margin: 0; padding: 0; background: #000; overflow: hidden; width: 1080px; height: 1920px; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+<script src="file:///run/media/nguyendat/USB_DATA/LO_TRINH_PHAT_TRIEN/02_HE_THONG/tools/capcut_fx_engine_v10.js"></script>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const W = 1080, H = 1920;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const CUES = [{"start": 0.0, "end": 1.18, "text": "Trời vừa trở lạnh", "words": [{"w": "Trời", "start": 0.0, "end": 0.4}, {"w": "vừa", "start": 0.4, "end": 0.76}, {"w": "trở", "start": 0.76, "end": 1.0}, {"w": "lạnh", "start": 1.0, "end": 1.18}]}, {"start": 1.18, "end": 1.94, "text": "là đầu ngón tay", "words": [{"w": "là", "start": 1.18, "end": 1.34}, {"w": "đầu", "start": 1.34, "end": 1.54}, {"w": "ngón", "start": 1.54, "end": 1.76}, {"w": "tay", "start": 1.76, "end": 1.94}]}, {"start": 1.94, "end": 2.98, "text": "lạnh buốt như đá", "words": [{"w": "lạnh", "start": 1.94, "end": 2.12}, {"w": "buốt", "start": 2.12, "end": 2.52}, {"w": "như", "start": 2.52, "end": 2.72}, {"w": "đá", "start": 2.72, "end": 2.98}]}, {"start": 2.98, "end": 3.84, "text": "dù mặc áo phao", "words": [{"w": "dù", "start": 2.98, "end": 3.24}, {"w": "mặc", "start": 3.24, "end": 3.44}, {"w": "áo", "start": 3.44, "end": 3.66}, {"w": "phao", "start": 3.66, "end": 3.84}]}, {"start": 3.84, "end": 4.66, "text": "dày cộp — đừng", "words": [{"w": "dày", "start": 3.84, "end": 4.12}, {"w": "cộp", "start": 4.12, "end": 4.44}, {"w": "—", "start": 4.44, "end": 4.56}, {"w": "đừng", "start": 4.56, "end": 4.66}]}, {"start": 4.66, "end": 5.42, "text": "vội tưởng cơ thể", "words": [{"w": "vội", "start": 4.66, "end": 4.88}, {"w": "tưởng", "start": 4.88, "end": 5.1}, {"w": "cơ", "start": 5.1, "end": 5.3}, {"w": "thể", "start": 5.3, "end": 5.42}]}, {"start": 5.39, "end": 6.11, "text": "mình yếu nhé!", "words": [{"w": "mình", "start": 5.42, "end": 5.6}, {"w": "yếu", "start": 5.6, "end": 5.88}, {"w": "nhé!", "start": 5.88, "end": 6.08}]}, {"start": 6.12, "end": 6.98, "text": "Thử áp hai đầu", "words": [{"w": "Thử", "start": 6.12, "end": 6.3}, {"w": "áp", "start": 6.3, "end": 6.54}, {"w": "hai", "start": 6.54, "end": 6.78}, {"w": "đầu", "start": 6.78, "end": 6.98}]}, {"start": 6.98, "end": 7.72, "text": "ngón tay lên cổ", "words": [{"w": "ngón", "start": 6.98, "end": 7.2}, {"w": "tay", "start": 7.2, "end": 7.34}, {"w": "lên", "start": 7.34, "end": 7.5}, {"w": "cổ", "start": 7.5, "end": 7.72}]}, {"start": 7.72, "end": 8.36, "text": "ngay lúc này", "words": [{"w": "ngay", "start": 7.72, "end": 8.02}, {"w": "lúc", "start": 8.02, "end": 8.2}, {"w": "này", "start": 8.2, "end": 8.36}]}, {"start": 8.36, "end": 9.1, "text": "đi: buốt lạnh đúng", "words": [{"w": "đi:", "start": 8.36, "end": 8.52}, {"w": "buốt", "start": 8.64, "end": 8.78}, {"w": "lạnh", "start": 8.78, "end": 8.96}, {"w": "đúng", "start": 8.96, "end": 9.1}]}, {"start": 9.1, "end": 9.88, "text": "không? Thật ra đó", "words": [{"w": "không?", "start": 9.1, "end": 9.26}, {"w": "Thật", "start": 9.32, "end": 9.52}, {"w": "ra", "start": 9.52, "end": 9.68}, {"w": "đó", "start": 9.68, "end": 9.88}]}, {"start": 9.88, "end": 10.62, "text": "là kế hoạch cứu", "words": [{"w": "là", "start": 9.88, "end": 10.04}, {"w": "kế", "start": 10.04, "end": 10.26}, {"w": "hoạch", "start": 10.26, "end": 10.38}, {"w": "cứu", "start": 10.38, "end": 10.62}]}, {"start": 10.62, "end": 11.34, "text": "mạng của não!", "words": [{"w": "mạng", "start": 10.62, "end": 10.94}, {"w": "của", "start": 10.94, "end": 11.1}, {"w": "não!", "start": 11.1, "end": 11.24}]}, {"start": 11.4, "end": 12.16, "text": "Với cơ thể, tim,", "words": [{"w": "Với", "start": 11.4, "end": 11.54}, {"w": "cơ", "start": 11.54, "end": 11.72}, {"w": "thể,", "start": 11.72, "end": 11.92}, {"w": "tim,", "start": 12.0, "end": 12.16}]}, {"start": 12.4, "end": 13.36, "text": "phổi và não là", "words": [{"w": "phổi", "start": 12.4, "end": 12.64}, {"w": "và", "start": 12.64, "end": 12.8}, {"w": "não", "start": 12.8, "end": 13.02}, {"w": "là", "start": 13.02, "end": 13.36}]}, {"start": 13.36, "end": 14.08, "text": "vùng lõi bắt", "words": [{"w": "vùng", "start": 13.36, "end": 13.58}, {"w": "lõi", "start": 13.58, "end": 13.84}, {"w": "bắt", "start": 13.84, "end": 14.08}]}, {"start": 14.08, "end": 14.92, "text": "buộc phải giữ chuẩn", "words": [{"w": "buộc", "start": 14.08, "end": 14.3}, {"w": "phải", "start": 14.3, "end": 14.46}, {"w": "giữ", "start": 14.46, "end": 14.66}, {"w": "chuẩn", "start": 14.66, "end": 14.92}]}, {"start": 14.92, "end": 16.22, "text": "37°C để duy", "words": [{"w": "37°C", "start": 14.92, "end": 15.8}, {"w": "để", "start": 15.8, "end": 16.04}, {"w": "duy", "start": 16.04, "end": 16.22}]}, {"start": 16.22, "end": 16.88, "text": "trì sự sống.", "words": [{"w": "trì", "start": 16.22, "end": 16.46}, {"w": "sự", "start": 16.46, "end": 16.64}, {"w": "sống.", "start": 16.64, "end": 16.88}]}, {"start": 16.88, "end": 18.2, "text": "Vừa thấy da báo", "words": [{"w": "Vừa", "start": 16.88, "end": 17.54}, {"w": "thấy", "start": 17.54, "end": 17.78}, {"w": "da", "start": 17.78, "end": 17.98}, {"w": "báo", "start": 17.98, "end": 18.2}]}, {"start": 18.2, "end": 19.08, "text": "lạnh, não lập tức", "words": [{"w": "lạnh,", "start": 18.2, "end": 18.36}, {"w": "não", "start": 18.46, "end": 18.56}, {"w": "lập", "start": 18.56, "end": 18.9}, {"w": "tức", "start": 18.9, "end": 19.08}]}, {"start": 19.08, "end": 20.0, "text": "bật chế độ co", "words": [{"w": "bật", "start": 19.08, "end": 19.3}, {"w": "chế", "start": 19.3, "end": 19.52}, {"w": "độ", "start": 19.52, "end": 19.66}, {"w": "co", "start": 19.66, "end": 20.0}]}, {"start": 20.0, "end": 21.06, "text": "mạch ngoại vi — khóa", "words": [{"w": "mạch", "start": 20.0, "end": 20.32}, {"w": "ngoại", "start": 20.32, "end": 20.54}, {"w": "vi", "start": 20.54, "end": 20.72}, {"w": "—", "start": 20.88, "end": 20.92}, {"w": "khóa", "start": 20.92, "end": 21.06}]}, {"start": 21.06, "end": 21.94, "text": "bớt van dẫn máu", "words": [{"w": "bớt", "start": 21.06, "end": 21.36}, {"w": "van", "start": 21.36, "end": 21.56}, {"w": "dẫn", "start": 21.56, "end": 21.7}, {"w": "máu", "start": 21.7, "end": 21.94}]}, {"start": 21.94, "end": 22.76, "text": "ra đầu ngón tay,", "words": [{"w": "ra", "start": 21.94, "end": 22.1}, {"w": "đầu", "start": 22.1, "end": 22.32}, {"w": "ngón", "start": 22.32, "end": 22.54}, {"w": "tay,", "start": 22.54, "end": 22.76}]}, {"start": 22.86, "end": 23.92, "text": "ngón chân và chóp mũi.", "words": [{"w": "ngón", "start": 22.86, "end": 23.02}, {"w": "chân", "start": 23.02, "end": 23.26}, {"w": "và", "start": 23.26, "end": 23.42}, {"w": "chóp", "start": 23.42, "end": 23.66}, {"w": "mũi.", "start": 23.66, "end": 23.92}]}, {"start": 23.98, "end": 24.72, "text": "Máu ấm được rút", "words": [{"w": "Máu", "start": 23.98, "end": 24.12}, {"w": "ấm", "start": 24.12, "end": 24.32}, {"w": "được", "start": 24.32, "end": 24.48}, {"w": "rút", "start": 24.48, "end": 24.72}]}, {"start": 24.72, "end": 25.78, "text": "gấp về giữ ấm vùng", "words": [{"w": "gấp", "start": 24.72, "end": 24.94}, {"w": "về", "start": 24.94, "end": 25.16}, {"w": "giữ", "start": 25.16, "end": 25.42}, {"w": "ấm", "start": 25.42, "end": 25.58}, {"w": "vùng", "start": 25.58, "end": 25.78}]}, {"start": 25.78, "end": 26.52, "text": "lõi, bỏ lại các", "words": [{"w": "lõi,", "start": 25.78, "end": 26.0}, {"w": "bỏ", "start": 26.1, "end": 26.2}, {"w": "lại", "start": 26.2, "end": 26.38}, {"w": "các", "start": 26.38, "end": 26.52}]}, {"start": 26.52, "end": 27.36, "text": "ngón tay mảnh, ít", "words": [{"w": "ngón", "start": 26.52, "end": 26.72}, {"w": "tay", "start": 26.72, "end": 26.86}, {"w": "mảnh,", "start": 26.86, "end": 27.16}, {"w": "ít", "start": 27.22, "end": 27.36}]}, {"start": 27.36, "end": 27.98, "text": "mỡ nên mất", "words": [{"w": "mỡ", "start": 27.36, "end": 27.58}, {"w": "nên", "start": 27.58, "end": 27.74}, {"w": "mất", "start": 27.74, "end": 27.98}]}, {"start": 27.98, "end": 28.7, "text": "nhiệt cực nhanh.", "words": [{"w": "nhiệt", "start": 27.98, "end": 28.24}, {"w": "cực", "start": 28.24, "end": 28.5}, {"w": "nhanh.", "start": 28.5, "end": 28.7}]}, {"start": 28.8, "end": 29.42, "text": "Bởi vậy mới có", "words": [{"w": "Bởi", "start": 28.8, "end": 28.94}, {"w": "vậy", "start": 28.94, "end": 29.1}, {"w": "mới", "start": 29.1, "end": 29.26}, {"w": "có", "start": 29.26, "end": 29.42}]}, {"start": 29.42, "end": 30.42, "text": "mẹo ngược đời: muốn", "words": [{"w": "mẹo", "start": 29.42, "end": 29.68}, {"w": "ngược", "start": 29.68, "end": 29.86}, {"w": "đời:", "start": 29.86, "end": 30.12}, {"w": "muốn", "start": 30.24, "end": 30.42}]}, {"start": 30.42, "end": 31.24, "text": "tay ấm nhanh, hãy", "words": [{"w": "tay", "start": 30.42, "end": 30.62}, {"w": "ấm", "start": 30.62, "end": 30.84}, {"w": "nhanh,", "start": 30.84, "end": 31.06}, {"w": "hãy", "start": 31.12, "end": 31.24}]}, {"start": 31.24, "end": 32.34, "text": "đội mũ và giữ ấm", "words": [{"w": "đội", "start": 31.24, "end": 31.46}, {"w": "mũ", "start": 31.46, "end": 31.66}, {"w": "và", "start": 31.66, "end": 31.84}, {"w": "giữ", "start": 31.84, "end": 32.12}, {"w": "ấm", "start": 32.12, "end": 32.34}]}, {"start": 32.34, "end": 32.9, "text": "ngực bụng trước", "words": [{"w": "ngực", "start": 32.34, "end": 32.58}, {"w": "bụng", "start": 32.58, "end": 32.76}, {"w": "trước", "start": 32.76, "end": 32.9}]}, {"start": 32.9, "end": 33.48, "text": "khi đeo găng!", "words": [{"w": "khi", "start": 32.9, "end": 33.14}, {"w": "đeo", "start": 33.14, "end": 33.32}, {"w": "găng!", "start": 33.32, "end": 33.48}]}, {"start": 33.48, "end": 34.78, "text": "Khi vùng lõi đủ", "words": [{"w": "Khi", "start": 33.48, "end": 34.06}, {"w": "vùng", "start": 34.06, "end": 34.28}, {"w": "lõi", "start": 34.28, "end": 34.56}, {"w": "đủ", "start": 34.56, "end": 34.78}]}, {"start": 34.78, "end": 35.82, "text": "ấm, não mới yên", "words": [{"w": "ấm,", "start": 34.78, "end": 35.1}, {"w": "não", "start": 35.2, "end": 35.34}, {"w": "mới", "start": 35.34, "end": 35.54}, {"w": "yên", "start": 35.54, "end": 35.82}]}, {"start": 35.82, "end": 36.74, "text": "tâm mở lại van", "words": [{"w": "tâm", "start": 35.82, "end": 36.02}, {"w": "mở", "start": 36.02, "end": 36.3}, {"w": "lại", "start": 36.3, "end": 36.5}, {"w": "van", "start": 36.5, "end": 36.74}]}, {"start": 36.74, "end": 38.02, "text": "để máu ấm chảy đều", "words": [{"w": "để", "start": 36.74, "end": 36.94}, {"w": "máu", "start": 36.94, "end": 37.22}, {"w": "ấm", "start": 37.22, "end": 37.48}, {"w": "chảy", "start": 37.48, "end": 37.82}, {"w": "đều", "start": 37.82, "end": 38.02}]}, {"start": 37.95, "end": 38.67, "text": "xuống bàn tay.", "words": [{"w": "xuống", "start": 38.02, "end": 38.22}, {"w": "bàn", "start": 38.22, "end": 38.38}, {"w": "tay.", "start": 38.38, "end": 38.58}]}, {"start": 38.68, "end": 39.46, "text": "Lưu ý nhỏ: nếu", "words": [{"w": "Lưu", "start": 38.68, "end": 38.86}, {"w": "ý", "start": 38.86, "end": 38.96}, {"w": "nhỏ:", "start": 38.96, "end": 39.2}, {"w": "nếu", "start": 39.3, "end": 39.46}]}, {"start": 39.46, "end": 40.42, "text": "ngón tay hay trắng", "words": [{"w": "ngón", "start": 39.46, "end": 39.7}, {"w": "tay", "start": 39.7, "end": 39.94}, {"w": "hay", "start": 39.94, "end": 40.18}, {"w": "trắng", "start": 40.18, "end": 40.42}]}, {"start": 40.42, "end": 41.4, "text": "bệch, tím tái kèm", "words": [{"w": "bệch,", "start": 40.42, "end": 40.6}, {"w": "tím", "start": 40.6, "end": 40.8}, {"w": "tái", "start": 40.8, "end": 41.08}, {"w": "kèm", "start": 41.08, "end": 41.4}]}, {"start": 41.4, "end": 42.26, "text": "đau tê dù trời", "words": [{"w": "đau", "start": 41.4, "end": 41.58}, {"w": "tê", "start": 41.58, "end": 41.86}, {"w": "dù", "start": 41.86, "end": 42.06}, {"w": "trời", "start": 42.06, "end": 42.26}]}, {"start": 42.26, "end": 42.96, "text": "mát, bạn nên đi", "words": [{"w": "mát,", "start": 42.26, "end": 42.46}, {"w": "bạn", "start": 42.54, "end": 42.62}, {"w": "nên", "start": 42.62, "end": 42.8}, {"w": "đi", "start": 42.8, "end": 42.96}]}, {"start": 42.96, "end": 43.8, "text": "khám kiểm tra tuần", "words": [{"w": "khám", "start": 42.96, "end": 43.24}, {"w": "kiểm", "start": 43.24, "end": 43.46}, {"w": "tra", "start": 43.46, "end": 43.62}, {"w": "tuần", "start": 43.62, "end": 43.8}]}, {"start": 43.55, "end": 44.27, "text": "hoàn nhé.", "words": [{"w": "hoàn", "start": 43.8, "end": 44.04}, {"w": "nhé.", "start": 44.04, "end": 44.22}]}, {"start": 44.28, "end": 44.72, "text": "Mùa đông này", "words": [{"w": "Mùa", "start": 44.28, "end": 44.42}, {"w": "đông", "start": 44.42, "end": 44.56}, {"w": "này", "start": 44.56, "end": 44.72}]}, {"start": 44.82, "end": 45.5, "text": "bạn thuộc hội tay", "words": [{"w": "bạn", "start": 44.82, "end": 44.9}, {"w": "thuộc", "start": 44.9, "end": 45.12}, {"w": "hội", "start": 45.12, "end": 45.32}, {"w": "tay", "start": 45.32, "end": 45.5}]}, {"start": 45.5, "end": 46.44, "text": "chân băng giá hay", "words": [{"w": "chân", "start": 45.5, "end": 45.74}, {"w": "băng", "start": 45.74, "end": 45.96}, {"w": "giá", "start": 45.96, "end": 46.24}, {"w": "hay", "start": 46.24, "end": 46.44}]}, {"start": 46.44, "end": 47.44, "text": "hội lò sưởi di", "words": [{"w": "hội", "start": 46.44, "end": 46.68}, {"w": "lò", "start": 46.68, "end": 47.02}, {"w": "sưởi", "start": 47.02, "end": 47.32}, {"w": "di", "start": 47.32, "end": 47.44}]}, {"start": 47.44, "end": 48.16, "text": "động?", "words": [{"w": "động?", "start": 47.44, "end": 47.6}]}];
+
+const BASE_FRAMES = 'file:///tmp/sh_s037_v12/frames';
+const BASE_MEDIA  = 'file:///tmp/sh_s037_v12/real_media';
+
+const SEGMENTS = [
+  { id: 'B01a', start: 0.00,  end: 3.40,  type: 'seq',   dir: 'c01', count: 111, zoom0: 1.00, zoom1: 1.05 },
+  { id: 'B01b', start: 3.40,  end: 6.12,  type: 'seq',   dir: 'c07', count: 93,  zoom0: 1.04, zoom1: 1.00 },
+  { id: 'B02a', start: 6.12,  end: 8.90,  type: 'photo', src: BASE_MEDIA + '/photo_02_hands_enamel_mug.jpg', zoom0: 1.02, zoom1: 1.08, selfTest: true },
+  { id: 'B02b', start: 8.90,  end: 11.40, type: 'seq',   dir: 'c04', count: 87,  zoom0: 1.00, zoom1: 1.04 },
+  { id: 'B03',  start: 11.40, end: 16.88, type: 'model', model: 'M01_CORE_37C' },
+  { id: 'B04',  start: 16.88, end: 23.98, type: 'model', model: 'M02_MICROSCOPE_400X' },
+  { id: 'B05',  start: 23.98, end: 28.80, type: 'seq',   dir: 'c03', count: 156, zoom0: 1.02, zoom1: 1.08 },
+  { id: 'B06',  start: 28.80, end: 33.48, type: 'seq',   dir: 'c02', count: 153, zoom0: 1.00, zoom1: 1.05 },
+  { id: 'B07a', start: 33.48, end: 36.20, type: 'seq',   dir: 'c05', count: 93,  zoom0: 1.00, zoom1: 1.05 },
+  { id: 'B07b', start: 36.20, end: 38.68, type: 'photo', src: BASE_MEDIA + '/photo_01_hands_ceramic_mug.jpg', zoom0: 1.00, zoom1: 1.06 },
+  { id: 'B08a', start: 38.68, end: 41.50, type: 'photo', src: BASE_MEDIA + '/photo_03_pour_hot_tea_sunlit.jpg', zoom0: 1.03, zoom1: 1.00 },
+  { id: 'B08b', start: 41.50, end: 44.28, type: 'seq',   dir: 'c08', count: 96,  zoom0: 1.00, zoom1: 1.04 },
+  { id: 'B09',  start: 44.28, end: 49.00, type: 'seq',   dir: 'c06', count: 150, zoom0: 1.00, zoom1: 1.04, endingSplit: true }
+];
+
+const IMG_CACHE = new Map();
+function loadImg(url) {
+  if (IMG_CACHE.has(url)) return Promise.resolve(IMG_CACHE.get(url));
+  return new Promise((resolve) => {
+    const im = new Image();
+    im.onload = () => { IMG_CACHE.set(url, im); resolve(im); };
+    im.onerror = () => resolve(null);
+    im.src = url;
+  });
+}
+
+let SEM_IMG = null;
+async function preloadStatic() {
+  const urls = [
+    BASE_MEDIA + '/photo_01_hands_ceramic_mug.jpg',
+    BASE_MEDIA + '/photo_02_hands_enamel_mug.jpg',
+    BASE_MEDIA + '/photo_03_pour_hot_tea_sunlit.jpg',
+    BASE_MEDIA + '/photo_05_nih_rbc_sem_pd.jpg'
+  ];
+  await Promise.all(urls.map(loadImg));
+  SEM_IMG = IMG_CACHE.get(BASE_MEDIA + '/photo_05_nih_rbc_sem_pd.jpg');
+}
+
+function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+function lerp(a, b, t) { return a + (b - a) * t; }
+function easeOutCubic(t) { return 1 - Math.pow(1 - clamp(t,0,1), 3); }
+function easeInOutSine(t) { return -(Math.cos(Math.PI * clamp(t,0,1)) - 1) / 2; }
+
+function drawCover(img, zoom = 1.0, panX = 0, panY = 0) {
+  if (!img || !img.naturalWidth) return;
+  const ir = img.naturalWidth / img.naturalHeight;
+  const cr = W / H;
+  let dw, dh;
+  if (ir > cr) { dh = H * zoom; dw = dh * ir; }
+  else { dw = W * zoom; dh = dw / ir; }
+  const dx = (W - dw) / 2 + panX;
+  const dy = (H - dh) / 2 + panY;
+  ctx.drawImage(img, dx, dy, dw, dh);
+}
+
+// === MODEL 1: M01_CORE_37C (Warm Editorial Daylight #F5F1E6 · Zero Dark AI Theme) ===
+function drawModelCore37C(tLocal, dur) {
+  if (window.CapCutV10 && window.CapCutV10.drawEditorialPaperBg) {
+    window.CapCutV10.drawEditorialPaperBg(ctx, W, H, { channel: 'SH', bgColor: '#F5F1E6' });
+  } else {
+    ctx.fillStyle = '#F5F1E6';
+    ctx.fillRect(0, 0, W, H);
+  }
+  const p = clamp(tLocal / Math.max(0.5, dur), 0, 1);
+  const pulse = 0.5 + 0.5 * Math.sin(tLocal * 7.2); // ~70 BPM heart pulse
+
+  // Clean Editorial Header (matte ink, zero HUD pill)
+  ctx.save();
+  ctx.fillStyle = '#182620';
+  ctx.font = '800 54px "Be Vietnam Pro", sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('ƯU TIÊN SỐ 1: VÙNG LÕI 37°C', W / 2, 230);
+  ctx.fillStyle = '#2A9D8F';
+  ctx.font = '700 32px "Be Vietnam Pro", sans-serif';
+  ctx.fillText('Cơ thể luôn bảo vệ Tim · Phổi · Não trước tiên', W / 2, 290);
+  ctx.restore();
+
+  // Centered anatomical torso & arms silhouette
+  const cx = W / 2, cy = 830;
+  ctx.save();
+  // Soft warm core aura
+  const coreGrad = ctx.createRadialGradient(cx, cy - 30, 30, cx, cy - 30, 310);
+  coreGrad.addColorStop(0, 'rgba(231, 111, 81, 0.36)');
+  coreGrad.addColorStop(0.55, 'rgba(244, 162, 97, 0.16)');
+  coreGrad.addColorStop(1, 'rgba(245, 241, 230, 0)');
+  ctx.fillStyle = coreGrad;
+  ctx.beginPath();
+  ctx.arc(cx, cy - 30, 310, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Silhouette fill: warm 37°C core (head + torso) fading to cool frost blue at outer arms/fingertips
+  const bodyGrad = ctx.createRadialGradient(cx, cy - 110, 80, cx, cy + 80, 440);
+  bodyGrad.addColorStop(0, '#E76F51');
+  bodyGrad.addColorStop(0.52, '#E9C46A');
+  bodyGrad.addColorStop(0.80, '#7BB3C4');
+  bodyGrad.addColorStop(1, '#3B82A6');
+
+  ctx.strokeStyle = '#182620';
+  ctx.lineWidth = 5;
+  ctx.lineJoin = 'round';
+  // Head (part of 37°C core — warm coral!)
+  const headGrad = ctx.createRadialGradient(cx, cy - 335, 10, cx, cy - 330, 92);
+  headGrad.addColorStop(0, '#E76F51');
+  headGrad.addColorStop(1, '#E9A96A');
+  ctx.fillStyle = headGrad;
+  ctx.beginPath();
+  ctx.arc(cx, cy - 330, 86, 0, Math.PI * 2);
+  ctx.fill(); ctx.stroke();
+
+  ctx.fillStyle = bodyGrad;
+
+  // Neck + Shoulders + Torso + Arms
+  ctx.beginPath();
+  ctx.moveTo(cx - 34, cy - 246);
+  ctx.lineTo(cx - 34, cy - 205);
+  ctx.quadraticCurveTo(cx - 185, cy - 195, cx - 225, cy - 110);
+  // Left arm down to fingertips
+  ctx.lineTo(cx - 330, cy + 195);
+  ctx.quadraticCurveTo(cx - 345, cy + 250, cx - 305, cy + 265);
+  ctx.quadraticCurveTo(cx - 265, cy + 275, cx - 245, cy + 220);
+  ctx.lineTo(cx - 160, cy - 15);
+  // Left torso side
+  ctx.lineTo(cx - 145, cy + 270);
+  ctx.lineTo(cx + 145, cy + 270);
+  // Right torso side
+  ctx.lineTo(cx + 160, cy - 15);
+  // Right arm down to fingertips
+  ctx.lineTo(cx + 245, cy + 220);
+  ctx.quadraticCurveTo(cx + 265, cy + 275, cx + 305, cy + 265);
+  ctx.quadraticCurveTo(cx + 345, cy + 250, cx + 330, cy + 195);
+  ctx.lineTo(cx + 225, cy - 110);
+  ctx.quadraticCurveTo(cx + 185, cy - 195, cx + 34, cy - 205);
+  ctx.lineTo(cx + 34, cy - 246);
+  ctx.closePath();
+  ctx.fill();
+  ctx.stroke();
+
+  // Inner Core Organs (Brain glow, Lungs, Pulsing Heart)
+  // Brain
+  ctx.fillStyle = 'rgba(255, 240, 225, 0.85)';
+  ctx.beginPath();
+  ctx.ellipse(cx, cy - 340, 56, 42, 0, 0, Math.PI * 2);
+  ctx.fill();
+  // Lungs
+  ctx.fillStyle = 'rgba(255, 232, 218, 0.72)';
+  ctx.beginPath();
+  ctx.ellipse(cx - 56, cy - 35, 44, 78, -0.15, 0, Math.PI * 2);
+  ctx.ellipse(cx + 56, cy - 35, 44, 78, 0.15, 0, Math.PI * 2);
+  ctx.fill();
+  // Heart (pulsing)
+  const hs = 1.0 + 0.11 * pulse;
+  ctx.save();
+  ctx.translate(cx + 14, cy - 20);
+  ctx.scale(hs, hs);
+  ctx.fillStyle = '#C0392B';
+  ctx.beginPath();
+  ctx.moveTo(0, 26);
+  ctx.bezierCurveTo(-40, -4, -36, -38, 0, -18);
+  ctx.bezierCurveTo(36, -38, 40, -4, 0, 26);
+  ctx.fill();
+  ctx.restore();
+
+  // Animated inward heat-conservation flow arrows from hands -> core
+  const flowPhase = (tLocal * 1.4) % 1;
+  ctx.strokeStyle = '#182620';
+  ctx.fillStyle = '#D94E34';
+  ctx.lineWidth = 4;
+  for (let side of [-1, 1]) {
+    for (let k = 0; k < 3; k++) {
+      const u = (flowPhase + k / 3) % 1;
+      const ax = lerp(cx + side * 285, cx + side * 125, u);
+      const ay = lerp(cy + 205, cy - 45, u);
+      const alpha = Math.sin(u * Math.PI);
+      ctx.save();
+      ctx.globalAlpha = alpha * 0.9;
+      ctx.translate(ax, ay);
+      ctx.rotate(side === -1 ? -0.95 : -2.19);
+      ctx.beginPath();
+      ctx.moveTo(14, 0);
+      ctx.lineTo(-10, -10);
+      ctx.lineTo(-5, 0);
+      ctx.lineTo(-10, 10);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+  }
+
+  // Clean Matte Callout Badges (zero neon, zero dark AI card)
+  // Core 37°C badge
+  ctx.fillStyle = '#FFFFFF';
+  ctx.strokeStyle = '#D94E34';
+  ctx.lineWidth = 4;
+  ctx.beginPath();
+  ctx.roundRect(cx - 145, cy + 95, 290, 92, 18);
+  ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#D94E34';
+  ctx.font = '900 46px "Be Vietnam Pro", sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('37°C', cx, cy + 144);
+  ctx.fillStyle = '#182620';
+  ctx.font = '700 22px "Be Vietnam Pro", sans-serif';
+  ctx.fillText('TIM · PHỔI · NÃO', cx, cy + 174);
+
+  // Cold fingertips callout (left & right — generous side margins)
+  const coldAlpha = easeOutCubic(clamp((tLocal - 0.6) / 0.5, 0, 1));
+  ctx.globalAlpha = coldAlpha;
+  for (let side of [-1, 1]) {
+    const bx = cx + side * 265;
+    const by = cy + 345;
+    ctx.fillStyle = '#EAF4F8';
+    ctx.strokeStyle = '#2B7A9E';
+    ctx.lineWidth = 3.5;
+    ctx.beginPath();
+    ctx.roundRect(bx - 140, by - 42, 280, 84, 16);
+    ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#1D5E7A';
+    ctx.font = '800 28px "Be Vietnam Pro", sans-serif';
+    ctx.fillText(side === -1 ? 'ĐẦU NGÓN TAY' : 'MẤT NHIỆT NHANH', bx, by - 4);
+    ctx.fillStyle = '#2B7A9E';
+    ctx.font = '700 24px "Be Vietnam Pro", sans-serif';
+    ctx.fillText(side === -1 ? 'Bị cắt bớt máu ấm' : 'Giữ nhiệt cho lõi', bx, by + 26);
+  }
+  ctx.restore();
+}
+
+// === MODEL 2: M02_MICROSCOPE_400X (SH Signature 400x Optical Lens + NIH SEM PD) ===
+function drawModelMicroscope400x(tLocal, dur) {
+  if (window.CapCutV10 && window.CapCutV10.drawEditorialPaperBg) {
+    window.CapCutV10.drawEditorialPaperBg(ctx, W, H, { channel: 'SH', bgColor: '#F5F1E6' });
+  } else {
+    ctx.fillStyle = '#F5F1E6';
+    ctx.fillRect(0, 0, W, H);
+  }
+
+  const p = clamp(tLocal / Math.max(0.5, dur), 0, 1);
+  // Smooth constriction progression: 0 -> 1 over seconds 1.0 -> 4.2
+  const constrict = easeInOutSine(clamp((tLocal - 0.8) / 3.2, 0, 1));
+  const lumenHalf = lerp(135, 52, constrict); // capillary narrows dramatically!
+  const lumenPct = Math.round(lerp(100, 38, constrict));
+
+  // Header
+  ctx.save();
+  ctx.fillStyle = '#182620';
+  ctx.font = '800 52px "Be Vietnam Pro", sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('CƠ CHẾ CO MẠCH NGOẠI VI', W / 2, 215);
+  ctx.fillStyle = constrict > 0.5 ? '#C0392B' : '#2A9D8F';
+  ctx.font = '800 32px "Be Vietnam Pro", sans-serif';
+  ctx.fillText(
+    constrict > 0.5 ? 'Đường kính mao mạch co còn ' + lumenPct + '% — Khóa van!' : 'Da báo lạnh → Tín hiệu thần kinh co mạch',
+    W / 2, 272
+  );
+  ctx.restore();
+
+  // Main Optical Microscope Circular Lens (Center — raised slightly for clean breathing room)
+  const lx = W / 2, ly = 685, lr = 335;
+  ctx.save();
+  // Grounded soft shadow
+  ctx.fillStyle = 'rgba(24, 38, 32, 0.14)';
+  ctx.beginPath();
+  ctx.arc(lx, ly + 18, lr + 18, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Clip inside optical lens
+  ctx.save();
+  ctx.beginPath();
+  ctx.arc(lx, ly, lr, 0, Math.PI * 2);
+  ctx.clip();
+
+  // Warm illuminated tissue backdrop inside microscope
+  const bgG = ctx.createRadialGradient(lx, ly, 40, lx, ly, lr);
+  bgG.addColorStop(0, '#FFF5EE');
+  bgG.addColorStop(0.7, '#F6DDD0');
+  bgG.addColorStop(1, '#E2B4A2');
+  ctx.fillStyle = bgG;
+  ctx.fillRect(lx - lr, ly - lr, lr * 2, lr * 2);
+
+  // Outer smooth-muscle vessel wall (pinching smoothly in the center!)
+  const wallThick = 46;
+  const drawWallPath = (sign, offset) => {
+    ctx.beginPath();
+    ctx.moveTo(lx - lr - 20, ly + sign * (135 + offset));
+    ctx.bezierCurveTo(
+      lx - 170, ly + sign * (135 + offset),
+      lx - 110, ly + sign * (lumenHalf + offset),
+      lx,       ly + sign * (lumenHalf + offset)
+    );
+    ctx.bezierCurveTo(
+      lx + 110, ly + sign * (lumenHalf + offset),
+      lx + 170, ly + sign * (135 + offset),
+      lx + lr + 20, ly + sign * (135 + offset)
+    );
+  };
+
+  // Fill deep vessel lumen interior
+  ctx.fillStyle = '#7A1C1C';
+  ctx.beginPath();
+  ctx.moveTo(lx - lr - 20, ly - 135);
+  ctx.bezierCurveTo(lx - 170, ly - 135, lx - 110, ly - lumenHalf, lx, ly - lumenHalf);
+  ctx.bezierCurveTo(lx + 110, ly - lumenHalf, lx + 170, ly - 135, lx + lr + 20, ly - 135);
+  ctx.lineTo(lx + lr + 20, ly + 135);
+  ctx.bezierCurveTo(lx + 170, ly + 135, lx + 110, ly + lumenHalf, lx, ly + lumenHalf);
+  ctx.bezierCurveTo(lx - 110, ly + lumenHalf, lx - 170, ly + 135, lx - lr - 20, ly + 135);
+  ctx.closePath();
+  ctx.fill();
+
+  // Animated biconcave red blood cells flowing inside lumen
+  const speed = lerp(190, 62, constrict);
+  for (let i = 0; i < 18; i++) {
+    const seed = i * 73.13;
+    const rawX = ((tLocal * speed + seed * 11) % (lr * 2 + 120)) - (lr + 60);
+    const localPinch = Math.exp(-(rawX * rawX) / (150 * 150));
+    const localHalf = lerp(115, lumenHalf - 16, localPinch);
+    const lane = Math.sin(seed) * 0.72;
+    const ry = ly + lane * Math.max(18, localHalf);
+    const rx = lx + rawX;
+    const cellR = 21 + (i % 3) * 3;
+    const tilt = Math.sin(tLocal * 2.5 + seed) * 0.35;
+
+    ctx.save();
+    ctx.translate(rx, ry);
+    ctx.rotate(tilt);
+    const cg = ctx.createRadialGradient(-4, -4, 2, 0, 0, cellR);
+    cg.addColorStop(0, '#FF6B6B');
+    cg.addColorStop(0.55, '#D62828');
+    cg.addColorStop(1, '#8C1515');
+    ctx.fillStyle = cg;
+    ctx.beginPath();
+    ctx.ellipse(0, 0, cellR, cellR * 0.64, 0, 0, Math.PI * 2);
+    ctx.fill();
+    // Biconcave dimple
+    ctx.fillStyle = 'rgba(90, 10, 10, 0.38)';
+    ctx.beginPath();
+    ctx.ellipse(0, 0, cellR * 0.45, cellR * 0.25, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  // Vessel smooth muscle walls (top & bottom)
+  ctx.strokeStyle = '#C86D5B';
+  ctx.lineWidth = wallThick;
+  ctx.lineCap = 'round';
+  drawWallPath(-1, wallThick / 2); ctx.stroke();
+  drawWallPath(1, wallThick / 2); ctx.stroke();
+
+  // Inner endothelium crisp highlight
+  ctx.strokeStyle = '#F2A694';
+  ctx.lineWidth = 6;
+  drawWallPath(-1, 3); ctx.stroke();
+  drawWallPath(1, 3); ctx.stroke();
+
+  // Contraction pressure arrows squeezing inward
+  if (constrict > 0.15) {
+    ctx.save();
+    ctx.globalAlpha = clamp((constrict - 0.15) * 1.4, 0, 1);
+    ctx.fillStyle = '#182620';
+    for (let sign of [-1, 1]) {
+      const ay = ly + sign * (lumenHalf + 88);
+      ctx.beginPath();
+      ctx.moveTo(lx, ay - sign * 30);
+      ctx.lineTo(lx - 22, ay + sign * 8);
+      ctx.lineTo(lx + 22, ay + sign * 8);
+      ctx.closePath();
+      ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  // Subtle microscope optical reticle hairlines
+  ctx.strokeStyle = 'rgba(24, 38, 32, 0.18)';
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(lx - lr, ly); ctx.lineTo(lx - lr + 48, ly);
+  ctx.moveTo(lx + lr - 48, ly); ctx.lineTo(lx + lr, ly);
+  ctx.moveTo(lx, ly - lr); ctx.lineTo(lx, ly - lr + 48);
+  ctx.moveTo(lx, ly + lr - 48); ctx.lineTo(lx, ly + lr);
+  ctx.stroke();
+
+  // Lens glass subtle specular highlight
+  const spec = ctx.createLinearGradient(lx - lr, ly - lr, lx + lr * 0.4, ly + lr * 0.4);
+  spec.addColorStop(0, 'rgba(255,255,255,0.22)');
+  spec.addColorStop(0.35, 'rgba(255,255,255,0.03)');
+  spec.addColorStop(1, 'rgba(255,255,255,0)');
+  ctx.fillStyle = spec;
+  ctx.fillRect(lx - lr, ly - lr, lr * 2, lr * 2);
+  ctx.restore(); // end clip
+
+  // Anodized machined microscope lens bezel
+  const rimG = ctx.createLinearGradient(lx - lr, ly - lr, lx + lr, ly + lr);
+  rimG.addColorStop(0, '#364A42');
+  rimG.addColorStop(0.5, '#182620');
+  rimG.addColorStop(1, '#2A9D8F');
+  ctx.strokeStyle = rimG;
+  ctx.lineWidth = 18;
+  ctx.beginPath();
+  ctx.arc(lx, ly, lr + 4, 0, Math.PI * 2);
+  ctx.stroke();
+
+  // Magnification label placed BELOW the rim (SH rule: never cover cells, >50px clear of bottom row!)
+  ctx.fillStyle = '#182620';
+  ctx.font = '800 30px "Be Vietnam Pro", sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('400× · MAO MẠCH ĐẦU NGÓN TAY', lx, ly + lr + 54);
+
+  // Real NCI/NIH Public Domain SEM inset cleanly positioned at bottom-right above subtitle safe zone
+  if (SEM_IMG && SEM_IMG.naturalWidth) {
+    const ix = 835, iy = 1245, ir = 102;
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(ix, iy, ir, 0, Math.PI * 2);
+    ctx.clip();
+    ctx.drawImage(SEM_IMG, ix - ir, iy - ir, ir * 2, ir * 2);
+    ctx.restore();
+    ctx.strokeStyle = '#182620';
+    ctx.lineWidth = 7;
+    ctx.beginPath();
+    ctx.arc(ix, iy, ir, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.fillStyle = '#182620';
+    ctx.font = '700 22px "Be Vietnam Pro", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('Hồng cầu thật (NIH SEM)', ix, iy + ir + 30);
+  }
+
+  // Clean lumen meter bar on bottom-left (100% synced with lumenPct!)
+  const mx = 110, my = 1235, mw = 500, mh = 32;
+  ctx.fillStyle = '#182620';
+  ctx.font = '800 28px "Be Vietnam Pro", sans-serif';
+  ctx.textAlign = 'left';
+  ctx.fillText('Lưu lượng máu đầu chi: ' + lumenPct + '%', mx, my - 16);
+  ctx.fillStyle = '#DDD5C5';
+  ctx.beginPath();
+  ctx.roundRect(mx, my, mw, mh, 15);
+  ctx.fill();
+  ctx.fillStyle = constrict > 0.5 ? '#D94E34' : '#2A9D8F';
+  ctx.beginPath();
+  ctx.roundRect(mx, my, Math.max(30, mw * (lumenPct / 100)), mh, 15);
+  ctx.fill();
+  ctx.restore();
+}
+
+async function drawSegment(seg, tSec, alpha = 1.0) {
+  const tLocal = Math.max(0, tSec - seg.start);
+  const dur = Math.max(0.1, seg.end - seg.start);
+  const p = clamp(tLocal / dur, 0, 1);
+
+  ctx.save();
+  ctx.globalAlpha = alpha;
+  if (seg.type === 'seq') {
+    const idx = clamp(Math.floor(tLocal * 30) + 1, 1, seg.count);
+    const url = `${BASE_FRAMES}/${seg.dir}/${String(idx).padStart(4, '0')}.jpg`;
+    const im = await loadImg(url);
+    const z = lerp(seg.zoom0 || 1.0, seg.zoom1 || 1.04, p);
+    drawCover(im, z);
+  } else if (seg.type === 'photo') {
+    const im = await loadImg(seg.src);
+    const z = lerp(seg.zoom0 || 1.0, seg.zoom1 || 1.06, p);
+    drawCover(im, z);
+  } else if (seg.type === 'model') {
+    if (seg.model === 'M01_CORE_37C') drawModelCore37C(tLocal, dur);
+    else drawModelMicroscope400x(tLocal, dur);
+  }
+
+  // Subtle bottom gradient only on real footage so white/yellow kinetic subtitles pop 100%
+  if (seg.type !== 'model') {
+    const g = ctx.createLinearGradient(0, H * 0.62, 0, H);
+    g.addColorStop(0, 'rgba(0,0,0,0)');
+    g.addColorStop(0.55, 'rgba(0,0,0,0.34)');
+    g.addColorStop(1, 'rgba(0,0,0,0.58)');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, H * 0.62, W, H * 0.38);
+  }
+
+  // SH Signature 2-Second Interactive Self-Test Countdown (B02a)
+  if (seg.selfTest && tLocal <= 2.3) {
+    const num = tLocal < 1.1 ? '2' : '1';
+    const pulse = 1.0 + 0.08 * Math.sin(tLocal * Math.PI * 2);
+    ctx.save();
+    ctx.translate(W / 2, 330);
+    ctx.scale(pulse, pulse);
+    ctx.fillStyle = 'rgba(255, 214, 10, 0.96)';
+    ctx.beginPath();
+    ctx.arc(0, 0, 74, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = '#0A0A0A';
+    ctx.font = '900 78px "Be Vietnam Pro", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(num, 0, 4);
+    ctx.restore();
+
+    ctx.save();
+    ctx.fillStyle = '#FFFFFF';
+    ctx.strokeStyle = 'rgba(0,0,0,0.88)';
+    ctx.lineWidth = 8;
+    ctx.lineJoin = 'round';
+    ctx.font = '800 36px "Be Vietnam Pro", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.strokeText('THỬ CHẠM TAY LÊN CỔ!', W / 2, 445);
+    ctx.fillText('THỬ CHẠM TAY LÊN CỔ!', W / 2, 445);
+    ctx.restore();
+  }
+
+  // Clean Identity Split Ending Prompt (B09 · OUTRO_NO_LOGO)
+  if (seg.endingSplit) {
+    const fade = easeOutCubic(clamp(tLocal / 0.35, 0, 1));
+    ctx.save();
+    ctx.globalAlpha = alpha * fade;
+    const drawBadge = (x, label, bg, fg) => {
+      ctx.fillStyle = bg;
+      ctx.beginPath();
+      ctx.roundRect(x - 210, 310, 420, 96, 22);
+      ctx.fill();
+      ctx.fillStyle = fg;
+      ctx.font = '800 36px "Be Vietnam Pro", sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(label, x, 358);
+    };
+    drawBadge(295, 'TAY BĂNG GIÁ', 'rgba(234, 244, 248, 0.94)', '#144B63');
+    drawBadge(785, 'LÒ SƯỞI DI ĐỘNG', 'rgba(255, 214, 10, 0.96)', '#121212');
+    ctx.restore();
+  }
+  ctx.restore();
+}
+
+window.renderFrame = async function(tSec) {
+  ctx.clearRect(0, 0, W, H);
+  let curIdx = SEGMENTS.length - 1;
+  for (let i = 0; i < SEGMENTS.length; i++) {
+    if (tSec >= SEGMENTS[i].start && tSec < SEGMENTS[i].end) { curIdx = i; break; }
+  }
+  const cur = SEGMENTS[curIdx];
+  const xfade = 0.22;
+  if (curIdx > 0 && (tSec - cur.start) < xfade) {
+    const prev = SEGMENTS[curIdx - 1];
+    const mix = clamp((tSec - cur.start) / xfade, 0, 1);
+    await drawSegment(prev, tSec, 1.0);
+    await drawSegment(cur, tSec, easeInOutSine(mix));
+  } else {
+    await drawSegment(cur, tSec, 1.0);
+  }
+
+  // V12.2 Clean Yellow Hook Card (0.0 -> 3.1s)
+  if (window.CapCutV10 && window.CapCutV10.drawYellowHookCard) {
+    window.CapCutV10.drawYellowHookCard(
+      ctx,
+      ['TAY LẠNH NHƯ ĐÁ?', 'KẾ HOẠCH CỨU TIM!'],
+      tSec, W, H,
+      { startSec: 0.0, endSec: 3.1, fontSize: 64 }
+    );
+  }
+
+  // V12.2 Kinetic 1-Line Subtitles (#FFD60A active word highlight, stripAlpha: 0)
+  let activeCue = null;
+  for (let i = 0; i < CUES.length; i++) {
+    if (tSec >= CUES[i].start - 0.03 && tSec <= CUES[i].end + 0.06) {
+      activeCue = CUES[i];
+      break;
+    }
+  }
+  if (activeCue && window.CapCutV10 && window.CapCutV10.drawKineticSubtitleV12) {
+    window.CapCutV10.drawKineticSubtitleV12(ctx, activeCue, tSec, W, H, {
+      channel: 'SH',
+      highlightColor: '#FFD60A',
+      stripAlpha: 0,
+      fontSize: 56
+    });
+  }
+};
+
+(async () => {
+  await preloadStatic();
+  await document.fonts.ready;
+  window.__V10_READY = true;
+})();
+</script>
+</body>
+</html>

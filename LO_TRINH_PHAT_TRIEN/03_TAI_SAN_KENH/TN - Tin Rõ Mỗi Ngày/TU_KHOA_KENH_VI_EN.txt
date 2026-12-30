@@ -1,0 +1,13 @@
+TỪ KHÓA KÊNH YOUTUBE STUDIO — TIN RÕ MỖI NGÀY (TN · CHUẨN V5.0)
+Cách dán: YouTube Studio -> Cài đặt (Settings) -> Kênh (Channel) -> Thông tin cơ bản (Basic info) -> Từ khóa (Keywords)
+(Giới hạn YouTube: 500 ký tự — Copy nguyên 1 dòng dưới đây dán vào, YouTube sẽ tự tách thành từng thẻ!)
+
+================================================================
+1. TỪ KHÓA KÊNH VIỆT NAM (VI) — 244/500 ký tự
+================================================================
+tin rõ mỗi ngày, giải mã thời sự, bối cảnh tin tức, phân tích kinh tế thế giới, địa chính trị dễ hiểu, tin tức khoa học công nghệ, sự kiện quốc tế, phân tích đa chiều, hiểu đúng thời sự, kiến thức xã hội, tin tức chuyên sâu, giải thích tin nóng
+
+================================================================
+2. CHANNEL KEYWORDS (EN INTERNATIONAL) — 242/500 chars
+================================================================
+news decoded, current events explained, geopolitics explained, global economy, news context, world affairs documentary, tech news analysis, policy explained, history behind the news, objective explainer, global trends, international relations

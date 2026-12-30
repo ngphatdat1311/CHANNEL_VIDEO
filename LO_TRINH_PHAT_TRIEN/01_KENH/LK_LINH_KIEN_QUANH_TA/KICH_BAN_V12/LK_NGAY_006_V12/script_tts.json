@@ -1,0 +1,202 @@
+{
+  "episode": "LK_NGAY_006",
+  "channel": "LK",
+  "format": "short",
+  "title_vi": "Mổ bụng củ sạc 50K vs 500K: rùng mình bên trong!",
+  "lines": [
+    {
+      "id": 1,
+      "beat_type": "HOOK",
+      "text_display": "Cùng in sạc nhanh 65W,",
+      "text_tts": "Cùng in sạc nhanh sáu mươi lăm oát,"
+    },
+    {
+      "id": 2,
+      "beat_type": "HOOK",
+      "text_display": "vỏ ngoài giống hệt nhau —",
+      "text_tts": "vỏ ngoài giống hệt nhau,"
+    },
+    {
+      "id": 3,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "nhưng mổ bụng củ 50K cạnh 500K,",
+      "text_tts": "nhưng mổ bụng củ sạc năm mươi nghìn đặt cạnh củ năm trăm nghìn,"
+    },
+    {
+      "id": 4,
+      "beat_type": "TWIST",
+      "text_display": "bạn sẽ rùng mình!",
+      "text_tts": "bạn sẽ thực sự rùng mình!"
+    },
+    {
+      "id": 5,
+      "beat_type": "NORMAL",
+      "text_display": "Hãy tưởng tượng ổ điện 220V",
+      "text_tts": "Hãy tưởng tượng ổ điện hai trăm hai mươi vôn"
+    },
+    {
+      "id": 6,
+      "beat_type": "NORMAL",
+      "text_display": "là hồ thủy điện áp suất khủng.",
+      "text_tts": "là một hồ thủy điện áp suất cực khủng."
+    },
+    {
+      "id": 7,
+      "beat_type": "NORMAL",
+      "text_display": "Chiếc điện thoại lại chỉ chịu nổi",
+      "text_tts": "Còn chiếc điện thoại lại chỉ chịu nổi"
+    },
+    {
+      "id": 8,
+      "beat_type": "NORMAL",
+      "text_display": "dòng 5 đến 20V êm dịu.",
+      "text_tts": "dòng năm đến hai mươi vôn êm dịu."
+    },
+    {
+      "id": 9,
+      "beat_type": "NORMAL",
+      "text_display": "Bên trong củ sạc chuẩn có đủ",
+      "text_tts": "Bên trong củ sạc chuẩn có đủ"
+    },
+    {
+      "id": 10,
+      "beat_type": "NORMAL",
+      "text_display": "ba lớp gác cổng bảo vệ:",
+      "text_tts": "ba lớp gác cổng bảo vệ:"
+    },
+    {
+      "id": 11,
+      "beat_type": "NORMAL",
+      "text_display": "cầu chì nhiệt chống quá tải,",
+      "text_tts": "cầu chì nhiệt chống quá tải,"
+    },
+    {
+      "id": 12,
+      "beat_type": "NORMAL",
+      "text_display": "tụ lọc nhiễu giữ dòng phẳng,",
+      "text_tts": "tụ lọc nhiễu giữ dòng phẳng,"
+    },
+    {
+      "id": 13,
+      "beat_type": "NORMAL",
+      "text_display": "và rãnh cách ly chuẩn IEC.",
+      "text_tts": "và rãnh cách ly chuẩn quốc tế i e xê."
+    },
+    {
+      "id": 14,
+      "beat_type": "REVEAL",
+      "text_display": "Giữa mạch điện lưới và đầu USB",
+      "text_tts": "Giữa mạch điện lưới và đầu u ét bê"
+    },
+    {
+      "id": 15,
+      "beat_type": "REVEAL",
+      "text_display": "phải chừa khoảng trống cách điện",
+      "text_tts": "phải chừa khoảng trống cách điện"
+    },
+    {
+      "id": 16,
+      "beat_type": "REVEAL",
+      "text_display": "tối thiểu 5 đến 6 mi-li-mét.",
+      "text_tts": "tối thiểu năm đến sáu mi-li-mét."
+    },
+    {
+      "id": 17,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "Khoan đã, củ 50K thì sao?",
+      "text_tts": "Khoan đã, vậy củ sạc năm mươi nghìn thì sao?"
+    },
+    {
+      "id": 18,
+      "beat_type": "TWIST",
+      "text_display": "Mổ ra trống huơ trống hoác:",
+      "text_tts": "Mổ ra trống huơ trống hoác:"
+    },
+    {
+      "id": 19,
+      "beat_type": "TWIST",
+      "text_display": "cắt sạch cầu chì, bỏ tụ lọc,",
+      "text_tts": "cắt sạch cầu chì, bỏ tụ lọc,"
+    },
+    {
+      "id": 20,
+      "beat_type": "TWIST",
+      "text_display": "ép khe an toàn dưới 1 mi-li-mét!",
+      "text_tts": "ép khoảng cách an toàn xuống chưa tới một mi-li-mét!"
+    },
+    {
+      "id": 21,
+      "beat_type": "NORMAL",
+      "text_display": "Sự thật là chỉ cần trời nồm ẩm",
+      "text_tts": "Sự thật là chỉ cần trời nồm ẩm"
+    },
+    {
+      "id": 22,
+      "beat_type": "NORMAL",
+      "text_display": "hay hạt bụi dẫn điện lọt vào,",
+      "text_tts": "hay một hạt bụi dẫn điện lọt vào,"
+    },
+    {
+      "id": 23,
+      "beat_type": "REVEAL",
+      "text_display": "điện cao áp có thể đánh xuyên",
+      "text_tts": "điện cao áp có thể đánh xuyên"
+    },
+    {
+      "id": 24,
+      "beat_type": "REVEAL",
+      "text_display": "thẳng ra sợi dây sạc.",
+      "text_tts": "thẳng ra sợi dây sạc."
+    },
+    {
+      "id": 25,
+      "beat_type": "NORMAL",
+      "text_display": "Kiểm định của tổ chức UL",
+      "text_tts": "Kiểm định thực tế của tổ chức u lờ"
+    },
+    {
+      "id": 26,
+      "beat_type": "NORMAL",
+      "text_display": "trên 400 củ sạc nhái cho thấy",
+      "text_tts": "trên bốn trăm củ sạc nhái cho thấy"
+    },
+    {
+      "id": 27,
+      "beat_type": "REVEAL",
+      "text_display": "tới 99% trượt test cách điện.",
+      "text_tts": "tới chín mươi chín phần trăm trượt ngay bài thử cách điện."
+    },
+    {
+      "id": 28,
+      "beat_type": "NORMAL",
+      "text_display": "Nhưng đừng tự cạy củ sạc ở nhà!",
+      "text_tts": "Nhưng tuyệt đối đừng tự cạy củ sạc ở nhà nhé."
+    },
+    {
+      "id": 29,
+      "beat_type": "NORMAL",
+      "text_display": "Chỉ cần để ý độ đầm tay",
+      "text_tts": "Bạn chỉ cần để ý trọng lượng đầm tay"
+    },
+    {
+      "id": 30,
+      "beat_type": "NORMAL",
+      "text_display": "và độ nóng sau 30 phút sạc.",
+      "text_tts": "và độ nóng sau ba mươi phút cắm sạc."
+    },
+    {
+      "id": 31,
+      "beat_type": "OUTRO",
+      "text_display": "Còn bạn, dùng củ sạc theo máy",
+      "text_tts": "Còn bạn, bạn đang trung thành với củ sạc theo máy"
+    },
+    {
+      "id": 32,
+      "beat_type": "OUTRO",
+      "text_display": "hay đã đổi sang sạc GaN rời?",
+      "text_tts": "hay đã chuyển sang sạc gan rời?"
+    }
+  ]
+}

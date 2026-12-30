@@ -1,0 +1,142 @@
+{
+  "episode": "LK_NGAY_008",
+  "channel": "LK",
+  "format": "short",
+  "title_vi": "Bên trong bình siêu tốc: công tắc 2K tự ngắt nước sôi!",
+  "lines": [
+    {
+      "id": 1,
+      "beat_type": "HOOK",
+      "text_display": "Không hề có con chip thông minh nào,",
+      "text_tts": "Không hề có con chip thông minh nào,"
+    },
+    {
+      "id": 2,
+      "beat_type": "HOOK",
+      "text_display": "sao ấm siêu tốc biết nước sôi 100°C",
+      "text_tts": "vậy sao ấm siêu tốc biết đúng giây nước sôi một trăm độ"
+    },
+    {
+      "id": 3,
+      "beat_type": "HOOK",
+      "text_display": "để tự bật tách ngắt điện?",
+      "text_tts": "để tự bật tách ngắt điện?"
+    },
+    {
+      "id": 4,
+      "beat_type": "NORMAL",
+      "text_display": "Nhiều người tưởng có cảm biến đắt tiền.",
+      "text_tts": "Nhiều người tưởng bên trong có cảm biến điện tử đắt tiền."
+    },
+    {
+      "id": 5,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "Sự thật là mẹo cơ khí siêu thông minh!",
+      "text_tts": "Sự thật lại là một mẹo cơ khí siêu thông minh!"
+    },
+    {
+      "id": 6,
+      "beat_type": "NORMAL",
+      "text_display": "Trong tay cầm giấu một ống rỗng",
+      "text_tts": "Bên trong tay cầm ấm có giấu sẵn một ống rỗng"
+    },
+    {
+      "id": 7,
+      "beat_type": "NORMAL",
+      "text_display": "chạy dọc thẳng xuống đáy ấm.",
+      "text_tts": "chạy dọc thẳng xuống đáy ấm."
+    },
+    {
+      "id": 8,
+      "beat_type": "NORMAL",
+      "text_display": "Khi nước sôi, hơi nóng 100°C",
+      "text_tts": "Khi nước sôi sùng sục, hơi nước nóng một trăm độ"
+    },
+    {
+      "id": 9,
+      "beat_type": "NORMAL",
+      "text_display": "bị ép chui thẳng qua ống này,",
+      "text_tts": "bị ép chui thẳng qua ống này,"
+    },
+    {
+      "id": 10,
+      "beat_type": "REVEAL",
+      "text_display": "thổi vào đĩa kim loại bằng đồng xu.",
+      "text_tts": "thổi trực diện vào một đĩa kim loại bé bằng đồng xu."
+    },
+    {
+      "id": 11,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "Khoan đã, miếng 2K tự gạt kiểu gì?",
+      "text_tts": "Khoan đã, miếng kim loại hai nghìn đó làm sao tự gạt công tắc?"
+    },
+    {
+      "id": 12,
+      "beat_type": "REVEAL",
+      "text_display": "Đó là đĩa lưỡng kim hai lớp",
+      "text_tts": "Đó là đĩa lưỡng kim gồm hai lớp kim loại"
+    },
+    {
+      "id": 13,
+      "beat_type": "REVEAL",
+      "text_display": "giãn nở khác nhau ép dính làm một.",
+      "text_tts": "giãn nở khác nhau ép dính làm một."
+    },
+    {
+      "id": 14,
+      "beat_type": "NORMAL",
+      "text_display": "Tưởng tượng hai người nắm tay chạy đua.",
+      "text_tts": "Hãy tưởng tượng hai người nắm tay chạy đua."
+    },
+    {
+      "id": 15,
+      "beat_type": "REVEAL",
+      "text_display": "Gặp nóng 100°C, một lớp giãn nhanh hơn",
+      "text_tts": "Gặp nóng một trăm độ, một lớp giãn dài nhanh hơn"
+    },
+    {
+      "id": 16,
+      "beat_type": "REVEAL",
+      "text_display": "khiến đĩa bật cong ngược tách một cái,",
+      "text_tts": "khiến chiếc đĩa bật cong ngược tách một cái,"
+    },
+    {
+      "id": 17,
+      "beat_type": "REVEAL",
+      "text_display": "gạt phăng công tắc ngắt điện!",
+      "text_tts": "gạt phăng công tắc ngắt điện!"
+    },
+    {
+      "id": 18,
+      "beat_type": "NORMAL",
+      "text_display": "Nhưng nhớ: mở nắp hoặc đổ quá đầy,",
+      "text_tts": "Nhưng nhớ nhé: nếu bạn mở nắp hoặc đổ nước quá vạch đầy,"
+    },
+    {
+      "id": 19,
+      "beat_type": "NORMAL",
+      "text_display": "hơi nước không chui xuống ống được.",
+      "text_tts": "hơi nước sẽ không chui xuống ống được."
+    },
+    {
+      "id": 20,
+      "beat_type": "NORMAL",
+      "text_display": "Ấm sôi mãi không ngắt, dễ cháy cạn!",
+      "text_tts": "Ấm sẽ sôi mãi không ngắt, cực tốn điện và dễ cháy cạn!"
+    },
+    {
+      "id": 21,
+      "beat_type": "OUTRO",
+      "text_display": "Chỉ cần đậy kín nắp, miếng 2K này",
+      "text_tts": "Chỉ cần đậy kín nắp, miếng kim loại hai nghìn này"
+    },
+    {
+      "id": 22,
+      "beat_type": "OUTRO",
+      "text_display": "chạy bền cả chục năm mà...",
+      "text_tts": "chạy bền cả chục năm mà..."
+    }
+  ]
+}

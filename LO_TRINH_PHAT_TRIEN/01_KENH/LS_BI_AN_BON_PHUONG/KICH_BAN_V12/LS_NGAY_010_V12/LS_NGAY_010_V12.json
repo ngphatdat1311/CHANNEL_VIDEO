@@ -1,0 +1,92 @@
+{
+  "episode": "LS_NGAY_010",
+  "channel": "LS",
+  "format": "short",
+  "version": "12.2",
+  "voice_gender": "male",
+  "voice_name": "Puck",
+  "style_preset": "CLEAN_REAL_FOOTAGE_V12_2",
+  "cut_off_date": "20/12/2026",
+  "ls_truth_label": "CHƯA CÓ LỜI GIẢI",
+  "yellow_hook_card": [
+    "TÀU MA MARY CELESTE",
+    "10 NGƯỜI BỐC HƠI?!"
+  ],
+  "title_options": [
+    "Con tàu ma Mary Celeste: 10 người bốc hơi giữa đại dương!",
+    "Bí ẩn tàu ma Mary Celeste 1872: Sự thật đằng sau lời đồn!",
+    "Vì sao 10 người bỏ lại con tàu Mary Celeste vẫn nổi nguyên?"
+  ],
+  "title_selected": "Con tàu ma Mary Celeste: 10 người bốc hơi giữa đại dương!",
+  "ending_type": "Identity Split Debate",
+  "edit_archetype": 5,
+  "bgm_tone": "serious",
+  "lead_in_s": 0.14,
+  "lines": [
+    {
+      "scene_id": "B01",
+      "paragraph": 1,
+      "beat_type": "HOOK",
+      "text_display": "Tháng 12 năm 1872, giữa Đại Tây Dương, tàu buồm Mary Celeste vẫn căng buồm trôi — nhưng toàn bộ 10 người trên tàu đã bốc hơi!",
+      "text_tts": "Tháng mười hai năm một nghìn tám trăm bảy mươi hai, giữa Đại Tây Dương, tàu buồm Me ri Xe lét vẫn căng buồm trôi, nhưng toàn bộ mười người trên tàu đã bốc hơi!"
+    },
+    {
+      "scene_id": "B02",
+      "paragraph": 1,
+      "beat_type": "SETUP",
+      "text_display": "Hơn 150 năm trôi qua, vụ án này vẫn chưa có lời giải. Khác lời đồn, không hề có bữa ăn nào còn nóng trên bàn.",
+      "text_tts": "Hơn một trăm năm mươi năm trôi qua, vụ án này vẫn chưa có lời giải. Khác lời đồn, không hề có bữa ăn nào còn nóng trên bàn."
+    },
+    {
+      "scene_id": "B03",
+      "paragraph": 1,
+      "beat_type": "DATA_BOMB",
+      "text_display": "Nhưng hiện trường còn rợn hơn: lương thực đủ 6 tháng và tiền bạc vẫn còn nguyên.",
+      "text_tts": "Nhưng hiện trường còn rợn hơn: lương thực đủ sáu tháng và tiền bạc vẫn còn nguyên."
+    },
+    {
+      "scene_id": "B04",
+      "paragraph": 2,
+      "beat_type": "EXPLAIN",
+      "text_display": "Không có dấu đánh nhau hay cướp biển — chỉ mất đúng một xuồng cứu sinh và sợi dây thừng đứt ngoài mạn tàu.",
+      "text_tts": "Không có dấu đánh nhau hay cướp biển, chỉ mất đúng một xuồng cứu sinh và sợi dây thừng đứt ngoài mạn tàu."
+    },
+    {
+      "scene_id": "B05",
+      "paragraph": 2,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "Điều gì khiến vị thuyền trưởng vội đưa cả vợ và con gái hai tuổi lao xuống biển?",
+      "text_tts": "Điều gì khiến vị thuyền trưởng vội đưa cả vợ và con gái hai tuổi lao xuống biển?"
+    },
+    {
+      "scene_id": "B06",
+      "paragraph": 2,
+      "beat_type": "PAYOFF",
+      "text_display": "Hầm tàu chở 1.701 thùng cồn công nghiệp, 9 thùng đã rỗng — nhiều nhà điều tra tin hơi cồn rò rỉ gây vụ nổ áp suất không bốc cháy.",
+      "text_tts": "Hầm tàu chở một nghìn bảy trăm linh một thùng cồn công nghiệp, chín thùng đã rỗng, nhiều nhà điều tra tin hơi cồn rò rỉ gây vụ nổ áp suất không bốc cháy."
+    },
+    {
+      "scene_id": "B07",
+      "paragraph": 3,
+      "beat_type": "REHOOK",
+      "bgm_cut": true,
+      "text_display": "Khoan đã — nếu đúng vậy thì quá trớ trêu: chính con tàu họ bỏ lại vẫn nổi an toàn suốt nhiều tuần.",
+      "text_tts": "Khoan đã, nếu đúng vậy thì quá trớ trêu: chính con tàu họ bỏ lại vẫn nổi an toàn suốt nhiều tuần."
+    },
+    {
+      "scene_id": "B08",
+      "paragraph": 3,
+      "beat_type": "ESCALATE",
+      "text_display": "Còn chiếc xuồng nhỏ ngoài khơi thì vĩnh viễn bị đại dương nuốt chửng.",
+      "text_tts": "Còn chiếc xuồng nhỏ ngoài khơi thì vĩnh viễn bị đại dương nuốt chửng."
+    },
+    {
+      "scene_id": "B09",
+      "paragraph": 3,
+      "beat_type": "ENDING",
+      "text_display": "Theo bạn, họ hoảng loạn vì hơi cồn rò rỉ, hay thực sự có biến cố nào khác trên boong tàu?",
+      "text_tts": "Theo bạn, họ hoảng loạn vì hơi cồn rò rỉ, hay thực sự có biến cố nào khác trên boong tàu?"
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "version": "11.0",
+  "channels": {
+    "KH": [
+      {
+        "episode": "KH_NGAY_015_V105",
+        "archetype": 1,
+        "assets": [
+          "meme_cat_shocked",
+          "meme_facepalm_stress"
+        ]
+      },
+      {
+        "episode": "KH_NGAY_016_V105",
+        "archetype": 1,
+        "assets": [
+          "meme_cat_shocked",
+          "meme_clock_waiting"
+        ]
+      },
+      {
+        "episode": "KH_NGAY_017_V105",
+        "archetype": 1,
+        "assets": [
+          "meme_cat_shocked",
+          "meme_clock_waiting"
+        ]
+      },
+      {
+        "episode": "KH_NGAY_018_V11",
+        "archetype": 3,
+        "assets": [
+          "meme_photo_fire_spectacle",
+          "meme_photo_victory_cheer",
+          "kh_hot_fire",
+          "kh_micro_zoom",
+          "kh_lab_verified",
+          "kh_mind_boom",
+          "kh_dont_try",
+          "e3d_fire",
+          "e3d_face_screaming",
+          "e3d_magnifying",
+          "e3d_exploding_head",
+          "e3d_locked",
+          "e3d_droplet",
+          "e3d_saluting"
+        ]
+      },
+      {
+        "episode": "KH_NGAY_019_V11",
+        "archetype": 2,
+        "assets": [
+          "meme_photo_freezing_cold",
+          "meme_photo_storm_dramatic",
+          "meme_photo_surprised_wow",
+          "kh_ice_cold",
+          "e3d_thermometer",
+          "e3d_cold_face",
+          "e3d_cloud_lightning",
+          "e3d_tornado",
+          "e3d_astonished",
+          "e3d_snowflake",
+          "e3d_nerd",
+          "e3d_collision"
+        ]
+      },
+      {
+        "episode": "KH_LONG_10_V11",
+        "archetype": 4,
+        "assets": [
+          "e3d_chart_up",
+          "e3d_check_mark",
+          "e3d_compass",
+          "e3d_cross_mark",
+          "e3d_dizzy",
+          "e3d_eyes",
+          "e3d_gear",
+          "e3d_globe",
+          "e3d_high_voltage",
+          "e3d_hot_beverage",
+          "e3d_hot_face",
+          "e3d_light_bulb",
+          "e3d_magnet",
+          "e3d_melting_face",
+          "e3d_microscope",
+          "e3d_monocle",
+          "e3d_prohibited",
+          "e3d_red_question",
+          "e3d_satellite",
+          "e3d_shield",
+          "e3d_skull",
+          "e3d_speech_balloon",
+          "e3d_sunglasses",
+          "e3d_sweat_smile",
+          "e3d_thinking",
+          "e3d_warning",
+          "meme_laughing_funny",
+          "meme_photo_cat_judging",
+          "meme_photo_confused_shrug",
+          "meme_photo_detective_clue",
+          "meme_photo_dog_stare",
+          "meme_photo_hot_summer",
+          "meme_photo_stressed_work",
+          "meme_photo_thinking_deep",
+          "meme_photo_traffic_chaos",
+          "meme_stop_warning"
+        ]
+      }
+    ],
+    "LS": [
+      {
+        "episode": "LS_NGAY_007",
+        "archetype": 3,
+        "assets": [
+          "meme_photo_detective_clue",
+          "ls_ancient_clue",
+          "ls_decoded",
+          "e3d_ship",
+          "e3d_magnifying",
+          "e3d_compass"
+        ]
+      }
+    ],
+    "MB": [
+      {
+        "episode": "MB_S022_V11",
+        "archetype": 2,
+        "assets": [
+          "meme_stop_warning",
+          "meme_photo_baby_smile",
+          "mb_baby_safe",
+          "mb_glow_style",
+          "e3d_eyes",
+          "e3d_droplet",
+          "e3d_check_mark",
+          "e3d_shield"
+        ]
+      },
+      {
+        "episode": "MB_S025_V11",
+        "archetype": 3,
+        "assets": [
+          "meme_photo_hot_summer",
+          "meme_photo_laughing_joy",
+          "mb_breathable",
+          "mb_skin_shield",
+          "e3d_hot_face",
+          "e3d_magnifying",
+          "e3d_sweat_smile",
+          "e3d_tshirt"
+        ]
+      },
+      {
+        "episode": "MB_S026_V11",
+        "archetype": 1,
+        "assets": [
+          "meme_photo_dog_stare",
+          "meme_photo_fashion_glow",
+          "mb_fit_pro",
+          "e3d_sunglasses",
+          "e3d_melting_face",
+          "e3d_warning",
+          "e3d_mind_sparkle"
+        ]
+      },
+      {
+        "episode": "MB_S027_V11",
+        "archetype": 5,
+        "assets": [
+          "meme_photo_surprised_wow",
+          "meme_photo_thinking_deep",
+          "e3d_prohibited",
+          "e3d_microscope",
+          "e3d_microbe",
+          "e3d_leaf"
+        ]
+      },
+      {
+        "episode": "MB_S028_V11",
+        "archetype": 6,
+        "assets": [
+          "meme_photo_freezing_cold",
+          "meme_photo_victory_cheer",
+          "mb_baby_safe",
+          "e3d_droplet",
+          "e3d_cold_face",
+          "e3d_check_mark",
+          "e3d_baby"
+        ]
+      },
+      {
+        "episode": "MB_S029_V11",
+        "archetype": 2,
+        "assets": [
+          "meme_cat_shocked",
+          "meme_photo_laughing_joy",
+          "mb_glow_style",
+          "e3d_dress",
+          "e3d_sweat_smile",
+          "e3d_eyes",
+          "e3d_mind_sparkle"
+        ]
+      },
+      {
+        "episode": "MB_S030_V11",
+        "archetype": 4,
+        "assets": [
+          "meme_photo_dog_stare",
+          "meme_photo_fashion_glow",
+          "mb_fit_pro",
+          "e3d_tshirt",
+          "e3d_cross_mark",
+          "e3d_sunglasses",
+          "e3d_flushed"
+        ]
+      }
+    ],
+    "SH": [
+      {
+        "episode": "SH_S035_V11",
+        "archetype": 3,
+        "assets": [
+          "sh_body_wow",
+          "sh_health_warn",
+          "meme_photo_surprised_wow",
+          "meme_stop_warning",
+          "e3d_microscope",
+          "e3d_thermometer",
+          "e3d_nerd"
+        ]
+      },
+      {
+        "episode": "SH_S036_V11",
+        "archetype": 2,
+        "assets": [
+          "sh_sleep_now",
+          "sh_immune_fight",
+          "meme_photo_freezing_cold",
+          "meme_cat_shocked",
+          "e3d_snowflake",
+          "e3d_droplet",
+          "e3d_cold_face"
+        ]
+      }
+    ],
+    "TC": [
+      {
+        "episode": "TC_S006",
+        "archetype": 3,
+        "assets": [
+          "tc_hidden_fee",
+          "tc_money_gone",
+          "e3d_sweat_smile",
+          "e3d_exploding_head",
+          "e3d_melting_face",
+          "meme_photo_empty_pocket",
+          "meme_photo_stressed_work"
+        ]
+      }
+    ]
+  }
+}

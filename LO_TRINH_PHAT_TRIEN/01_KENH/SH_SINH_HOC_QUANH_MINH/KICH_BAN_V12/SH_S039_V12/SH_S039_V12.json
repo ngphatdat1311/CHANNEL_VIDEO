@@ -1,0 +1,90 @@
+{
+  "episode": "SH_S039",
+  "channel": "SH",
+  "format": "short",
+  "version": "12.2",
+  "voice_gender": "female",
+  "voice_name": "Aoede",
+  "style_preset": "CLEAN_REAL_FOOTAGE_V12_2",
+  "yellow_hook_card": [
+    "NGỦ BÙ 12 TIẾNG",
+    "VẪN MỆT ĐỨ ĐỪ?"
+  ],
+  "title_options": [
+    "Ngủ bù 12 tiếng cuối tuần có trả hết nợ ngủ cả tuần không?",
+    "Ngủ nướng tới trưa cuối tuần: Sao sáng thứ Hai vẫn mệt rã rời?",
+    "Cách trả nợ ngủ chuẩn sinh học không làm hỏng đồng hồ trong não!"
+  ],
+  "title_selected": "Ngủ bù 12 tiếng cuối tuần có trả hết nợ ngủ cả tuần không?",
+  "ending_type": "Identity Split Debate",
+  "edit_archetype": 5,
+  "bgm_tone": "playful",
+  "lead_in_s": 0.14,
+  "lines": [
+    {
+      "scene_id": "B01",
+      "paragraph": 1,
+      "beat_type": "HOOK",
+      "text_display": "Cả tuần thức tới 1 giờ sáng chạy deadline, cuối tuần ngủ thẳng cẳng 12 tiếng để trả nợ — nhưng sao sáng thứ Hai dậy vẫn mệt đứ đừ?",
+      "text_tts": "Cả tuần thức tới một giờ sáng chạy đét lai, cuối tuần ngủ thẳng cẳng mười hai tiếng để trả nợ, nhưng sao sáng thứ Hai dậy vẫn mệt đứ đừ?"
+    },
+    {
+      "scene_id": "B02",
+      "paragraph": 1,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "Bởi giấc ngủ không phải tài khoản ngân hàng — ngủ bù một cục không xóa được nợ ngủ, mà còn làm lệch đồng hồ sinh học!",
+      "text_tts": "Bởi giấc ngủ không phải tài khoản ngân hàng, ngủ bù một cục không xóa được nợ ngủ, mà còn làm lệch đồng hồ sinh học!"
+    },
+    {
+      "scene_id": "B03",
+      "paragraph": 1,
+      "beat_type": "MECHANISM_1",
+      "text_display": "Ngày thường bạn dậy lúc 6 giờ, cuối tuần ngủ tới 11 giờ trưa là cơ thể bị lệch tới 5 múi giờ ngay tại giường.",
+      "text_tts": "Ngày thường bạn dậy lúc sáu giờ, cuối tuần ngủ tới mười một giờ trưa là cơ thể bị lệch tới năm múi giờ ngay tại giường."
+    },
+    {
+      "scene_id": "B04",
+      "paragraph": 2,
+      "beat_type": "MECHANISM_2",
+      "text_display": "Khoa học gọi đó là lệch múi giờ xã hội — chẳng khác gì bạn bay từ Việt Nam sang châu Âu rồi sáng thứ Hai bay ngược về!",
+      "text_tts": "Khoa học gọi đó là lệch múi giờ xã hội, chẳng khác gì bạn bay từ Việt Nam sang châu Âu rồi sáng thứ Hai bay ngược về!"
+    },
+    {
+      "scene_id": "B05",
+      "paragraph": 2,
+      "beat_type": "DATA_BOMB",
+      "text_display": "Hệ quả là tối Chủ Nhật não tiết Melatonin gọi buồn ngủ muộn hẳn, khiến bạn trằn trọc cả đêm rồi sáng thứ Hai kiệt sức.",
+      "text_tts": "Hệ quả là tối Chủ Nhật não tiết mê la tô nin gọi buồn ngủ muộn hẳn, khiến bạn trằn trọc cả đêm rồi sáng thứ Hai kiệt sức."
+    },
+    {
+      "scene_id": "B06",
+      "paragraph": 2,
+      "beat_type": "PROOF",
+      "text_display": "Nghiên cứu trên tạp chí Current Biology còn cho thấy kiểu ngủ bù này dễ gây rối loạn chuyển hóa và tăng cân hơn.",
+      "text_tts": "Nghiên cứu trên tạp chí cơ rần bai o lô gi còn cho thấy kiểu ngủ bù này dễ gây rối loạn chuyển hóa và tăng cân hơn."
+    },
+    {
+      "scene_id": "B07",
+      "paragraph": 3,
+      "beat_type": "ACTION",
+      "bgm_cut": true,
+      "text_display": "Cách trả nợ chuẩn sinh học rất đơn giản: cuối tuần chỉ nên dậy trễ hơn tối đa 1 tiếng so với ngày thường.",
+      "text_tts": "Cách trả nợ chuẩn sinh học rất đơn giản: cuối tuần chỉ nên dậy trễ hơn tối đa một tiếng so với ngày thường."
+    },
+    {
+      "scene_id": "B08",
+      "paragraph": 3,
+      "beat_type": "PAYOFF",
+      "text_display": "Nếu vẫn buồn ngủ, hãy chợp mắt trưa 20 phút rồi đi ngủ sớm hơn vào tối hôm sau để đồng hồ trong não không bị loạn.",
+      "text_tts": "Nếu vẫn buồn ngủ, hãy chợp mắt trưa hai mươi phút rồi đi ngủ sớm hơn vào tối hôm sau để đồng hồ trong não không bị loạn."
+    },
+    {
+      "scene_id": "B09",
+      "paragraph": 3,
+      "beat_type": "ENDING",
+      "text_display": "Đêm qua bạn đi ngủ lúc mấy giờ — hội trước 12 giờ hay hội cú đêm 2 giờ sáng?",
+      "text_tts": "Đêm qua bạn đi ngủ lúc mấy giờ, hội trước mười hai giờ hay hội cú đêm hai giờ sáng?"
+    }
+  ]
+}

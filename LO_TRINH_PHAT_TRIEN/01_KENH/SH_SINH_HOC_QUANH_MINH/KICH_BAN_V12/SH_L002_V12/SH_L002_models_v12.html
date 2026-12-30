@@ -1,0 +1,1807 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<title>SH-L002 — 8 Mô Hình Giải Phẫu 16:9 V12.3 Zero-Jitter</title>
+<style>
+  @font-face {
+    font-family: 'BeVietnamPro';
+    src: url('file:///run/media/nguyendat/USB_DATA/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/BeVietnamPro-Regular.ttf') format('truetype');
+    font-weight: 400; font-style: normal;
+  }
+  @font-face {
+    font-family: 'BeVietnamPro';
+    src: url('file:///run/media/nguyendat/USB_DATA/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/BeVietnamPro-SemiBold.ttf') format('truetype');
+    font-weight: 600; font-style: normal;
+  }
+  @font-face {
+    font-family: 'BeVietnamPro';
+    src: url('file:///run/media/nguyendat/USB_DATA/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/BeVietnamPro-Bold.ttf') format('truetype');
+    font-weight: 700; font-style: normal;
+  }
+  @font-face {
+    font-family: 'BeVietnamPro';
+    src: url('file:///run/media/nguyendat/USB_DATA/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/BeVietnamPro-ExtraBold.ttf') format('truetype');
+    font-weight: 800; font-style: normal;
+  }
+  @font-face {
+    font-family: 'NotoSerifVN';
+    src: url('file:///run/media/nguyendat/USB_DATA/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/NotoSerif-Bold.ttf') format('truetype');
+    font-weight: 700; font-style: normal;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1920px; height: 1080px; overflow: hidden;
+    background: #EAE3D2;
+  }
+  canvas { display: block; width: 1920px; height: 1080px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+(() => {
+  const W = 1920, H = 1080;
+  const canvas = document.getElementById('c');
+  const ctx = canvas.getContext('2d');
+
+  // === EDITORIAL BIOLOGY PALETTE (Warm Cream Paper #EAE3D2 — Zero Dark Neon) ===
+  const C = {
+    bg: '#EAE3D2',
+    bgWarm: '#E3DAC5',
+    card: '#F7F3E9',
+    cardAlt: '#EFE9DB',
+    ink: '#1A2724',
+    inkMid: '#3C4D48',
+    inkSoft: '#6B7A74',
+    sage: '#266B5A',
+    sageLight: '#D8EBE4',
+    sageBright: '#368F78',
+    terra: '#C44D2C',
+    terraLight: '#F7DFD7',
+    amber: '#C9831E',
+    amberLight: '#F9EBD2',
+    slate: '#2E5D7C',
+    slateLight: '#DAE8F2',
+    plum: '#6E3B63',
+    plumLight: '#EFE0EC',
+    border: 'rgba(26, 39, 36, 0.14)',
+    grid: 'rgba(26, 39, 36, 0.045)',
+    white: '#FFFFFF',
+  };
+
+  // === PRELOAD REAL NIAID / NCI SEM IMAGES ===
+  const IMG_PATHS = {
+    fluTem: 'file:///home/nguyendat/.cache/sh_l002_v12/real_media/photo_19_wikimedia_influenza_a_virus_159945067.jpg',
+    bloodSem: 'file:///home/nguyendat/.cache/sh_l002_v12/real_media/photo_20_wikimedia_sem_blood_cells_1243646.jpg',
+  };
+  const IMGS = {};
+  function loadImg(key, src) {
+    return new Promise((resolve) => {
+      const im = new Image();
+      im.onload = () => { IMGS[key] = im; resolve(true); };
+      im.onerror = () => { IMGS[key] = null; resolve(false); };
+      im.src = src;
+    });
+  }
+  window.__V10_READY = Promise.all([
+    document.fonts ? document.fonts.ready : Promise.resolve(),
+    loadImg('fluTem', IMG_PATHS.fluTem),
+    loadImg('bloodSem', IMG_PATHS.bloodSem),
+  ]).then(() => true);
+
+  // === DETERMINISTIC MATH & EASING HELPERS (ZERO Math.random IN RENDER) ===
+  const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const smoothstep = (e0, e1, x) => {
+    const t = clamp((x - e0) / (e1 - e0), 0, 1);
+    return t * t * (3 - 2 * t);
+  };
+  const easeOutCubic = (x) => 1 - Math.pow(1 - clamp(x, 0, 1), 3);
+  const hash = (n) => {
+    const x = Math.sin(n * 127.1 + 311.7) * 43758.5453123;
+    return x - Math.floor(x);
+  };
+
+  // Monotonic speed integral for smooth acceleration/deceleration without phase jitter
+  // Integrates speed(u) = lerp(v0, v1, smoothstep(t0, t1, u)) analytically via Simpson's rule (20 steps)
+  function integrateSpeed(t, t0, t1, v0, v1) {
+    const N = 24;
+    const h = t / N;
+    let sum = 0;
+    for (let i = 0; i <= N; i++) {
+      const u = i * h;
+      const v = lerp(v0, v1, smoothstep(t0, t1, u));
+      const w = (i === 0 || i === N) ? 1 : (i % 2 === 1 ? 4 : 2);
+      sum += w * v;
+    }
+    return (h / 3) * sum;
+  }
+
+  // === REUSABLE EDITORIAL DRAWING PRIMITIVES ===
+  function roundRect(x, y, w, h, r) {
+    const rr = Math.min(r, w / 2, h / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + rr, y);
+    ctx.arcTo(x + w, y, x + w, y + h, rr);
+    ctx.arcTo(x + w, y + h, x, y + h, rr);
+    ctx.arcTo(x, y + h, x, y, rr);
+    ctx.arcTo(x, y, x + w, y, rr);
+    ctx.closePath();
+  }
+
+  function drawCard(x, y, w, h, r = 22, fill = C.card, stroke = C.border, shadow = true) {
+    ctx.save();
+    if (shadow) {
+      ctx.shadowColor = 'rgba(26, 39, 36, 0.08)';
+      ctx.shadowBlur = 24;
+      ctx.shadowOffsetY = 8;
+    }
+    roundRect(x, y, w, h, r);
+    ctx.fillStyle = fill;
+    ctx.fill();
+    ctx.shadowColor = 'transparent';
+    if (stroke) {
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = stroke;
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function drawPaperBackdrop(t, accentColor = C.sage) {
+    // Warm cream gradient
+    const g = ctx.createRadialGradient(W * 0.5, H * 0.44, 120, W * 0.5, H * 0.5, W * 0.72);
+    g.addColorStop(0, '#F1EBDC');
+    g.addColorStop(0.7, '#EAE3D2');
+    g.addColorStop(1, '#DFD6C0');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, W, H);
+
+    // Subtle editorial drafting grid
+    ctx.save();
+    ctx.strokeStyle = C.grid;
+    ctx.lineWidth = 1;
+    const step = 64;
+    for (let x = step; x < W; x += step) {
+      ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke();
+    }
+    for (let y = step; y < H; y += step) {
+      ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
+    }
+    ctx.restore();
+
+    // Gentle living ambient microscopic dust motes (guarantees continuous 30fps life)
+    ctx.save();
+    for (let i = 0; i < 18; i++) {
+      const bx = hash(i * 3.1 + 1) * W;
+      const by = hash(i * 5.7 + 2) * H;
+      const px = (bx + t * (8 + hash(i) * 14)) % (W + 40) - 20;
+      const py = by + Math.sin(t * 0.7 + i * 1.9) * 18;
+      const rad = 2.5 + hash(i * 9.3) * 4.5;
+      ctx.fillStyle = accentColor;
+      ctx.globalAlpha = 0.045 + 0.03 * Math.sin(t * 1.1 + i);
+      ctx.beginPath();
+      ctx.arc(px, py, rad, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  function drawHeader(chapterTag, title, clockText, accent = C.sage) {
+    // Top editorial header bar (fixed anchor — never jumps!)
+    ctx.save();
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'middle';
+    // Chapter tag pill
+    ctx.font = '700 20px BeVietnamPro, sans-serif';
+    const tagW = ctx.measureText(chapterTag).width + 44;
+    roundRect(84, 52, tagW, 42, 21);
+    ctx.fillStyle = accent;
+    ctx.fill();
+    ctx.fillStyle = C.white;
+    ctx.fillText(chapterTag, 106, 74);
+
+    // Clock badge (top right)
+    ctx.font = '700 21px BeVietnamPro, sans-serif';
+    const clkW = ctx.measureText(clockText).width + 44;
+    roundRect(W - 84 - clkW, 52, clkW, 42, 21);
+    ctx.fillStyle = C.card;
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(26, 39, 36, 0.22)';
+    ctx.lineWidth = 1.8;
+    ctx.stroke();
+    ctx.fillStyle = C.ink;
+    ctx.textAlign = 'right';
+    ctx.fillText(clockText, W - 84 - 22, 74);
+
+    // Main Editorial Headline (Noto Serif Bold)
+    ctx.textAlign = 'left';
+    ctx.font = '700 46px NotoSerifVN, serif';
+    ctx.fillStyle = C.ink;
+    ctx.textBaseline = 'top';
+    ctx.fillText(title, 84, 110);
+
+    // Thin editorial rule
+    ctx.strokeStyle = 'rgba(26, 39, 36, 0.16)';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(84, 174);
+    ctx.lineTo(W - 84, 174);
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  function drawSourceFoot(text, align = 'right') {
+    ctx.save();
+    ctx.font = '600 18px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.inkSoft;
+    ctx.textAlign = align;
+    ctx.textBaseline = 'bottom';
+    ctx.fillText(text, align === 'left' ? 84 : W - 84, H - 30);
+    ctx.restore();
+  }
+
+  // Draw crisp 2.5D Influenza Virus particle (spiked hemagglutinin/neuraminidase)
+  function drawVirus(x, y, r, rot = 0, color = C.plum, spikeColor = C.terra, alpha = 1) {
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.translate(x, y);
+    ctx.rotate(rot);
+    const spikes = 12;
+    for (let i = 0; i < spikes; i++) {
+      const a = (i / spikes) * Math.PI * 2;
+      const sx = Math.cos(a), sy = Math.sin(a);
+      ctx.strokeStyle = spikeColor;
+      ctx.lineWidth = Math.max(2, r * 0.13);
+      ctx.beginPath();
+      ctx.moveTo(sx * r * 0.85, sy * r * 0.85);
+      ctx.lineTo(sx * r * 1.42, sy * r * 1.42);
+      ctx.stroke();
+      ctx.fillStyle = spikeColor;
+      ctx.beginPath();
+      ctx.arc(sx * r * 1.46, sy * r * 1.46, Math.max(2.6, r * 0.16), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    const g = ctx.createRadialGradient(-r * 0.3, -r * 0.3, r * 0.1, 0, 0, r);
+    g.addColorStop(0, '#A56396');
+    g.addColorStop(0.7, color);
+    g.addColorStop(1, '#3D1E37');
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.arc(0, 0, r, 0, Math.PI * 2);
+    ctx.fill();
+    // Inner RNA coil hint
+    ctx.strokeStyle = 'rgba(255,255,255,0.45)';
+    ctx.lineWidth = Math.max(1.5, r * 0.1);
+    ctx.beginPath();
+    ctx.arc(0, 0, r * 0.45, 0.2, Math.PI * 1.55);
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  // Draw crisp Y-shaped Antibody
+  function drawAntibody(x, y, size, rot = 0, color = C.amber, alpha = 1) {
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.translate(x, y);
+    ctx.rotate(rot);
+    ctx.strokeStyle = color;
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    ctx.lineWidth = Math.max(3, size * 0.24);
+    ctx.beginPath();
+    ctx.moveTo(0, size * 0.85);
+    ctx.lineTo(0, 0);
+    ctx.lineTo(-size * 0.65, -size * 0.72);
+    ctx.moveTo(0, 0);
+    ctx.lineTo(size * 0.65, -size * 0.72);
+    ctx.stroke();
+    // Binding tips
+    ctx.fillStyle = '#FFE2A8';
+    ctx.beginPath(); ctx.arc(-size * 0.65, -size * 0.72, size * 0.16, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(size * 0.65, -size * 0.72, size * 0.16, 0, Math.PI * 2); ctx.fill();
+    ctx.restore();
+  }
+
+  // Draw framed Real SEM / TEM image inset with editorial caption
+  function drawSemInset(imgKey, x, y, w, h, caption) {
+    drawCard(x, y, w, h, 18, C.card, 'rgba(26,39,36,0.18)', true);
+    const pad = 12;
+    const iw = w - pad * 2, ih = h - pad * 2 - 36;
+    const im = IMGS[imgKey];
+    ctx.save();
+    roundRect(x + pad, y + pad, iw, ih, 12);
+    ctx.clip();
+    if (im && im.complete && im.naturalWidth > 0) {
+      const scale = Math.max(iw / im.naturalWidth, ih / im.naturalHeight);
+      const dw = im.naturalWidth * scale, dh = im.naturalHeight * scale;
+      ctx.drawImage(im, x + pad + (iw - dw) / 2, y + pad + (ih - dh) / 2, dw, dh);
+    } else {
+      ctx.fillStyle = '#2B3A37';
+      ctx.fillRect(x + pad, y + pad, iw, ih);
+    }
+    ctx.restore();
+    ctx.save();
+    ctx.font = '600 17px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.inkMid;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(caption, x + w / 2, y + h - 22);
+    ctx.restore();
+  }
+
+  // Wrap text helper for clean multi-line cards
+  function drawWrappedText(text, x, y, maxW, lineH, font, color, align = 'left') {
+    ctx.save();
+    ctx.font = font;
+    ctx.fillStyle = color;
+    ctx.textAlign = align;
+    ctx.textBaseline = 'top';
+    const words = text.split(' ');
+    let line = '', cy = y;
+    for (let i = 0; i < words.length; i++) {
+      const test = line ? line + ' ' + words[i] : words[i];
+      if (ctx.measureText(test).width > maxW && line) {
+        ctx.fillText(line, x, cy);
+        line = words[i];
+        cy += lineH;
+      } else {
+        line = test;
+      }
+    }
+    if (line) ctx.fillText(line, x, cy);
+    ctx.restore();
+    return cy + lineH;
+  }
+
+  // =========================================================================
+  // M01 — BẢN ĐỒ 3 TUYẾN PHÒNG THỦ & ĐỒNG HỒ HÀNH TRÌNH 24 GIỜ (0 -> 24.0s)
+  // =========================================================================
+  function renderM01(t, dur) {
+    drawPaperBackdrop(t, C.sage);
+    const sweepHours = lerp(0.02, 24.0, easeOutCubic(clamp(t / 18.0, 0, 1)));
+    const hh = Math.floor(sweepHours);
+    const mm = Math.floor((sweepHours - hh) * 60);
+    const clkStr = `ĐỒNG HỒ SINH HỌC · ${String(hh).padStart(2, '0')}:${String(mm).padStart(2, '0')} / 24:00`;
+    drawHeader('CHƯƠNG 1 · BẢN ĐỒ CHIẾN DỊCH', '3 Tuyến Phòng Thủ Trong 24 Giờ Đầu Tiên', clkStr, C.sage);
+
+    // LEFT: Large 24-Hour Biological Dial (center x=470, y=585, R=290)
+    const cx = 470, cy = 585, R = 278;
+    drawCard(110, 224, 720, 726, 28, C.card, C.border, true);
+
+    // Dial outer ring
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(cx, cy, R, 0, Math.PI * 2);
+    ctx.fillStyle = '#EFE9DB';
+    ctx.fill();
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = 'rgba(26,39,36,0.16)';
+    ctx.stroke();
+
+    // 3 Defense Sector Arcs (sweeping progressively)
+    const prog1 = smoothstep(0.5, 4.5, t);
+    const prog2 = smoothstep(5.0, 10.5, t);
+    const prog3 = smoothstep(11.0, 17.0, t);
+
+    const a0 = -Math.PI / 2;
+    const drawSectorArc = (startH, endH, prog, color, radius, width) => {
+      if (prog <= 0.001) return;
+      const sA = a0 + (startH / 24) * Math.PI * 2;
+      const eA = a0 + (lerp(startH, endH, prog) / 24) * Math.PI * 2;
+      ctx.beginPath();
+      ctx.arc(cx, cy, radius, sA, eA);
+      ctx.strokeStyle = color;
+      ctx.lineWidth = width;
+      ctx.lineCap = 'round';
+      ctx.stroke();
+    };
+    drawSectorArc(0, 2.2, prog1, C.sage, R - 28, 30);
+    drawSectorArc(2.5, 8.2, prog2, C.terra, R - 28, 30);
+    drawSectorArc(8.5, 23.8, prog3, C.amber, R - 28, 30);
+
+    // Hour ticks (0, 6, 12, 18)
+    for (let h = 0; h < 24; h++) {
+      const a = a0 + (h / 24) * Math.PI * 2;
+      const major = h % 6 === 0;
+      const r1 = R - 54, r2 = major ? R - 76 : R - 64;
+      ctx.strokeStyle = major ? C.ink : 'rgba(26,39,36,0.28)';
+      ctx.lineWidth = major ? 3 : 1.5;
+      ctx.beginPath();
+      ctx.moveTo(cx + Math.cos(a) * r1, cy + Math.sin(a) * r1);
+      ctx.lineTo(cx + Math.cos(a) * r2, cy + Math.sin(a) * r2);
+      ctx.stroke();
+      if (major) {
+        const lr = R - 102;
+        ctx.font = '700 22px BeVietnamPro, sans-serif';
+        ctx.fillStyle = C.inkMid;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(`${h}h`, cx + Math.cos(a) * lr, cy + Math.sin(a) * lr);
+      }
+    }
+
+    // Sweeping hand (continuous micro-orbit after 18s so never static!)
+    const handAngle = a0 + (sweepHours / 24) * Math.PI * 2 + (t > 18 ? (t - 18) * 0.06 : 0);
+    ctx.strokeStyle = C.ink;
+    ctx.lineWidth = 5;
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.moveTo(cx, cy);
+    ctx.lineTo(cx + Math.cos(handAngle) * (R - 92), cy + Math.sin(handAngle) * (R - 92));
+    ctx.stroke();
+
+    // Inner hub (generous radius so Vietnamese text fits cleanly inside)
+    const pulse = 1 + 0.025 * Math.sin(t * 3.2);
+    ctx.fillStyle = C.card;
+    ctx.beginPath();
+    ctx.arc(cx, cy, 102 * pulse, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.lineWidth = 3.5;
+    ctx.strokeStyle = C.sage;
+    ctx.stroke();
+
+    ctx.font = '800 42px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.ink;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('24 GIỜ', cx, cy - 12);
+    ctx.font = '700 15px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.inkSoft;
+    ctx.fillText('CHIẾN DỊCH MIỄN DỊCH', cx, cy + 26);
+
+    // Sub-label at top of dial card
+    ctx.font = '700 20px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.inkSoft;
+    ctx.fillText('TIẾN TRÌNH TỪ PHÚT THỨ 1 ĐẾN GIỜ THỨ 24', cx, 266);
+    ctx.restore();
+
+    // RIGHT: 3 Sequential Defense Tier Cards (x=880, w=956)
+    const tiers = [
+      {
+        num: 'TUYẾN 1', time: 'Phút 01 – Giờ 02', color: C.sage, bg: C.sageLight,
+        title: 'Bức Tường Thành Cơ Học',
+        desc: 'Lớp chất nhầy siêu dính + hàng tỷ lông chuyển (cilia) quét 10–15 nhịp/giây đẩy virus khỏi mũi & khí quản.',
+        appear: 1.5, active: t >= 1.5 && t < 7.5
+      },
+      {
+        num: 'TUYẾN 2', time: 'Giờ 02 – Giờ 08', color: C.terra, bg: C.terraLight,
+        title: 'Đội Phản Ứng Nhanh',
+        desc: 'Còi báo động Interferon, Đại thực bào, Bạch cầu trung tính & đòn sốt 38,5°C kìm chân quân địch.',
+        appear: 7.0, active: t >= 7.0 && t < 13.5
+      },
+      {
+        num: 'TUYẾN 3', time: 'Giờ 08 – Giờ 24+', color: C.amber, bg: C.amberLight,
+        title: 'Đội Đặc Nhiệm Kháng Thể',
+        desc: 'Tế bào tua đưa hồ sơ về hạch bạch huyết → Tế bào T & B đúc vũ khí kháng thể chữ Y khóa chặt từng gai virus.',
+        appear: 13.0, active: t >= 13.0
+      }
+    ];
+
+    tiers.forEach((tr, idx) => {
+      const p = easeOutCubic(clamp((t - tr.appear) / 1.1, 0, 1));
+      const y = 224 + idx * 246;
+      const slideX = lerp(45, 0, p);
+      ctx.save();
+      ctx.globalAlpha = 0.25 + 0.75 * p;
+      const highlight = tr.active;
+      const strokeCol = highlight ? tr.color : C.border;
+      drawCard(880 + slideX, y, 956, 220, 24, highlight ? C.white : C.card, strokeCol, true);
+      if (highlight) {
+        // Left accent bar
+        roundRect(880 + slideX, y + 18, 10, 184, 5);
+        ctx.fillStyle = tr.color;
+        ctx.fill();
+      }
+      // Badge pill
+      roundRect(916 + slideX, y + 26, 132, 38, 19);
+      ctx.fillStyle = tr.color;
+      ctx.fill();
+      ctx.font = '800 19px BeVietnamPro, sans-serif';
+      ctx.fillStyle = C.white;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(tr.num, 916 + slideX + 66, y + 46);
+
+      // Time chip
+      ctx.font = '700 20px BeVietnamPro, sans-serif';
+      ctx.fillStyle = tr.color;
+      ctx.textAlign = 'left';
+      ctx.fillText(tr.time, 1068 + slideX, y + 46);
+
+      // Title
+      ctx.font = '800 32px BeVietnamPro, sans-serif';
+      ctx.fillStyle = C.ink;
+      ctx.textBaseline = 'top';
+      ctx.fillText(tr.title, 916 + slideX, y + 78);
+
+      // Description
+      drawWrappedText(tr.desc, 916 + slideX, y + 124, 886, 31, '400 22px BeVietnamPro, sans-serif', C.inkMid);
+      ctx.restore();
+    });
+
+    // Re-hook Fever Teaser Pill at bottom-right (dynamically sized, zero overlap with footer)
+    const fp = smoothstep(17.5, 19.0, t);
+    if (fp > 0.01) {
+      ctx.save();
+      ctx.globalAlpha = fp;
+      const msg = 'Gợi mở: Cơn sốt 38,5°C là đòn phản công, không phải suy yếu!';
+      ctx.font = '700 21px BeVietnamPro, sans-serif';
+      const pillW = Math.min(956, ctx.measureText(msg).width + 64);
+      const bx = 880, by = 960;
+      roundRect(bx, by, pillW, 52, 26);
+      ctx.fillStyle = C.terraLight;
+      ctx.fill();
+      ctx.strokeStyle = C.terra;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.fillStyle = C.terra;
+      ctx.textAlign = 'left';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(msg, bx + 32, by + 27);
+      ctx.restore();
+    }
+
+    drawSourceFoot('Mô phỏng giáo dục sinh học · Tuyến phòng thủ bẩm sinh & thích nghi', 'left');
+  }
+
+  // =========================================================================
+  // M02 — THỊ KÍNH 400X: RỪNG LÔNG CHUYỂN (CILIA) & BĂNG CHUYỀN NHẦY (24 -> 49s)
+  // =========================================================================
+  function renderM02(t, dur) {
+    drawPaperBackdrop(t, C.sage);
+    drawHeader('CHƯƠNG 2 · TUYẾN PHÒNG THỦ SỐ 1', 'Thị Kính 400×: Rừng Lông Chuyển Quét Virus', 'PHÚT 01 – PHÚT 15', C.sage);
+
+    // LEFT/CENTER: Large Brass-Rimmed Microscope Viewport (x=110..1240, y=220..970)
+    const cx = 640, cy = 595, R = 368;
+    // Soft outer microscope ring shadow
+    ctx.save();
+    ctx.shadowColor = 'rgba(26,39,36,0.16)';
+    ctx.shadowBlur = 32;
+    ctx.shadowOffsetY = 12;
+    ctx.beginPath(); ctx.arc(cx, cy, R + 18, 0, Math.PI * 2);
+    ctx.fillStyle = '#2B3A35'; ctx.fill();
+    ctx.restore();
+
+    // Brass inner bezel
+    ctx.save();
+    ctx.beginPath(); ctx.arc(cx, cy, R + 7, 0, Math.PI * 2);
+    ctx.strokeStyle = '#C8A562'; ctx.lineWidth = 8; ctx.stroke();
+    ctx.restore();
+
+    // CLIP INSIDE MICROSCOPE VIEWPORT
+    ctx.save();
+    ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.clip();
+
+    // Warm sunlit airway interior background
+    const bgG = ctx.createLinearGradient(cx, cy - R, cx, cy + R);
+    bgG.addColorStop(0, '#F5EFE0');
+    bgG.addColorStop(0.55, '#EBE0C8');
+    bgG.addColorStop(1, '#DFC4B2');
+    ctx.fillStyle = bgG;
+    ctx.fillRect(cx - R, cy - R, R * 2, R * 2);
+
+    // Direction arrows inside airway showing upward/rightward sweep
+    const arrowShift = (t * 95) % 160;
+    ctx.save();
+    ctx.strokeStyle = 'rgba(38, 107, 90, 0.25)';
+    ctx.lineWidth = 4;
+    ctx.lineCap = 'round';
+    for (let x = cx - R - 80 + arrowShift; x < cx + R + 80; x += 160) {
+      const y = cy - 175;
+      ctx.beginPath();
+      ctx.moveTo(x - 36, y); ctx.lineTo(x + 28, y);
+      ctx.moveTo(x + 12, y - 14); ctx.lineTo(x + 28, y); ctx.lineTo(x + 12, y + 14);
+      ctx.stroke();
+    }
+    ctx.restore();
+
+    // Translucent Golden Mucus Conveyor Layer (gliding smoothly left -> right)
+    const mucusPhase = t * 4.2;
+    ctx.save();
+    ctx.beginPath();
+    ctx.moveTo(cx - R - 20, cy + 70);
+    for (let x = cx - R - 20; x <= cx + R + 20; x += 14) {
+      const wv = Math.sin(x * 0.018 - mucusPhase) * 10 + Math.cos(x * 0.032 - mucusPhase * 1.2) * 5;
+      ctx.lineTo(x, cy - 68 + wv);
+    }
+    ctx.lineTo(cx + R + 20, cy + 70);
+    ctx.closePath();
+    const mucG = ctx.createLinearGradient(0, cy - 80, 0, cy + 70);
+    mucG.addColorStop(0, 'rgba(218, 175, 78, 0.52)');
+    mucG.addColorStop(1, 'rgba(218, 175, 78, 0.22)');
+    ctx.fillStyle = mucG;
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(186, 134, 34, 0.65)';
+    ctx.lineWidth = 3;
+    ctx.stroke();
+    ctx.restore();
+
+    // Trapped Influenza Viruses being swept steadily RIGHT on the mucus conveyor!
+    const vCount = 9;
+    for (let i = 0; i < vCount; i++) {
+      const span = R * 2 + 140;
+      const rawX = ((hash(i * 11.3) * span) + t * 88) % span;
+      const vx = (cx - R - 70) + rawX;
+      const waveY = Math.sin(vx * 0.018 - mucusPhase) * 10;
+      const vy = cy - 42 + waveY + (hash(i * 7.1) - 0.5) * 44;
+      const vr = 14 + hash(i * 5.2) * 8;
+      drawVirus(vx, vy, vr, t * 0.9 + i, C.plum, C.terra, 0.96);
+    }
+
+    // Forest of Rhythmic Cilia Hair Strands (Metachronal Wave — strictly monotonic phase!)
+    const baseY = cy + 162;
+    const ciliaCount = 46;
+    for (let i = 0; i < ciliaCount; i++) {
+      const bx = cx - R - 10 + (i / (ciliaCount - 1)) * (R * 2 + 20);
+      // Metachronal traveling wave (phase advances smoothly left -> right)
+      const phase = t * 8.5 - i * 0.34;
+      const bend = Math.sin(phase) * 34 + 18; // biased rightward in power stroke
+      const tipX = bx + bend;
+      const tipY = baseY - 148 + Math.cos(phase) * 10;
+      const ctrlX = bx + bend * 0.45;
+      const ctrlY = baseY - 72;
+
+      ctx.strokeStyle = i % 2 === 0 ? '#2D7D69' : '#3B947E';
+      ctx.lineWidth = 7.5;
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(bx, baseY);
+      ctx.quadraticCurveTo(ctrlX, ctrlY, tipX, tipY);
+      ctx.stroke();
+
+      // Highlight tip
+      ctx.fillStyle = '#6AC2AA';
+      ctx.beginPath();
+      ctx.arc(tipX, tipY, 3.8, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    // Epithelial Cell Row at bottom of microscope field
+    const cellW = 92;
+    for (let x = cx - R - 20; x < cx + R + 40; x += cellW) {
+      roundRect(x + 3, baseY - 6, cellW - 6, 220, 18);
+      ctx.fillStyle = '#D9A794';
+      ctx.fill();
+      ctx.strokeStyle = '#B57B66';
+      ctx.lineWidth = 2.5;
+      ctx.stroke();
+      // Cell nucleus
+      ctx.fillStyle = '#9C5C49';
+      ctx.beginPath();
+      ctx.ellipse(x + cellW / 2, baseY + 72, 20, 28, 0, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    // Microscope reticle & 400X badge inside top of circle
+    ctx.strokeStyle = 'rgba(26,39,36,0.16)';
+    ctx.lineWidth = 1.5;
+    ctx.beginPath();
+    ctx.moveTo(cx - R, cy); ctx.lineTo(cx - R + 34, cy);
+    ctx.moveTo(cx + R - 34, cy); ctx.lineTo(cx + R, cy);
+    ctx.stroke();
+
+    roundRect(cx - 88, cy - R + 24, 176, 40, 20);
+    ctx.fillStyle = 'rgba(26,39,36,0.82)';
+    ctx.fill();
+    ctx.font = '800 20px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.white;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('THỊ KÍNH 400×', cx, cy - R + 45);
+
+    // Clean interior labels (dynamically sized pills so text stays well inside)
+    ctx.font = '700 20px BeVietnamPro, sans-serif';
+    const mLbl1 = 'Băng chuyền chất nhầy đẩy virus ra ngoài →';
+    const mW1 = ctx.measureText(mLbl1).width + 44;
+    roundRect(cx - mW1 / 2, cy - 142, mW1, 40, 20);
+    ctx.fillStyle = 'rgba(247, 243, 233, 0.94)';
+    ctx.fill();
+    ctx.fillStyle = C.amber;
+    ctx.fillText(mLbl1, cx, cy - 121);
+
+    const mLbl2 = 'Hàng tỷ lông chuyển (Cilia) đập đồng bộ';
+    const mW2 = ctx.measureText(mLbl2).width + 44;
+    roundRect(cx - mW2 / 2, baseY + 104, mW2, 40, 20);
+    ctx.fillStyle = 'rgba(247, 243, 233, 0.95)';
+    ctx.fill();
+    ctx.fillStyle = C.sage;
+    ctx.fillText(mLbl2, cx, baseY + 125);
+
+    ctx.restore(); // END MICROSCOPE CLIP
+
+    // RIGHT PANEL: Live Telemetry + Real NIAID Influenza TEM Inset (x=1080..1836)
+    drawCard(1080, 224, 756, 368, 24, C.card, C.border, true);
+    ctx.save();
+    ctx.font = '700 20px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.sage;
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'top';
+    ctx.fillText('CHỈ SỐ BĂNG CHUYỀN ĐƯỜNG THỞ', 1118, 254);
+
+    // Metric 1
+    ctx.font = '800 54px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.ink;
+    ctx.fillText('10 – 15', 1118, 294);
+    ctx.font = '700 24px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.inkMid;
+    ctx.fillText('nhịp quét / giây', 1330, 314);
+
+    // Metric 2
+    ctx.font = '800 44px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.sage;
+    ctx.fillText('≈ 900 nhịp / phút', 1118, 370);
+
+    // Live beat indicator wave bar
+    const barX = 1118, barY = 442, barW = 678, barH = 44;
+    roundRect(barX, barY, barW, barH, 12);
+    ctx.fillStyle = C.sageLight;
+    ctx.fill();
+    ctx.save();
+    roundRect(barX, barY, barW, barH, 12);
+    ctx.clip();
+    ctx.strokeStyle = C.sage;
+    ctx.lineWidth = 3.5;
+    ctx.beginPath();
+    for (let x = 0; x <= barW; x += 6) {
+      const y = barY + barH / 2 + Math.sin(x * 0.048 - t * 11) * 14;
+      if (x === 0) ctx.moveTo(barX + x, y); else ctx.lineTo(barX + x, y);
+    }
+    ctx.stroke();
+    ctx.restore();
+
+    drawWrappedText(
+      'Đẩy lớp nhầy dính virus ngược từ phổi lên cổ họng để nuốt xuống axit dạ dày tiêu hủy.',
+      1118, 504, 680, 30, '400 21px BeVietnamPro, sans-serif', C.inkMid
+    );
+    ctx.restore();
+
+    // Real NIAID Influenza A TEM photo inset (bottom right)
+    drawSemInset('fluTem', 1080, 616, 756, 356, 'Ảnh hiển vi điện tử thật: Virus Cúm A (H3N2) · Nguồn: NIAID / NIH (Public Domain)');
+
+    drawSourceFoot('Cơ chế thanh lọc niêm dịch – lông chuyển (Mucociliary Clearance)');
+  }
+
+  // =========================================================================
+  // M03 — NGHIÊN CỨU HARVARD / JACI (2022): HẠ 5°C MẤT 42% TÚI BẢO VỆ (49 -> 74.86s)
+  // =========================================================================
+  function renderM03(t, dur) {
+    drawPaperBackdrop(t, C.slate);
+    drawHeader('CHƯƠNG 2 · BÍ MẬT MÙA LẠNH', 'Nghiên Cứu Harvard (2022): Hạ 5°C Mất 42% Hỏa Lực Mũi', 'PHÚT 15 – PHÚT 45', C.slate);
+
+    const coldProg = smoothstep(9.5, 14.5, t); // First 9.5s focuses on Warm EVs; then drops -5°C!
+
+    // LEFT CHAMBER: MŨI ẤM (37°C · 100% HỎA LỰC)
+    drawCard(84, 218, 848, 540, 26, C.card, C.sage, true);
+    ctx.save();
+    roundRect(114, 246, 320, 40, 20);
+    ctx.fillStyle = C.sage; ctx.fill();
+    ctx.font = '800 20px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.white; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('MŨI ẤM BÌNH THƯỜNG (37°C)', 274, 267);
+
+    ctx.textAlign = 'right';
+    ctx.font = '800 32px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.sage;
+    ctx.fillText('100% HỎA LỰC', 902, 267);
+
+    // Warm mucosa simulation area
+    const simX = 114, simY = 304, simW = 788, simH = 360;
+    roundRect(simX, simY, simW, simH, 18);
+    ctx.fillStyle = '#F3ECE0'; ctx.fill();
+    ctx.save();
+    roundRect(simX, simY, simW, simH, 18); ctx.clip();
+    // Epithelial bottom wall
+    ctx.fillStyle = '#DCA994';
+    ctx.fillRect(simX, simY + simH - 54, simW, 54);
+    // 26 vibrant EV defensive vesicles swarming upward
+    for (let i = 0; i < 26; i++) {
+      const px = simX + 40 + hash(i * 4.3) * (simW - 80) + Math.sin(t * 2.1 + i) * 16;
+      const cycle = ((hash(i * 9.7) + t * 0.28) % 1);
+      const py = lerp(simY + simH - 65, simY + 42, cycle);
+      ctx.fillStyle = C.sageBright;
+      ctx.globalAlpha = 0.85 * (1 - cycle * 0.35);
+      ctx.beginPath(); ctx.arc(px, py, 10 + hash(i) * 5, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = C.white; ctx.lineWidth = 2; ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+    // Incoming viruses intercepted high up (blocked!)
+    for (let i = 0; i < 5; i++) {
+      const vx = simX + 110 + i * 145 + Math.sin(t * 1.8 + i) * 12;
+      const vy = simY + 86 + Math.cos(t * 2.2 + i * 2) * 14;
+      drawVirus(vx, vy, 18, t + i, C.plum, C.terra, 0.92);
+      // Green interception ring
+      ctx.strokeStyle = C.sage; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.arc(vx, vy, 30 + Math.sin(t * 4 + i) * 3, 0, Math.PI * 2); ctx.stroke();
+    }
+    ctx.restore();
+
+    ctx.font = '600 21px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.inkMid; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+    ctx.fillText('Hàng tỷ túi ngoại bào (EVs) phóng lên bao vây & đánh chặn virus.', 114, 686);
+    ctx.font = '700 20px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.sage;
+    ctx.fillText('✓ Lớp niêm mạc phía dưới được bảo vệ an toàn', 114, 718);
+    ctx.restore();
+
+    // RIGHT CHAMBER: KHI NHIỆT ĐỘ MŨI HẠ 5°C (-42% TÚI BẢO VỆ)
+    ctx.save();
+    ctx.globalAlpha = 0.32 + 0.68 * smoothstep(8.0, 11.5, t);
+    drawCard(988, 218, 848, 540, 26, C.card, C.slate, true);
+    roundRect(1018, 246, 332, 40, 20);
+    ctx.fillStyle = C.slate; ctx.fill();
+    ctx.font = '800 20px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.white; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    const curTemp = lerp(37.0, 32.0, coldProg).toFixed(1).replace('.', ',');
+    ctx.fillText(`MŨI LẠNH HẠ 5°C (${curTemp}°C)`, 1184, 267);
+
+    ctx.textAlign = 'right';
+    ctx.font = '800 32px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.terra;
+    const curPct = Math.round(lerp(100, 58, coldProg));
+    ctx.fillText(`CÒN ${curPct}% (-${100 - curPct}%)`, 1806, 267);
+
+    // Cold mucosa simulation area
+    const simX2 = 1018;
+    roundRect(simX2, simY, simW, simH, 18);
+    const coldBg = ctx.createLinearGradient(simX2, simY, simX2, simY + simH);
+    coldBg.addColorStop(0, '#DCEAF4');
+    coldBg.addColorStop(1, '#E9EFEF');
+    ctx.fillStyle = coldBg; ctx.fill();
+
+    ctx.save();
+    roundRect(simX2, simY, simW, simH, 18); ctx.clip();
+    ctx.fillStyle = '#CFA396';
+    ctx.fillRect(simX2, simY + simH - 54, simW, 54);
+
+    // Sparse EVs (only ~11 vs 26!)
+    const activeEvs = Math.round(lerp(24, 10, coldProg));
+    for (let i = 0; i < activeEvs; i++) {
+      const px = simX2 + 50 + hash(i * 6.1 + 3) * (simW - 100) + Math.sin(t * 1.3 + i) * 10;
+      const cycle = ((hash(i * 3.7) + t * 0.16) % 1);
+      const py = lerp(simY + simH - 65, simY + 120, cycle);
+      ctx.fillStyle = C.slate;
+      ctx.globalAlpha = 0.65 * (1 - cycle * 0.4);
+      ctx.beginPath(); ctx.arc(px, py, 8 + hash(i) * 4, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    // Viruses penetrate deeper toward epithelial cells!
+    for (let i = 0; i < 6; i++) {
+      const vx = simX2 + 95 + i * 124 + Math.sin(t * 1.4 + i) * 10;
+      const vy = lerp(simY + 95, simY + simH - 86, coldProg) + Math.sin(t * 2.5 + i) * 12;
+      drawVirus(vx, vy, 20, -t * 1.1 + i, C.plum, C.terra, 0.98);
+    }
+    ctx.restore();
+
+    ctx.font = '600 21px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.inkMid; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+    ctx.fillText('Số lượng túi ngoại bào tụt 42%, chất lượng thụ thể cũng suy yếu.', 1018, 686);
+    ctx.font = '700 20px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.terra;
+    ctx.fillText('⚠ Virus dễ dàng xuyên thủng lớp phòng vệ áp sát tế bào mũi', 1018, 718);
+    ctx.restore();
+
+    // BOTTOM HORIZONTAL COMPARISON BAR CHART (y=784..968)
+    drawCard(84, 784, 1752, 184, 24, C.card, C.border, true);
+    ctx.save();
+    ctx.font = '700 22px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.ink; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+    ctx.fillText('Ấm (37°C)', 124, 844);
+    ctx.fillText('Lạnh (-5°C)', 124, 912);
+
+    const bx = 290, maxBW = 1140;
+    // Warm bar 100%
+    roundRect(bx, 824, maxBW, 38, 19); ctx.fillStyle = C.sageLight; ctx.fill();
+    const w1 = maxBW * easeOutCubic(clamp(t / 3.0, 0, 1));
+    roundRect(bx, 824, Math.max(40, w1), 38, 19); ctx.fillStyle = C.sage; ctx.fill();
+
+    // Cold bar dropping 100% -> 58%
+    roundRect(bx, 892, maxBW, 38, 19); ctx.fillStyle = C.terraLight; ctx.fill();
+    const w2 = maxBW * lerp(1.0, 0.58, coldProg) * easeOutCubic(clamp(t / 3.0, 0, 1));
+    roundRect(bx, 892, Math.max(40, w2), 38, 19); ctx.fillStyle = C.terra; ctx.fill();
+
+    // Big delta callout on right
+    ctx.font = '800 58px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.terra;
+    ctx.textAlign = 'right';
+    ctx.fillText(`-${Math.round(lerp(0, 42, coldProg))}%`, 1790, 868);
+    ctx.font = '700 19px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.inkMid;
+    ctx.fillText('TÚI BẢO VỆ MŨI (EVs)', 1790, 918);
+    ctx.restore();
+
+    drawSourceFoot('Nguồn: Huang et al., Harvard Medical School / J. Allergy Clin. Immunol. (2022)');
+  }
+
+  // =========================================================================
+  // M04 — SÓNG BÁO ĐỘNG INTERFERON & ĐẠI THỰC BÀO NUỐT VIRUS (74.86 -> 101.86s)
+  // =========================================================================
+  function renderM04(t, dur) {
+    drawPaperBackdrop(t, C.terra);
+    const phase2 = smoothstep(13.0, 15.5, t); // 0..13s Interferon waves; 15.5..27s Macrophage engulfing!
+    const title = phase2 < 0.5
+      ? 'Còi Báo Động Interferon: Hàng Xóm Khóa Cửa Kịp Thời'
+      : 'Đại Thực Bào Lao Tới Nuốt Gọn Kẻ Xâm Nhập';
+    drawHeader('CHƯƠNG 3 · TUYẾN PHÒNG THỦ SỐ 2', title, 'GIỜ 02 – GIỜ 06', C.terra);
+
+    // MAIN STAGE CARD (left/center x=84..1340, y=218..966)
+    drawCard(84, 218, 1256, 748, 28, '#F4EEE0', C.border, true);
+    ctx.save();
+    roundRect(84, 218, 1256, 748, 28); ctx.clip();
+
+    // Tissue cell mosaic backdrop
+    const cells = [
+      { x: 250, y: 360, r: 78, infected: false },
+      { x: 460, y: 310, r: 76, infected: false },
+      { x: 700, y: 330, r: 80, infected: false },
+      { x: 960, y: 340, r: 78, infected: false },
+      { x: 1170, y: 380, r: 76, infected: false },
+      { x: 230, y: 610, r: 80, infected: false },
+      { x: 460, y: 580, r: 84, infected: true }, // INFECTED ORIGIN CELL!
+      { x: 720, y: 620, r: 82, infected: false },
+      { x: 990, y: 630, r: 78, infected: false },
+      { x: 1190, y: 650, r: 76, infected: false },
+      { x: 310, y: 840, r: 74, infected: false },
+      { x: 610, y: 850, r: 76, infected: false },
+      { x: 910, y: 850, r: 74, infected: false },
+    ];
+
+    // Expanding Golden-Amber INTERFERON Alarm Waves from Infected Cell (460, 580)
+    const ox = 460, oy = 580;
+    for (let w = 0; w < 5; w++) {
+      const waveR = ((t * 125 + w * 180) % 900);
+      const a = (1 - waveR / 900) * 0.52;
+      ctx.strokeStyle = C.amber;
+      ctx.globalAlpha = a;
+      ctx.lineWidth = 6;
+      ctx.beginPath();
+      ctx.arc(ox, oy, waveR, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+
+    // Draw airway cells — neighboring cells activate green shield ring when Interferon reaches them!
+    const maxWaveReached = t * 140;
+    cells.forEach((cell, idx) => {
+      const dist = Math.hypot(cell.x - ox, cell.y - oy);
+      const shielded = !cell.infected && maxWaveReached > dist;
+      const breath = 1 + 0.02 * Math.sin(t * 2.4 + idx);
+      ctx.save();
+      ctx.translate(cell.x, cell.y);
+      ctx.beginPath();
+      ctx.arc(0, 0, cell.r * breath, 0, Math.PI * 2);
+      ctx.fillStyle = cell.infected ? '#ECC7BC' : (shielded ? '#DCECE6' : '#EADEC8');
+      ctx.fill();
+      ctx.lineWidth = shielded ? 5 : 3;
+      ctx.strokeStyle = cell.infected ? C.terra : (shielded ? C.sage : 'rgba(26,39,36,0.18)');
+      ctx.stroke();
+
+      // Nucleus
+      ctx.beginPath();
+      ctx.arc(0, 0, cell.r * 0.34, 0, Math.PI * 2);
+      ctx.fillStyle = cell.infected ? 'rgba(196,77,44,0.38)' : 'rgba(38,107,90,0.22)';
+      ctx.fill();
+
+      if (cell.infected) {
+        drawVirus(-18, -14, 13, t * 1.4, C.plum, C.terra);
+        drawVirus(22, 16, 12, -t * 1.2, C.plum, C.terra);
+        ctx.font = '800 17px BeVietnamPro, sans-serif';
+        ctx.fillStyle = C.terra; ctx.textAlign = 'center';
+        ctx.fillText('TẾ BÀO BỊ NHIỄM', 0, cell.r + 22);
+      } else if (shielded && idx % 3 === 0) {
+        ctx.font = '700 15px BeVietnamPro, sans-serif';
+        ctx.fillStyle = C.sage; ctx.textAlign = 'center';
+        ctx.fillText('🔒 ĐÓNG CỬA', 0, cell.r + 18);
+      }
+      ctx.restore();
+    });
+
+    // Free viruses drifting out from infected cell
+    const vList = [
+      { x: 640, y: 470 }, { x: 785, y: 505 }, { x: 860, y: 440 },
+      { x: 930, y: 515 }, { x: 820, y: 560 }, { x: 700, y: 495 }
+    ];
+    // Organic Macrophage (Đại thực bào) gliding in smoothly from right to engulf viruses!
+    const macX = lerp(1360, 810, easeOutCubic(clamp((t - 11.5) / 6.5, 0, 1))) + Math.sin(t * 1.6) * 14;
+    const macY = 505 + Math.cos(t * 1.3) * 12;
+
+    vList.forEach((v, i) => {
+      const vx = v.x + Math.sin(t * 1.5 + i) * 14;
+      const vy = v.y + Math.cos(t * 1.7 + i) * 12;
+      const dMac = Math.hypot(vx - macX, vy - macY);
+      const eaten = dMac < 110;
+      const alpha = eaten ? clamp(dMac / 110, 0.25, 0.85) : 0.98;
+      drawVirus(vx, vy, eaten ? 12 : 17, t * 1.2 + i, C.plum, C.terra, alpha);
+    });
+
+    // Draw Organic Living Macrophage with undulating pseudopods
+    if (t > 10.5) {
+      const mAlpha = smoothstep(10.5, 12.2, t);
+      ctx.save();
+      ctx.globalAlpha = mAlpha;
+      ctx.translate(macX, macY);
+      ctx.beginPath();
+      const lobes = 28;
+      for (let i = 0; i <= lobes; i++) {
+        const a = (i / lobes) * Math.PI * 2;
+        // Extend pseudopods leftward toward viruses!
+        const reachLeft = Math.cos(a) < -0.2 ? 38 * Math.pow(-Math.cos(a), 2) : 0;
+        const wobble = Math.sin(a * 5 + t * 3.8) * 14 + Math.cos(a * 3 - t * 2.6) * 10;
+        const rr = 104 + wobble + reachLeft;
+        const px = Math.cos(a) * rr, py = Math.sin(a) * rr;
+        if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+      }
+      ctx.closePath();
+      const mg = ctx.createRadialGradient(-20, -20, 18, 0, 0, 145);
+      mg.addColorStop(0, '#4FA690');
+      mg.addColorStop(0.75, '#266B5A');
+      mg.addColorStop(1, '#194A3E');
+      ctx.fillStyle = mg;
+      ctx.fill();
+      ctx.lineWidth = 4;
+      ctx.strokeStyle = '#89D1BE';
+      ctx.stroke();
+
+      // Kidney-shaped Macrophage nucleus
+      ctx.fillStyle = 'rgba(255,255,255,0.26)';
+      ctx.beginPath();
+      ctx.ellipse(24, 6, 36, 52, 0.25, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Label pill on Macrophage
+      roundRect(-102, 126, 204, 38, 19);
+      ctx.fillStyle = C.sage; ctx.fill();
+      ctx.font = '800 18px BeVietnamPro, sans-serif';
+      ctx.fillStyle = C.white; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText('ĐẠI THỰC BÀO', 0, 146);
+      ctx.restore();
+    }
+
+    ctx.restore(); // END STAGE CLIP
+
+    // RIGHT COLUMN: 2 Step Cards + NCI/NIH SEM Blood/Immune Inset (x=1372..1836)
+    const step1Active = phase2 < 0.5;
+    drawCard(1372, 218, 464, 184, 22, step1Active ? C.white : C.card, step1Active ? C.amber : C.border, true);
+    ctx.save();
+    ctx.font = '800 20px BeVietnamPro, sans-serif'; ctx.fillStyle = C.amber;
+    ctx.fillText('01 · BÁO ĐỘNG INTERFERON', 1400, 246);
+    drawWrappedText(
+      'Tế bào bị nhiễm phát tín hiệu cầu cứu → hàng xóm lập tức đóng thụ thể, tạm ngưng tổng hợp protein.',
+      1400, 282, 408, 29, '400 20px BeVietnamPro, sans-serif', C.inkMid
+    );
+    ctx.restore();
+
+    drawCard(1372, 422, 464, 184, 22, !step1Active ? C.white : C.card, !step1Active ? C.sage : C.border, true);
+    ctx.save();
+    ctx.font = '800 20px BeVietnamPro, sans-serif'; ctx.fillStyle = C.sage;
+    ctx.fillText('02 · ĐẠI THỰC BÀO NUỐT ĐỊCH', 1400, 450);
+    drawWrappedText(
+      'Vươn chân giả bao vây hạt virus, tiêu hóa bằng enzyme & phát tín hiệu gọi bạch cầu trung tính.',
+      1400, 486, 408, 29, '400 20px BeVietnamPro, sans-serif', C.inkMid
+    );
+    ctx.restore();
+
+    drawSemInset('bloodSem', 1372, 626, 464, 340, 'Ảnh SEM tế bào máu & bạch cầu · NCI/NIH');
+
+    drawSourceFoot('Miễn dịch bẩm sinh: Sóng Interferon & thực bào (Phagocytosis)');
+  }
+
+  // =========================================================================
+  // M05 — NHIỆT KẾ 2.5D DÂNG 37,0°C -> 38,5°C: CƠN SỐT LÀ VŨ KHÍ (101.86 -> 129.86s)
+  // =========================================================================
+  function renderM05(t, dur) {
+    drawPaperBackdrop(t, C.terra);
+    const rise = smoothstep(2.0, 12.5, t);
+    const temp = lerp(37.0, 38.5, rise);
+    const tempStr = temp.toFixed(1).replace('.', ',') + '°C';
+    drawHeader('CHƯƠNG 3 · VŨ KHÍ SINH HỌC', `Cơn Sốt ${tempStr}: Tăng Tốc Bạch Cầu, Kìm Chân Virus`, 'GIỜ 08 · VÙNG DƯỚI ĐỒI', C.terra);
+
+    // LEFT: Tactile 2.5D Editorial Thermometer Card (x=84..620, y=218..966)
+    drawCard(84, 218, 536, 748, 28, C.card, C.border, true);
+
+    const tx = 186, topY = 290, botY = 820, tubeW = 44;
+    // Glass tube background
+    roundRect(tx - tubeW / 2, topY, tubeW, botY - topY, 22);
+    ctx.fillStyle = '#E5DEC9'; ctx.fill();
+    ctx.strokeStyle = 'rgba(26,39,36,0.22)'; ctx.lineWidth = 3; ctx.stroke();
+
+    // Mercury level (36.5 -> 40.0 range mapped smoothly)
+    const frac = clamp((temp - 36.2) / 3.8, 0.1, 0.95);
+    const fillH = (botY - topY - 24) * frac;
+    const fillTop = botY - fillH;
+    const mercG = ctx.createLinearGradient(tx - 20, fillTop, tx + 20, botY);
+    mercG.addColorStop(0, '#E8683C');
+    mercG.addColorStop(0.5, '#C44D2C');
+    mercG.addColorStop(1, '#9E3219');
+
+    roundRect(tx - 14, fillTop, 28, fillH + 22, 14);
+    ctx.fillStyle = mercG; ctx.fill();
+
+    // Bulb at bottom with warm pulse
+    const bulbPulse = 1 + 0.025 * Math.sin(t * 4.5) * rise;
+    ctx.save();
+    ctx.beginPath(); ctx.arc(tx, botY + 26, 46 * bulbPulse, 0, Math.PI * 2);
+    ctx.fillStyle = mercG; ctx.fill();
+    ctx.lineWidth = 4; ctx.strokeStyle = '#F7DFD7'; ctx.stroke();
+    // Specular glass highlight
+    ctx.fillStyle = 'rgba(255,255,255,0.42)';
+    ctx.beginPath(); ctx.ellipse(tx - 13, botY + 12, 9, 17, -0.35, 0, Math.PI * 2); ctx.fill();
+    ctx.restore();
+
+    // Degree ticks along right of tube (x=214..328 — well separated from readout card!)
+    const marks = [37.0, 38.0, 38.5, 39.0, 39.5];
+    marks.forEach((m) => {
+      const mf = (m - 36.2) / 3.8;
+      const my = botY - (botY - topY - 24) * mf;
+      const isTarget = m === 38.5;
+      ctx.strokeStyle = isTarget ? C.terra : 'rgba(26,39,36,0.32)';
+      ctx.lineWidth = isTarget ? 3.5 : 2;
+      ctx.beginPath(); ctx.moveTo(tx + 28, my); ctx.lineTo(tx + (isTarget ? 54 : 44), my); ctx.stroke();
+      ctx.font = (isTarget ? '800 22px' : '600 18px') + ' BeVietnamPro, sans-serif';
+      ctx.fillStyle = isTarget ? C.terra : C.inkSoft;
+      ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+      ctx.fillText(m.toFixed(1).replace('.', ',') + '°C', tx + 62, my);
+    });
+
+    // Dedicated Clean Readout Card on right half of thermometer panel (x=366..594, ZERO overlap!)
+    drawCard(366, 290, 228, 220, 20, rise > 0.5 ? C.terraLight : C.sageLight, rise > 0.5 ? C.terra : C.sage, false);
+    ctx.save();
+    ctx.font = '800 54px BeVietnamPro, sans-serif';
+    ctx.fillStyle = rise > 0.5 ? C.terra : C.sage;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    ctx.fillText(tempStr, 480, 326);
+    ctx.font = '800 17px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.ink;
+    ctx.fillText('VÙNG DƯỚI ĐỒI', 480, 412);
+    ctx.font = '700 16px BeVietnamPro, sans-serif';
+    ctx.fillStyle = C.inkMid;
+    ctx.fillText(rise > 0.5 ? 'ĐÃ BẬT CHẾ ĐỘ SỐT' : 'NHIỆT ĐỘ NỀN', 480, 444);
+    ctx.restore();
+
+    // Small explanatory note below readout card (x=366..594, y=545)
+    drawWrappedText(
+      'Cơ thể chủ động nâng ngưỡng nhiệt +1,5°C để tối ưu phản xạ miễn dịch.',
+      368, 550, 224, 28, '600 18px BeVietnamPro, sans-serif', C.inkMid, 'left'
+    );
+
+    // RIGHT: Dual Comparative Biological Lanes (x=660..1836)
+    // TOP LANE: BẠCH CẦU & TẾ BÀO T TĂNG TỐC!
+    drawCard(660, 218, 1176, 356, 26, C.card, C.sage, true);
+    ctx.save();
+    roundRect(694, 246, 396, 40, 20); ctx.fillStyle = C.sage; ctx.fill();
+    ctx.font = '800 20px BeVietnamPro, sans-serif'; ctx.fillStyle = C.white;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('TỐC ĐỘ BẠCH CẦU & TẾ BÀO T', 892, 267);
+
+    ctx.textAlign = 'right';
+    ctx.font = '800 32px BeVietnamPro, sans-serif'; ctx.fillStyle = C.sage;
+    const boostPct = Math.round(lerp(100, 185, rise));
+    ctx.fillText(`HIỆU SUẤT ${boostPct}% ↑`, 1802, 267);
+
+    // Animated bloodstream lane where immune cells ACCELERATE monotonically with integrateSpeed!
+    const l1X = 694, l1Y = 308, l1W = 1108, l1H = 166;
+    roundRect(l1X, l1Y, l1W, l1H, 18); ctx.fillStyle = C.sageLight; ctx.fill();
+    ctx.save();
+    roundRect(l1X, l1Y, l1W, l1H, 18); ctx.clip();
+    const fastPos = integrateSpeed(t, 2.0, 12.5, 95, 310);
+    for (let i = 0; i < 10; i++) {
+      const cx2 = l1X - 40 + ((fastPos + i * 124) % (l1W + 80));
+      const cy2 = l1Y + 46 + (i % 3) * 38 + Math.sin(t * 4 + i) * 7;
+      // Speed trail
+      ctx.strokeStyle = 'rgba(38,107,90,0.35)';
+      ctx.lineWidth = 4;
+      ctx.beginPath(); ctx.moveTo(cx2 - 18 - rise * 36, cy2); ctx.lineTo(cx2 - 12, cy2); ctx.stroke();
+      // White blood cell orb
+      ctx.fillStyle = C.sage;
+      ctx.beginPath(); ctx.arc(cx2, cy2, 19, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = C.white;
+      ctx.beginPath(); ctx.arc(cx2 - 4, cy2 - 4, 6, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.restore();
+    ctx.font = '600 21px BeVietnamPro, sans-serif'; ctx.fillStyle = C.inkMid; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+    ctx.fillText('Nhiệt ấm 38,5°C kích hoạt protein bám dính giúp Tế bào T lao tới hạch & ổ viêm nhanh vượt trội.', 694, 496);
+    ctx.restore();
+
+    // BOTTOM LANE: TỐC ĐỘ NHÂN BẢN VIRUS CÚM SUY GIẢM!
+    drawCard(660, 608, 1176, 358, 26, C.card, C.terra, true);
+    ctx.save();
+    roundRect(694, 636, 396, 40, 20); ctx.fillStyle = C.terra; ctx.fill();
+    ctx.font = '800 20px BeVietnamPro, sans-serif'; ctx.fillStyle = C.white;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('TỐC ĐỘ NHÂN BẢN VIRUS CÚM', 892, 657);
+
+    ctx.textAlign = 'right';
+    ctx.font = '800 32px BeVietnamPro, sans-serif'; ctx.fillStyle = C.terra;
+    const slowPct = Math.round(lerp(100, 34, rise));
+    ctx.fillText(`SUY GIẢM CÒN ${slowPct}% ↓`, 1802, 657);
+
+    const l2Y = 698;
+    roundRect(l1X, l2Y, l1W, l1H, 18); ctx.fillStyle = C.terraLight; ctx.fill();
+    ctx.save();
+    roundRect(l1X, l2Y, l1W, l1H, 18); ctx.clip();
+    // Monotonic DECELERATION (never reverses!)
+    const slowPos = integrateSpeed(t, 2.0, 12.5, 220, 42);
+    for (let i = 0; i < 8; i++) {
+      const vx2 = l1X - 40 + ((slowPos + i * 148) % (l1W + 80));
+      const vy2 = l2Y + 46 + (i % 3) * 38 + Math.cos(t * 2 + i) * 6;
+      const alpha = lerp(0.95, 0.45, rise);
+      drawVirus(vx2, vy2, 16, slowPos * 0.015 + i, C.plum, C.terra, alpha);
+    }
+    ctx.restore();
+    ctx.font = '600 21px BeVietnamPro, sans-serif'; ctx.fillStyle = C.inkMid; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+    ctx.fillText('Virus cúm thích đường mũi mát (~33°C); nhiệt độ 38,5°C làm rối loạn enzyme sao chép của chúng.', 694, 886);
+    ctx.restore();
+
+    drawSourceFoot('Nguồn: Sharon S. Evans et al., Nature Reviews Immunology (2015)');
+  }
+
+  // =========================================================================
+  // M06a — TẾ BÀO TUA ĐƯA HỒ SƠ VỀ HẠCH BẠCH HUYẾT & NHÂN BẢN T/B (129.86 -> 155.86s)
+  // =========================================================================
+  function renderM06a(t, dur) {
+    drawPaperBackdrop(t, C.amber);
+    const matchProg = smoothstep(12.5, 15.0, t);
+    drawHeader('CHƯƠNG 4 · TUYẾN PHÒNG THỦ SỐ 3', 'Tế Bào Tua Mang Mẫu Virus Vào Hạch Bạch Huyết', 'GIỜ 08 – GIỜ 12', C.amber);
+
+    // STAGE: Left Battlefield -> Lymph Highway -> Right Lymph Node Command Center
+    drawCard(84, 218, 1752, 620, 28, '#F5F0E3', C.border, true);
+
+    // Lymphatic vessel channel connecting left (x=140) to lymph node (x=1140)
+    ctx.save();
+    ctx.strokeStyle = '#D7E5DE';
+    ctx.lineWidth = 78;
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.moveTo(180, 530);
+    ctx.bezierCurveTo(460, 460, 740, 600, 1060, 528);
+    ctx.stroke();
+    ctx.strokeStyle = 'rgba(38,107,90,0.32)';
+    ctx.lineWidth = 3;
+    ctx.setLineDash([14, 12]);
+    ctx.lineDashOffset = -t * 45;
+    ctx.beginPath();
+    ctx.moveTo(180, 530);
+    ctx.bezierCurveTo(460, 460, 740, 600, 1060, 528);
+    ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.restore();
+
+    // Left Zone Label: Ổ VIÊM ĐƯỜNG HÔ HẤP (dynamically sized pill + battlefield visual anchor)
+    ctx.save();
+    ctx.font = '800 19px BeVietnamPro, sans-serif';
+    const zLbl = '1. THU THẬP MẢNH KHÁNG NGUYÊN';
+    const zW = ctx.measureText(zLbl).width + 44;
+    roundRect(124, 246, zW, 44, 22); ctx.fillStyle = C.terraLight; ctx.fill();
+    ctx.strokeStyle = 'rgba(196,77,44,0.35)'; ctx.lineWidth = 1.5; ctx.stroke();
+    ctx.fillStyle = C.terra; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText(zLbl, 124 + zW / 2, 269);
+
+    // Subtle tissue battlefield origin circle on left so left half stays visually rich
+    ctx.beginPath(); ctx.arc(230, 530, 118, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(247, 223, 215, 0.72)'; ctx.fill();
+    ctx.strokeStyle = 'rgba(196, 77, 44, 0.35)'; ctx.lineWidth = 3; ctx.setLineDash([8, 8]); ctx.stroke();
+    ctx.setLineDash([]);
+    drawVirus(185, 488, 22, t * 0.8, C.plum, C.terra, 0.92);
+    drawVirus(264, 566, 19, -t * 0.9, C.plum, C.terra, 0.88);
+    drawVirus(202, 578, 15, t * 1.1, C.plum, C.terra, 0.85);
+    ctx.font = '700 17px BeVietnamPro, sans-serif'; ctx.fillStyle = C.terra;
+    ctx.textAlign = 'center'; ctx.fillText('Ổ VIÊM ĐƯỜNG THỞ', 230, 678);
+
+    // Flow label along lymph channel
+    ctx.font = '700 18px BeVietnamPro, sans-serif'; ctx.fillStyle = C.sage;
+    ctx.fillText('MẠCH BẠCH HUYẾT →', 640, 466);
+    ctx.restore();
+
+    // Right Zone: LYMPH NODE (HẠCH BẠCH HUYẾT) — bean-shaped glowing sanctuary
+    const lnx = 1390, lny = 528;
+    ctx.save();
+    ctx.beginPath();
+    ctx.ellipse(lnx, lny, 380, 260, 0, 0, Math.PI * 2);
+    const lng = ctx.createRadialGradient(lnx, lny, 40, lnx, lny, 380);
+    lng.addColorStop(0, '#FFF8E6');
+    lng.addColorStop(1, '#EFE0BE');
+    ctx.fillStyle = lng; ctx.fill();
+    ctx.lineWidth = 5; ctx.strokeStyle = C.amber; ctx.stroke();
+
+    roundRect(1188, 246, 404, 42, 21); ctx.fillStyle = C.amber; ctx.fill();
+    ctx.font = '800 19px BeVietnamPro, sans-serif'; ctx.fillStyle = C.white;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('2. TRUNG TÂM HẠCH BẠCH HUYẾT', 1390, 268);
+
+    // Dormant & Activated T / B cells inside Lymph Node
+    const cloneProg = smoothstep(14.0, 23.0, t);
+    const totalClones = Math.floor(lerp(5, 18, cloneProg));
+    for (let i = 0; i < 18; i++) {
+      const ang = (i / 18) * Math.PI * 2 + t * 0.14;
+      const dist = 70 + (i % 3) * 74;
+      const cx2 = lnx + 55 + Math.cos(ang) * dist;
+      const cy2 = lny + Math.sin(ang) * (dist * 0.72);
+      const isMatched = i < totalClones;
+      const activeAlpha = i < 5 ? 1 : clamp((cloneProg * 14) - (i - 5), 0, 1);
+      if (activeAlpha <= 0.02) continue;
+
+      ctx.save();
+      ctx.globalAlpha = activeAlpha;
+      const rad = isMatched && matchProg > 0.3 ? 25 + Math.sin(t * 4 + i) * 2.5 : 22;
+      ctx.beginPath(); ctx.arc(cx2, cy2, rad, 0, Math.PI * 2);
+      ctx.fillStyle = i % 2 === 0 ? (matchProg > 0.3 ? C.sage : '#A8B7B0') : (matchProg > 0.3 ? C.amber : '#C6BCA6');
+      ctx.fill();
+      ctx.lineWidth = 2.5; ctx.strokeStyle = C.white; ctx.stroke();
+
+      ctx.font = '800 18px BeVietnamPro, sans-serif'; ctx.fillStyle = C.white;
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText(i % 2 === 0 ? 'T' : 'B', cx2, cy2 + 1);
+      ctx.restore();
+    }
+
+    // Match Lock Flash Ring inside Lymph Node
+    if (matchProg > 0.1) {
+      ctx.save();
+      ctx.strokeStyle = C.amber;
+      ctx.lineWidth = 4;
+      ctx.globalAlpha = 0.35 + 0.35 * Math.sin(t * 5);
+      ctx.beginPath(); ctx.arc(1180, lny, 48 + Math.sin(t * 4) * 8, 0, Math.PI * 2); ctx.stroke();
+      ctx.restore();
+    }
+    ctx.restore();
+
+    // Star-shaped DENDRITIC CELL (Tế bào tua) traveling smoothly along the Bezier path!
+    const u = easeOutCubic(clamp(t / 11.5, 0, 1));
+    const bx = Math.pow(1 - u, 3) * 230 + 3 * Math.pow(1 - u, 2) * u * 460 + 3 * (1 - u) * u * u * 740 + u * u * u * 1125;
+    const by = Math.pow(1 - u, 3) * 530 + 3 * Math.pow(1 - u, 2) * u * 460 + 3 * (1 - u) * u * u * 600 + u * u * u * 528;
+
+    ctx.save();
+    ctx.translate(bx, by);
+    // Star tentacles
+    ctx.fillStyle = C.slate;
+    ctx.beginPath();
+    const pts = 18;
+    for (let i = 0; i <= pts; i++) {
+      const a = (i / pts) * Math.PI * 2 + t * 0.45;
+      const rr = (i % 2 === 0 ? 64 : 28) + Math.sin(t * 3.5 + i) * 5;
+      const px = Math.cos(a) * rr, py = Math.sin(a) * rr;
+      if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+    }
+    ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = '#9BC2DB'; ctx.lineWidth = 3; ctx.stroke();
+
+    // Presented Antigen Fragment (red viral spike held high!)
+    ctx.fillStyle = C.terra;
+    ctx.beginPath(); ctx.arc(38, -22, 13, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = C.white; ctx.lineWidth = 2.5; ctx.stroke();
+
+    // Label beneath Dendritic cell
+    roundRect(-84, 78, 168, 36, 18); ctx.fillStyle = C.slate; ctx.fill();
+    ctx.font = '800 17px BeVietnamPro, sans-serif'; ctx.fillStyle = C.white;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('TẾ BÀO TUA', 0, 97);
+    ctx.restore();
+
+    // BOTTOM STATUS CARDS (3 clean milestones)
+    const steps = [
+      { x: 84, title: '① Trinh sát thu mẫu', desc: 'Cắt mảnh gai virus làm “ảnh truy nã” đưa vào mạch bạch huyết.', col: C.slate, on: true },
+      { x: 682, title: '② Khớp lệnh chính xác', desc: 'Rà hàng triệu Tế bào T & B tìm đúng chiến binh khớp chìa khóa.', col: C.amber, on: t > 11.5 },
+      { x: 1280, title: '③ Nhân bản sư đoàn', desc: 'Từ 1 tế bào nhân thành hàng triệu đặc nhiệm T & B lao ra mặt trận.', col: C.sage, on: t > 15.5 }
+    ];
+    steps.forEach((s) => {
+      drawCard(s.x, 858, 556, 114, 20, s.on ? C.white : C.card, s.on ? s.col : C.border, true);
+      ctx.save();
+      ctx.font = '800 21px BeVietnamPro, sans-serif'; ctx.fillStyle = s.on ? s.col : C.inkSoft;
+      ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+      ctx.fillText(s.title, s.x + 24, 876);
+      drawWrappedText(s.desc, s.x + 24, 908, 508, 25, '400 18px BeVietnamPro, sans-serif', C.inkMid);
+      ctx.restore();
+    });
+
+    drawSourceFoot('Miễn dịch thích nghi: Trình diện kháng nguyên & chọn lọc dòng (Clonal Expansion)');
+  }
+
+  // =========================================================================
+  // M06b — NHÀ MÁY TẾ BÀO B PHÓNG MƯA KHÁNG THỂ CHỮ Y KHÓA GAI VIRUS (155.86 -> 178.86s)
+  // =========================================================================
+  function renderM06b(t, dur) {
+    drawPaperBackdrop(t, C.amber);
+    const lockProg = smoothstep(8.0, 14.5, t);
+    drawHeader('CHƯƠNG 4 · KHÓA CHẶT MỤC TIÊU', 'Kháng Thể Chữ Y Bịt Kín Gai Virus Cúm', 'GIỜ 12 – GIỜ 18', C.amber);
+
+    drawCard(84, 218, 1752, 622, 28, '#F6F1E4', C.border, true);
+    ctx.save();
+    roundRect(84, 218, 1752, 622, 28); ctx.clip();
+
+    // LEFT: Activated B-CELL PLASMA FACTORY (cx=310, cy=530)
+    const bx = 310, by = 530;
+    const pulse = 1 + 0.03 * Math.sin(t * 5.2);
+    ctx.save();
+    ctx.beginPath(); ctx.arc(bx, by, 138 * pulse, 0, Math.PI * 2);
+    const bg = ctx.createRadialGradient(bx - 30, by - 30, 20, bx, by, 145);
+    bg.addColorStop(0, '#F5C469'); bg.addColorStop(0.75, '#C9831E'); bg.addColorStop(1, '#8C560D');
+    ctx.fillStyle = bg; ctx.fill();
+    ctx.lineWidth = 6; ctx.strokeStyle = '#FFF3D4'; ctx.stroke();
+    // Inner ER concentric rings (antibody factory)
+    ctx.strokeStyle = 'rgba(255,255,255,0.35)'; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.arc(bx, by, 92, 0.4, 5.2); ctx.stroke();
+    ctx.beginPath(); ctx.arc(bx, by, 60, 1.1, 4.6); ctx.stroke();
+    ctx.font = '800 28px BeVietnamPro, sans-serif'; ctx.fillStyle = C.white;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('TẾ BÀO B', bx, by - 12);
+    ctx.font = '700 18px BeVietnamPro, sans-serif';
+    ctx.fillText('NHÀ MÁY KHÁNG THỂ', bx, by + 22);
+    ctx.restore();
+
+    // Flying stream of Golden Y-Antibodies launching rightward (continuous 30fps!)
+    for (let i = 0; i < 24; i++) {
+      const cyc = (hash(i * 7.3) + t * 0.34) % 1;
+      const ax = lerp(455, 1260, cyc);
+      const ay = 530 + (hash(i * 4.1) - 0.5) * 410 + Math.sin(t * 3 + i) * 18;
+      drawAntibody(ax, ay, 20, Math.PI / 2 + Math.sin(t * 2 + i) * 0.35, C.amber, 0.92 * (1 - cyc * 0.25));
+    }
+
+    // RIGHT: Influenza Viruses getting LOCKED & CLUMPED by Y-Antibodies!
+    const targets = [
+      { x: 1360, y: 400, r: 44 },
+      { x: 1560, y: 480, r: 48 },
+      { x: 1390, y: 635, r: 42 },
+      { x: 1595, y: 660, r: 40 },
+    ];
+    const clumpCenterX = 1480, clumpCenterY = 535;
+
+    targets.forEach((tg, idx) => {
+      // Pull slightly together as neutralization progresses
+      const vx = lerp(tg.x, lerp(tg.x, clumpCenterX, 0.35), lockProg) + Math.sin(t * 1.6 + idx) * 6;
+      const vy = lerp(tg.y, lerp(tg.y, clumpCenterY, 0.35), lockProg) + Math.cos(t * 1.8 + idx) * 6;
+      drawVirus(vx, vy, tg.r, t * 0.35 * (1 - lockProg * 0.7) + idx, C.plum, C.terra, 0.96);
+
+      // Snap 6 golden Y-Antibodies right onto the virus spikes!
+      const attached = Math.floor(lerp(1, 6.9, lockProg));
+      for (let k = 0; k < attached; k++) {
+        const a = (k / 6) * Math.PI * 2 + idx * 0.5;
+        const dist = tg.r * 1.72;
+        const kx = vx + Math.cos(a) * dist;
+        const ky = vy + Math.sin(a) * dist;
+        drawAntibody(kx, ky, 22, a - Math.PI / 2, C.amber, 1);
+      }
+    });
+
+    // Neutralized Status Badge over clumped viruses
+    if (lockProg > 0.55) {
+      const ba = smoothstep(0.55, 0.9, lockProg);
+      ctx.save();
+      ctx.globalAlpha = ba;
+      roundRect(1286, 250, 412, 46, 23);
+      ctx.fillStyle = C.sage; ctx.fill();
+      ctx.font = '800 20px BeVietnamPro, sans-serif'; ctx.fillStyle = C.white;
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText('✓ ĐÃ KHÓA GAI & GOM CỤM AN TOÀN', 1492, 274);
+      ctx.restore();
+    }
+
+    ctx.restore(); // END STAGE CLIP
+
+    // BOTTOM EXPLAINER BANNER
+    drawCard(84, 860, 1752, 112, 22, C.card, C.border, true);
+    ctx.save();
+    ctx.font = '800 25px BeVietnamPro, sans-serif'; ctx.fillStyle = C.ink;
+    ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+    ctx.fillText('Cơ chế Trung Hòa (Neutralization):', 120, 880);
+    ctx.font = '400 22px BeVietnamPro, sans-serif'; ctx.fillStyle = C.inkMid;
+    ctx.fillText('Mỗi kháng thể chữ Y khớp chặt vào đúng gai chìa khóa của virus → virus mất khả năng mở cửa tế bào & bị đại thực bào dọn sạch.', 120, 918);
+    ctx.restore();
+
+    drawSourceFoot('Tế bào B tương bào sản xuất hàng nghìn kháng thể đặc hiệu mỗi giây');
+  }
+
+  // =========================================================================
+  // M07 — SO SÁNH VI KHUẨN VS VIRUS CÚM: KHÁNG SINH VÔ HIỆU (178.86 -> 201.68s)
+  // =========================================================================
+  function renderM07(t, dur) {
+    drawPaperBackdrop(t, C.terra);
+    const impactProg = smoothstep(5.0, 12.0, t);
+    drawHeader('CHƯƠNG 5 · BÓC TRẦN HIỂU LẦM', 'Vì Sao Kháng Sinh Không Diệt Được Virus Cúm?', 'GIỜ 20 · KHUYẾN CÁO CDC', C.terra);
+
+    // LEFT CARD: VI KHUẨN (BACTERIA — CÓ THÀNH TẾ BÀO → KHÁNG SINH TÁC DỤNG)
+    drawCard(84, 218, 846, 636, 28, C.card, C.sage, true);
+    ctx.save();
+    roundRect(118, 250, 290, 44, 22); ctx.fillStyle = C.sage; ctx.fill();
+    ctx.font = '800 21px BeVietnamPro, sans-serif'; ctx.fillStyle = C.white;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('VI KHUẨN (BACTERIA)', 263, 273);
+
+    ctx.textAlign = 'right'; ctx.font = '800 24px BeVietnamPro, sans-serif'; ctx.fillStyle = C.sage;
+    ctx.fillText('✓ CÓ ĐÍCH TẤN CÔNG', 896, 273);
+
+    // Draw rod-shaped Bacterium with thick cell wall breaking under antibiotic pills
+    const bx = 507, by = 520;
+    ctx.save();
+    ctx.translate(bx, by);
+    // Outer thick cell wall
+    roundRect(-185, -88, 370, 176, 88);
+    ctx.fillStyle = '#D4EAE2'; ctx.fill();
+    ctx.lineWidth = 14;
+    ctx.strokeStyle = C.sage;
+    if (impactProg > 0.45) ctx.setLineDash([42, 18]); // Cell wall cracking open!
+    ctx.stroke();
+    ctx.setLineDash([]);
+    // Internal metabolism & ribosomes
+    ctx.fillStyle = 'rgba(38,107,90,0.35)';
+    for (let i = 0; i < 8; i++) {
+      ctx.beginPath();
+      ctx.arc(-110 + i * 32, Math.sin(t * 2 + i) * 32, 9, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.font = '700 20px BeVietnamPro, sans-serif'; ctx.fillStyle = C.ink;
+    ctx.textAlign = 'center'; ctx.fillText('Có thành tế bào & bộ máy trao đổi chất', 0, 126);
+
+    // Antibiotic capsules latching onto cell wall
+    for (let i = 0; i < 4; i++) {
+      const a = -0.8 + i * 0.55;
+      const dist = lerp(250, 152, smoothstep(2.5 + i * 0.8, 6.5 + i * 0.8, t));
+      const px = Math.cos(a) * dist * 1.15;
+      const py = Math.sin(a) * dist - 40;
+      ctx.save();
+      ctx.translate(px, py); ctx.rotate(a);
+      roundRect(-24, -10, 24, 20, 10); ctx.fillStyle = C.slate; ctx.fill();
+      roundRect(0, -10, 24, 20, 10); ctx.fillStyle = C.amber; ctx.fill();
+      ctx.restore();
+    }
+    ctx.restore();
+
+    drawWrappedText(
+      'Kháng sinh khóa tổng hợp thành tế bào hoặc ribosome riêng của vi khuẩn → diệt gọn nhiễm khuẩn.',
+      118, 742, 778, 30, '400 21px BeVietnamPro, sans-serif', C.inkMid
+    );
+    ctx.restore();
+
+    // RIGHT CARD: VIRUS CÚM (NO CELL WALL → KHÁNG SINH BẬT RA VÔ HIỆU)
+    drawCard(990, 218, 846, 636, 28, C.card, C.terra, true);
+    ctx.save();
+    roundRect(1024, 250, 290, 44, 22); ctx.fillStyle = C.terra; ctx.fill();
+    ctx.font = '800 21px BeVietnamPro, sans-serif'; ctx.fillStyle = C.white;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('VIRUS CÚM (INFLUENZA)', 1169, 273);
+
+    ctx.textAlign = 'right'; ctx.font = '800 24px BeVietnamPro, sans-serif'; ctx.fillStyle = C.terra;
+    ctx.fillText('✕ KHÁNG SINH VÔ HIỆU', 1802, 273);
+
+    // Draw Influenza Virus shifted cleanly above caption with zero overlap!
+    const vx = 1413, vy = 472;
+    drawVirus(vx, vy, 76, t * 0.45, C.plum, C.terra, 1);
+
+    // Bouncing antibiotic capsules kept strictly on left/top/right arc (never touching bottom caption!)
+    const bounceAngles = [-2.75, -1.95, -1.15, -0.35];
+    for (let i = 0; i < 4; i++) {
+      const cyc = (t * 0.55 + i * 0.25) % 1;
+      const approach = cyc < 0.5 ? cyc * 2 : (1 - cyc) * 2;
+      const baseAng = bounceAngles[i];
+      const dist = lerp(235, 134, easeOutCubic(approach));
+      const px = vx + Math.cos(baseAng) * dist;
+      const py = vy + Math.sin(baseAng) * dist * 0.78;
+      ctx.save();
+      ctx.translate(px, py); ctx.rotate(baseAng + (cyc > 0.5 ? 1.3 : 0));
+      roundRect(-22, -9, 22, 18, 9); ctx.fillStyle = C.slate; ctx.fill();
+      roundRect(0, -9, 22, 18, 9); ctx.fillStyle = C.amber; ctx.fill();
+      ctx.restore();
+    }
+
+    // Crisp crimson X badge at top-right of virus
+    if (impactProg > 0.2) {
+      ctx.save();
+      ctx.globalAlpha = smoothstep(0.2, 0.7, impactProg);
+      ctx.beginPath(); ctx.arc(vx + 126, vy - 82, 34, 0, Math.PI * 2);
+      ctx.fillStyle = C.terra; ctx.fill();
+      ctx.strokeStyle = C.white; ctx.lineWidth = 6; ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(vx + 113, vy - 95); ctx.lineTo(vx + 139, vy - 69);
+      ctx.moveTo(vx + 139, vy - 95); ctx.lineTo(vx + 113, vy - 69);
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    ctx.font = '700 20px BeVietnamPro, sans-serif'; ctx.fillStyle = C.ink;
+    ctx.textAlign = 'center'; ctx.fillText('Không thành tế bào · Không có đích bám cho kháng sinh', vx, 666);
+
+    drawWrappedText(
+      'Tự uống kháng sinh trị cúm không giúp nhanh khỏi, mà còn tiêu diệt lợi khuẩn đường ruột & gây kháng thuốc.',
+      1024, 742, 778, 30, '400 21px BeVietnamPro, sans-serif', C.inkMid
+    );
+    ctx.restore();
+
+    // BOTTOM SAFETY REMINDER BAR
+    drawCard(84, 874, 1752, 96, 20, C.amberLight, C.amber, false);
+    ctx.save();
+    ctx.font = '700 22px BeVietnamPro, sans-serif'; ctx.fillStyle = C.ink;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('Chỉ dùng kháng sinh khi bác sĩ khám xác định có bội nhiễm vi khuẩn kèm theo.', W / 2, 922);
+    ctx.restore();
+
+    drawSourceFoot('Nguồn: Trung tâm Kiểm soát Bệnh tật Hoa Kỳ (CDC · Antibiotic Do’s & Don’ts)');
+  }
+
+  // =========================================================================
+  // M08 — 4 TRỤ CỘT KHOA HỌC TIẾP SỨC HỆ MIỄN DỊCH (201.68 -> 229.68s)
+  // =========================================================================
+  function renderM08(t, dur) {
+    drawPaperBackdrop(t, C.sage);
+    drawHeader('CHƯƠNG 5 · 4 TRỤ CỘT KHOA HỌC', 'Tiếp Sức Hệ Miễn Dịch Đúng Cách Trong 24 Giờ', 'GIỜ 20 – GIỜ 24', C.sage);
+
+    const pillars = [
+      {
+        num: '01', unlock: 0.4, color: C.slate, bg: C.slateLight,
+        title: 'NGỦ ĐỦ 7 – 8 GIỜ',
+        metric: 'Tối ưu Tế bào T',
+        desc: 'Giấc ngủ sâu giảm hormone căng thẳng, tăng độ bám đích & trí nhớ miễn dịch.',
+        icon: 'moon'
+      },
+      {
+        num: '02', unlock: 6.5, color: C.sage, bg: C.sageLight,
+        title: 'ẤM MŨI · ẨM 40–60%',
+        metric: 'Giữ trọn hỏa lực EVs',
+        desc: 'Giữ ấm cổ mũi, rửa nước muối sinh lý giúp tránh tụt 42% túi bảo vệ đường thở.',
+        icon: 'mist'
+      },
+      {
+        num: '03', unlock: 13.0, color: C.amber, bg: C.amberLight,
+        title: 'UỐNG ĐỦ NƯỚC ẤM',
+        metric: 'Mượt băng chuyền nhầy',
+        desc: 'Giữ lớp chất nhầy loãng mượt để rừng lông chuyển quét sạch mầm bệnh ra ngoài.',
+        icon: 'cup'
+      },
+      {
+        num: '04', unlock: 19.5, color: C.terra, bg: C.terraLight,
+        title: 'VẮC-XIN CÚM MÙA',
+        metric: 'Tập dượt trước mùa đông',
+        desc: 'Gửi sẵn “hồ sơ truy nã” chủng virus năm nay để Tuyến 3 phản công ngay lập tức.',
+        icon: 'shield'
+      }
+    ];
+
+    const cardW = 414, gap = 32, startX = 84;
+    pillars.forEach((p, i) => {
+      const x = startX + i * (cardW + gap);
+      const prog = easeOutCubic(clamp((t - p.unlock) / 1.3, 0, 1));
+      const slideY = lerp(36, 0, prog);
+      const isFocused = (i < 3 ? (t >= p.unlock && t < pillars[i + 1].unlock) : (t >= p.unlock));
+
+      ctx.save();
+      ctx.globalAlpha = 0.22 + 0.78 * prog;
+      drawCard(x, 226 + slideY, cardW, 710, 26, isFocused ? C.white : C.card, isFocused ? p.color : C.border, true);
+
+      // Top colored header strip inside card
+      roundRect(x + 22, 248 + slideY, 76, 42, 21);
+      ctx.fillStyle = p.color; ctx.fill();
+      ctx.font = '800 22px BeVietnamPro, sans-serif'; ctx.fillStyle = C.white;
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText(p.num, x + 60, 270 + slideY);
+
+      // Animated Editorial Vector Icon Stage (cx = x + cardW/2, cy = 420 + slideY)
+      const ix = x + cardW / 2, iy = 420 + slideY;
+      ctx.beginPath(); ctx.arc(ix, iy, 92, 0, Math.PI * 2);
+      ctx.fillStyle = p.bg; ctx.fill();
+
+      if (p.icon === 'moon') {
+        // Crescent moon + gentle breathing stars
+        ctx.save();
+        ctx.translate(ix, iy);
+        ctx.rotate(Math.sin(t * 1.4) * 0.08);
+        ctx.fillStyle = p.color;
+        ctx.beginPath(); ctx.arc(0, 0, 44, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = p.bg;
+        ctx.beginPath(); ctx.arc(18, -10, 38, 0, Math.PI * 2); ctx.fill();
+        // Twinkling Z/stars
+        ctx.fillStyle = C.amber;
+        ctx.beginPath(); ctx.arc(34, -26 + Math.sin(t * 3) * 4, 6, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(46, 4 + Math.cos(t * 2.5) * 4, 4.5, 0, Math.PI * 2); ctx.fill();
+        ctx.restore();
+      } else if (p.icon === 'mist') {
+        // Gentle rising humidity waves + thermometer icon
+        ctx.save();
+        ctx.strokeStyle = p.color; ctx.lineWidth = 5; ctx.lineCap = 'round';
+        for (let w = -1; w <= 1; w++) {
+          ctx.beginPath();
+          for (let s = 0; s <= 40; s += 4) {
+            const wx = ix + w * 28 + Math.sin(s * 0.14 - t * 4 + w) * 7;
+            const wy = iy + 36 - s * 1.8;
+            if (s === 0) ctx.moveTo(wx, wy); else ctx.lineTo(wx, wy);
+          }
+          ctx.stroke();
+        }
+        ctx.restore();
+      } else if (p.icon === 'cup') {
+        // Warm mug + rising aromatic steam wisps
+        ctx.save();
+        roundRect(ix - 34, iy - 6, 62, 54, 12); ctx.fillStyle = p.color; ctx.fill();
+        ctx.strokeStyle = p.color; ctx.lineWidth = 7;
+        ctx.beginPath(); ctx.arc(ix + 28, iy + 20, 15, -Math.PI / 2, Math.PI / 2); ctx.stroke();
+        ctx.lineWidth = 4; ctx.lineCap = 'round';
+        for (let s = -1; s <= 1; s++) {
+          const sx = ix - 4 + s * 16;
+          ctx.beginPath();
+          ctx.moveTo(sx, iy - 16);
+          ctx.quadraticCurveTo(sx + Math.sin(t * 3.5 + s) * 10, iy - 34, sx, iy - 52);
+          ctx.stroke();
+        }
+        ctx.restore();
+      } else if (p.icon === 'shield') {
+        // Protective shield + golden Y-antibody inside
+        ctx.save();
+        ctx.translate(ix, iy);
+        const sp = 1 + 0.03 * Math.sin(t * 3.2);
+        ctx.scale(sp, sp);
+        ctx.beginPath();
+        ctx.moveTo(0, -52); ctx.lineTo(44, -34); ctx.lineTo(38, 16);
+        ctx.quadraticCurveTo(0, 54, 0, 56);
+        ctx.quadraticCurveTo(0, 54, -38, 16); ctx.lineTo(-44, -34); ctx.closePath();
+        ctx.fillStyle = p.color; ctx.fill();
+        drawAntibody(0, 2, 24, 0, '#FFE4A8', 1);
+        ctx.restore();
+      }
+
+      // Title
+      ctx.font = '800 26px BeVietnamPro, sans-serif'; ctx.fillStyle = C.ink;
+      ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+      ctx.fillText(p.title, ix, 544 + slideY);
+
+      // Metric Pill
+      roundRect(x + 36, 594 + slideY, cardW - 72, 42, 21);
+      ctx.fillStyle = p.bg; ctx.fill();
+      ctx.font = '700 19px BeVietnamPro, sans-serif'; ctx.fillStyle = p.color;
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText(p.metric, ix, 616 + slideY);
+
+      // Description
+      drawWrappedText(p.desc, x + 30, 664 + slideY, cardW - 60, 32, '400 21px BeVietnamPro, sans-serif', C.inkMid, 'left');
+
+      // Progress bar at bottom of each card
+      roundRect(x + 30, 888 + slideY, cardW - 60, 12, 6);
+      ctx.fillStyle = p.bg; ctx.fill();
+      roundRect(x + 30, 888 + slideY, (cardW - 60) * prog, 12, 6);
+      ctx.fillStyle = p.color; ctx.fill();
+
+      ctx.restore();
+    });
+
+    drawSourceFoot('Tổng hợp khuyến nghị sinh học dự phòng · Không thay thế tư vấn y khoa');
+  }
+
+  // =========================================================================
+  // MASTER VIRTUAL REEL DISPATCHER (9 SEGMENTS = 229.68s TOTAL @ 30fps)
+  // =========================================================================
+  const SEGMENTS = [
+    { id: 'M01', start: 0.00,   dur: 24.00, fn: renderM01 },
+    { id: 'M02', start: 24.00,  dur: 25.00, fn: renderM02 },
+    { id: 'M03', start: 49.00,  dur: 25.86, fn: renderM03 },
+    { id: 'M04', start: 74.86,  dur: 27.00, fn: renderM04 },
+    { id: 'M05', start: 101.86, dur: 28.00, fn: renderM05 },
+    { id: 'M06a', start: 129.86, dur: 26.00, fn: renderM06a },
+    { id: 'M06b', start: 155.86, dur: 23.00, fn: renderM06b },
+    { id: 'M07', start: 178.86, dur: 22.82, fn: renderM07 },
+    { id: 'M08', start: 201.68, dur: 28.00, fn: renderM08 },
+  ];
+
+  // 100% Synchronous V12.3 Zero-Jitter renderFrame(tSec)
+  window.renderFrame = function (tSec) {
+    const t = Math.max(0, Number(tSec) || 0);
+    let seg = SEGMENTS[SEGMENTS.length - 1];
+    for (let i = 0; i < SEGMENTS.length; i++) {
+      if (t < SEGMENTS[i].start + SEGMENTS[i].dur) {
+        seg = SEGMENTS[i];
+        break;
+      }
+    }
+    const localT = clamp(t - seg.start, 0, seg.dur);
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.globalAlpha = 1;
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'alphabetic';
+    ctx.setLineDash([]);
+    ctx.clearRect(0, 0, W, H);
+    seg.fn(localT, seg.dur);
+    return true;
+  };
+
+  // Render initial frame 0 once ready
+  window.__V10_READY.then(() => { window.renderFrame(0); });
+})();
+</script>
+</body>
+</html>

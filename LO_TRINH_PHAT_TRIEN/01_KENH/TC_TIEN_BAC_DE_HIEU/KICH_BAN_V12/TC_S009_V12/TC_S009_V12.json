@@ -1,0 +1,90 @@
+{
+  "episode": "TC_S009",
+  "channel": "TC",
+  "format": "short",
+  "version": "12.2",
+  "voice_gender": "male",
+  "voice_name": "Puck",
+  "style_preset": "CLEAN_REAL_FOOTAGE_V12_2",
+  "yellow_hook_card": [
+    "3 BẪY LỪA ĐẢO",
+    "CUỐI NĂM 2026!"
+  ],
+  "title_options": [
+    "3 chiêu lừa đảo quét sạch tài khoản cuối năm: 10 giây tránh bẫy!",
+    "Đừng nghe cuộc gọi 'shipper' này dịp Tết kẻo bay sạch tiền!",
+    "Cảnh báo 3 bẫy mất tiền cuối năm: Nhớ ngay quy tắc 3 KHÔNG!"
+  ],
+  "title_selected": "3 chiêu lừa đảo quét sạch tài khoản cuối năm: 10 giây tránh bẫy!",
+  "ending_type": "Mic-Drop Punchline",
+  "edit_archetype": 4,
+  "bgm_tone": "serious",
+  "lead_in_s": 0.14,
+  "lines": [
+    {
+      "scene_id": "B01",
+      "paragraph": 1,
+      "beat_type": "HOOK",
+      "text_display": "Cuối năm đặt cả chục đơn hàng online — đúng lúc bạn đang vội, một cuộc gọi báo giao hàng có thể khiến tài khoản bốc hơi sạch sẽ!",
+      "text_tts": "Cuối năm đặt cả chục đơn hàng on lai, đúng lúc bạn đang vội, một cuộc gọi báo giao hàng có thể khiến tài khoản bốc hơi sạch sẽ!"
+    },
+    {
+      "scene_id": "B02",
+      "paragraph": 1,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "Khoan tin vội dù họ đọc vanh vách đúng tên, đúng địa chỉ nhà bạn — vì đây là bẫy đang quét mạnh nhất dịp cuối năm!",
+      "text_tts": "Khoan tin vội dù họ đọc vanh vách đúng tên, đúng địa chỉ nhà bạn, vì đây là bẫy đang quét mạnh nhất dịp cuối năm!"
+    },
+    {
+      "scene_id": "B03",
+      "paragraph": 1,
+      "beat_type": "SETUP",
+      "text_display": "Chiêu đầu tiên là giả shipper: họ báo chuyển nhầm tài khoản hội viên, rồi gửi đường link bảo bấm vào hủy để cài mã độc chiếm quyền điện thoại.",
+      "text_tts": "Chiêu đầu tiên là giả síp pơ: họ báo chuyển nhầm tài khoản hội viên, rồi gửi đường linh bảo bấm vào hủy để cài mã độc chiếm quyền điện thoại."
+    },
+    {
+      "scene_id": "B04",
+      "paragraph": 2,
+      "beat_type": "EXPLAIN",
+      "text_display": "Chưa hết đâu — chiêu tiếp theo là giả điện lực dọa cắt điện, hoặc giả cán bộ thuế gọi hỗ trợ hoàn thuế Tết rồi dụ bạn cài file lạ ngoài kho ứng dụng.",
+      "text_tts": "Chưa hết đâu, chiêu tiếp theo là giả điện lực dọa cắt điện, hoặc giả cán bộ thuế gọi hỗ trợ hoàn thuế Tết, rồi dụ bạn cài phai lạ ngoài kho ứng dụng."
+    },
+    {
+      "scene_id": "B05",
+      "paragraph": 2,
+      "beat_type": "DATA_BOMB",
+      "text_display": "Nhưng nguy hiểm hơn nữa là chiêu gọi video giả mặt người thân bằng AI — hình hơi giật vài giây rồi nhắn mượn tiền gấp!",
+      "text_tts": "Nhưng nguy hiểm hơn nữa là chiêu gọi vi đê ô giả mặt người thân bằng ây ai, hình hơi giật vài giây rồi nhắn mượn tiền gấp!"
+    },
+    {
+      "scene_id": "B06",
+      "paragraph": 2,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "Muốn tránh sạch cả ba bẫy này, bạn chỉ cần nhớ đúng quy tắc ba không trong mười giây.",
+      "text_tts": "Muốn tránh sạch cả ba bẫy này, bạn chỉ cần nhớ đúng quy tắc ba không trong mười giây."
+    },
+    {
+      "scene_id": "B07",
+      "paragraph": 3,
+      "beat_type": "ACTION",
+      "text_display": "Không bấm link lạ tải file APK, không đọc mã OTP hay quét khuôn mặt qua điện thoại.",
+      "text_tts": "Không bấm linh lạ tải phai a pê ca, không đọc mã ô tê pê, hay quét khuôn mặt qua điện thoại."
+    },
+    {
+      "scene_id": "B08",
+      "paragraph": 3,
+      "beat_type": "PAYOFF",
+      "text_display": "Và thấy người thân hỏi vay tiền gấp, hãy tắt máy, gọi lại thẳng số di động thường để xác minh.",
+      "text_tts": "Và thấy người thân hỏi vay tiền gấp, hãy tắt máy, gọi lại thẳng số di động thường để xác minh."
+    },
+    {
+      "scene_id": "B09",
+      "paragraph": 3,
+      "beat_type": "ENDING",
+      "text_display": "Giữ chắc ba điều này là kẻ gian hết cửa — nhớ gửi ngay cho bố mẹ trước cao điểm sắm Tết nhé!",
+      "text_tts": "Giữ chắc ba điều này là kẻ gian hết cửa, nhớ gửi ngay cho bố mẹ trước cao điểm sắm Tết nhé!"
+    }
+  ]
+}

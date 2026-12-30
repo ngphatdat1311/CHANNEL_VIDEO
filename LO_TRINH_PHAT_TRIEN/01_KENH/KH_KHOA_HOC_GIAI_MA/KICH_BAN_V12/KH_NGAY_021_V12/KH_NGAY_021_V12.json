@@ -1,0 +1,127 @@
+{
+  "episode_id": "KH_NGAY_021_V12",
+  "channel": "KH",
+  "format": "SHORT",
+  "version": "V12.0",
+  "edit_archetype": 1,
+  "edit_archetype_name": "Fast-Flash Myth-Bust (3-Shot Flash 0.45s -> Freeze Punch -> Photoreal X-Ray Cutaway)",
+  "ending_type": "IDENTITY_SPLIT",
+  "title_vi": "Lửa pin xe điện: sao hắt nước lại càng bùng dữ?!",
+  "bgm_track": "bgm_tech_newer_wave.mp3",
+  "voice": {
+    "engine": "gemini-3.1-flash-tts-preview",
+    "voice_name": "Orus",
+    "mode": "paragraph",
+    "target_wps": "4.20-4.45"
+  },
+  "lines": [
+    {
+      "id": "B01",
+      "paragraph": 1,
+      "beat_type": "HOOK_3SHOT_FLASH",
+      "bgm_cut": false,
+      "text_display": "Xe máy điện sạc qua đêm bốc khói trắng, phản xạ đầu tiên là hắt xô nước — nhưng với pin lithium, dập vậy lửa không hề tắt!",
+      "text_tts": "Xe máy điện sạc qua đêm bốc khói trắng, phản xạ đầu tiên là hắt xô nước — nhưng với pin li-thi-um, dập vậy lửa không hề tắt!",
+      "side_note": "cứ tưởng tạt xô nước là xong chuyện!",
+      "emoji_sticker": "kh_sai_lam_kinh_dien",
+      "meme": "—",
+      "transition_out": "txWhipPanMotionBlur('left')"
+    },
+    {
+      "id": "B02",
+      "paragraph": 1,
+      "beat_type": "FREEZE_PUNCH",
+      "bgm_cut": true,
+      "text_display": "Thậm chí vừa tắt ngoài vỏ, vài tiếng sau nó lại tự bùng lên dữ dội hơn! Vì sao nước lại chịu thua trước khối pin này?",
+      "text_tts": "Thậm chí vừa tắt ngoài vỏ, vài tiếng sau nó lại tự bùng lên dữ dội hơn! Vì sao nước lại chịu thua trước khối pin này?",
+      "side_note": "tắt mặt ngoài chứ trong ruột vẫn cháy rần rần!",
+      "emoji_sticker": "e3d_red_exclamation",
+      "meme": "meme_thinking_hm",
+      "transition_out": "txZoomThrough"
+    },
+    {
+      "id": "B03",
+      "paragraph": 2,
+      "beat_type": "ELI5_ANALOGY",
+      "bgm_cut": false,
+      "text_display": "Hãy hình dung pack pin dưới gầm xe như hộp thép chứa hàng trăm que diêm, mà mỗi que lại mang sẵn bình oxy riêng!",
+      "text_tts": "Hãy hình dung pắc pin dưới gầm xe như hộp thép chứa hàng trăm que diêm, mà mỗi que lại mang sẵn bình ô-xy riêng!",
+      "side_note": "tự cấp dưỡng khí ngay trong ruột luôn!",
+      "emoji_sticker": "kh_goc_nhin_xray",
+      "meme": "—",
+      "transition_out": "txXRayPeelReveal('diagonal')"
+    },
+    {
+      "id": "B04",
+      "paragraph": 2,
+      "beat_type": "MODEL_1_SEPARATOR",
+      "bgm_cut": false,
+      "text_display": "Bên trong từng cell pin, hai cực âm dương chỉ cách nhau lớp màng nhựa mỏng 0,02 mi-li-mét — mỏng hơn cả sợi tóc!",
+      "text_tts": "Bên trong từng seo pin, hai cực âm dương chỉ cách nhau lớp màng nhựa mỏng không phẩy không hai mi-li-mét — mỏng hơn cả sợi tóc!",
+      "side_note": "mỏng 0,02 mm mà gánh cả dòng điện lớn!",
+      "emoji_sticker": "e3d_test_tube",
+      "meme": "—",
+      "transition_out": "txTactileSlidePush('left')"
+    },
+    {
+      "id": "B05",
+      "paragraph": 3,
+      "beat_type": "MODEL_2_RUNAWAY",
+      "bgm_cut": true,
+      "text_display": "Khi sạc lỗi đẩy nhiệt qua 130 độ, màng này chảy tan gây đoản mạch. Tới 200 độ, cực dương tự nhả khí oxy ngay trong lõi!",
+      "text_tts": "Khi sạc lỗi đẩy nhiệt qua 130 độ, màng này chảy tan gây đoản mạch. Tới 200 độ, cực dương tự nhả khí ô-xy ngay trong lõi!",
+      "side_note": "đúng lúc nhiệt vọt 800 độ C luôn!",
+      "emoji_sticker": "kh_bay_nhiet_do",
+      "meme": "—",
+      "transition_out": "txZoomThrough"
+    },
+    {
+      "id": "B06",
+      "paragraph": 3,
+      "beat_type": "MODEL_2_DOMINO",
+      "bgm_cut": false,
+      "text_display": "Nhiệt vọt thẳng lên 800 độ C, kéo hàng chục cell bên cạnh phát nổ theo kiểu domino — gọi là thoát nhiệt dây chuyền!",
+      "text_tts": "Nhiệt vọt thẳng lên 800 độ Xê, kéo hàng chục seo bên cạnh phát nổ theo kiểu đô-mi-nô — gọi là thoát nhiệt dây chuyền!",
+      "side_note": "một viên gục là kéo cả cụm đi theo!",
+      "emoji_sticker": "kh_phat_no_nang_luong",
+      "meme": "meme_mind_blown",
+      "transition_out": "txWhipPanMotionBlur('right')"
+    },
+    {
+      "id": "B07",
+      "paragraph": 4,
+      "beat_type": "MODEL_3_WATER_MYTH",
+      "bgm_cut": true,
+      "text_display": "Cộng thêm vỏ pin chống nước kín mít, một xô nước hắt ngoài chỉ trượt qua vỏ thép, không thể rút cạn nhiệt ở lõi nên rất dễ tái cháy!",
+      "text_tts": "Cộng thêm vỏ pin chống nước kín mít, một xô nước hắt ngoài chỉ trượt qua vỏ thép, không thể rút cạn nhiệt ở lõi nên rất dễ tái cháy!",
+      "side_note": "lính cứu hỏa phải phun hàng nghìn lít mới hạ nổi!",
+      "emoji_sticker": "kh_su_that_ngo_ngang",
+      "meme": "—",
+      "transition_out": "txTactileSlidePush('up')"
+    },
+    {
+      "id": "B08",
+      "paragraph": 4,
+      "beat_type": "PRACTICAL_SAFETY",
+      "bgm_cut": false,
+      "text_display": "Bởi vậy, đừng bao giờ sạc xe qua đêm ở cửa ra vào nhà ống — vừa đi về hãy chờ pin nguội 20 phút rồi mới cắm sạc chính hãng!",
+      "text_tts": "Bởi vậy, đừng bao giờ sạc xe qua đêm ở cửa ra vào nhà ống — vừa đi về hãy chờ pin nguội 20 phút rồi mới cắm sạc chính hãng!",
+      "side_note": "20 phút chờ nguội cứu cả nhà luôn đó!",
+      "emoji_sticker": "e3d_stopwatch",
+      "meme": "—",
+      "transition_out": "hard_cut"
+    },
+    {
+      "id": "B09",
+      "paragraph": 4,
+      "beat_type": "ENDING_IDENTITY_SPLIT",
+      "bgm_cut": false,
+      "text_display": "Còn nhà bạn: phe sạc ban ngày đầy là rút, hay vẫn liều cắm xuyên đêm ngoài phòng khách?",
+      "text_tts": "Còn nhà bạn: phe sạc ban ngày đầy là rút, hay vẫn liều cắm xuyên đêm ngoài phòng khách?",
+      "side_note": "phe nào nói thật nha!",
+      "emoji_sticker": "—",
+      "meme": "—",
+      "transition_out": "clean_end"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": "12.0-V3",
+  "channel_code": "TN",
+  "name_vi": "Tin Rõ Mỗi Ngày",
+  "name_en": "News in Context",
+  "monetization_track": "YPP",
+  "sdk_family": "ARCHIVAL_DOC",
+  "studio_identity": "Documentary Map & Real-Footage CapCut Breakdown",
+  "voice_profile": {
+    "primary_engine": "gemini",
+    "gemini_voice": "Iapetus",
+    "gemini_acting_vi": "Giọng nam chững chạc, rõ ràng và sắc gọn kiểu nhà báo điều tra kể chuyện (~4.1–4.5 từ/giây): dẫn dắt từng mắt xích nguyên nhân – hệ quả có đầu có đuôi cực kỳ dễ hiểu, nhấn mạnh đúng điểm chạm ví tiền, không đọc chậm hay khô như phát thanh viên.",
+    "vieneu_preset": "Minh Đức",
+    "vieneu_ref_audio": "02_HE_THONG/config/v9_voice_refs/TN_ref.wav",
+    "vieneu_temp": 0.52,
+    "gender": "male",
+    "tts_mode": "paragraph",
+    "fallback_engine": "vieneu"
+  },
+  "audio_mix_v12": {
+    "family": "ARCHIVAL_DOC",
+    "mood": "Sharp modern documentary newsroom underscore",
+    "bgm_db": -17.2,
+    "bgm_eq_cut_hz": 2300,
+    "bgm_eq_cut_db": -3.2,
+    "sc_threshold": 0.042,
+    "sc_ratio": 1.55,
+    "sc_attack_ms": 30,
+    "sc_release_ms": 390,
+    "subtitle_highlight_hex": "#FDE047"
+  },
+  "color_system": {
+    "bg": "#F5F4F0",
+    "coded_model_bg_daylight": "#F5F4F0",
+    "surface": "#E7E5DF",
+    "ink": "#111827",
+    "primary": "#B45309",
+    "accent": "#DC2626"
+  },
+  "paths": {
+    "shared_engine_root": "../../02_HE_THONG",
+    "constitution": "../../02_HE_THONG/rules/V12_MASTER_CONSTITUTION.md",
+    "roadmap_master_json": "../../02_HE_THONG/roadmap/08_TN_500.json",
+    "cooldown_state_file": "../../02_HE_THONG/state_per_channel/cooldown_TN.json",
+    "dam_sqlite": "../../02_HE_THONG/state_per_channel/asset_dam_v12.sqlite",
+    "upload_delivery_dir": "SAN_PHAM_DANG",
+    "technical_vault_dir": "../../04_LUU_TRU/HO_SO_KY_THUAT/TN",
+    "learning_dir": "HOC_TAP"
+  },
+  "delivery_policy": {
+    "upload_dir_files": [
+      "video.mp4",
+      "thumbnail.png (or thumbnail_A/B/C.png for Long)",
+      "noi_dung_dang.txt"
+    ],
+    "safe_to_delete_after_upload": true,
+    "technical_vault_preserves_copyright_forever": true
+  }
+}

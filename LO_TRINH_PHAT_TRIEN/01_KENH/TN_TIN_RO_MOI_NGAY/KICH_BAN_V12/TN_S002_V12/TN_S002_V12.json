@@ -1,0 +1,90 @@
+{
+  "episode": "TN_S002",
+  "channel": "TN",
+  "format": "short",
+  "version": "12.2",
+  "voice_gender": "male",
+  "voice_name": "Puck",
+  "style_preset": "CLEAN_REAL_FOOTAGE_V12_2",
+  "cut_off_date": "20/12/2026",
+  "yellow_hook_card": [
+    "TOP 20 THƯƠNG MẠI",
+    "SAO CHỌN VIỆT NAM?"
+  ],
+  "title_options": [
+    "Vì sao cả thế giới đổ dồn tìm nguồn hàng từ Việt Nam?",
+    "Vượt mốc 1.000 tỷ USD: Vị thế mới của Việt Nam năm 2026!",
+    "3 lý do hàng Việt bứt phá Top 20 thương mại toàn cầu!"
+  ],
+  "title_selected": "Vì sao cả thế giới đổ dồn tìm nguồn hàng từ Việt Nam?",
+  "ending_type": "Mic-Drop Punchline",
+  "edit_archetype": 5,
+  "bgm_tone": "neutral",
+  "lead_in_s": 0.14,
+  "lines": [
+    {
+      "scene_id": "B01",
+      "paragraph": 1,
+      "beat_type": "HOOK",
+      "text_display": "Từ điện thoại trên tay bạn, đôi giày chạy bộ tới ly cà phê sáng — vì sao cả thế giới đổ dồn tìm nguồn hàng từ Việt Nam?",
+      "text_tts": "Từ điện thoại trên tay bạn, đôi giày chạy bộ tới ly cà phê sáng, vì sao cả thế giới đổ dồn tìm nguồn hàng từ Việt Nam?"
+    },
+    {
+      "scene_id": "B02",
+      "paragraph": 1,
+      "beat_type": "DATA_BOMB",
+      "text_display": "Cuối năm 2026, tổng kim ngạch xuất nhập khẩu Việt Nam đã vượt mốc 1.000 tỷ USD, vững vàng trong top 20 thương mại toàn cầu.",
+      "text_tts": "Cuối năm hai không hai sáu, tổng kim ngạch xuất nhập khẩu Việt Nam đã vượt mốc một nghìn tỷ đô la, vững vàng trong tóp hai mươi thương mại toàn cầu."
+    },
+    {
+      "scene_id": "B03",
+      "paragraph": 1,
+      "beat_type": "SETUP",
+      "text_display": "Không phải ngẫu nhiên đâu — lợi thế đầu tiên nằm ngay trên bản đồ: đường bờ biển dài, kề sát tuyến hàng hải nhộn nhịp nhất Biển Đông.",
+      "text_tts": "Không phải ngẫu nhiên đâu, lợi thế đầu tiên nằm ngay trên bản đồ: đường bờ biển dài, kề sát tuyến hàng hải nhộn nhịp nhất Biển Đông."
+    },
+    {
+      "scene_id": "B04",
+      "paragraph": 2,
+      "beat_type": "EXPLAIN",
+      "text_display": "Tiếp theo là mạng lưới 18 hiệp định thương mại tự do, từ châu Âu tới Thái Bình Dương, giúp hàng Việt hưởng thuế cực thấp.",
+      "text_tts": "Tiếp theo là mạng lưới mười tám hiệp định thương mại tự do, từ châu Âu tới Thái Bình Dương, giúp hàng Việt hưởng thuế cực thấp."
+    },
+    {
+      "scene_id": "B05",
+      "paragraph": 2,
+      "beat_type": "EXPLAIN",
+      "text_display": "Cộng thêm lực lượng lao động trẻ đang nâng tay nghề nhanh chóng, từ lắp ráp điện tử đến chế biến nông sản xuất khẩu.",
+      "text_tts": "Cộng thêm lực lượng lao động trẻ đang nâng tay nghề nhanh chóng, từ lắp ráp điện tử đến chế biến nông sản xuất khẩu."
+    },
+    {
+      "scene_id": "B06",
+      "paragraph": 2,
+      "beat_type": "TWIST",
+      "bgm_cut": true,
+      "text_display": "Nhưng khoan mừng vội — đằng sau con số nghìn tỷ USD ấy là một bài toán rất thật của giai đoạn 2026 đến 2030.",
+      "text_tts": "Nhưng khoan mừng vội, đằng sau con số nghìn tỷ đô la ấy là một bài toán rất thật của giai đoạn hai không hai sáu đến hai không ba mươi."
+    },
+    {
+      "scene_id": "B07",
+      "paragraph": 3,
+      "beat_type": "REHOOK",
+      "text_display": "Phần lớn linh kiện cốt lõi ngành điện tử vẫn phải nhập khẩu, nên giá trị thực giữ lại trong nước còn khá khiêm tốn.",
+      "text_tts": "Phần lớn linh kiện cốt lõi ngành điện tử vẫn phải nhập khẩu, nên giá trị thực giữ lại trong nước còn khá khiêm tốn."
+    },
+    {
+      "scene_id": "B08",
+      "paragraph": 3,
+      "beat_type": "ACTION",
+      "text_display": "Muốn bật lên tầng cao hơn, doanh nghiệp Việt buộc phải tăng tỷ lệ nội địa hóa, làm chủ thiết kế, công nghệ và thương hiệu riêng.",
+      "text_tts": "Muốn bật lên tầng cao hơn, doanh nghiệp Việt buộc phải tăng tỷ lệ nội địa hóa, làm chủ thiết kế, công nghệ và thương hiệu riêng."
+    },
+    {
+      "scene_id": "B09",
+      "paragraph": 3,
+      "beat_type": "ENDING",
+      "text_display": "Công xưởng thế giới chỉ là bước đệm đầu tiên — làm chủ chuỗi giá trị mới là thứ quyết định tương lai ví tiền của chúng ta!",
+      "text_tts": "Công xưởng thế giới chỉ là bước đệm đầu tiên, làm chủ chuỗi giá trị mới là thứ quyết định tương lai ví tiền của chúng ta!"
+    }
+  ]
+}

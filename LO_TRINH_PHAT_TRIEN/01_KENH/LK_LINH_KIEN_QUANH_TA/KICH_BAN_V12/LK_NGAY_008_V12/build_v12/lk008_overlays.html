@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>LK_NGAY_008 — V12.2 Kinetic Subtitles & Hook Overlay</title>
+  <style>
+    @font-face {
+      font-family: 'BeVietnamPro';
+      src: url('../../../../../02_HE_THONG/fonts/BeVietnamPro-SemiBold.ttf') format('truetype');
+      font-weight: 600;
+    }
+    @font-face {
+      font-family: 'BeVietnamPro';
+      src: url('../../../../../02_HE_THONG/fonts/Lato-Heavy.ttf') format('truetype');
+      font-weight: 800;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+    canvas { display: block; width: 1080px; height: 1920px; background: transparent; }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <script src="../../../../../02_HE_THONG/tools/capcut_fx_engine_v10.js"></script>
+  <script>
+  (() => {
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d', { alpha: true });
+    const W = 1080, H = 1920;
+    const FX = window.CapCutV10;
+    const CUES = [{"index": 1, "start": 0.0, "end": 1.1, "text": "Không hề có con chip thông minh", "words": [{"w": "Không", "start": 0.0, "end": 0.26}, {"w": "hề", "start": 0.26, "end": 0.44}, {"w": "có", "start": 0.44, "end": 0.6}, {"w": "con", "start": 0.6, "end": 0.84}, {"w": "chip", "start": 0.84, "end": 1.0}, {"w": "thông", "start": 1.0, "end": 1.24}, {"w": "minh", "start": 1.24, "end": 1.42}]}, {"index": 2, "start": 1.11, "end": 1.83, "text": "nào,", "words": [{"w": "nào,", "start": 1.42, "end": 1.62}]}, {"index": 3, "start": 1.84, "end": 3.6, "text": "sao ấm siêu tốc biết nước sôi", "words": [{"w": "sao", "start": 1.84, "end": 2.0}, {"w": "ấm", "start": 2.0, "end": 2.3}, {"w": "siêu", "start": 2.3, "end": 2.56}, {"w": "tốc", "start": 2.56, "end": 2.74}, {"w": "biết", "start": 2.74, "end": 2.96}, {"w": "nước", "start": 3.38, "end": 3.58}, {"w": "sôi", "start": 3.58, "end": 3.78}]}, {"index": 4, "start": 3.61, "end": 4.33, "text": "100°C", "words": [{"w": "100°C", "start": 3.78, "end": 4.34}]}, {"index": 5, "start": 4.34, "end": 5.7, "text": "để tự bật tách ngắt điện?", "words": [{"w": "để", "start": 4.34, "end": 4.58}, {"w": "tự", "start": 4.58, "end": 4.8}, {"w": "bật", "start": 4.8, "end": 5.04}, {"w": "tách", "start": 5.04, "end": 5.26}, {"w": "ngắt", "start": 5.26, "end": 5.46}, {"w": "điện?", "start": 5.46, "end": 5.7}]}, {"index": 6, "start": 5.82, "end": 7.54, "text": "Nhiều người tưởng có cảm biến đắt", "words": [{"w": "Nhiều", "start": 5.82, "end": 5.94}, {"w": "người", "start": 5.94, "end": 6.1}, {"w": "tưởng", "start": 6.1, "end": 6.24}, {"w": "có", "start": 6.66, "end": 6.88}, {"w": "cảm", "start": 6.88, "end": 7.04}, {"w": "biến", "start": 7.04, "end": 7.28}, {"w": "đắt", "start": 7.62, "end": 7.82}]}, {"index": 7, "start": 7.55, "end": 8.27, "text": "tiền.", "words": [{"w": "tiền.", "start": 7.82, "end": 8.04}]}, {"index": 8, "start": 8.28, "end": 10.32, "text": "Sự thật là mẹo cơ khí siêu thông", "words": [{"w": "Sự", "start": 8.28, "end": 8.68}, {"w": "thật", "start": 8.68, "end": 8.88}, {"w": "là", "start": 8.88, "end": 9.06}, {"w": "mẹo", "start": 9.52, "end": 9.86}, {"w": "cơ", "start": 9.86, "end": 10.06}, {"w": "khí", "start": 10.06, "end": 10.26}, {"w": "siêu", "start": 10.26, "end": 10.48}, {"w": "thông", "start": 10.48, "end": 10.66}]}, {"index": 9, "start": 10.33, "end": 11.05, "text": "minh!", "words": [{"w": "minh!", "start": 10.66, "end": 10.84}]}, {"index": 10, "start": 11.06, "end": 13.25, "text": "Trong tay cầm giấu một ống rỗng", "words": [{"w": "Trong", "start": 11.06, "end": 11.24}, {"w": "tay", "start": 11.24, "end": 11.46}, {"w": "cầm", "start": 11.46, "end": 11.72}, {"w": "giấu", "start": 11.72, "end": 12.54}, {"w": "một", "start": 12.54, "end": 12.78}, {"w": "ống", "start": 12.78, "end": 12.98}, {"w": "rỗng", "start": 12.98, "end": 13.26}]}, {"index": 11, "start": 13.26, "end": 14.52, "text": "chạy dọc thẳng xuống đáy ấm.", "words": [{"w": "chạy", "start": 13.26, "end": 13.48}, {"w": "dọc", "start": 13.48, "end": 13.68}, {"w": "thẳng", "start": 13.68, "end": 13.9}, {"w": "xuống", "start": 13.9, "end": 14.14}, {"w": "đáy", "start": 14.14, "end": 14.28}, {"w": "ấm.", "start": 14.28, "end": 14.52}]}, {"index": 12, "start": 14.58, "end": 16.89, "text": "Khi nước sôi, hơi nóng 100°C", "words": [{"w": "Khi", "start": 14.58, "end": 14.68}, {"w": "nước", "start": 14.68, "end": 14.9}, {"w": "sôi,", "start": 14.9, "end": 15.12}, {"w": "hơi", "start": 15.78, "end": 15.9}, {"w": "nóng", "start": 16.08, "end": 16.3}, {"w": "100°C", "start": 16.3, "end": 16.9}]}, {"index": 13, "start": 16.9, "end": 18.68, "text": "bị ép chui thẳng qua ống này,", "words": [{"w": "bị", "start": 16.9, "end": 17.46}, {"w": "ép", "start": 17.46, "end": 17.62}, {"w": "chui", "start": 17.62, "end": 17.84}, {"w": "thẳng", "start": 17.84, "end": 18.12}, {"w": "qua", "start": 18.12, "end": 18.34}, {"w": "ống", "start": 18.34, "end": 18.48}, {"w": "này,", "start": 18.48, "end": 18.68}]}, {"index": 14, "start": 18.8, "end": 20.54, "text": "thổi vào đĩa kim loại bằng đồng", "words": [{"w": "thổi", "start": 18.8, "end": 18.92}, {"w": "vào", "start": 19.3, "end": 19.5}, {"w": "đĩa", "start": 19.74, "end": 19.94}, {"w": "kim", "start": 19.94, "end": 20.1}, {"w": "loại", "start": 20.1, "end": 20.32}, {"w": "bằng", "start": 20.54, "end": 20.78}, {"w": "đồng", "start": 20.78, "end": 20.94}]}, {"index": 15, "start": 20.55, "end": 21.27, "text": "xu.", "words": [{"w": "xu.", "start": 20.94, "end": 21.1}]}, {"index": 16, "start": 21.28, "end": 23.98, "text": "Khoan đã, miếng 2K tự gạt kiểu gì?", "words": [{"w": "Khoan", "start": 21.28, "end": 21.48}, {"w": "đã,", "start": 21.48, "end": 21.64}, {"w": "miếng", "start": 21.64, "end": 21.9}, {"w": "2K", "start": 21.9, "end": 23.3}, {"w": "tự", "start": 23.3, "end": 23.48}, {"w": "gạt", "start": 23.48, "end": 23.66}, {"w": "kiểu", "start": 23.66, "end": 23.84}, {"w": "gì?", "start": 23.84, "end": 23.98}]}, {"index": 17, "start": 24.08, "end": 25.39, "text": "Đó là đĩa lưỡng kim hai lớp", "words": [{"w": "Đó", "start": 24.08, "end": 24.14}, {"w": "là", "start": 24.14, "end": 24.28}, {"w": "đĩa", "start": 24.28, "end": 24.44}, {"w": "lưỡng", "start": 24.44, "end": 24.6}, {"w": "kim", "start": 24.6, "end": 24.8}, {"w": "hai", "start": 25.08, "end": 25.22}, {"w": "lớp", "start": 25.22, "end": 25.4}]}, {"index": 18, "start": 25.4, "end": 27.7, "text": "giãn nở khác nhau ép dính làm một.", "words": [{"w": "giãn", "start": 25.4, "end": 26.32}, {"w": "nở", "start": 26.32, "end": 26.48}, {"w": "khác", "start": 26.48, "end": 26.64}, {"w": "nhau", "start": 26.64, "end": 26.92}, {"w": "ép", "start": 27.04, "end": 27.14}, {"w": "dính", "start": 27.14, "end": 27.33}, {"w": "làm", "start": 27.33, "end": 27.48}, {"w": "một.", "start": 27.48, "end": 27.7}]}, {"index": 19, "start": 27.9, "end": 28.9, "text": "Tưởng tượng hai người nắm tay chạy", "words": [{"w": "Tưởng", "start": 27.9, "end": 28.08}, {"w": "tượng", "start": 28.08, "end": 28.3}, {"w": "hai", "start": 28.3, "end": 28.54}, {"w": "người", "start": 28.54, "end": 28.74}, {"w": "nắm", "start": 28.74, "end": 28.96}, {"w": "tay", "start": 28.96, "end": 29.12}, {"w": "chạy", "start": 29.12, "end": 29.32}]}, {"index": 20, "start": 28.91, "end": 29.63, "text": "đua.", "words": [{"w": "đua.", "start": 29.32, "end": 29.54}]}, {"index": 21, "start": 29.64, "end": 31.24, "text": "Gặp nóng 100°C, một lớp giãn nhanh", "words": [{"w": "Gặp", "start": 29.64, "end": 29.8}, {"w": "nóng", "start": 29.8, "end": 30.0}, {"w": "100°C,", "start": 30.0, "end": 30.58}, {"w": "một", "start": 30.76, "end": 30.86}, {"w": "lớp", "start": 30.86, "end": 31.1}, {"w": "giãn", "start": 31.1, "end": 31.54}, {"w": "nhanh", "start": 31.54, "end": 31.78}]}, {"index": 22, "start": 31.25, "end": 31.97, "text": "hơn", "words": [{"w": "hơn", "start": 31.78, "end": 31.98}]}, {"index": 23, "start": 31.98, "end": 33.08, "text": "khiến đĩa bật cong ngược tách một", "words": [{"w": "khiến", "start": 31.98, "end": 32.42}, {"w": "đĩa", "start": 32.42, "end": 32.58}, {"w": "bật", "start": 32.58, "end": 32.8}, {"w": "cong", "start": 32.8, "end": 33.0}, {"w": "ngược", "start": 33.0, "end": 33.22}, {"w": "tách", "start": 33.22, "end": 33.44}, {"w": "một", "start": 33.44, "end": 33.58}]}, {"index": 24, "start": 33.09, "end": 33.81, "text": "cái,", "words": [{"w": "cái,", "start": 33.58, "end": 33.82}]}, {"index": 25, "start": 33.82, "end": 35.4, "text": "gạt phăng công tắc ngắt điện!", "words": [{"w": "gạt", "start": 33.82, "end": 34.32}, {"w": "phăng", "start": 34.32, "end": 34.58}, {"w": "công", "start": 34.58, "end": 34.76}, {"w": "tắc", "start": 34.76, "end": 34.98}, {"w": "ngắt", "start": 34.98, "end": 35.14}, {"w": "điện!", "start": 35.14, "end": 35.4}]}, {"index": 26, "start": 35.48, "end": 38.24, "text": "Nhưng nhớ: mở nắp hoặc đổ quá đầy,", "words": [{"w": "Nhưng", "start": 35.48, "end": 35.62}, {"w": "nhớ:", "start": 35.62, "end": 35.86}, {"w": "mở", "start": 36.42, "end": 36.68}, {"w": "nắp", "start": 36.68, "end": 36.9}, {"w": "hoặc", "start": 36.9, "end": 37.24}, {"w": "đổ", "start": 37.24, "end": 37.42}, {"w": "quá", "start": 37.58, "end": 37.78}, {"w": "đầy,", "start": 38.02, "end": 38.24}]}, {"index": 27, "start": 38.28, "end": 39.14, "text": "hơi nước không chui xuống ống", "words": [{"w": "hơi", "start": 38.28, "end": 38.42}, {"w": "nước", "start": 38.42, "end": 38.62}, {"w": "không", "start": 38.82, "end": 39.04}, {"w": "chui", "start": 39.04, "end": 39.28}, {"w": "xuống", "start": 39.28, "end": 39.5}, {"w": "ống", "start": 39.5, "end": 39.62}]}, {"index": 28, "start": 39.15, "end": 39.87, "text": "được.", "words": [{"w": "được.", "start": 39.62, "end": 39.78}]}, {"index": 29, "start": 39.88, "end": 42.22, "text": "Ấm sôi mãi không ngắt, dễ cháy", "words": [{"w": "Ấm", "start": 39.88, "end": 40.02}, {"w": "sôi", "start": 40.18, "end": 40.42}, {"w": "mãi", "start": 40.42, "end": 40.68}, {"w": "không", "start": 40.68, "end": 40.88}, {"w": "ngắt,", "start": 40.88, "end": 41.08}, {"w": "dễ", "start": 42.02, "end": 42.22}, {"w": "cháy", "start": 42.22, "end": 42.42}]}, {"index": 30, "start": 42.23, "end": 42.95, "text": "cạn!", "words": [{"w": "cạn!", "start": 42.42, "end": 42.66}]}, {"index": 31, "start": 42.96, "end": 45.05, "text": "Chỉ cần đậy kín nắp, miếng 2K này", "words": [{"w": "Chỉ", "start": 42.96, "end": 43.14}, {"w": "cần", "start": 43.14, "end": 43.3}, {"w": "đậy", "start": 43.3, "end": 43.5}, {"w": "kín", "start": 43.5, "end": 43.72}, {"w": "nắp,", "start": 43.72, "end": 43.94}, {"w": "miếng", "start": 43.94, "end": 44.14}, {"w": "2K", "start": 44.14, "end": 44.88}, {"w": "này", "start": 44.88, "end": 45.06}]}, {"index": 32, "start": 45.06, "end": 46.32, "text": "chạy bền cả chục năm mà...", "words": [{"w": "chạy", "start": 45.06, "end": 45.34}, {"w": "bền", "start": 45.34, "end": 45.5}, {"w": "cả", "start": 45.5, "end": 45.72}, {"w": "chục", "start": 45.72, "end": 45.96}, {"w": "năm", "start": 45.96, "end": 46.12}, {"w": "mà...", "start": 46.12, "end": 46.32}]}];
+
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const easeOut = t => 1 - Math.pow(1 - clamp(t, 0, 1), 3);
+
+    const TAGS = [
+      { start: 3.7,  end: 5.7,  text: 'HƠI NƯỚC SÔI ĐÚNG 100°C', bg: '#DC2626', fg: '#FFFFFF', y: 230 },
+      { start: 5.9,  end: 10.9, text: 'KHÔNG CHIP · 100% CƠ KHÍ', bg: '#0F766E', fg: '#FFFFFF', y: 230 },
+      { start: 35.6, end: 42.8, text: 'ĐỪNG MỞ NẮP / ĐỔ QUÁ VẠCH MAX!', bg: '#DC2626', fg: '#FFFFFF', y: 230 },
+    ];
+
+    function drawTag(tSec) {
+      for (const tg of TAGS) {
+        if (tSec >= tg.start && tSec <= tg.end) {
+          const alpha = Math.min(easeOut((tSec - tg.start) / 0.18), easeOut((tg.end - tSec) / 0.18));
+          ctx.save();
+          ctx.globalAlpha = alpha;
+          ctx.font = '800 36px BeVietnamPro, sans-serif';
+          ctx.textBaseline = 'middle';
+          const tw = ctx.measureText(tg.text).width;
+          const bw = tw + 52, bh = 66;
+          const bx = W / 2 - bw / 2, by = tg.y - bh / 2;
+          ctx.fillStyle = 'rgba(0, 0, 0, 0.28)';
+          ctx.beginPath(); ctx.roundRect(bx, by + 5, bw, bh, 15); ctx.fill();
+          ctx.fillStyle = tg.bg;
+          ctx.beginPath(); ctx.roundRect(bx, by, bw, bh, 15); ctx.fill();
+          ctx.strokeStyle = '#FFFFFF';
+          ctx.lineWidth = 3;
+          ctx.stroke();
+          ctx.fillStyle = tg.fg;
+          ctx.textAlign = 'center';
+          ctx.fillText(tg.text, W / 2, tg.y + 1);
+          ctx.restore();
+          break;
+        }
+      }
+    }
+
+    window.renderFrame = function(tSec) {
+      ctx.clearRect(0, 0, W, H);
+      FX.drawYellowHookCard(ctx, ['BÊN TRONG ẤM SIÊU TỐC', 'CÔNG TẮC 2 NGHÌN!'], tSec, W, H, {
+        startSec: 0.0, endSec: 3.1, fontSize: 60, bgColor: '#FFD60A', textColor: '#0A0A0A'
+      });
+      drawTag(tSec);
+      let activeCue = null;
+      for (const c of CUES) {
+        if (tSec >= c.start - 0.02 && tSec <= c.end + 0.04) { activeCue = c; break; }
+      }
+      if (activeCue) {
+        FX.drawKineticSubtitleV12(ctx, activeCue, tSec, W, H, {
+          channel: 'LK', highlightColor: '#FFD60A', baseColor: '#FFFFFF',
+          spokenColor: '#FFFFFF', stripAlpha: 0.0, fontSize: 50, y: Math.round(H * 0.745),
+        });
+      }
+    };
+
+    window.__V10_READY = true;
+    window.renderFrame(0);
+  })();
+  </script>
+</body>
+</html>

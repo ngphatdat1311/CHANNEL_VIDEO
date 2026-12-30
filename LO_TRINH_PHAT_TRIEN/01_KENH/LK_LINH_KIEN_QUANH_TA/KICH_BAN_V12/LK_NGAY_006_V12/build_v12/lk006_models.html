@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>LK_NGAY_006 — V12.3 Photoreal X-Ray & Split-Screen Studio</title>
+  <style>
+    @font-face {
+      font-family: 'BeVietnamPro';
+      src: url('../../../../../02_HE_THONG/fonts/BeVietnamPro-SemiBold.ttf') format('truetype');
+      font-weight: 600;
+    }
+    @font-face {
+      font-family: 'BeVietnamPro';
+      src: url('../../../../../02_HE_THONG/fonts/Lato-Heavy.ttf') format('truetype');
+      font-weight: 800;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 1080px; height: 1920px; overflow: hidden; background: #F4F5F7; }
+    canvas { display: block; width: 1080px; height: 1920px; }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <script src="../../../../../02_HE_THONG/tools/capcut_fx_engine_v10.js"></script>
+  <script src="../../../../../02_HE_THONG/tools/photoreal_model_kit_v106.js"></script>
+  <script>
+  (() => {
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d', { alpha: false });
+    const W = 1080, H = 1920;
+    const FX = window.CapCutFX;
+    const PM = window.PhotoModelV106;
+
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, t) => a + (b - a) * clamp(t, 0, 1);
+    const easeOut = t => 1 - Math.pow(1 - clamp(t, 0, 1), 3);
+    const easeInOut = t => {
+      t = clamp(t, 0, 1);
+      return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    };
+
+    // Load real HD media
+    const ASSETS = {
+      psuGood: '../real_media/photo_01_psu_isolation_pcb.jpg',
+      pcbCheap: '../real_media/photo_02_sparse_cheap_pcb.jpg',
+      pcbGreen: '../real_media/photo_05_green_pcb_macro.jpg',
+      pcbSmd: '../real_media/photo_04_dense_smd_pcb.jpg',
+      usbCutout: '../real_media/cutout_usb_plug.png',
+    };
+    const imgs = {};
+
+    function loadImg(src) {
+      return new Promise((resolve) => {
+        const im = new Image();
+        im.onload = () => resolve(im);
+        im.onerror = () => resolve(null);
+        im.src = src;
+      });
+    }
+
+    // 2x supersampled offscreen matte studio plate (V12.3 Zero-Jitter Law)
+    let offscreenLabPlate = null;
+    function buildOffscreenLabPlate() {
+      const oc = document.createElement('canvas');
+      oc.width = W * 2;
+      oc.height = H * 2;
+      const g = oc.getContext('2d');
+      g.scale(2, 2);
+      // Clean sunlit daylight hardware studio matte (#F4F5F7 -> #E4E8EF, ZERO dark-navy AI theme)
+      const grad = g.createRadialGradient(W * 0.45, H * 0.34, 60, W * 0.5, H * 0.52, H * 0.85);
+      grad.addColorStop(0, '#FFFFFF');
+      grad.addColorStop(0.55, '#F4F5F7');
+      grad.addColorStop(1, '#E2E7EE');
+      g.fillStyle = grad;
+      g.fillRect(0, 0, W, H);
+
+      // Softly blended real PCB texture at very low opacity (authentic hardware studio feel)
+      if (imgs.psuGood) {
+        g.save();
+        g.globalAlpha = 0.08;
+        g.filter = 'blur(14px) saturate(0.75) brightness(1.18)';
+        drawCover(g, imgs.psuGood, 0, 0, W, H, 1.04);
+        g.restore();
+      }
+
+      // Subtle precision millimeter drafting ticks along outer margins (non-AI, editorial)
+      g.strokeStyle = 'rgba(30, 41, 59, 0.07)';
+      g.lineWidth = 1.5;
+      for (let y = 160; y <= H - 320; y += 40) {
+        const len = (y % 160 === 0) ? 20 : 10;
+        g.beginPath();
+        g.moveTo(28, y); g.lineTo(28 + len, y);
+        g.moveTo(W - 28, y); g.lineTo(W - 28 - len, y);
+        g.stroke();
+      }
+      offscreenLabPlate = oc;
+    }
+
+    function drawCover(g, img, x, y, w, h, zoom = 1.0, panX = 0, panY = 0) {
+      if (!img || !img.naturalWidth) return;
+      g.save();
+      g.beginPath();
+      g.rect(x, y, w, h);
+      g.clip();
+      g.imageSmoothingEnabled = true;
+      g.imageSmoothingQuality = 'high';
+      const ir = img.naturalWidth / img.naturalHeight;
+      const cr = w / h;
+      let dw, dh;
+      if (ir > cr) { dh = h * zoom; dw = dh * ir; }
+      else { dw = w * zoom; dh = dw / ir; }
+      const dx = x + (w - dw) / 2 + panX;
+      const dy = y + (h - dh) / 2 + panY;
+      g.drawImage(img, dx, dy, dw, dh);
+      g.restore();
+    }
+
+    // Crisp editorial label pill (matte, zero neon glow, fixed-anchor coordinates)
+    function drawFixedTag(g, text, x, y, opts = {}) {
+      const {
+        bg = '#1E293B', fg = '#FFFFFF', fontSize = 36, padX = 28, padY = 14,
+        align = 'center', radius = 14, alpha = 1.0, border = null
+      } = opts;
+      g.save();
+      g.globalAlpha = alpha;
+      g.font = `800 ${fontSize}px BeVietnamPro, sans-serif`;
+      g.textBaseline = 'middle';
+      const tw = g.measureText(text).width;
+      const bw = tw + padX * 2;
+      const bh = fontSize + padY * 2;
+      let bx = x - bw / 2;
+      if (align === 'left') bx = x;
+      if (align === 'right') bx = x - bw;
+      const by = y - bh / 2;
+
+      // Grounded soft shadow (zero neon glow)
+      g.fillStyle = 'rgba(15, 23, 42, 0.16)';
+      g.beginPath();
+      g.roundRect(bx, by + 5, bw, bh, radius);
+      g.fill();
+
+      g.fillStyle = bg;
+      g.beginPath();
+      g.roundRect(bx, by, bw, bh, radius);
+      g.fill();
+      if (border) {
+        g.strokeStyle = border;
+        g.lineWidth = 3;
+        g.stroke();
+      }
+
+      g.fillStyle = fg;
+      g.textAlign = 'center';
+      g.fillText(text, bx + bw / 2, y + 1);
+      g.restore();
+    }
+
+    // =========================================================================
+    // SCENE A (0.00 -> 4.12s): SPLIT-SCREEN BATTLE (500K CHUẨN vs 50K NHÁI)
+    // =========================================================================
+    function renderSplitBattle(localT) {
+      const pSlide = easeInOut(clamp(localT / 0.72, 0, 1));
+      const splitY = lerp(H * 0.56, H * 0.48, pSlide);
+      const zoomA = lerp(1.02, 1.09, clamp(localT / 4.12, 0, 1));
+      const zoomB = lerp(1.03, 1.11, clamp(localT / 4.12, 0, 1));
+
+      // Top half: 500K CHUẨN (Real dense PSU isolation PCB by Phiarc)
+      drawCover(ctx, imgs.psuGood, 0, 0, W, splitY, zoomA, 0, -10);
+      // Subtle top contrast scrim for crisp label
+      const topScrim = ctx.createLinearGradient(0, 0, 0, 260);
+      topScrim.addColorStop(0, 'rgba(15, 23, 42, 0.58)');
+      topScrim.addColorStop(1, 'rgba(15, 23, 42, 0)');
+      ctx.fillStyle = topScrim;
+      ctx.fillRect(0, 0, W, 260);
+
+      // Bottom half: 50K NHÁI (Real sparse PCB)
+      drawCover(ctx, imgs.pcbCheap, 0, splitY, W, H - splitY, zoomB, 0, 20);
+      const botScrim = ctx.createLinearGradient(0, H - 520, 0, H);
+      botScrim.addColorStop(0, 'rgba(15, 23, 42, 0)');
+      botScrim.addColorStop(1, 'rgba(15, 23, 42, 0.65)');
+      ctx.fillStyle = botScrim;
+      ctx.fillRect(0, H - 520, W, 520);
+
+      // Tactile machined split divider bar (bright white + amber accent)
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(0, splitY - 5, W, 10);
+      ctx.fillStyle = '#D9822B';
+      ctx.fillRect(0, splitY - 2, W, 4);
+
+      // Center VS badge on divider (fixed anchor)
+      const vsPop = easeOut(clamp((localT - 0.18) / 0.25, 0, 1));
+      ctx.save();
+      ctx.translate(W / 2, splitY);
+      ctx.scale(lerp(0.6, 1.0, vsPop), lerp(0.6, 1.0, vsPop));
+      ctx.fillStyle = '#FFD60A';
+      ctx.beginPath();
+      ctx.arc(0, 0, 52, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.lineWidth = 6;
+      ctx.strokeStyle = '#FFFFFF';
+      ctx.stroke();
+      ctx.fillStyle = '#0F172A';
+      ctx.font = '800 38px BeVietnamPro, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('VS', 0, 2);
+      ctx.restore();
+
+      // Fixed-anchor side tags (clear of top-center HUD ban & bottom subtitle zone)
+      const tagA = easeOut(clamp((localT - 0.15) / 0.28, 0, 1));
+      drawFixedTag(ctx, '500K CHUẨN · ĐẦY ĐỦ BẢO VỆ', W / 2, 195, {
+        bg: '#0F766E', fg: '#FFFFFF', fontSize: 36, alpha: tagA, border: '#FFFFFF'
+      });
+      drawFixedTag(ctx, '50K NHÁI · TRỐNG HUƠ TRỐNG HOÁC', W / 2, splitY + 115, {
+        bg: '#DC2626', fg: '#FFFFFF', fontSize: 36, alpha: tagA, border: '#FFFFFF'
+      });
+    }
+
+    // =========================================================================
+    // PBR HARDWARE PRIMITIVES FOR X-RAY CUTAWAY MODEL (V10.6 + V12.3)
+    // =========================================================================
+    function drawGlassThermalFuse(g, x, y, w, h, intact = true, crossAlpha = 0) {
+      g.save();
+      g.globalAlpha = intact ? 1.0 : lerp(1.0, 0.22, crossAlpha);
+      // Grounded shadow
+      g.fillStyle = 'rgba(15, 23, 42, 0.18)';
+      g.beginPath();
+      g.roundRect(x + 4, y + 8, w, h, 8);
+      g.fill();
+
+      // Glass body
+      const glassGrad = g.createLinearGradient(x, y, x, y + h);
+      glassGrad.addColorStop(0, '#E2F1F8');
+      glassGrad.addColorStop(0.32, '#FFFFFF');
+      glassGrad.addColorStop(0.65, '#CBD5E1');
+      glassGrad.addColorStop(1, '#94A3B8');
+      g.fillStyle = glassGrad;
+      g.beginPath();
+      g.roundRect(x + 22, y + 3, w - 44, h - 6, 4);
+      g.fill();
+      g.strokeStyle = '#64748B';
+      g.lineWidth = 2;
+      g.stroke();
+
+      // Internal alloy fuse wire
+      g.strokeStyle = '#D97706';
+      g.lineWidth = 3.5;
+      g.beginPath();
+      g.moveTo(x + 24, y + h / 2);
+      g.lineTo(x + w - 24, y + h / 2);
+      g.stroke();
+
+      // Brushed nickel end caps
+      const drawCap = (cx) => {
+        const cg = g.createLinearGradient(cx, y, cx, y + h);
+        cg.addColorStop(0, '#94A3B8');
+        cg.addColorStop(0.35, '#F8FAFC');
+        cg.addColorStop(0.7, '#CBD5E1');
+        cg.addColorStop(1, '#475569');
+        g.fillStyle = cg;
+        g.beginPath();
+        g.roundRect(cx, y, 26, h, 5);
+        g.fill();
+        g.strokeStyle = '#334155';
+        g.lineWidth = 1.8;
+        g.stroke();
+      };
+      drawCap(x);
+      drawCap(x + w - 26);
+
+      // Specular highlight strip on glass
+      g.fillStyle = 'rgba(255,255,255,0.68)';
+      g.fillRect(x + 28, y + 8, w - 56, 5);
+      g.restore();
+
+      // Red X if removed in 50K counterfeit
+      if (!intact && crossAlpha > 0.05) {
+        g.save();
+        g.globalAlpha = crossAlpha;
+        g.strokeStyle = '#DC2626';
+        g.lineWidth = 8;
+        g.lineCap = 'round';
+        g.beginPath();
+        g.moveTo(x + 16, y - 6); g.lineTo(x + w - 16, y + h + 6);
+        g.moveTo(x + w - 16, y - 6); g.lineTo(x + 16, y + h + 6);
+        g.stroke();
+        g.restore();
+      }
+    }
+
+    function drawElectrolyticCapacitor(g, cx, cy, r, intact = true, crossAlpha = 0, rating = '400V') {
+      g.save();
+      g.globalAlpha = intact ? 1.0 : lerp(1.0, 0.22, crossAlpha);
+      // Grounded shadow
+      g.fillStyle = 'rgba(15, 23, 42, 0.22)';
+      g.beginPath();
+      g.arc(cx + 6, cy + 10, r + 2, 0, Math.PI * 2);
+      g.fill();
+
+      // Dark blue/slate PVC sleeve
+      g.fillStyle = '#1E3A5F';
+      g.beginPath();
+      g.arc(cx, cy, r, 0, Math.PI * 2);
+      g.fill();
+      g.strokeStyle = '#0F172A';
+      g.lineWidth = 2.5;
+      g.stroke();
+
+      // Brushed aluminum top can
+      const ag = g.createLinearGradient(cx - r, cy - r, cx + r, cy + r);
+      ag.addColorStop(0, '#E2E8F0');
+      ag.addColorStop(0.3, '#FFFFFF');
+      ag.addColorStop(0.65, '#94A3B8');
+      ag.addColorStop(1, '#CBD5E1');
+      g.fillStyle = ag;
+      g.beginPath();
+      g.arc(cx, cy, r * 0.84, 0, Math.PI * 2);
+      g.fill();
+
+      // K-vent pressure-relief score lines
+      g.strokeStyle = '#475569';
+      g.lineWidth = 2.4;
+      g.beginPath();
+      g.moveTo(cx - r * 0.56, cy); g.lineTo(cx + r * 0.56, cy);
+      g.moveTo(cx, cy - r * 0.56); g.lineTo(cx, cy + r * 0.56);
+      g.stroke();
+
+      // Voltage rating label
+      g.fillStyle = '#E2E8F0';
+      g.font = '800 18px BeVietnamPro, sans-serif';
+      g.textAlign = 'center';
+      g.textBaseline = 'middle';
+      g.fillText(rating, cx, cy + r * 0.42);
+      g.restore();
+
+      if (!intact && crossAlpha > 0.05) {
+        g.save();
+        g.globalAlpha = crossAlpha;
+        g.strokeStyle = '#DC2626';
+        g.lineWidth = 8;
+        g.lineCap = 'round';
+        g.beginPath();
+        g.moveTo(cx - r * 0.78, cy - r * 0.78); g.lineTo(cx + r * 0.78, cy + r * 0.78);
+        g.moveTo(cx + r * 0.78, cy - r * 0.78); g.lineTo(cx - r * 0.78, cy + r * 0.78);
+        g.stroke();
+        g.restore();
+      }
+    }
+
+    function drawIsolationTransformer(g, cx, cy, w, h, isCheap = false) {
+      g.save();
+      const x = cx - w / 2, y = cy - h / 2;
+      // Grounded shadow
+      g.fillStyle = 'rgba(15, 23, 42, 0.24)';
+      g.beginPath();
+      g.roundRect(x + 8, y + 12, w, h, 14);
+      g.fill();
+
+      // Matte dark ferrite E-core outer frame
+      const fg = g.createLinearGradient(x, y, x + w, y + h);
+      fg.addColorStop(0, '#334155');
+      fg.addColorStop(0.5, '#1E293B');
+      fg.addColorStop(1, '#0F172A');
+      g.fillStyle = fg;
+      g.beginPath();
+      g.roundRect(x, y, w, h, 12);
+      g.fill();
+
+      // Layered enameled copper windings (left & right bobbin windows)
+      const drawCopperCoil = (bx, by, bw, bh) => {
+        const cg = g.createLinearGradient(bx, by, bx + bw, by);
+        cg.addColorStop(0, '#9A3412');
+        cg.addColorStop(0.4, '#EA580C');
+        cg.addColorStop(0.65, '#FDBA74');
+        cg.addColorStop(1, '#7C2D12');
+        g.fillStyle = cg;
+        g.fillRect(bx, by, bw, bh);
+        // Individual wire turns
+        g.strokeStyle = 'rgba(67, 20, 7, 0.45)';
+        g.lineWidth = 1.6;
+        for (let yy = by + 6; yy < by + bh; yy += 6) {
+          g.beginPath();
+          g.moveTo(bx, yy); g.lineTo(bx + bw, yy);
+          g.stroke();
+        }
+      };
+      drawCopperCoil(x + 14, y + 24, w * 0.24, h - 48);
+      drawCopperCoil(x + w - 14 - w * 0.24, y + 24, w * 0.24, h - 48);
+
+      // Yellow Kapton polyimide insulation tape center wrap (thinner/sloppy on cheap)
+      const tapeW = isCheap ? w * 0.34 : w * 0.42;
+      const kg = g.createLinearGradient(cx - tapeW / 2, y, cx + tapeW / 2, y);
+      kg.addColorStop(0, '#CA8A04');
+      kg.addColorStop(0.35, '#FACC15');
+      kg.addColorStop(0.65, '#FEF08A');
+      kg.addColorStop(1, '#A16207');
+      g.fillStyle = kg;
+      g.fillRect(cx - tapeW / 2, y + 12, tapeW, h - 24);
+      g.strokeStyle = '#854D0E';
+      g.lineWidth = 2;
+      g.strokeRect(cx - tapeW / 2, y + 12, tapeW, h - 24);
+
+      // Clean pill label centered over transformer so text NEVER overflows onto copper coils
+      g.fillStyle = isCheap ? 'rgba(185, 28, 28, 0.92)' : 'rgba(15, 23, 42, 0.88)';
+      g.beginPath();
+      g.roundRect(cx - 88, cy - 28, 176, 56, 10);
+      g.fill();
+      g.fillStyle = '#FFFFFF';
+      g.font = '800 20px BeVietnamPro, sans-serif';
+      g.textAlign = 'center';
+      g.textBaseline = 'middle';
+      g.fillText(isCheap ? 'BIẾN ÁP RẺ' : 'BIẾN ÁP', cx, cy - 10);
+      g.font = '600 16px BeVietnamPro, sans-serif';
+      g.fillStyle = isCheap ? '#FECACA' : '#CBD5E1';
+      g.fillText(isCheap ? 'THIẾU CÁCH LY' : 'CÁCH LY', cx, cy + 13);
+      g.restore();
+    }
+
+    // PBR SOIC-8 IC Chip (Optocoupler / Secondary Rectifier)
+    function drawICChip(g, cx, cy, w, h, label, intact = true, crossAlpha = 0) {
+      g.save();
+      g.globalAlpha = intact ? 1.0 : lerp(1.0, 0.22, crossAlpha);
+      const x = cx - w / 2, y = cy - h / 2;
+      // Silver gull-wing pins on left & right
+      g.fillStyle = '#CBD5E1';
+      const pinCount = 4;
+      for (let i = 0; i < pinCount; i++) {
+        const py = y + 12 + i * ((h - 24) / (pinCount - 1));
+        g.fillRect(x - 14, py - 4, 16, 8);
+        g.fillRect(x + w - 2, py - 4, 16, 8);
+      }
+      // Shadow
+      g.fillStyle = 'rgba(15, 23, 42, 0.26)';
+      g.beginPath(); g.roundRect(x + 4, y + 6, w, h, 6); g.fill();
+      // Matte black epoxy package
+      const eg = g.createLinearGradient(x, y, x + w, y + h);
+      eg.addColorStop(0, '#334155');
+      eg.addColorStop(0.5, '#1E293B');
+      eg.addColorStop(1, '#0F172A');
+      g.fillStyle = eg;
+      g.beginPath(); g.roundRect(x, y, w, h, 6); g.fill();
+      g.strokeStyle = '#475569';
+      g.lineWidth = 1.5;
+      g.stroke();
+      // Pin-1 laser dot
+      g.fillStyle = '#94A3B8';
+      g.beginPath(); g.arc(x + 14, y + 14, 4, 0, Math.PI * 2); g.fill();
+      // Laser-etched marking
+      g.fillStyle = '#E2E8F0';
+      g.font = '800 16px BeVietnamPro, sans-serif';
+      g.textAlign = 'center';
+      g.textBaseline = 'middle';
+      g.fillText(label, cx, cy + 2);
+      g.restore();
+
+      if (!intact && crossAlpha > 0.05) {
+        g.save();
+        g.globalAlpha = crossAlpha;
+        g.strokeStyle = '#DC2626';
+        g.lineWidth = 6;
+        g.lineCap = 'round';
+        g.beginPath();
+        g.moveTo(x - 6, y - 6); g.lineTo(x + w + 6, y + h + 6);
+        g.moveTo(x + w + 6, y - 6); g.lineTo(x - 6, y + h + 6);
+        g.stroke();
+        g.restore();
+      }
+    }
+
+    function drawLeaderLine(g, x1, y1, x2, y2, title, sub, color = '#0F172A', align = 'left') {
+      g.save();
+      g.strokeStyle = color;
+      g.lineWidth = 3;
+      g.beginPath();
+      g.moveTo(x1, y1);
+      g.lineTo(x2, y2);
+      g.stroke();
+
+      // Precision target dot
+      g.fillStyle = '#FFFFFF';
+      g.beginPath(); g.arc(x1, y1, 8, 0, Math.PI * 2); g.fill();
+      g.fillStyle = color;
+      g.beginPath(); g.arc(x1, y1, 5, 0, Math.PI * 2); g.fill();
+
+      const tx = align === 'left' ? x2 + 12 : x2 - 12;
+      g.textAlign = align;
+      g.textBaseline = 'middle';
+      g.font = '800 26px BeVietnamPro, sans-serif';
+      g.fillStyle = color;
+      g.fillText(title, tx, y2 - 12);
+      if (sub) {
+        g.font = '600 21px BeVietnamPro, sans-serif';
+        g.fillStyle = '#475569';
+        g.fillText(sub, tx, y2 + 16);
+      }
+      g.restore();
+    }
+
+    // =========================================================================
+    // SCENE B (4.12 -> 16.46s, dur 12.34s): PHOTOREAL PBR X-RAY CUTAWAY MODEL
+    //   0.00 -> 4.42s: 500K CHUẨN (IEC 62368-1 >= 5–6 mm)
+    //   4.42 -> 12.34s: SLIDE TO 50K NHÁI (< 1 mm! + Electric Arc Breach)
+    // =========================================================================
+    function renderXRayModel(localT) {
+      // 1. Draw 2x supersampled daylight hardware matte backdrop
+      ctx.imageSmoothingEnabled = true;
+      ctx.imageSmoothingQuality = 'high';
+      ctx.drawImage(offscreenLabPlate, 0, 0, W * 2, H * 2, 0, 0, W, H);
+
+      const isCheapPhase = localT >= 4.42;
+      const pCheap = easeInOut(clamp((localT - 4.42) / 0.85, 0, 1));
+      const pArc = clamp((localT - 7.8) / 1.0, 0, 1);
+
+      // Fixed-anchor top editorial header (ZERO top-center HUD pill! Clean editorial title)
+      ctx.save();
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.font = '800 44px BeVietnamPro, sans-serif';
+      ctx.fillStyle = isCheapPhase && pCheap > 0.5 ? '#B91C1C' : '#0F172A';
+      ctx.fillText(
+        isCheapPhase && pCheap > 0.5 ? 'CỦ SẠC 50K NHÁI · CẮT BỎ CÁCH LY' : 'MẶT CẮT CỦ SẠC CHUẨN IEC 62368-1',
+        W / 2, 210
+      );
+      ctx.font = '600 26px BeVietnamPro, sans-serif';
+      ctx.fillStyle = '#475569';
+      ctx.fillText(
+        isCheapPhase && pCheap > 0.5 ? 'Rãnh cách ly bị ép sát dưới 1 mm — Nguy cơ phóng điện!' : 'Khoảng trống cách điện sơ cấp 220V ↔ thứ cấp USB 5–20V',
+        W / 2, 260
+      );
+      ctx.restore();
+
+      // 2. Main FR4 PCB Board Plate (Beveled Machined Hardware Cutaway)
+      const bx = 74, by = 330, bw = W - 148, bh = 860;
+      // Grounded board shadow
+      ctx.fillStyle = 'rgba(15, 23, 42, 0.16)';
+      ctx.beginPath();
+      ctx.roundRect(bx + 10, by + 16, bw, bh, 26);
+      ctx.fill();
+
+      // PCB Solder-Mask Gradient (authentic deep emerald FR4 for 500K, faded cheap phenolic brown-olive for 50K)
+      const pcbGrad = ctx.createLinearGradient(bx, by, bx + bw, by + bh);
+      if (pCheap < 0.5) {
+        pcbGrad.addColorStop(0, '#14532D');
+        pcbGrad.addColorStop(0.5, '#166534');
+        pcbGrad.addColorStop(1, '#0F3F24');
+      } else {
+        pcbGrad.addColorStop(0, '#5C4B2C');
+        pcbGrad.addColorStop(0.5, '#4A3C22');
+        pcbGrad.addColorStop(1, '#362B18');
+      }
+      ctx.fillStyle = pcbGrad;
+      ctx.beginPath();
+      ctx.roundRect(bx, by, bw, bh, 24);
+      ctx.fill();
+      ctx.strokeStyle = pCheap < 0.5 ? '#22C55E' : '#A16207';
+      ctx.lineWidth = 3;
+      ctx.stroke();
+
+      // Mounting brass standoffs at 4 corners
+      [[bx + 28, by + 28], [bx + bw - 28, by + 28], [bx + 28, by + bh - 28], [bx + bw - 28, by + bh - 28]].forEach(([hx, hy]) => {
+        ctx.fillStyle = '#D97706';
+        ctx.beginPath(); ctx.arc(hx, hy, 12, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#E2E8F0';
+        ctx.beginPath(); ctx.arc(hx, hy, 6, 0, Math.PI * 2); ctx.fill();
+      });
+
+      // 3. Isolation Gap (Milled Air Slot) — animates smoothly from WIDE 132px (5-6mm) -> DANGEROUS 24px (<1mm)!
+      const gapW = lerp(136, 22, pCheap);
+      const gapX = W / 2 - gapW / 2;
+
+      // Primary High-Voltage Zone Tint (Left of Gap: 220V AC)
+      ctx.fillStyle = 'rgba(239, 68, 68, 0.14)';
+      ctx.fillRect(bx + 18, by + 56, gapX - (bx + 18) - 6, bh - 112);
+
+      // Secondary Low-Voltage Zone Tint (Right of Gap: 5-20V USB)
+      ctx.fillStyle = 'rgba(6, 182, 212, 0.14)';
+      ctx.fillRect(gapX + gapW + 6, by + 56, (bx + bw - 18) - (gapX + gapW + 6), bh - 112);
+
+      // Milled Physical Air Slot down the center
+      ctx.fillStyle = pCheap > 0.5 ? '#FEF2F2' : '#F8FAFC';
+      ctx.beginPath();
+      ctx.roundRect(gapX, by + 40, gapW, bh - 80, 10);
+      ctx.fill();
+      ctx.strokeStyle = pCheap > 0.5 ? '#DC2626' : '#0F766E';
+      ctx.lineWidth = 3;
+      ctx.setLineDash([12, 8]);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // Copper traces (Primary left -> Transformer -> Secondary right)
+      ctx.strokeStyle = '#F59E0B';
+      ctx.lineWidth = 7;
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(bx + 54, by + 180);
+      ctx.lineTo(bx + 160, by + 180);
+      ctx.moveTo(bx + 305, by + 180);
+      ctx.lineTo(gapX - 18, by + 180);
+      ctx.lineTo(gapX - 18, by + 560);
+      ctx.stroke();
+
+      // Secondary DC traces (Cyan-copper)
+      ctx.strokeStyle = '#38BDF8';
+      ctx.lineWidth = 7;
+      ctx.beginPath();
+      ctx.moveTo(gapX + gapW + 18, by + 560);
+      ctx.lineTo(bx + bw - 110, by + 560);
+      ctx.lineTo(bx + bw - 110, by + 760);
+      ctx.stroke();
+
+      // Animated current flow pulses (220V Primary Amber -> Secondary Cyan)
+      const pulsePhase = (localT * 1.4) % 1;
+      for (let i = 0; i < 4; i++) {
+        const pt = (pulsePhase + i * 0.25) % 1;
+        const py = lerp(by + 180, by + 540, pt);
+        ctx.fillStyle = '#FBBF24';
+        ctx.beginPath(); ctx.arc(gapX - 18, py, 7, 0, Math.PI * 2); ctx.fill();
+      }
+      for (let i = 0; i < 3; i++) {
+        const pt = (pulsePhase + i * 0.33) % 1;
+        const px = lerp(gapX + gapW + 24, bx + bw - 110, pt);
+        ctx.fillStyle = '#38BDF8';
+        ctx.beginPath(); ctx.arc(px, by + 560, 7, 0, Math.PI * 2); ctx.fill();
+      }
+
+      // 4. PBR Components on Primary Side (with clean inline labels — ZERO crossing leader lines!)
+      drawGlassThermalFuse(ctx, bx + 110, by + 145, 175, 56, !isCheapPhase, pCheap);
+      ctx.save();
+      ctx.font = '800 22px BeVietnamPro, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillStyle = pCheap > 0.5 ? '#FCA5A5' : '#E2E8F0';
+      ctx.fillText(pCheap > 0.5 ? 'CẮT SẠCH CẦU CHÌ' : 'CẦU CHÌ NHIỆT', bx + 198, by + 230);
+      ctx.restore();
+
+      drawElectrolyticCapacitor(ctx, bx + 198, by + 355, 64, !isCheapPhase, pCheap);
+      ctx.save();
+      ctx.font = '800 22px BeVietnamPro, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillStyle = pCheap > 0.5 ? '#FCA5A5' : '#E2E8F0';
+      ctx.fillText(pCheap > 0.5 ? 'BỎ TỤ LỌC NHIỄU' : 'TỤ LỌC NHIỄU 400V', bx + 198, by + 448);
+      ctx.restore();
+
+      // Optocoupler IC bridging feedback safely on 500K (missing on 50K!)
+      drawICChip(ctx, W / 2, by + 245, 108, 72, 'OPTO', !isCheapPhase, pCheap);
+
+      // Main Isolation Transformer
+      drawIsolationTransformer(ctx, W / 2, by + 585, 236, 176, isCheapPhase && pCheap > 0.5);
+
+      // PBR Components on Secondary Side (5V–20V USB)
+      drawICChip(ctx, bx + bw - 195, by + 295, 126, 84, 'IC PD 65W', true, 0);
+      ctx.save();
+      ctx.font = '800 21px BeVietnamPro, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#BAE6FD';
+      ctx.fillText('IC CHỈNH LƯU PD', bx + bw - 195, by + 362);
+      ctx.restore();
+
+      drawElectrolyticCapacitor(ctx, bx + bw - 210, by + 470, 44, true, 0, '25V');
+      ctx.save();
+      ctx.font = '800 20px BeVietnamPro, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#BAE6FD';
+      ctx.fillText('TỤ LỌC ĐẦU RA', bx + bw - 210, by + 534);
+      ctx.restore();
+
+      // 5. Real USB Plug Hero Cutout cleanly docked into Secondary Side (clipped cleanly inside PCB!)
+      if (imgs.usbCutout) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.roundRect(bx, by, bw, bh, 24);
+        ctx.clip();
+        const ux = bx + bw - 205, uy = by + 635;
+        ctx.drawImage(imgs.usbCutout, ux, uy, 175, 392);
+        ctx.restore();
+      }
+
+      // 6. Electric Arc Breach when < 1 mm (50K Nhái!)
+      if (pArc > 0.01) {
+        ctx.save();
+        const arcY = by + 375;
+        const xLeft = gapX - 16;
+        const xRight = gapX + gapW + 16;
+        ctx.strokeStyle = '#FEF08A';
+        ctx.lineWidth = 7;
+        ctx.beginPath();
+        ctx.moveTo(xLeft, arcY);
+        const segs = 7;
+        for (let s = 1; s < segs; s++) {
+          const sx = lerp(xLeft, xRight, s / segs);
+          const jitter = Math.sin(localT * 42 + s * 3.7) * 18;
+          ctx.lineTo(sx, arcY + jitter);
+        }
+        ctx.lineTo(xRight, arcY);
+        ctx.stroke();
+
+        ctx.strokeStyle = '#EF4444';
+        ctx.lineWidth = 2.8;
+        ctx.stroke();
+
+        const sg = ctx.createRadialGradient(W / 2, arcY, 2, W / 2, arcY, 62);
+        sg.addColorStop(0, 'rgba(254, 240, 138, 0.90)');
+        sg.addColorStop(0.5, 'rgba(239, 68, 68, 0.38)');
+        sg.addColorStop(1, 'rgba(239, 68, 68, 0)');
+        ctx.fillStyle = sg;
+        ctx.beginPath(); ctx.arc(W / 2, arcY, 62, 0, Math.PI * 2); ctx.fill();
+        ctx.restore();
+      }
+
+      // 7. Architectural Dimension Caliper Across Gap (FIXED-ANCHOR TYPOGRAPHY — ZERO SHAKY COUNTERS!)
+      const dimY = by + 115;
+      ctx.save();
+      ctx.strokeStyle = pCheap > 0.5 ? '#DC2626' : '#0F766E';
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      ctx.moveTo(gapX, dimY); ctx.lineTo(gapX + gapW, dimY);
+      ctx.moveTo(gapX, dimY - 14); ctx.lineTo(gapX, dimY + 14);
+      ctx.moveTo(gapX + gapW, dimY - 14); ctx.lineTo(gapX + gapW, dimY + 14);
+      ctx.stroke();
+      ctx.restore();
+
+      // Fixed-anchor measurement badge
+      drawFixedTag(ctx, pCheap > 0.5 ? '< 1 mm! NGUY HIỂM' : '≥ 5–6 mm · AN TOÀN', W / 2, by + 68, {
+        bg: pCheap > 0.5 ? '#DC2626' : '#0F766E',
+        fg: '#FFFFFF', fontSize: 32, padX: 26, padY: 11, border: '#FFFFFF'
+      });
+
+      // Side Voltage Zone Badges (Fixed-anchor!)
+      drawFixedTag(ctx, 'SƠ CẤP 220V', bx + 165, by + bh - 56, {
+        bg: '#B91C1C', fg: '#FFFFFF', fontSize: 26, padX: 20, padY: 10
+      });
+      drawFixedTag(ctx, 'USB 5V–20V', bx + bw - 165, by + bh - 56, {
+        bg: '#0369A1', fg: '#FFFFFF', fontSize: 26, padX: 20, padY: 10
+      });
+
+      // Clean 2-Column Editorial Summary Strip below PCB (safe above subtitle zone y=1430!)
+      const sumY = by + bh + 64;
+      drawFixedTag(
+        ctx,
+        pCheap > 0.5 ? '✕ KHÔNG CẦU CHÌ · KHÔNG TỤ LỌC' : '✓ ĐỦ 3 LỚP BẢO VỆ · CÁCH LY CHUẨN',
+        W / 2, sumY,
+        {
+          bg: pCheap > 0.5 ? '#FEE2E2' : '#CCFBF1',
+          fg: pCheap > 0.5 ? '#991B1B' : '#115E59',
+          fontSize: 28, padX: 30, padY: 14,
+          border: pCheap > 0.5 ? '#EF4444' : '#14B8A6'
+        }
+      );
+    }
+
+    // =========================================================================
+    // SCENE C (16.46 -> 21.51s, dur 5.05s): IDENTITY SPLIT DEBATE OUTRO (0 LOGO)
+    // =========================================================================
+    function renderIdentityOutro(localT) {
+      const pIn = easeOut(clamp(localT / 0.45, 0, 1));
+      const zoom = lerp(1.02, 1.08, clamp(localT / 5.05, 0, 1));
+
+      // Vertical 2-column clean real-photo split (Left: SẠC ZIN, Right: SẠC GaN)
+      drawCover(ctx, imgs.pcbGreen, 0, 0, W / 2, H, zoom);
+      drawCover(ctx, imgs.pcbSmd, W / 2, 0, W / 2, H, zoom);
+
+      // Balanced editorial scrim for crisp readability
+      ctx.fillStyle = 'rgba(15, 23, 42, 0.36)';
+      ctx.fillRect(0, 0, W, H);
+
+      // Center vertical divider
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(W / 2 - 4, 0, 8, H);
+
+      // Two clean debate choice cards (Fixed-anchor, NO channel logo — OUTRO_NO_LOGO!)
+      drawFixedTag(ctx, 'PHE SẠC ZIN', W * 0.25, H * 0.42, {
+        bg: '#0F766E', fg: '#FFFFFF', fontSize: 40, padX: 30, padY: 18, alpha: pIn, border: '#FFFFFF'
+      });
+      drawFixedTag(ctx, 'PHE SẠC GaN', W * 0.75, H * 0.42, {
+        bg: '#D9822B', fg: '#FFFFFF', fontSize: 40, padX: 30, padY: 18, alpha: pIn, border: '#FFFFFF'
+      });
+    }
+
+    // Unified timeline for lk006_models.html (total 21.51s = Scene A + Scene B + Scene C)
+    window.renderFrame = function(tSec) {
+      ctx.clearRect(0, 0, W, H);
+      if (tSec < 4.12) {
+        renderSplitBattle(tSec);
+      } else if (tSec < 16.46) {
+        renderXRayModel(tSec - 4.12);
+      } else {
+        renderIdentityOutro(tSec - 16.46);
+      }
+    };
+
+    Promise.all(
+      Object.entries(ASSETS).map(async ([k, src]) => { imgs[k] = await loadImg(src); })
+    ).then(() => {
+      buildOffscreenLabPlate();
+      window.__V10_READY = true;
+      window.renderFrame(0);
+    });
+  })();
+  </script>
+</body>
+</html>

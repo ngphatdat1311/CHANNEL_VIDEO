@@ -1,0 +1,25 @@
+# STORYBOARD ĐẠO DIỄN V12.2 (CLEAN REAL-FOOTAGE × CAPACITY MODEL) — `TN_S003_V12`
+
+> **Tiêu đề chốt (`50 ký tự`):** `Metro TP.HCM & Hà Nội: Vì sao siêu đô thị phải có?`  
+> **Thẻ Hook Vàng `0–3,1s` (`drawYellowHookCard`):** `GIẢI CỨU KẸT XE?` / `VÌ SAO PHẢI CÓ METRO?`  
+> **Giọng đọc:** Nam 2 — **`Puck`** (`gemini-3.1-flash-tts-preview`, `--gender male`, tốc độ tự nhiên `1,00×`)  
+> **Áp dụng 3 bài học từ `TN_S002_V12`:** (1) Tách clip trong cùng 1 beat đúng mốc từ khóa trong `word_timestamps.json`; (2) `B08` tách 2 câu ngắn có dấu chấm để `≤ 5,0 w/s` (`0 WARN`); (3) Giới hạn `brightness ≤ 0,08`, `gamma ≤ 1,18` cho cảnh sáng.  
+> **Hệ sinh thái `TN` (`ARCHIVAL_DOC`):** **~75% footage thật sạch đẹp** (kẹt xe Đông Nam Á, tàu điện đô thị trên cao, ga tàu ngầm hiện đại, hành khách lên tàu, xe buýt & người đi bộ quanh nhà ga — 0 sticker rối mắt, 0 HUD pill) + **~25% mô hình sạch chuẩn `TN`** (Bảng so sánh sức chở `1 TÀU METRO (930 KHÁCH) vs Ô TÔ & XE MÁY` + `drawPaperHighlighterClip` số liệu 2026 Hà Nội & TP.HCM nền `#F5F4F0`, `xfade 0,18s`).  
+> **Edit Archetype:** `#2 Split-Screen Battle` · **Kiểu kết:** `Identity Split Debate` (`OUTRO_NO_LOGO`)  
+> **Thumbnail ảnh chụp thật 100% (`1080×1920`, 9:16):** Ảnh chụp thật tàu điện Metro đô thị hiện đại góc sắc nét + chữ lớn `"GIẢI CỨU KẸT XE?"` (0 khung viền, 0 hộp UI).
+
+---
+
+## Bảng phân cảnh 7 cột (9 Beats · ~54–56 giây)
+
+| Beat | Thời gian dự kiến | Lời thoại (Văn nói 100%) | Hình ảnh chính (75% Real Footage / 25% Clean Comparison Model) | Chuyển cảnh & Nhịp cắt | Phụ đề & Typography V12.2 | Âm thanh / Nhạc nền |
+|---|---|---|---|---|---|---|
+| **B01** | `0:00 – 0:06` | Kẹt xe giờ tan tầm kéo dài hàng cây số ở Hà Nội và TP.HCM — vì sao siêu đô thị nào cũng phải đổ hàng tỷ đô làm tàu điện? | **Clip thật #1 & #2:** Dòng xe máy & ô tô chật cứng giờ tan tầm (`0–3,2s`) cắt sang đoàn tàu điện trên cao lướt êm (`3,2–6s`). | Cắt đối lập (Split Battle) đúng từ khóa *"làm tàu điện"*. | **Thẻ Hook vàng `0–3,1s`:** `GIẢI CỨU KẸT XE?` / `VÌ SAO PHẢI CÓ METRO?` + Sub 1 dòng `3–5 từ`. | Nhạc nền documentary/editorial mới (không trùng `Sovereign` & `Newer Wave`). |
+| **B02** | `0:06 – 0:12` | Câu trả lời nằm ở bài toán diện tích mặt đường: mở thêm làn xe mãi cũng không thể kịp tốc độ tăng ô tô và xe máy. | **Clip thật #3:** Góc từ trên cao nhìn nút giao đô thị đông nghịt phương tiện cá nhân. | Cut sạch tự nhiên. | Sub 1 dòng `3–5 từ` trắng/viền đen/highlight vàng `#FFD60A`. | Nhạc nền giữ nhịp mạch lạc. |
+| **B03** | `0:12 – 0:19` | Một đoàn tàu Metro 3 toa ở TP.HCM chở tối đa tới 930 hành khách — tương đương hàng trăm ô tô hay cả nghìn xe máy nối đuôi. | **Mô hình sạch `ARCHIVAL_DOC` (`#F5F4F0`):** Bảng so sánh diện tích & sức chở trực quan: **`1 ĐOÀN TÀU (3 TOA) = 930 KHÁCH`** đối chiếu trực tiếp với **`~300–500 Ô TÔ`** và **`~800–1.000 XE MÁY`**. | **`xfade 0,18s`** mượt từ đường phố sang bảng so sánh sáng. | Sub 1 dòng `3–5 từ`, 0 hộp nền. | Nhạc nền giữ nhịp đều. |
+| **B04** | `0:19 – 0:25` | Quan trọng hơn, tàu chạy trên đường ray riêng trên cao hoặc dưới lòng đất, nên không bao giờ phải đứng chôn chân vì đèn đỏ. | **Clip thật #4 & #5:** Tàu điện lướt mượt trên cầu cạn trên cao (`3s`) cắt sang tàu điện vào ga ngầm hiện đại (`3s`, khớp mốc từ *"dưới lòng đất"*). | **`xfade 0,18s`** ra footage thật, cắt chuẩn từ khóa. | Sub 1 dòng `3–5 từ`. | Nhạc nền năng lượng sáng. |
+| **B05** | `0:25 – 0:32` | Tính đến năm 2026, Hà Nội với hai tuyến Cát Linh – Hà Đông và Nhổn – Ga Hà Nội đã phục vụ hơn 70.000 lượt khách mỗi ngày. | **Thẻ số liệu sạch `drawPaperHighlighterClip` (`#F5F4F0`):** Bôi vàng **`HÀ NỘI METRO (2026): > 70.000 LƯỢT KHÁCH / NGÀY`** + mốc **`METRO SỐ 1 TP.HCM (TỪ 12/2024)`**. | **`xfade 0,18s`** mượt sang thẻ tư liệu sáng. | Sub 1 dòng `3–5 từ` không che thẻ. | Nhạc nền mạch lạc. |
+| **B06** | `0:32 – 0:39` | Còn tại TP.HCM, tuyến Metro số 1 Bến Thành – Suối Tiên vận hành từ cuối 2024 cũng đang kéo hàng chục nghìn người rời khỏi xe cá nhân. | **Clip thật #6:** Hành khách bước lên tàu điện hiện đại sạch đẹp, cửa tàu đóng mở gọn gàng. | **`xfade 0,18s`** mượt trở lại footage thật. | Sub 1 dòng `3–5 từ`. | Nhạc nền tích cực. |
+| **B07** | `0:39 – 0:44` | Nhưng khoan đã — chỉ xây xong vài tuyến tàu thôi vẫn chưa đủ để người dân thật sự bỏ xe máy đâu! | **Clip thật #7:** Đường phố đông xe máy di chuyển giờ cao điểm (góc cận chân thực). | Cut sạch sắc nét. | Sub 1 dòng `3–5 từ`. | **BGM_CUT (50ms ramp)** nhấn đúng *"Nhưng khoan đã"*. |
+| **B08** | `0:44 – 0:50` | Chìa khóa nằm ở kết nối chặng cuối. Quanh nhà ga cần đủ xe buýt gom, bãi gửi xe và vỉa hè đi bộ thuận tiện. | **Clip thật #8 & #9:** Xe buýt đô thị đón khách (`3s`) cắt sang người đi bộ thong thả trên vỉa hè rộng sạch (`3s`, đúng từ *"vỉa hè đi bộ"*). | Cắt đúng mốc từ khóa Whisper. | Sub 1 dòng `3–5 từ`. | Nhạc nền ấm sáng trở lại. |
+| **B09** | `0:50 – 0:56` | Còn bạn thì sao: đã đi thử Metro ở Hà Nội hay TP.HCM chưa, và điều gì khiến bạn ngại nhất khi bỏ xe máy? | **Clip thật #10:** Đoàn tàu Metro chạy qua toàn cảnh đô thị hiện đại dưới nắng đẹp. | Kết sạch **`OUTRO_NO_LOGO`** (`Identity Split Debate`). | Sub 1 dòng sắc gọn. | Nhạc nền fade-out êm `0,6s`. |

@@ -1,0 +1,33 @@
+# NỘI DUNG ĐĂNG YOUTUBE SHORTS — KH_NGAY_021_V12
+
+## 1. TIÊU ĐỀ ĐỀ XUẤT TỐT NHẤT (AI CHỌN SẴN)
+Lửa pin xe điện: sao hắt nước lại càng bùng dữ?!
+
+## PHƯƠNG ÁN TIÊU ĐỀ THAM KHẢO (A/B TEST)
+Phương án 2: Sạc xe điện qua đêm: vì sao lửa pin dập nước không tắt?
+Phương án 3: Cháy pin lithium: tạt nước sao vẫn cháy ngầm dưới gầm?!
+Phương án 4: Đừng hắt nước vào lửa pin xe điện: sự thật 800°C bên trong!
+
+## 2. MÔ TẢ VIDEO (COPY DÁN YOUTUBE)
+Thấy xe máy điện sạc qua đêm bốc khói trắng, phản xạ đầu tiên của nhiều người là hắt xô nước — nhưng với pin lithium, dập kiểu đó lửa vẫn cháy ngầm không tắt, thậm chí vài tiếng sau lại tự bùng lên dữ dội hơn!
+
+Trong 56 giây này, Khoa Học Giải Mã bóc tách cơ chế vật lý–hóa học bên trong từng cell pin lithium:
+• Lớp màng ngăn polymer mỏng chỉ 0,02 mm (mỏng hơn sợi tóc tới 3,5 lần) chảy tan ở 130°C gây đoản mạch.
+• Phản ứng thoát nhiệt dây chuyền (Thermal Runaway) đẩy nhiệt qua 200°C khiến cực dương tự giải phóng khí oxy (O₂) ngay trong lõi, đốt nóng lên 800°C theo hiệu ứng domino.
+• Vỏ pack pin chống nước kín mít khiến xô nước hắt ngoài không thể rút cạn nhiệt ở lõi, dễ gây tái bùng phát.
+• Nguyên tắc an toàn PCCC cho nhà ống Việt Nam: tuyệt đối không sạc xe qua đêm tại cửa ra vào hay chân cầu thang, chờ pin nguội 20–30 phút sau khi đi về rồi mới cắm bộ sạc chính hãng.
+
+#KhoaHocGiaiMa #PinLithium #XeMayDien #AnToanPCCC #KhoaHocDoiSong #Shorts
+
+---
+Nguồn tham khảo khoa học:
+- UL Fire Safety Research Institute (FSRI): https://fsri.org/programs/take-charge-battery-safety
+- National Fire Protection Association (NFPA): https://www.nfpa.org/education-and-research/energy-transition/lithium-Ion-batteries
+- Cổng thông tin điện tử Bộ Công an (Khuyến cáo PCCC): https://bocongan.gov.vn/
+
+Nguồn tư liệu (CC BY):
+- bgm_tech_newer_wave.mp3: Kevin MacLeod (CC BY 4.0 (TIER_2_CC_BY)) — https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900024
+  "Newer Wave" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+
+## 3. BÌNH LUẬN GHIM (PINNED COMMENT)
+Nhà bạn thuộc phe nào: phe sạc ban ngày đầy là rút ngay, hay vẫn quen cắm xuyên đêm ngoài phòng khách? Chia sẻ thói quen thật của bạn để mọi người cùng rút kinh nghiệm an toàn nhé!

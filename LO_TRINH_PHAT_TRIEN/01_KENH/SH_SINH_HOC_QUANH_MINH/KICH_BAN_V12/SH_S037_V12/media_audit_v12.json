@@ -1,0 +1,212 @@
+{
+  "tool": "media_curator_v10",
+  "version": "10.4",
+  "directory": "/tmp/sh_s037_v12/real_media",
+  "format": "short",
+  "summary": {
+    "total": 14,
+    "images": 5,
+    "videos": 9,
+    "pass": 10,
+    "warn": 4,
+    "fail": 0,
+    "global_fail": 0,
+    "gate": "PASS"
+  },
+  "global_fails": [],
+  "global_warns": [],
+  "repetition_usage": {},
+  "assets": [
+    {
+      "file": "clip_01_cold_hands_jacket.mp4",
+      "type": "video",
+      "width": 2160,
+      "height": 3840,
+      "fps": 50.0,
+      "duration_s": 9.84,
+      "codec": "h264",
+      "status": "PASS",
+      "fails": [],
+      "warns": []
+    },
+    {
+      "file": "clip_02_beanie_scarf_hands.mp4",
+      "type": "video",
+      "width": 2160,
+      "height": 3840,
+      "fps": 50.0,
+      "duration_s": 15.8,
+      "codec": "h264",
+      "status": "PASS",
+      "fails": [],
+      "warns": []
+    },
+    {
+      "file": "clip_03_blood_vessel_4k.mp4",
+      "type": "video",
+      "width": 3840,
+      "height": 2160,
+      "fps": 30.0,
+      "duration_s": 20.0,
+      "codec": "h264",
+      "status": "PASS",
+      "fails": [],
+      "warns": []
+    },
+    {
+      "file": "clip_04_steaming_mug_window.mp4",
+      "type": "video",
+      "width": 1440,
+      "height": 2560,
+      "fps": 50.0,
+      "duration_s": 5.64,
+      "codec": "h264",
+      "status": "PASS",
+      "fails": [],
+      "warns": []
+    },
+    {
+      "file": "clip_05_steaming_tea_morning.mp4",
+      "type": "video",
+      "width": 1440,
+      "height": 2560,
+      "fps": 50.0,
+      "duration_s": 5.64,
+      "codec": "h264",
+      "status": "PASS",
+      "fails": [],
+      "warns": []
+    },
+    {
+      "file": "clip_06_cozy_rain_tea.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1920,
+      "fps": 24.0,
+      "duration_s": 8.04,
+      "codec": "h264",
+      "status": "PASS",
+      "fails": [],
+      "warns": []
+    },
+    {
+      "file": "clip_07_pour_hot_coffee.mp4",
+      "type": "video",
+      "width": 1920,
+      "height": 1080,
+      "fps": 29.97,
+      "duration_s": 11.61,
+      "codec": "h264",
+      "status": "PASS",
+      "fails": [],
+      "warns": []
+    },
+    {
+      "file": "clip_08_hot_mug_overhead.mp4",
+      "type": "video",
+      "width": 3840,
+      "height": 2160,
+      "fps": 25.0,
+      "duration_s": 25.04,
+      "codec": "h264",
+      "status": "PASS",
+      "fails": [],
+      "warns": []
+    },
+    {
+      "file": "clip_09_pour_coffee_white.mp4",
+      "type": "video",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_s": 9.67,
+      "codec": "h264",
+      "status": "PASS",
+      "fails": [],
+      "warns": []
+    },
+    {
+      "file": "photo_01_hands_ceramic_mug.jpg",
+      "type": "image",
+      "width": 2000,
+      "height": 3000,
+      "aspect": 0.67,
+      "format": "JPEG",
+      "size_kb": 485.9,
+      "sharpness": 13.8,
+      "mean_luma": 71.5,
+      "contrast_std": 35.2,
+      "status": "WARN",
+      "fails": [],
+      "warns": [
+        "SOFT_FOCUS (sharpness=13.8 < 16.0 — inspect closely via read_file before using)"
+      ]
+    },
+    {
+      "file": "photo_02_hands_enamel_mug.jpg",
+      "type": "image",
+      "width": 2000,
+      "height": 3000,
+      "aspect": 0.67,
+      "format": "JPEG",
+      "size_kb": 629.3,
+      "sharpness": 12.69,
+      "mean_luma": 71.5,
+      "contrast_std": 55.0,
+      "status": "WARN",
+      "fails": [],
+      "warns": [
+        "SOFT_FOCUS (sharpness=12.69 < 16.0 — inspect closely via read_file before using)"
+      ]
+    },
+    {
+      "file": "photo_03_pour_hot_tea_sunlit.jpg",
+      "type": "image",
+      "width": 2000,
+      "height": 2995,
+      "aspect": 0.67,
+      "format": "JPEG",
+      "size_kb": 691.9,
+      "sharpness": 15.15,
+      "mean_luma": 150.2,
+      "contrast_std": 73.0,
+      "status": "WARN",
+      "fails": [],
+      "warns": [
+        "SOFT_FOCUS (sharpness=15.15 < 16.0 — inspect closely via read_file before using)"
+      ]
+    },
+    {
+      "file": "photo_04_glowing_tea_steam.jpg",
+      "type": "image",
+      "width": 2000,
+      "height": 3000,
+      "aspect": 0.67,
+      "format": "JPEG",
+      "size_kb": 412.2,
+      "sharpness": 15.07,
+      "mean_luma": 73.3,
+      "contrast_std": 53.6,
+      "status": "WARN",
+      "fails": [],
+      "warns": [
+        "SOFT_FOCUS (sharpness=15.07 < 16.0 — inspect closely via read_file before using)"
+      ]
+    },
+    {
+      "file": "photo_05_nih_rbc_sem_pd.jpg",
+      "type": "image",
+      "width": 1800,
+      "height": 2239,
+      "aspect": 0.8,
+      "format": "JPEG",
+      "size_kb": 1365.6,
+      "sharpness": 24.79,
+      "mean_luma": 100.4,
+      "contrast_std": 72.3,
+      "status": "PASS",
+      "fails": [],
+      "warns": []
+    }
+  ]
+}

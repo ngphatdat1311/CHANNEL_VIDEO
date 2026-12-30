@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face {
+    font-family: 'Be Vietnam Pro';
+    src: url('file:///run/media/nguyendat/USB_DATA/LO_TRINH_PHAT_TRIEN/02_HE_THONG/fonts/BeVietnamPro-SemiBold.ttf') format('truetype');
+    font-weight: 600 900;
+  }
+  html, body { margin: 0; padding: 0; background: #000; overflow: hidden; width: 1080px; height: 1920px; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+<script src="file:///run/media/nguyendat/USB_DATA/LO_TRINH_PHAT_TRIEN/02_HE_THONG/tools/capcut_fx_engine_v10.js"></script>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const W = 1080, H = 1920;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const CUES = [{"start": 0.0, "end": 1.06, "text": "Cả tuần thức tới", "words": [{"w": "Cả", "start": 0.0, "end": 0.36}, {"w": "tuần", "start": 0.36, "end": 0.62}, {"w": "thức", "start": 0.62, "end": 0.86}, {"w": "tới", "start": 0.86, "end": 1.06}]}, {"start": 1.06, "end": 2.06, "text": "1 giờ sáng chạy", "words": [{"w": "1", "start": 1.06, "end": 1.32}, {"w": "giờ", "start": 1.32, "end": 1.54}, {"w": "sáng", "start": 1.54, "end": 1.84}, {"w": "chạy", "start": 1.84, "end": 2.06}]}, {"start": 2.06, "end": 2.88, "text": "deadline, cuối tuần", "words": [{"w": "deadline,", "start": 2.06, "end": 2.36}, {"w": "cuối", "start": 2.52, "end": 2.64}, {"w": "tuần", "start": 2.64, "end": 2.88}]}, {"start": 2.88, "end": 3.7, "text": "ngủ thẳng cẳng", "words": [{"w": "ngủ", "start": 2.88, "end": 3.12}, {"w": "thẳng", "start": 3.12, "end": 3.44}, {"w": "cẳng", "start": 3.44, "end": 3.7}]}, {"start": 3.7, "end": 4.82, "text": "12 tiếng để trả", "words": [{"w": "12", "start": 3.7, "end": 4.12}, {"w": "tiếng", "start": 4.12, "end": 4.5}, {"w": "để", "start": 4.5, "end": 4.62}, {"w": "trả", "start": 4.62, "end": 4.82}]}, {"start": 4.82, "end": 5.38, "text": "nợ — nhưng sao", "words": [{"w": "nợ", "start": 4.82, "end": 5.0}, {"w": "—", "start": 5.0, "end": 5.1}, {"w": "nhưng", "start": 5.1, "end": 5.16}, {"w": "sao", "start": 5.16, "end": 5.38}]}, {"start": 5.38, "end": 6.16, "text": "sáng thứ Hai dậy", "words": [{"w": "sáng", "start": 5.38, "end": 5.6}, {"w": "thứ", "start": 5.6, "end": 5.76}, {"w": "Hai", "start": 5.76, "end": 5.94}, {"w": "dậy", "start": 5.94, "end": 6.16}]}, {"start": 6.16, "end": 7.06, "text": "vẫn mệt đứ đừ?", "words": [{"w": "vẫn", "start": 6.16, "end": 6.42}, {"w": "mệt", "start": 6.42, "end": 6.62}, {"w": "đứ", "start": 6.62, "end": 6.82}, {"w": "đừ?", "start": 6.82, "end": 7.06}]}, {"start": 7.12, "end": 7.78, "text": "Bởi giấc ngủ", "words": [{"w": "Bởi", "start": 7.12, "end": 7.36}, {"w": "giấc", "start": 7.36, "end": 7.56}, {"w": "ngủ", "start": 7.56, "end": 7.78}]}, {"start": 7.78, "end": 8.68, "text": "không phải tài khoản", "words": [{"w": "không", "start": 7.78, "end": 8.02}, {"w": "phải", "start": 8.02, "end": 8.3}, {"w": "tài", "start": 8.3, "end": 8.48}, {"w": "khoản", "start": 8.48, "end": 8.68}]}, {"start": 8.68, "end": 9.4, "text": "ngân hàng — ngủ", "words": [{"w": "ngân", "start": 8.68, "end": 8.88}, {"w": "hàng", "start": 8.88, "end": 9.12}, {"w": "—", "start": 9.12, "end": 9.24}, {"w": "ngủ", "start": 9.24, "end": 9.4}]}, {"start": 9.4, "end": 10.36, "text": "bù một cục không", "words": [{"w": "bù", "start": 9.4, "end": 9.56}, {"w": "một", "start": 9.56, "end": 9.82}, {"w": "cục", "start": 9.82, "end": 10.08}, {"w": "không", "start": 10.08, "end": 10.36}]}, {"start": 10.36, "end": 11.18, "text": "xóa được nợ ngủ,", "words": [{"w": "xóa", "start": 10.36, "end": 10.64}, {"w": "được", "start": 10.64, "end": 10.76}, {"w": "nợ", "start": 10.76, "end": 10.96}, {"w": "ngủ,", "start": 10.96, "end": 11.18}]}, {"start": 11.18, "end": 12.04, "text": "mà còn làm lệch", "words": [{"w": "mà", "start": 11.18, "end": 11.36}, {"w": "còn", "start": 11.36, "end": 11.54}, {"w": "làm", "start": 11.54, "end": 11.76}, {"w": "lệch", "start": 11.76, "end": 12.04}]}, {"start": 12.03, "end": 12.75, "text": "đồng hồ sinh học!", "words": [{"w": "đồng", "start": 12.04, "end": 12.24}, {"w": "hồ", "start": 12.24, "end": 12.38}, {"w": "sinh", "start": 12.38, "end": 12.6}, {"w": "học!", "start": 12.6, "end": 12.7}]}, {"start": 12.76, "end": 13.34, "text": "Ngày thường bạn", "words": [{"w": "Ngày", "start": 12.76, "end": 12.9}, {"w": "thường", "start": 12.9, "end": 13.14}, {"w": "bạn", "start": 13.14, "end": 13.34}]}, {"start": 13.34, "end": 14.16, "text": "dậy lúc 6 giờ,", "words": [{"w": "dậy", "start": 13.34, "end": 13.52}, {"w": "lúc", "start": 13.52, "end": 13.7}, {"w": "6", "start": 13.7, "end": 13.92}, {"w": "giờ,", "start": 13.92, "end": 14.16}]}, {"start": 14.24, "end": 14.92, "text": "cuối tuần ngủ tới", "words": [{"w": "cuối", "start": 14.24, "end": 14.4}, {"w": "tuần", "start": 14.4, "end": 14.56}, {"w": "ngủ", "start": 14.56, "end": 14.76}, {"w": "tới", "start": 14.76, "end": 14.92}]}, {"start": 14.92, "end": 16.04, "text": "11 giờ trưa là", "words": [{"w": "11", "start": 14.92, "end": 15.3}, {"w": "giờ", "start": 15.3, "end": 15.58}, {"w": "trưa", "start": 15.58, "end": 15.86}, {"w": "là", "start": 15.86, "end": 16.04}]}, {"start": 16.04, "end": 16.76, "text": "cơ thể bị lệch", "words": [{"w": "cơ", "start": 16.04, "end": 16.24}, {"w": "thể", "start": 16.24, "end": 16.38}, {"w": "bị", "start": 16.38, "end": 16.54}, {"w": "lệch", "start": 16.54, "end": 16.76}]}, {"start": 16.76, "end": 18.08, "text": "tới 5 múi giờ ngay", "words": [{"w": "tới", "start": 16.76, "end": 16.92}, {"w": "5", "start": 16.92, "end": 17.32}, {"w": "múi", "start": 17.32, "end": 17.58}, {"w": "giờ", "start": 17.58, "end": 17.72}, {"w": "ngay", "start": 17.72, "end": 18.08}]}, {"start": 17.81, "end": 18.53, "text": "tại giường.", "words": [{"w": "tại", "start": 18.08, "end": 18.24}, {"w": "giường.", "start": 18.24, "end": 18.54}]}, {"start": 18.54, "end": 19.8, "text": "Khoa học gọi đó", "words": [{"w": "Khoa", "start": 18.54, "end": 19.1}, {"w": "học", "start": 19.1, "end": 19.3}, {"w": "gọi", "start": 19.3, "end": 19.56}, {"w": "đó", "start": 19.56, "end": 19.8}]}, {"start": 19.8, "end": 21.34, "text": "là lệch múi giờ xã", "words": [{"w": "là", "start": 19.8, "end": 20.14}, {"w": "lệch", "start": 20.14, "end": 20.54}, {"w": "múi", "start": 20.54, "end": 20.84}, {"w": "giờ", "start": 20.84, "end": 21.04}, {"w": "xã", "start": 21.04, "end": 21.34}]}, {"start": 21.34, "end": 21.9, "text": "hội — chẳng khác", "words": [{"w": "hội", "start": 21.34, "end": 21.56}, {"w": "—", "start": 21.56, "end": 21.66}, {"w": "chẳng", "start": 21.66, "end": 21.76}, {"w": "khác", "start": 21.76, "end": 21.9}]}, {"start": 21.9, "end": 22.82, "text": "gì bạn bay từ", "words": [{"w": "gì", "start": 21.9, "end": 22.12}, {"w": "bạn", "start": 22.12, "end": 22.38}, {"w": "bay", "start": 22.38, "end": 22.6}, {"w": "từ", "start": 22.6, "end": 22.82}]}, {"start": 22.82, "end": 23.78, "text": "Việt Nam sang châu", "words": [{"w": "Việt", "start": 22.82, "end": 23.06}, {"w": "Nam", "start": 23.06, "end": 23.34}, {"w": "sang", "start": 23.34, "end": 23.6}, {"w": "châu", "start": 23.6, "end": 23.78}]}, {"start": 23.78, "end": 24.94, "text": "Âu rồi sáng thứ", "words": [{"w": "Âu", "start": 23.78, "end": 24.02}, {"w": "rồi", "start": 24.12, "end": 24.48}, {"w": "sáng", "start": 24.48, "end": 24.78}, {"w": "thứ", "start": 24.78, "end": 24.94}]}, {"start": 24.94, "end": 25.88, "text": "Hai bay ngược về!", "words": [{"w": "Hai", "start": 24.94, "end": 25.16}, {"w": "bay", "start": 25.16, "end": 25.44}, {"w": "ngược", "start": 25.44, "end": 25.66}, {"w": "về!", "start": 25.66, "end": 25.88}]}, {"start": 25.96, "end": 26.92, "text": "Hệ quả là tối", "words": [{"w": "Hệ", "start": 25.96, "end": 26.1}, {"w": "quả", "start": 26.1, "end": 26.34}, {"w": "là", "start": 26.34, "end": 26.62}, {"w": "tối", "start": 26.62, "end": 26.92}]}, {"start": 26.92, "end": 27.92, "text": "Chủ Nhật não tiết", "words": [{"w": "Chủ", "start": 26.92, "end": 27.12}, {"w": "Nhật", "start": 27.12, "end": 27.3}, {"w": "não", "start": 27.44, "end": 27.6}, {"w": "tiết", "start": 27.6, "end": 27.92}]}, {"start": 27.92, "end": 29.16, "text": "Melatonin gọi buồn", "words": [{"w": "Melatonin", "start": 27.92, "end": 28.66}, {"w": "gọi", "start": 28.66, "end": 28.94}, {"w": "buồn", "start": 28.94, "end": 29.16}]}, {"start": 29.16, "end": 29.98, "text": "ngủ muộn hẳn,", "words": [{"w": "ngủ", "start": 29.16, "end": 29.34}, {"w": "muộn", "start": 29.34, "end": 29.64}, {"w": "hẳn,", "start": 29.64, "end": 29.98}]}, {"start": 30.2, "end": 30.88, "text": "khiến bạn trằn", "words": [{"w": "khiến", "start": 30.2, "end": 30.46}, {"w": "bạn", "start": 30.46, "end": 30.64}, {"w": "trằn", "start": 30.64, "end": 30.88}]}, {"start": 30.88, "end": 31.86, "text": "trọc cả đêm rồi", "words": [{"w": "trọc", "start": 30.88, "end": 31.12}, {"w": "cả", "start": 31.12, "end": 31.32}, {"w": "đêm", "start": 31.32, "end": 31.6}, {"w": "rồi", "start": 31.72, "end": 31.86}]}, {"start": 31.86, "end": 32.92, "text": "sáng thứ Hai kiệt sức.", "words": [{"w": "sáng", "start": 31.86, "end": 32.04}, {"w": "thứ", "start": 32.04, "end": 32.24}, {"w": "Hai", "start": 32.24, "end": 32.44}, {"w": "kiệt", "start": 32.44, "end": 32.76}, {"w": "sức.", "start": 32.76, "end": 32.92}]}, {"start": 33.04, "end": 33.58, "text": "Nghiên cứu trên", "words": [{"w": "Nghiên", "start": 33.04, "end": 33.14}, {"w": "cứu", "start": 33.14, "end": 33.38}, {"w": "trên", "start": 33.38, "end": 33.58}]}, {"start": 33.58, "end": 34.4, "text": "tạp chí Current", "words": [{"w": "tạp", "start": 33.58, "end": 33.82}, {"w": "chí", "start": 33.82, "end": 34.04}, {"w": "Current", "start": 34.04, "end": 34.4}]}, {"start": 34.4, "end": 35.66, "text": "Biology còn cho", "words": [{"w": "Biology", "start": 34.4, "end": 34.94}, {"w": "còn", "start": 34.94, "end": 35.5}, {"w": "cho", "start": 35.5, "end": 35.66}]}, {"start": 35.66, "end": 36.54, "text": "thấy kiểu ngủ bù", "words": [{"w": "thấy", "start": 35.66, "end": 35.88}, {"w": "kiểu", "start": 35.88, "end": 36.14}, {"w": "ngủ", "start": 36.14, "end": 36.34}, {"w": "bù", "start": 36.34, "end": 36.54}]}, {"start": 36.54, "end": 37.7, "text": "này dễ gây rối", "words": [{"w": "này", "start": 36.54, "end": 36.78}, {"w": "dễ", "start": 36.78, "end": 37.2}, {"w": "gây", "start": 37.2, "end": 37.46}, {"w": "rối", "start": 37.46, "end": 37.7}]}, {"start": 37.7, "end": 38.7, "text": "loạn chuyển hóa và", "words": [{"w": "loạn", "start": 37.7, "end": 37.94}, {"w": "chuyển", "start": 37.94, "end": 38.16}, {"w": "hóa", "start": 38.16, "end": 38.46}, {"w": "và", "start": 38.46, "end": 38.7}]}, {"start": 38.67, "end": 39.39, "text": "tăng cân hơn.", "words": [{"w": "tăng", "start": 38.7, "end": 38.98}, {"w": "cân", "start": 38.98, "end": 39.16}, {"w": "hơn.", "start": 39.16, "end": 39.4}]}, {"start": 39.4, "end": 40.7, "text": "Cách trả nợ chuẩn", "words": [{"w": "Cách", "start": 39.4, "end": 39.92}, {"w": "trả", "start": 39.92, "end": 40.14}, {"w": "nợ", "start": 40.14, "end": 40.38}, {"w": "chuẩn", "start": 40.38, "end": 40.7}]}, {"start": 40.7, "end": 41.7, "text": "sinh học rất đơn", "words": [{"w": "sinh", "start": 40.7, "end": 40.94}, {"w": "học", "start": 40.94, "end": 41.08}, {"w": "rất", "start": 41.08, "end": 41.42}, {"w": "đơn", "start": 41.42, "end": 41.7}]}, {"start": 41.7, "end": 42.34, "text": "giản: cuối tuần", "words": [{"w": "giản:", "start": 41.7, "end": 41.96}, {"w": "cuối", "start": 42.0, "end": 42.12}, {"w": "tuần", "start": 42.12, "end": 42.34}]}, {"start": 42.34, "end": 43.22, "text": "chỉ nên dậy trễ", "words": [{"w": "chỉ", "start": 42.34, "end": 42.54}, {"w": "nên", "start": 42.54, "end": 42.76}, {"w": "dậy", "start": 42.76, "end": 43.0}, {"w": "trễ", "start": 43.0, "end": 43.22}]}, {"start": 43.22, "end": 44.14, "text": "hơn tối đa 1", "words": [{"w": "hơn", "start": 43.22, "end": 43.44}, {"w": "tối", "start": 43.44, "end": 43.7}, {"w": "đa", "start": 43.7, "end": 43.94}, {"w": "1", "start": 43.94, "end": 44.14}]}, {"start": 44.14, "end": 45.0, "text": "tiếng so với ngày", "words": [{"w": "tiếng", "start": 44.14, "end": 44.5}, {"w": "so", "start": 44.5, "end": 44.72}, {"w": "với", "start": 44.72, "end": 44.88}, {"w": "ngày", "start": 44.88, "end": 45.0}]}, {"start": 44.63, "end": 45.35, "text": "thường.", "words": [{"w": "thường.", "start": 45.0, "end": 45.26}]}, {"start": 45.36, "end": 45.88, "text": "Nếu vẫn buồn", "words": [{"w": "Nếu", "start": 45.36, "end": 45.52}, {"w": "vẫn", "start": 45.52, "end": 45.68}, {"w": "buồn", "start": 45.68, "end": 45.88}]}, {"start": 45.88, "end": 46.72, "text": "ngủ, hãy chợp mắt", "words": [{"w": "ngủ,", "start": 45.88, "end": 46.06}, {"w": "hãy", "start": 46.16, "end": 46.28}, {"w": "chợp", "start": 46.28, "end": 46.54}, {"w": "mắt", "start": 46.54, "end": 46.72}]}, {"start": 46.72, "end": 47.88, "text": "trưa 20 phút rồi", "words": [{"w": "trưa", "start": 46.72, "end": 46.98}, {"w": "20", "start": 46.98, "end": 47.34}, {"w": "phút", "start": 47.34, "end": 47.64}, {"w": "rồi", "start": 47.64, "end": 47.88}]}, {"start": 47.88, "end": 48.88, "text": "đi ngủ sớm hơn", "words": [{"w": "đi", "start": 47.88, "end": 48.14}, {"w": "ngủ", "start": 48.14, "end": 48.36}, {"w": "sớm", "start": 48.36, "end": 48.68}, {"w": "hơn", "start": 48.68, "end": 48.88}]}, {"start": 48.88, "end": 49.62, "text": "vào tối hôm sau", "words": [{"w": "vào", "start": 48.88, "end": 49.04}, {"w": "tối", "start": 49.04, "end": 49.22}, {"w": "hôm", "start": 49.22, "end": 49.38}, {"w": "sau", "start": 49.38, "end": 49.62}]}, {"start": 49.62, "end": 50.42, "text": "để đồng hồ trong", "words": [{"w": "để", "start": 49.62, "end": 49.82}, {"w": "đồng", "start": 49.82, "end": 50.02}, {"w": "hồ", "start": 50.02, "end": 50.24}, {"w": "trong", "start": 50.24, "end": 50.42}]}, {"start": 50.42, "end": 51.28, "text": "não không bị loạn.", "words": [{"w": "não", "start": 50.42, "end": 50.62}, {"w": "không", "start": 50.62, "end": 50.92}, {"w": "bị", "start": 50.92, "end": 51.06}, {"w": "loạn.", "start": 51.06, "end": 51.28}]}, {"start": 51.32, "end": 51.96, "text": "Đêm qua bạn đi", "words": [{"w": "Đêm", "start": 51.32, "end": 51.46}, {"w": "qua", "start": 51.46, "end": 51.64}, {"w": "bạn", "start": 51.64, "end": 51.8}, {"w": "đi", "start": 51.8, "end": 51.96}]}, {"start": 51.96, "end": 52.76, "text": "ngủ lúc mấy giờ —", "words": [{"w": "ngủ", "start": 51.96, "end": 52.14}, {"w": "lúc", "start": 52.14, "end": 52.32}, {"w": "mấy", "start": 52.32, "end": 52.52}, {"w": "giờ", "start": 52.52, "end": 52.68}, {"w": "—", "start": 52.68, "end": 52.76}]}, {"start": 52.76, "end": 53.78, "text": "hội trước 12 giờ", "words": [{"w": "hội", "start": 52.76, "end": 52.94}, {"w": "trước", "start": 52.94, "end": 53.18}, {"w": "12", "start": 53.18, "end": 53.52}, {"w": "giờ", "start": 53.52, "end": 53.78}]}, {"start": 53.78, "end": 54.86, "text": "hay hội cú đêm 2", "words": [{"w": "hay", "start": 53.78, "end": 53.98}, {"w": "hội", "start": 53.98, "end": 54.22}, {"w": "cú", "start": 54.22, "end": 54.42}, {"w": "đêm", "start": 54.42, "end": 54.66}, {"w": "2", "start": 54.66, "end": 54.86}]}, {"start": 54.86, "end": 55.58, "text": "giờ sáng?", "words": [{"w": "giờ", "start": 54.86, "end": 55.02}, {"w": "sáng?", "start": 55.02, "end": 55.34}]}];
+
+const BASE_FRAMES = 'file:///tmp/sh_s039_v12/frames';
+const BASE_MEDIA  = 'file:///tmp/sh_s039_v12/real_media';
+
+const SEGMENTS = [
+  { id: 'B01a', start: 0.00,  end: 3.55,  type: 'seq',   dir: 'c01',  count: 114, zoom0: 1.00, zoom1: 1.05 },
+  { id: 'B01b', start: 3.55,  end: 7.12,  type: 'seq',   dir: 'c02a', count: 114, zoom0: 1.00, zoom1: 1.05 },
+  { id: 'B02',  start: 7.12,  end: 12.76, type: 'seq',   dir: 'c03',  count: 177, zoom0: 1.00, zoom1: 1.05 },
+  { id: 'B034', start: 12.76, end: 25.96, type: 'model', model: 'M01_CIRCADIAN_JETLAG' },
+  { id: 'B05',  start: 25.96, end: 33.04, type: 'model', model: 'M02_MELATONIN_WAVE' },
+  { id: 'B06a', start: 33.04, end: 36.20, type: 'photo', src: BASE_MEDIA + '/photo_02_sunlit_alarm_clock.jpg', zoom0: 1.00, zoom1: 1.06 },
+  { id: 'B06b', start: 36.20, end: 39.40, type: 'seq',   dir: 'c02b', count: 105, zoom0: 1.02, zoom1: 1.07 },
+  { id: 'B07',  start: 39.40, end: 45.36, type: 'seq',   dir: 'c04',  count: 186, zoom0: 1.00, zoom1: 1.05, tipBadge: 'DẬY TRỄ TỐI ĐA +1 GIỜ' },
+  { id: 'B08a', start: 45.36, end: 48.35, type: 'photo', src: BASE_MEDIA + '/photo_03_nap_cozy_sofa.jpg', zoom0: 1.00, zoom1: 1.06, tipBadge: 'CHỢP MẮT TRƯA 20 PHÚT' },
+  { id: 'B08b', start: 48.35, end: 51.32, type: 'seq',   dir: 'c05',  count: 99,  zoom0: 1.00, zoom1: 1.05 },
+  { id: 'B09',  start: 51.32, end: 56.60, type: 'seq',   dir: 'c06',  count: 165, zoom0: 1.00, zoom1: 1.04, endingSplit: true }
+];
+
+const IMG_CACHE = new Map();
+function loadImg(url) {
+  if (IMG_CACHE.has(url)) return Promise.resolve(IMG_CACHE.get(url));
+  return new Promise((resolve) => {
+    const im = new Image();
+    im.onload = () => {
+      if (IMG_CACHE.size >= 10) {
+        const firstKey = IMG_CACHE.keys().next().value;
+        IMG_CACHE.delete(firstKey);
+      }
+      IMG_CACHE.set(url, im);
+      resolve(im);
+    };
+    im.onerror = () => resolve(null);
+    im.src = url;
+  });
+}
+
+async function preloadStatic() {
+  await Promise.all([
+    loadImg(BASE_MEDIA + '/photo_02_sunlit_alarm_clock.jpg'),
+    loadImg(BASE_MEDIA + '/photo_03_nap_cozy_sofa.jpg')
+  ]);
+}
+
+function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+function lerp(a, b, t) { return a + (b - a) * t; }
+function easeOutCubic(t) { return 1 - Math.pow(1 - clamp(t,0,1), 3); }
+function easeInOutSine(t) { return -(Math.cos(Math.PI * clamp(t,0,1)) - 1) / 2; }
+
+function drawCover(img, zoom = 1.0) {
+  if (!img || !img.naturalWidth) return;
+  const ir = img.naturalWidth / img.naturalHeight;
+  const cr = W / H;
+  let dw, dh;
+  if (ir > cr) { dh = H * zoom; dw = dh * ir; }
+  else { dw = W * zoom; dh = dw / ir; }
+  ctx.drawImage(img, (W - dw) / 2, (H - dh) / 2, dw, dh);
+}
+
+// === MODEL 1: M01_CIRCADIAN_JETLAG (2.5D Biological Clock + 5-Hour Social Jetlag on #EAE3D2) ===
+function drawModelCircadianJetlag(tLocal, dur) {
+  if (window.CapCutV10 && window.CapCutV10.drawEditorialPaperBg) {
+    window.CapCutV10.drawEditorialPaperBg(ctx, W, H, { channel: 'SH', bgColor: '#EAE3D2' });
+  } else {
+    ctx.fillStyle = '#EAE3D2';
+    ctx.fillRect(0, 0, W, H);
+  }
+  const shiftP = easeInOutSine(clamp((tLocal - 1.2) / 3.8, 0, 1));
+  const flightP = easeOutCubic(clamp((tLocal - 6.2) / 3.2, 0, 1));
+  const shiftHrs = (shiftP * 5).toFixed(1).replace('.0', '');
+
+  ctx.save();
+  ctx.fillStyle = '#182620';
+  ctx.font = '800 50px "Be Vietnam Pro", sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('LỆCH MÚI GIỜ XÃ HỘI', W / 2, 210);
+  ctx.fillStyle = shiftP > 0.5 ? '#C0392B' : '#2A9D8F';
+  ctx.font = '800 31px "Be Vietnam Pro", sans-serif';
+  ctx.fillText(
+    shiftP > 0.5 ? 'Đồng hồ sinh học bị kéo lệch +' + shiftHrs + ' múi giờ!' : 'Ngày thường dậy 6:00 → Cuối tuần ngủ tới 11:00',
+    W / 2, 266
+  );
+  ctx.restore();
+
+  // 2.5D Shaded Analog Circadian Clock Face
+  const cx = W / 2, cy = 670, r = 295;
+  ctx.save();
+  // Grounded contact shadow
+  ctx.fillStyle = 'rgba(24, 38, 32, 0.14)';
+  ctx.beginPath(); ctx.arc(cx, cy + 16, r + 16, 0, Math.PI * 2); ctx.fill();
+
+  // Outer machined bezel
+  const rimG = ctx.createLinearGradient(cx - r, cy - r, cx + r, cy + r);
+  rimG.addColorStop(0, '#364A42');
+  rimG.addColorStop(0.5, '#182620');
+  rimG.addColorStop(1, '#2A9D8F');
+  ctx.fillStyle = rimG;
+  ctx.beginPath(); ctx.arc(cx, cy, r + 16, 0, Math.PI * 2); ctx.fill();
+
+  // Warm cream dial face
+  const dialG = ctx.createRadialGradient(cx - 40, cy - 40, 20, cx, cy, r);
+  dialG.addColorStop(0, '#FFFFFF');
+  dialG.addColorStop(1, '#F3EEE3');
+  ctx.fillStyle = dialG;
+  ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill();
+
+  // 12 hour tick marks & numbers (12, 3, 6, 9)
+  for (let h = 0; h < 12; h++) {
+    const ang = (h / 12) * Math.PI * 2 - Math.PI / 2;
+    const inner = h % 3 === 0 ? r - 38 : r - 22;
+    ctx.strokeStyle = h % 3 === 0 ? '#182620' : '#94A3B8';
+    ctx.lineWidth = h % 3 === 0 ? 6 : 3;
+    ctx.beginPath();
+    ctx.moveTo(cx + Math.cos(ang) * inner, cy + Math.sin(ang) * inner);
+    ctx.lineTo(cx + Math.cos(ang) * (r - 8), cy + Math.sin(ang) * (r - 8));
+    ctx.stroke();
+  }
+  ctx.fillStyle = '#182620';
+  ctx.font = '800 36px "Be Vietnam Pro", sans-serif';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText('12', cx, cy - r + 66);
+  ctx.fillText('3',  cx + r - 66, cy);
+  ctx.fillText('6',  cx, cy + r - 66);
+  ctx.fillText('9',  cx - r + 66, cy);
+
+  // Shaded Jetlag Wedge between 6:00 (bottom) and 11:00 (top-left) = +5 hours!
+  const ang6 = Math.PI / 2;
+  const angCur = lerp(ang6, ang6 + (5 / 12) * Math.PI * 2, shiftP);
+  ctx.fillStyle = 'rgba(217, 78, 52, 0.28)';
+  ctx.beginPath();
+  ctx.moveTo(cx, cy);
+  ctx.arc(cx, cy, r - 44, ang6, angCur, false);
+  ctx.closePath();
+  ctx.fill();
+
+  // Weekday hand fixed at 6:00 (teal)
+  ctx.strokeStyle = '#2A9D8F';
+  ctx.lineWidth = 12;
+  ctx.lineCap = 'round';
+  ctx.beginPath();
+  ctx.moveTo(cx, cy);
+  ctx.lineTo(cx + Math.cos(ang6) * 165, cy + Math.sin(ang6) * 165);
+  ctx.stroke();
+
+  // Weekend shifting hand moving 6:00 -> 11:00 (coral-red)
+  ctx.strokeStyle = '#C0392B';
+  ctx.lineWidth = 12;
+  ctx.beginPath();
+  ctx.moveTo(cx, cy);
+  ctx.lineTo(cx + Math.cos(angCur) * 185, cy + Math.sin(angCur) * 185);
+  ctx.stroke();
+
+  // Center brass pin
+  ctx.fillStyle = '#182620';
+  ctx.beginPath(); ctx.arc(cx, cy, 16, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = '#FFD60A';
+  ctx.beginPath(); ctx.arc(cx, cy, 7, 0, Math.PI * 2); ctx.fill();
+
+  // +5 GIỜ badge cleanly placed inside wedge/left
+  if (shiftP > 0.2) {
+    ctx.fillStyle = '#C0392B';
+    ctx.font = '900 42px "Be Vietnam Pro", sans-serif';
+    ctx.fillText('+' + shiftHrs + ' GIỜ', cx - 125, cy + 75);
+  }
+  ctx.restore();
+
+  // Bottom flight analogy strip: VIỆT NAM ✈️ CHÂU ÂU (appears smoothly at B04)
+  ctx.save();
+  ctx.globalAlpha = 0.25 + 0.75 * flightP;
+  const bx = W / 2, by = 1145;
+  ctx.fillStyle = '#FFFFFF';
+  ctx.strokeStyle = '#182620';
+  ctx.lineWidth = 4;
+  ctx.beginPath(); ctx.roundRect(bx - 420, by - 95, 840, 190, 24); ctx.fill(); ctx.stroke();
+
+  // Curved flight path
+  ctx.strokeStyle = '#D94E34';
+  ctx.lineWidth = 5;
+  ctx.setLineDash([14, 10]);
+  ctx.beginPath();
+  ctx.moveTo(bx - 240, by + 20);
+  ctx.quadraticCurveTo(bx, by - 95, bx + 240, by + 20);
+  ctx.stroke();
+  ctx.setLineDash([]);
+
+  // Animated dot along flight arc
+  const u = (tLocal * 0.55) % 1;
+  const px = (1-u)*(1-u)*(bx-240) + 2*(1-u)*u*bx + u*u*(bx+240);
+  const py = (1-u)*(1-u)*(by+20) + 2*(1-u)*u*(by-95) + u*u*(by+20);
+  ctx.fillStyle = '#C0392B';
+  ctx.beginPath(); ctx.arc(px, py, 12, 0, Math.PI * 2); ctx.fill();
+
+  // City pins & labels
+  for (let [xPos, lbl, sub, col] of [
+    [bx - 240, 'VIỆT NAM', 'Dậy 6:00 (T2–T6)', '#2A9D8F'],
+    [bx + 240, 'CHÂU ÂU',  'Ngủ tới 11:00 (T7–CN)', '#C0392B']
+  ]) {
+    ctx.fillStyle = col;
+    ctx.beginPath(); ctx.arc(xPos, by + 20, 14, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#182620';
+    ctx.font = '800 32px "Be Vietnam Pro", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText(lbl, xPos, by + 62);
+    ctx.fillStyle = '#475569';
+    ctx.font = '700 22px "Be Vietnam Pro", sans-serif';
+    ctx.fillText(sub, xPos, by - 44);
+  }
+  ctx.restore();
+}
+
+// === MODEL 2: M02_MELATONIN_WAVE (Circadian Melatonin Phase Delay on #EAE3D2) ===
+function drawModelMelatoninWave(tLocal, dur) {
+  if (window.CapCutV10 && window.CapCutV10.drawEditorialPaperBg) {
+    window.CapCutV10.drawEditorialPaperBg(ctx, W, H, { channel: 'SH', bgColor: '#EAE3D2' });
+  } else {
+    ctx.fillStyle = '#EAE3D2';
+    ctx.fillRect(0, 0, W, H);
+  }
+  const delayP = easeInOutSine(clamp((tLocal - 0.6) / 3.0, 0, 1));
+
+  ctx.save();
+  ctx.fillStyle = '#182620';
+  ctx.font = '800 50px "Be Vietnam Pro", sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('SÓNG MELATONIN BỊ TRỄ PHA', W / 2, 215);
+  ctx.fillStyle = '#C0392B';
+  ctx.font = '800 30px "Be Vietnam Pro", sans-serif';
+  ctx.fillText('Tối Chủ Nhật trằn trọc → Sáng thứ Hai kiệt sức', W / 2, 272);
+  ctx.restore();
+
+  // Chart card (warm white matte editorial card)
+  const gx = 110, gy = 410, gw = 860, gh = 540;
+  ctx.save();
+  ctx.fillStyle = 'rgba(24, 38, 32, 0.08)';
+  ctx.beginPath(); ctx.roundRect(gx + 6, gy + 8, gw, gh, 24); ctx.fill();
+  ctx.fillStyle = '#FFFFFF';
+  ctx.strokeStyle = '#182620';
+  ctx.lineWidth = 4;
+  ctx.beginPath(); ctx.roundRect(gx, gy, gw, gh, 24); ctx.fill(); ctx.stroke();
+
+  // Subtle horizontal gridlines
+  ctx.strokeStyle = 'rgba(24, 38, 32, 0.10)';
+  ctx.lineWidth = 2;
+  for (let k = 1; k <= 3; k++) {
+    const y = gy + gh - 85 - k * 105;
+    ctx.beginPath(); ctx.moveTo(gx + 40, y); ctx.lineTo(gx + gw - 40, y); ctx.stroke();
+  }
+
+  // X-axis time labels: 20h, 22h, 00h, 02h, 04h, 06h
+  const times = ['20:00', '22:00', '00:00', '02:00', '04:00', '06:00'];
+  const baseY = gy + gh - 85;
+  ctx.strokeStyle = '#182620';
+  ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.moveTo(gx + 40, baseY); ctx.lineTo(gx + gw - 40, baseY); ctx.stroke();
+  ctx.fillStyle = '#475569';
+  ctx.font = '700 24px "Be Vietnam Pro", sans-serif';
+  ctx.textAlign = 'center';
+  times.forEach((lbl, idx) => {
+    const x = gx + 75 + idx * ((gw - 150) / 5);
+    ctx.fillText(lbl, x, baseY + 38);
+  });
+
+  // Helper to draw bell-shaped Melatonin hormone wave
+  const drawWave = (peakNorm, strokeCol, fillCol, dashed = false) => {
+    ctx.save();
+    ctx.beginPath();
+    const x0 = gx + 55, x1 = gx + gw - 55;
+    ctx.moveTo(x0, baseY);
+    for (let s = 0; s <= 120; s++) {
+      const u = s / 120;
+      const x = lerp(x0, x1, u);
+      const val = Math.exp(-Math.pow((u - peakNorm) / 0.19, 2));
+      const y = baseY - val * 320;
+      ctx.lineTo(x, y);
+    }
+    ctx.lineTo(x1, baseY);
+    ctx.closePath();
+    ctx.fillStyle = fillCol;
+    ctx.fill();
+
+    ctx.beginPath();
+    for (let s = 0; s <= 120; s++) {
+      const u = s / 120;
+      const x = lerp(x0, x1, u);
+      const val = Math.exp(-Math.pow((u - peakNorm) / 0.19, 2));
+      const y = baseY - val * 320;
+      if (s === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.strokeStyle = strokeCol;
+    ctx.lineWidth = 8;
+    if (dashed) ctx.setLineDash([14, 10]);
+    ctx.stroke();
+    ctx.restore();
+  };
+
+  // Normal weekday Melatonin wave (peaks ~22:30 -> u=0.32)
+  drawWave(0.32, '#2A9D8F', 'rgba(42, 157, 143, 0.18)', true);
+  // Shifted Sunday-night wave sliding right (0.32 -> 0.68 ~ 02:30!)
+  const shiftedU = lerp(0.32, 0.68, delayP);
+  drawWave(shiftedU, '#C0392B', 'rgba(192, 57, 43, 0.24)', false);
+
+  // Legend badges cleanly above wave (generous center spacing — 0 overlap!)
+  ctx.fillStyle = '#2A9D8F';
+  ctx.font = '800 25px "Be Vietnam Pro", sans-serif';
+  ctx.textAlign = 'left';
+  ctx.fillText('● Nhịp chuẩn (22:00)', gx + 48, gy + 58);
+  ctx.fillStyle = '#C0392B';
+  ctx.textAlign = 'right';
+  ctx.fillText('● Sau ngủ bù (02:00)', gx + gw - 48, gy + 58);
+
+  // Bottom synchronized summary bar
+  const delayMin = Math.round(delayP * 4);
+  ctx.fillStyle = '#182620';
+  ctx.font = '800 32px "Be Vietnam Pro", sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('Melatonin tiết muộn hơn +' + delayMin + ' giờ vào tối Chủ Nhật', W / 2, gy + gh + 85);
+  ctx.restore();
+}
+
+async function drawSegment(seg, tSec, alpha = 1.0) {
+  const tLocal = Math.max(0, tSec - seg.start);
+  const dur = Math.max(0.1, seg.end - seg.start);
+  const p = clamp(tLocal / dur, 0, 1);
+
+  ctx.save();
+  ctx.globalAlpha = alpha;
+  if (seg.type === 'seq') {
+    const idx = clamp(Math.floor(tLocal * 30) + 1, 1, seg.count);
+    const im = await loadImg(`${BASE_FRAMES}/${seg.dir}/${String(idx).padStart(4, '0')}.jpg`);
+    drawCover(im, lerp(seg.zoom0 || 1.0, seg.zoom1 || 1.05, p));
+  } else if (seg.type === 'photo') {
+    const im = await loadImg(seg.src);
+    drawCover(im, lerp(seg.zoom0 || 1.0, seg.zoom1 || 1.06, p));
+  } else if (seg.type === 'model') {
+    if (seg.model === 'M01_CIRCADIAN_JETLAG') drawModelCircadianJetlag(tLocal, dur);
+    else drawModelMelatoninWave(tLocal, dur);
+  }
+
+  if (seg.type !== 'model') {
+    const g = ctx.createLinearGradient(0, H * 0.62, 0, H);
+    g.addColorStop(0, 'rgba(0,0,0,0)');
+    g.addColorStop(0.55, 'rgba(0,0,0,0.32)');
+    g.addColorStop(1, 'rgba(0,0,0,0.56)');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, H * 0.62, W, H * 0.38);
+  }
+
+  // Clean tip text on action beats (no AI box/HUD pill)
+  if (seg.tipBadge) {
+    const fade = easeOutCubic(clamp(tLocal / 0.3, 0, 1));
+    ctx.save();
+    ctx.globalAlpha = alpha * fade;
+    ctx.font = '900 58px "Be Vietnam Pro", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.lineJoin = 'round';
+    ctx.lineWidth = 14;
+    ctx.strokeStyle = 'rgba(0,0,0,0.90)';
+    ctx.strokeText(seg.tipBadge, W / 2, 320);
+    ctx.fillStyle = '#FFD60A';
+    ctx.fillText(seg.tipBadge, W / 2, 320);
+    ctx.restore();
+  }
+
+  // Clean Identity Split Ending Prompt (B09 · OUTRO_NO_LOGO)
+  if (seg.endingSplit) {
+    const fade = easeOutCubic(clamp(tLocal / 0.35, 0, 1));
+    ctx.save();
+    ctx.globalAlpha = alpha * fade;
+    const drawOpt = (x, label, bg, fg) => {
+      ctx.fillStyle = bg;
+      ctx.beginPath(); ctx.roundRect(x - 215, 300, 430, 96, 22); ctx.fill();
+      ctx.fillStyle = fg;
+      ctx.font = '800 35px "Be Vietnam Pro", sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(label, x, 348);
+    };
+    drawOpt(290, 'TRƯỚC 12 GIỜ', 'rgba(234, 244, 248, 0.95)', '#144B63');
+    drawOpt(790, 'CÚ ĐÊM 2 GIỜ SÁNG', 'rgba(255, 214, 10, 0.96)', '#121212');
+    ctx.restore();
+  }
+  ctx.restore();
+}
+
+window.renderFrame = async function(tSec) {
+  ctx.clearRect(0, 0, W, H);
+  let curIdx = SEGMENTS.length - 1;
+  for (let i = 0; i < SEGMENTS.length; i++) {
+    if (tSec >= SEGMENTS[i].start && tSec < SEGMENTS[i].end) { curIdx = i; break; }
+  }
+  const cur = SEGMENTS[curIdx];
+  const xfade = 0.24;
+  if (curIdx > 0 && (tSec - cur.start) < xfade) {
+    const prev = SEGMENTS[curIdx - 1];
+    await drawSegment(prev, tSec, 1.0);
+    await drawSegment(cur, tSec, easeInOutSine(clamp((tSec - cur.start) / xfade, 0, 1)));
+  } else {
+    await drawSegment(cur, tSec, 1.0);
+  }
+
+  // V12.2 Yellow Hook Card (0.0 -> 3.1s)
+  if (window.CapCutV10 && window.CapCutV10.drawYellowHookCard) {
+    window.CapCutV10.drawYellowHookCard(
+      ctx,
+      ['NGỦ BÙ 12 TIẾNG', 'VẪN MỆT ĐỨ ĐỪ?'],
+      tSec, W, H,
+      { startSec: 0.0, endSec: 3.1, fontSize: 64 }
+    );
+  }
+
+  // V12.2 Kinetic 1-Line Subtitles (#FFD60A active word highlight, stripAlpha: 0)
+  let activeCue = null;
+  for (let i = 0; i < CUES.length; i++) {
+    if (tSec >= CUES[i].start - 0.03 && tSec <= CUES[i].end + 0.06) {
+      activeCue = CUES[i];
+      break;
+    }
+  }
+  if (activeCue && window.CapCutV10 && window.CapCutV10.drawKineticSubtitleV12) {
+    window.CapCutV10.drawKineticSubtitleV12(ctx, activeCue, tSec, W, H, {
+      channel: 'SH',
+      highlightColor: '#FFD60A',
+      stripAlpha: 0,
+      fontSize: 56
+    });
+  }
+};
+
+(async () => {
+  await preloadStatic();
+  await document.fonts.ready;
+  window.__V10_READY = true;
+})();
+</script>
+</body>
+</html>
