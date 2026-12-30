@@ -23,6 +23,8 @@ DIMENSIONS = (
     "originality_channel_fit",
 )
 DECISIONS = {"REBUILD", "REVISE", "READY_FOR_TECHNICAL_QA"}
+FORMATS = {"short", "long"}
+GATE_STATES = {"PASS", "FAIL", "NOT_RUN"}
 
 
 def validate_review(data: dict) -> dict:
@@ -34,6 +36,9 @@ def validate_review(data: dict) -> dict:
     for field in ("channel", "episode", "format", "reviewer", "review_date"):
         if not str(data.get(field, "")).strip():
             errors.append(f"MISSING_METADATA: {field} is required.")
+
+    if str(data.get("format", "")).lower() not in FORMATS:
+        errors.append("INVALID_FORMAT: format must be short or long.")
 
     if str(data.get("channel", "")).upper() != "KH":
         errors.append("PILOT_CHANNEL: this first version is scoped to KH only.")
@@ -76,7 +81,8 @@ def validate_review(data: dict) -> dict:
         errors.append("INVALID_TECHNICAL_GATES: technical_gates must be an object.")
         technical = {}
     for gate in ("fact_check", "safety", "copyright", "technical_qa"):
-        if technical.get(gate) not in {"PASS", "FAIL", "NOT_RUN"}:
+        state = technical.get(gate)
+        if not isinstance(state, str) or state not in GATE_STATES:
             errors.append(f"INVALID_GATE: technical_gates.{gate} must be PASS, FAIL, or NOT_RUN.")
 
     if decision == "READY_FOR_TECHNICAL_QA" and any(
@@ -88,7 +94,7 @@ def validate_review(data: dict) -> dict:
         "passed": not errors,
         "channel": str(data.get("channel", "")).upper(),
         "episode": data.get("episode", ""),
-        "total_score": total if len(scores) == len(DIMENSIONS) else None,
+        "total_score": total if all(isinstance(scores.get(k), dict) and isinstance(scores[k].get("score"), int) and not isinstance(scores[k].get("score"), bool) and 0 <= scores[k]["score"] <= 5 for k in DIMENSIONS) else None,
         "max_score": 35,
         "decision": decision or None,
         "errors": errors,
