@@ -8,6 +8,7 @@ from __future__ import annotations
 
 from copy import deepcopy
 from datetime import date
+from math import isfinite
 from typing import Any
 
 STATUSES = {"OBSERVED", "HYPOTHESIS", "EXPERIMENT", "MEASURED", "CONFIRMED", "REJECTED"}
@@ -34,8 +35,11 @@ def new_learning_record(
 ) -> dict[str, Any]:
     if fmt not in FORMATS:
         raise ValueError(f"format must be one of {sorted(FORMATS)}")
-    if sample_size < 0:
-        raise ValueError("sample_size cannot be negative")
+    if isinstance(sample_size, bool) or not isinstance(sample_size, int) or sample_size < 0:
+        raise ValueError("sample_size must be a non-negative integer")
+    for field_name, value in (("baseline", baseline), ("observed", observed)):
+        if value is not None and (isinstance(value, bool) or not isinstance(value, (int, float)) or not isfinite(value)):
+            raise ValueError(f"{field_name} must be a finite number or None")
     if metric and metric not in METRICS:
         raise ValueError(f"unsupported metric: {metric}")
     return {
@@ -59,6 +63,8 @@ def new_learning_record(
 
 
 def transition(record: dict[str, Any], target: str, *, note: str = "") -> dict[str, Any]:
+    if not isinstance(record, dict):
+        raise ValueError("record must be a dictionary")
     if target not in STATUSES:
         raise ValueError(f"invalid status: {target}")
     allowed = {
@@ -100,11 +106,14 @@ def confirmation_eligibility(
     if record.get("metric") not in METRICS:
         reasons.append("a supported metric is required")
     sample = record.get("sample_size")
-    if not isinstance(sample, int) or sample < minimum_sample:
+    if isinstance(sample, bool) or not isinstance(sample, int) or sample < minimum_sample:
         reasons.append(f"sample_size must be at least {minimum_sample}")
     baseline, observed = record.get("baseline"), record.get("observed")
-    if not isinstance(baseline, (int, float)) or not isinstance(observed, (int, float)):
+    if (isinstance(baseline, bool) or isinstance(observed, bool)
+        or not isinstance(baseline, (int, float)) or not isinstance(observed, (int, float))):
         reasons.append("numeric baseline and observed values are required")
+    elif not isfinite(baseline) or not isfinite(observed):
+        reasons.append("baseline and observed values must be finite")
     elif baseline == 0:
         reasons.append("relative effect cannot be calculated from a zero baseline")
     else:
@@ -118,7 +127,7 @@ def confirm(record: dict[str, Any], *, reviewer: str, note: str) -> dict[str, An
     eligible, reasons = confirmation_eligibility(record)
     if not eligible:
         raise ValueError("cannot confirm: " + "; ".join(reasons))
-    if not reviewer.strip() or not note.strip():
+    if not isinstance(reviewer, str) or not reviewer.strip() or not isinstance(note, str) or not note.strip():
         raise ValueError("reviewer and decision note are required")
     out = transition(record, "CONFIRMED", note=note)
     out["confirmed_by"] = reviewer
