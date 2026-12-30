@@ -50,6 +50,21 @@ class EvidenceLearningTests(unittest.TestCase):
         self.assertFalse(eligible)
         self.assertTrue(any("sample_size" in reason for reason in reasons))
 
+    def test_empty_metadata_is_rejected(self):
+        with self.assertRaises(ValueError):
+            learning.new_learning_record(channel="KH", category="", title="x", hypothesis="y")
+
+    def test_invalid_confirmation_threshold_is_rejected(self):
+        record = measured_record()
+        eligible, reasons = learning.confirmation_eligibility(record, minimum_sample=0)
+        self.assertFalse(eligible)
+        self.assertTrue(any("minimum_sample" in reason for reason in reasons))
+
+    def test_non_dict_record_returns_validation_error(self):
+        eligible, reasons = learning.confirmation_eligibility(None)
+        self.assertFalse(eligible)
+        self.assertTrue(reasons)
+
     def test_boolean_sample_size_is_rejected(self):
         with self.assertRaises(ValueError):
             learning.new_learning_record(channel="KH", category="pacing", title="x", hypothesis="y", sample_size=True)
