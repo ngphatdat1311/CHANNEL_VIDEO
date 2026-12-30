@@ -1,6 +1,7 @@
 """Tests for evidence_learning.py."""
 import importlib.util
 import unittest
+from math import nan
 from pathlib import Path
 
 MODULE = Path(__file__).resolve().parents[1] / "tools" / "evidence_learning.py"
@@ -48,6 +49,14 @@ class EvidenceLearningTests(unittest.TestCase):
         eligible, reasons = learning.confirmation_eligibility(record)
         self.assertFalse(eligible)
         self.assertTrue(any("sample_size" in reason for reason in reasons))
+
+    def test_boolean_sample_size_is_rejected(self):
+        with self.assertRaises(ValueError):
+            learning.new_learning_record(channel="KH", category="pacing", title="x", hypothesis="y", sample_size=True)
+
+    def test_non_finite_measurement_is_rejected(self):
+        with self.assertRaises(ValueError):
+            learning.new_learning_record(channel="KH", category="pacing", title="x", hypothesis="y", baseline=nan)
 
     def test_zero_baseline_cannot_be_confirmed(self):
         record = measured_record()
