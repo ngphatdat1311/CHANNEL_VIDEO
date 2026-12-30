@@ -110,7 +110,7 @@ def main() -> int:
             parser.error("--write-preview requires --output-dir")
         out = args.output_dir.resolve()
         managed = [
-            ROOT / "01_KENH", ROOT / ".agents/skills",
+            ROOT / "LO_TRINH_PHAT_TRIEN/01_KENH", ROOT / ".agents/skills",
             SYS / "claude_projects_pack",
         ]
         if any(contained(out, p) or contained(p, out) for p in managed):
