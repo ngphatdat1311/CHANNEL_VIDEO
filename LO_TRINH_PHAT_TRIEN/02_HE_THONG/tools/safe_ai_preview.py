@@ -11,8 +11,8 @@ import argparse
 import json
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-SYS = ROOT / "02_HE_THONG"
+ROOT = Path(__file__).resolve().parents[3]
+SYS = ROOT / "LO_TRINH_PHAT_TRIEN" / "02_HE_THONG"
 CHANNELS = {
     "KH": "01_KENH/KH_KHOA_HOC_GIAI_MA",
     "LS": "01_KENH/LS_BI_AN_BON_PHUONG",
