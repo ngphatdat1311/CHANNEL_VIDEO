@@ -33,6 +33,9 @@ def new_learning_record(
     baseline: float | None = None,
     observed: float | None = None,
 ) -> dict[str, Any]:
+    for field_name, value in (("channel", channel), ("category", category), ("title", title), ("hypothesis", hypothesis)):
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError(f"{field_name} must be a non-empty string")
     if fmt not in FORMATS:
         raise ValueError(f"format must be one of {sorted(FORMATS)}")
     if isinstance(sample_size, bool) or not isinstance(sample_size, int) or sample_size < 0:
@@ -76,6 +79,8 @@ def transition(record: dict[str, Any], target: str, *, note: str = "") -> dict[s
         "REJECTED": {"HYPOTHESIS"},
     }
     current = record.get("status", "OBSERVED")
+    if current not in STATUSES:
+        raise ValueError(f"record has invalid status: {current}")
     if target not in allowed.get(current, set()):
         raise ValueError(f"transition not allowed: {current} -> {target}")
     out = deepcopy(record)
@@ -97,6 +102,12 @@ def confirmation_eligibility(
     with matching format and a documented evidence source.
     """
     reasons: list[str] = []
+    if not isinstance(record, dict):
+        return False, ["record must be a dictionary"]
+    if isinstance(minimum_sample, bool) or not isinstance(minimum_sample, int) or minimum_sample < 1:
+        return False, ["minimum_sample must be a positive integer"]
+    if isinstance(minimum_effect, bool) or not isinstance(minimum_effect, (int, float)) or not isfinite(minimum_effect) or minimum_effect < 0:
+        return False, ["minimum_effect must be a finite non-negative number"]
     if record.get("status") != "MEASURED":
         reasons.append("record must be in MEASURED status")
     if record.get("format") not in {"short", "long"}:
@@ -124,6 +135,8 @@ def confirmation_eligibility(
 
 
 def confirm(record: dict[str, Any], *, reviewer: str, note: str) -> dict[str, Any]:
+    if not isinstance(record, dict):
+        raise ValueError("record must be a dictionary")
     eligible, reasons = confirmation_eligibility(record)
     if not eligible:
         raise ValueError("cannot confirm: " + "; ".join(reasons))
