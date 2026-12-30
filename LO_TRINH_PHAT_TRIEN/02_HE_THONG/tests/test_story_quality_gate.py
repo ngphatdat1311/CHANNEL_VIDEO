@@ -65,6 +65,20 @@ class StoryQualityGateTests(unittest.TestCase):
         self.assertTrue(result["passed"])
         self.assertTrue(any("READY_BUT_GATES_OPEN" in item for item in result["warnings"]))
 
+    def test_unhashable_technical_gate_does_not_crash(self):
+        review = valid_review()
+        review["technical_gates"]["safety"] = ["PASS"]
+        result = gate.validate_review(review)
+        self.assertFalse(result["passed"])
+        self.assertTrue(any("INVALID_GATE" in item for item in result["errors"]))
+
+    def test_invalid_format_fails(self):
+        review = valid_review()
+        review["format"] = "vertical-ish"
+        result = gate.validate_review(review)
+        self.assertFalse(result["passed"])
+        self.assertTrue(any("INVALID_FORMAT" in item for item in result["errors"]))
+
     def test_score_out_of_range_fails(self):
         review = valid_review()
         review["scores"]["payoff_ending"]["score"] = 6
